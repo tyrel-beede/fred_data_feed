@@ -1,0 +1,225 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-11-30T05:11:00-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "ORCL FQ2 FY2027 date STILL UNVERIFIED and inside the ten-day window - no 'Sets the Date' notice, no IR calendar entry, no 8-K surfaced (fru.dev snapshot ~29 Nov: 'The company has not announced it yet', estimate moved from 9 Dec to 14 Dec; TipRanks 'TBA (Not Confirmed)' 14 Dec; financecalendar 10 Dec 'expected' - outlier); user message sent per the report rule. US IG: Thanksgiving-week realised tally and the week-of-30-Nov dealer expectation still unprinted (cambonds latest issue still No. 226 of 20 Nov - no 27 Nov issue; wisevoter hyperscaler-share piece RATE_LIMIT_EXCEEDED; IFR robots) - sixth run without a daily tally. FRED OAS not re-read this run (Fri 27 Nov HY/IG OAS not recorded). Renaissance stats/calendar pages not re-read (search surfaced no page dated after the 27 Nov week-ahead already recorded). Yardeni and mlq.ai week-ahead pages client_error; Treasury tentative schedule not re-read (carried verified from 11-24). 2y FRN reopening (25 Nov) result still unprinted (jorgai prints size USD 28bn only); 2y auction high yield conflict (jorgai 4.700% vs martyau79/Newsquawk 'stopped through 0.3bp at 4.672%') unresolved.",
+ "gate": {
+  "since": "2026-11-28T05:10:00-07:00",
+  "last_as_of": "2026-11-28",
+  "tolerance_days": 2,
+  "note": "New = Sat 28 Nov ~12:10Z through Mon 30 Nov ~12:11Z: weekend week-ahead calendars (FXEmpire 29 Nov 19:00Z, Univest 30 Nov 10:31Z, analysisofficial 30 Nov), Monday Asia/Europe pre-open notes (Saxo, Newsquawk 07:06Z), the Huang Congress schedule (Mon developer conference DC, Tue House transcribed interviews, Thu 3 Dec Senate Banking public hearing), Spain election result (PP+Vox 186/350 projected), China NBS PMI. No deal by a registered ticker priced or launched 28-30 Nov in any fetched page (weekend; the CRWV USD 4.5bn loan is 'as early as the week of 30 Nov' - not launched by 12:10Z Mon). Tolerance 2 days: nothing kept as late. Run 2026-11-30 05:11 MST (Mon)."
+ },
+ "sources": [
+  {
+   "query": "Oracle \"second quarter fiscal year 2027\" earnings date announcement December 2026 (extended)",
+   "result": "no hit",
+   "note": "No Oracle 'Sets the Date' notice, IR calendar entry or 8-K. Fetched: lucabytheway (27 Sep: 14 Dec 'estimated... not formally confirmed'), earnings.fru.dev (snapshot ~29 Nov: Mon 14 Dec after close 'Estimated', 'moved from Dec 9', 'The company has not announced it yet'), TipRanks (at close 27 Nov: 'Estimated Report Date Dec 14, 2026 - TBA (Not Confirmed)'), financecalendar (2 Sep: Thu 10 Dec 12:00 ET 'Expected... Oracle has not yet confirmed' - outlier; its Q4 EPS figure does not match the 10 Jun release), SEC orcl-ex99_1 (000119312526265848 = the 10 Jun 2026 Q4 FY26 results exhibit, no date). cmelitegroup client_error."
+  },
+  {
+   "query": "investment grade bond issuance week ahead November 30 2026 supply expectations dealers (extended)",
+   "result": "no hit",
+   "note": "cambonds category page fetched - latest issue still 'CAM Investment Grade Weekly' 20 Nov (No. 226; 13 Nov No. 225; 6 Nov No. 224): week USD 52bn/33 borrowers vs 35bn consensus, dealers 5bn for Thanksgiving week, YTD 1.966trn, Corp OAS 92 (19 Nov), 10y 5.05% (19 Nov); 6 Nov issue: USD 74.4bn vs 45bn, USD 150bn dealer estimate for all of November; 13 Nov: 42bn vs 40bn. No 27 Nov issue; no 30 Nov expectation. martyau79 28 Nov fetched (no issuance line). wisevoter 'Hyperscalers drive 22% of IG issuance' (26 Nov) RATE_LIMIT_EXCEEDED. SIFMA stats, LPL 2 Nov, nuveen, gurufocus (euro IG 2027) not fetched."
+  },
+  {
+   "query": "CoreWeave $4.5 billion Meta loan sale launch week November 30 2026 (extended)",
+   "result": "no hit",
+   "note": "Only 25-26 Nov relays of the Bloomberg report (investing.com x3, qz, stockanalysis 26 Nov 12:26 ET fetched: 'as early as the week of 30 Nov', 7-7.5% early talk, IG expected, delayed-draw term loan, Dalton GA, CFO: no unsecured parent bonds through 2027 at current yields; 9% 2031s ~18%, CDS >70% 5y default probability), crypto.news, briefs.co, 247wallst 26 Nov. No launch, book or price talk dated 27-30 Nov."
+  },
+  {
+   "query": "week ahead Wall Street November 30 2026 jobs report ISM Fed blackout earnings calendar (extended)",
+   "result": "hit",
+   "note": "FXEmpire (upd 29 Nov 19:00Z), Univest (30 Nov 10:31Z), analysisofficial (30 Nov) fetched; Yardeni and mlq.ai client_error; jbiznews, livetradingnews, marketsunrise, seekingalpha not fetched."
+  },
+  {
+   "query": "Jensen Huang Senate Banking Committee hearing December 3 2026 Nvidia Southeast Asia export (extended)",
+   "result": "hit",
+   "note": "Search-surfaced (not fetched): Yahoo/Reuters 'Huang to testify before U.S. Senate on Dec. 3', Engadget, Bloomberg Law 'Scott, Warren press Huang', shattered.io 'three Congress sessions from Dec. 1'. Schedule confirmed inside the fetched brecorder/Reuters and AP pages (events file)."
+  },
+  {
+   "query": "Renaissance Capital IPO news November 30 2026 filing priced (extended)",
+   "result": "no hit",
+   "note": "Search returned only the 20 Nov recap (Anthropic terms), the 27 Nov recap/week-ahead (recorded 11-28), the calendar and stats landing pages (not re-fetched), ceoeconomy 'calendar goes quiet after Anthropic, USD 6bn gold carve-out next'. No filing, pricing or withdrawal dated 28-30 Nov surfaced."
+  },
+  {
+   "query": "finra.org margin statistics (standard) - P6 group, see flows file",
+   "result": "hit",
+   "note": "Recorded in dials/flows/2026-11-30.json."
+  },
+  {
+   "query": "Treasury auction tail November 2026 (extended) - sweep query, auction results",
+   "result": "hit",
+   "note": "jorgai 'Treasury Auction Results Nov 23-25' fetched (meta 21 Nov, 'last updated 27 Nov'): 2y 69bn 4.700% btc 2.65 ind 51.5/dir 38.1/dlr 10.4; 5y 70bn 4.719% btc 2.37 ind 54.3/dir 36.7/dlr 9.0; 7y 44bn 4.708% btc 2.43 ind 58.2/dir 33.2/dlr 8.6; 2y FRN R 28bn (no result). martyau79: 7y 4.708 vs 4.698 WI = 1bp tail (recorded 11-26); 2y 'stopped through 0.3bp at 4.672%' (Newsquawk) - conflicts with jorgai 4.700%. Mon 30 Nov settlement USD 183bn gross (2/5/7y)."
+  }
+ ],
+ "discarded": [
+  {
+   "what": "SEC orcl-ex99_1 (accession 000119312526265848)",
+   "why": "10 Jun 2026 Q4 FY26 results exhibit - fetched only to confirm it is not a Q2 FY27 date notice"
+  },
+  {
+   "what": "financecalendar ORCL 'Thursday 10 Dec 12:00 ET'",
+   "why": "2 Sep page, 'expected', conflicts with every other aggregator (14 Dec) and mis-states Q4 EPS; kept as the outlier inside the ORCL item, not as a date"
+  },
+  {
+   "what": "cambonds 6/13 Nov issues",
+   "why": "pre-gate; cited only for the November running total context"
+  },
+  {
+   "what": "Saxo Asia QT 'Waller backs December hike, open to 50bp'",
+   "why": "undated inside the page; Fed blackout began 28 Nov so the remark is pre-gate; context only"
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "US IG new-issue volume - Mon 30 Nov: no deal priced or announced in any page read by 12:10Z (pre-open); the week-of-30-Nov dealer expectation is NOT printed (cambonds' 27 Nov weekly still not posted - latest No. 226 of 20 Nov; IFR robots; wisevoter rate-limited); Thanksgiving-week (23-25 Nov) realised tally still unprinted (dealer expectation was USD 5bn). Context: November ran 74.4 + 42 + 52 = USD 168.4bn across the first three weeks (cambonds issues; sum is the gatherer's arithmetic) vs the USD 150bn dealer estimate for the month; YTD USD 1.966trn at 20 Nov. Sixth consecutive run without a daily tally - quiet, not zero. Monday also carries USD 183bn gross coupon settlement (2/5/7y) and month-end",
+   "source": "cambonds category page (fetched 30 Nov); martyau79 28 Nov; stockanalysis 26 Nov",
+   "url": "https://www.cambonds.com/category/insight/investment-grade-weeky/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "The orchestrator's primary-market test this week is the CRWV USD 4.5bn loan launch (deal item) plus whatever the week-of-30-Nov IG calendar prints; neither is in hand at this run.",
+   "series": "ig.us_daily_volume_usd_bn",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-11-30"
+  },
+  {
+   "kind": "reading",
+   "group": "P8_calendar",
+   "as_of": "2026-11-20",
+   "late": false,
+   "name": "US IG weekly new-issue volume, week of 16-20 Nov: USD 52bn from 33 borrowers vs USD 35bn consensus; YTD USD 1.966trn; Corporate Index OAS 92 on 19 Nov (YTD wide 93 mid-March); Lipper short/intermediate IG funds -USD 0.389bn week to 18 Nov, YTD +103.6bn (cambonds No. 226) - unchanged cross-check; the week-of-23-Nov realised figure is still NOT printed",
+   "source": "cambonds CAM Investment Grade Weekly No. 226 (20 Nov), category-page summary re-read 30 Nov",
+   "url": "https://www.cambonds.com/category/insight/investment-grade-weeky/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "Carried; as_of unchanged.",
+   "series": "ig.us_weekly_volume_usd_bn",
+   "value": 52.0,
+   "unit": "USD bn",
+   "period_end": "2026-11-20"
+  },
+  {
+   "kind": "deal",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "Update vs 2026-11-28.json: CoreWeave (CRWV) USD 4.5bn Meta-tied delayed-draw GPU term loan (Morgan Stanley / MUFG; Dalton, GA; IG sought; early talk 7-7.5%) - NO launch, price talk, book or term sheet dated 27-30 Nov in any page; stockanalysis (26 Nov, citing Bloomberg 25 Nov): banks 'could start selling it as early as the week of 30 Nov'; loan (installment repayment), not bonds - no tranches; CFO: no unsecured parent-level bond sales through 2027 at current yields; 9% 2031 notes ~18% (record-low price Wed 25 Nov); CDS-implied >70% five-year default probability (article). Sidebar teaser (tradingkey, undated, unverified): Nasdaq-100 rebalance could remove CoreWeave and Nebius. Launch window = this week; not launched by 12:10Z Mon",
+   "source": "stockanalysis.com 26 Nov 12:26 ET (fetched); investing.com/Bloomberg 25 Nov relays (search-surfaced)",
+   "url": "https://stockanalysis.com/news/coreweave-meta-backed-loan-7-percent/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "The live primary test for the orchestrator's C-credit / A-debt fuse this week. Nothing new since 11-28 beyond the week-of-30-Nov timing.",
+   "issuer": "CoreWeave (CRWV)",
+   "size": "USD 4.5bn",
+   "tranches": "delayed-draw term loan (single), GPU-secured, Meta contract",
+   "spread_vs_ipt": null,
+   "book": null
+  },
+  {
+   "kind": "ipo",
+   "group": "P8_calendar",
+   "as_of": "2026-11-27",
+   "late": false,
+   "name": "Renaissance IPO calendar - no page dated after the 27 Nov 'US IPO Week Ahead' (quiet week, no IPOs scheduled for 30 Nov-4 Dec; recorded 11-28) surfaced by search; the stats and calendar pages were NOT re-read this run (YTD 124 pricings / USD 230.3bn / 223 filings as of 11/28 carried); ceoeconomy relay: 'calendar goes quiet after Anthropic, with a USD 6bn gold carve-out (American Barrick Gold, ABGC) next in line'; no filing, pricing or withdrawal dated 28-30 Nov surfaced",
+   "source": "WebSearch (extended) renaissancecapital.com; ceoeconomy relay (search-surfaced, not fetched)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Calendar",
+   "fetched_how": "search-surfaced (not fetched)",
+   "status": "quiet",
+   "note": "Weekend run; the Renaissance pages update Friday. Re-read due Tue/Wed if a launch appears.",
+   "size": null,
+   "priced": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "ORCL FQ2 FY2027 results date - STILL UNVERIFIED, INSIDE THE TEN-DAY WINDOW (earliest aggregator date Thu 10 Dec = 10 days from Mon 30 Nov; majority estimate Mon 14 Dec after close = 14 days). Third run of searches: no 'Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Release' notice on PR Newswire/Business Wire/StockTitan, no IR calendar entry, no 8-K. Aggregators: earnings.fru.dev (snapshot ~29 Nov): 'Mon, Dec 14 - After close - Estimated... Expected date from a data vendor. The company has not announced it yet' (estimate 'moved from Dec 9'); TipRanks (at close 27 Nov): 'Estimated Report Date Dec 14, 2026 - TBA (Not Confirmed)'; lucabytheway (27 Sep): 14 Dec 'not formally confirmed... not on its Investor Relations calendar'; financecalendar (2 Sep): Thu 10 Dec 12:00 ET 'Expected... Oracle has not yet confirmed' (outlier; its Q4 FY26 EPS does not match the 10 Jun release). Precedent: the Q1 FY27 'Sets the Date' notice was issued 2 Sep for a 10 Sep print (8 days' notice); Q2 FY26 notice was 2 Dec 2025 for a 9 Dec print. On that pattern a 14 Dec print would be announced ~4-6 Dec; a 10 Dec print would have been announced by ~2 Dec",
+   "source": "earnings.fru.dev (fetched ~29 Nov snapshot); TipRanks (fetched); lucabytheway (fetched); financecalendar (fetched); SEC orcl-ex99_1 (fetched - 10 Jun Q4 exhibit, no date)",
+   "url": "https://earnings.fru.dev/companies/oracle",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "Report-rule trigger (unverified registered-fork date inside ten days) - user message sent this run. The 11-28 run flagged it as well.",
+   "ticker_or_release": "ORCL FQ2 FY2027 results",
+   "datetime": "2026-12-14T16:00:00-05:00 (ESTIMATED, after close; alt 2026-12-10 outlier) - NOT VERIFIED",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "Week of 30 Nov - 4 Dec schedule (aggregators, verified:false): FED BLACKOUT (began Sat 28 Nov) - no Fed policy speakers; Gov. Bowman testimony on bank oversight Tue 1 Dec 10:00 ET (analysisofficial; FXEmpire 'time not supplied'); Mon 30 Nov: Chicago PMI 09:45 ET (cons 54.2, prior 55.3), Dallas Fed mfg 10:30 ET (carried), USD 95bn 3m + 82bn 6m bills 11:30 ET (carried), USD 183bn gross 2/5/7y settlement, January Brent expiry, MSCI rebalance at the close, last trading day of November, Nvidia developer conference opens in Washington, Rubrik (RBRK) after close (est EPS 0.08), Lagarde at European Parliament 09:30 ET; Tue 1 Dec: S&P Global mfg PMI final 09:45 ET (54.5), ISM mfg 10:00 ET (cons 55.0-55.2, prior 55.5; prices 71.1 vs 75.2), JOLTS Oct 10:00 ET (cons 7.46-7.5m, prior 7.52m), construction spending (0.8%), Huang closed-door transcribed interviews with three House committees, Marvell (MRVL) after close (est 1.10) + MongoDB, Okta, NetApp, GitLab, Credo, Box, Asana; Wed 2 Dec: ADP 08:15 ET (cons 80k, prior 86k), Salesforce (CRM, est 3.45) and Snowflake (SNOW, est 0.60) after close, Five Below, American Eagle; ECB Lane 10:00 ET, Schnabel 11:30 ET; Thu 3 Dec: Challenger 05:30 ET, claims 08:30 ET (cons 188-195k, prior 189k), S&P services PMI final 09:45 ET, ISM services 10:00 ET (cons 54.6, prior 54.5), factory orders (0.4-0.5%, prior 1.8%), HUANG PUBLIC HEARING - Senate Banking Committee (time not printed), Dollar General (DG, est 1.41) and TD before open, Ulta/Veeva/DocuSign/SentinelOne/Samsara after close, RBI decision 'Thursday 11:30 pm ET' = Fri 4 Dec IST (cons +25bp to 5.75%); Fri 4 Dec: PAYROLLS Nov 08:30 ET (cons 90-92k, prior 165k; UR 4.1% / 4.1%; AHE 0.3% / 0.4%), UMich prelim Dec 10:00 ET (52.6-53.1, prior 51.5), Canada jobs; FOMC Tue 8-Wed 9 Dec, statement 14:00 ET, presser 14:30 ET, SEP meeting - CME FedWatch 98.9% for a 25bp HIKE 'as of Friday' (analysisofficial), 97.4% (CappNotes 27 Nov), Polymarket 94.5% (29 Nov); 65.9% for >=50bp cumulative by 27 Jan; current target 3.75-4.00% (held 28 Oct, 10-2); ECB 17 Dec; BoJ 17-18 Dec; China NBS PMI Nov (released Sun 30 Nov): mfg 49.4 (exp 49.4, prev 49.3), non-mfg 49.7, composite 50.0; Japan Oct IP -1.6% m/m, retail +3.6% y/y; JGB: JPY 2.8trn Dec-2028 note auction Mon, Ueda speech Mon",
+   "source": "FXEmpire (upd 29 Nov 19:00Z); Univest (30 Nov 10:31Z); analysisofficial (30 Nov); Newsquawk 30 Nov 07:06Z; Saxo Asia QT 30 Nov; brecorder/Reuters 30 Nov 03:00Z; AP/KSAT 30 Nov",
+   "url": "https://fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Payrolls/CPI/FOMC dates were verified from the agency pages on 11-14/11-16 and are carried verified in the next item; this item is the aggregator consensus set. Consensus discrepancies: NFP 90k (Univest, analysisofficial) vs 92k (FXEmpire); ISM 55.0 vs 55.2; JOLTS 7.46 / 7.49 / 7.5m; claims 188k vs 195k; UMich 52.6 vs 53.1. Huang hearing time not printed anywhere fetched.",
+   "ticker_or_release": "week of 30 Nov - 4 Dec: payrolls Fri 4 Dec 08:30 ET; ISM/JOLTS Tue; ADP Wed; ISM services Thu; Huang Senate Banking Thu 3 Dec; MRVL Tue AMC; CRM/SNOW Wed AMC; FOMC 8-9 Dec",
+   "datetime": "2026-12-04T08:30:00-05:00 (payrolls); 2026-12-09T14:00:00-05:00 (FOMC)",
+   "verified": false,
+   "other_urls": [
+    "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact",
+    "https://analysisofficial.substack.com/p/global-macro-week-ahead-nov-30dec",
+    "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---30th-november-2026"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-16",
+   "late": false,
+   "name": "AVGO Q4/FY2026 results Wed 9 Dec after close, call 2pm PT / 5pm ET - carried verified from investors.broadcom.com release read 11-16 (9 days out); same day as the FOMC decision",
+   "source": "investors.broadcom.com (read 11-16; carried)",
+   "url": "https://investors.broadcom.com/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried; not re-read.",
+   "ticker_or_release": "AVGO Q4 FY2026",
+   "datetime": "2026-12-09T17:00:00-05:00",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-19",
+   "late": false,
+   "name": "MU FQ1 FY2027 results Thu 17 Dec 2026, 2:30pm MT / 4:30pm ET - carried verified from the company GlobeNewswire release (19 Nov, read 11-20); 17 days out",
+   "source": "GlobeNewswire 19 Nov (read 11-20; carried)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried; not re-read.",
+   "ticker_or_release": "MU FQ1 FY2027",
+   "datetime": "2026-12-17T16:30:00-05:00",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-24",
+   "late": false,
+   "name": "UST December coupon auctions carried verified from the Treasury tentative schedule PDF (read 11-24): 3y Mon 7 Dec, 10y R Tue 8 Dec, 30y R Thu 10 Dec (announced Thu 3 Dec, settle 15 Dec); 20y R Tue 22 Dec, 2y FRN R + 5y TIPS R Wed 23 Dec, 2y/5y Mon 28 Dec, 7y Tue 29 Dec; week of 30 Nov = bills only (USD 95bn 3m + 82bn 6m Mon 30 Nov per Saxo 11-27); FOMC Tue 8-Wed 9 Dec (statement Wed 9 Dec 14:00 ET; SEP); BLS payrolls Fri 4 Dec / CPI Thu 10 Dec / PPI Tue 15 Dec 08:30 ET verified from the 11-14/11-16 agency reads; BEA GDP 3rd + Nov PCE Wed 23 Dec (verified 11-24). Last week's results for the record (jorgai, 'last updated 27 Nov'): 2y 23 Nov USD 69bn 4.700% (btc 2.65; 51.5/38.1/10.4) - CONFLICTS with martyau79/Newsquawk 'stopped through 0.3bp at 4.672%'; 5y 24 Nov USD 70bn 4.719% (btc 2.37; 54.3/36.7/9.0; martyau79 'record 13th consecutive tail', unverified); 7y 25 Nov USD 44bn 4.708% vs 4.698% WI = 1bp tail (btc 2.43; 58.2/33.2/8.6) - recorded 11-26; 2y FRN R 25 Nov USD 28bn - result still unprinted",
+   "source": "home.treasury.gov Tentative-Auction-Schedule.pdf (read 11-24; carried); jorgai.com (fetched 30 Nov); martyau79 28 Nov (fetched)",
+   "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Auction dates verified (carried); the 23-25 Nov RESULTS are aggregator figures (verified:false by source) and the 2y high-yield conflict is unresolved - TreasuryDirect result PDFs not fetched.",
+   "ticker_or_release": "UST Dec auctions; FOMC 8-9 Dec; BLS Nov payrolls 4 Dec; CPI 10 Dec",
+   "datetime": "2026-12-07..2026-12-29 (see name)",
+   "verified": true,
+   "other_urls": [
+    "https://jorgai.com/blog/treasury-auction-schedule-november-23-25-2026",
+    "https://martyau79.substack.com/p/28nov2026-traditional-markets-and"
+   ]
+  }
+ ]
+}

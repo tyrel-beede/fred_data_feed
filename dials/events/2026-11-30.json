@@ -1,0 +1,127 @@
+{
+ "group": "events",
+ "run_at": "2026-11-30T05:11:00-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Fetch failures (not retried): CNN Spain results robots_disallowed (results carried from Newsquawk's '186 of 350 projected' and tradingeconomics); Yardeni and mlq.ai week-ahead client_error; wisevoter hyperscaler-IG-share RATE_LIMIT_EXCEEDED; CENTCOM release client_error. Refused hosts not attempted: Bloomberg (Spain live blog), CNBC (Spain, oil). No Monday US cash yields, Bund/OAT/BTP levels or OAT-Bund spread in any fetched page (Spain 10y only, via tradingeconomics) - the S&P-France Monday reaction the 11-28 file asked for is NOT in hand. No CoreWeave CDS print dated 27-30 Nov. Korea stabilisation-fund expansion (Newsquawk) has no size. Eight sweep queries returned only the pre-gate set (every query no in-gate hit) - the two in-gate hits below came from supplementary searches.",
+ "gate": {
+  "since": "2026-11-28T05:10:00-07:00",
+  "last_as_of": "2026-11-27",
+  "tolerance_days": 2,
+  "note": "New = Sat 28 Nov ~12:10Z through Mon 30 Nov ~12:11Z: Spain's Sunday election and Monday's Spanish bond open; Monday's Asia closes (Kospi +6.2% with a sidecar, memory names +7-12%); the Huang Congress week schedule; Hassett's export-control warning; China NBS PMI; OPEC+ (recorded in the standoff file, not duplicated here). Tolerance 2 days: nothing qualified as late. No hit is scored here. Run 2026-11-30 05:11 MST (Mon)."
+ },
+ "search_mode": "extended",
+ "queries_run": [
+  "bond deal pulled OR downsized November 2026",
+  "fund gates redemptions November 2026",
+  "capex cut OR deferral OR digestion AI November 2026",
+  "funding round repriced AI lab November 2026",
+  "LTA renegotiation memory November 2026",
+  "gigawatt deferral data center November 2026",
+  "Treasury auction tail November 2026",
+  "sovereign bond stress November 2026",
+  "supplementary: Spain general election results November 29 2026 bonds markets",
+  "supplementary: Asian stocks Monday November 30 2026 Nikkei Kospi Nvidia chip stocks Europe open",
+  "supplementary: Jensen Huang Senate Banking Committee hearing December 3 2026 Nvidia Southeast Asia export"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized November 2026 (extended)",
+   "result": "no hit",
+   "note": "Same pre-gate set as 11-27/11-28: Bloomberg Iqony (3 Nov, refused host), Bloomberg Oct-2025 shipping deal, Bond Buyer NYC GO, CFR buyback, Wikipedia, Bond Buyer July supply. No pulled or downsized deal 28-30 Nov (weekend)."
+  },
+  {
+   "query": "2. fund gates redemptions November 2026 (extended)",
+   "result": "no hit",
+   "note": "Opalesque SS&C FRI (23 Nov, recorded 11-23), nasdaq SS&C press release 20 Nov, researchsquare preprint, investinglive Apollo explainer, whitesecuritieslaw / angelinvestorsnetwork BDC explainers, Fortune Mar-2026 - no new gate or suspension dated 28-30 Nov."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI November 2026 (extended)",
+   "result": "no hit",
+   "note": "456x 5 Nov MSFT, letsdatascience MSFT 170bn, vlsi.kr Goldman/Montage, X BofA FMS 52%, biztoc MSFT, Sable 8-K, talkmarkets (undated), BigGo SemiAnalysis 16 Nov (discarded 11-28), dreaming.press 1 Nov, valueaddvc 730bn - all pre-gate or undated."
+  },
+  {
+   "query": "4. funding round repriced AI lab November 2026 (extended)",
+   "result": "no hit",
+   "note": "Wikipedia pages, startuphub weekly, workinsiders November tally (371 rounds / USD 38.2bn 'so far' - undated snapshot), dataconomy Thinking Machines USD 5bn at 40bn (6 Nov, pre-gate; an up-round, not a repricing). No repriced round 28-30 Nov."
+  },
+  {
+   "query": "5. LTA renegotiation memory November 2026 (extended)",
+   "result": "no hit",
+   "note": "fourweekmba Baker 'durable memory LTAs' / onsemi LTSA -57% (undated), koreadaily sold-out-to-2029, cryptobriefing Goldman DRAM thresholds (recorded 11-21), fourweekmba 58 deals, TrendForce Samsung-Apple LTA 18 Nov (pre-gate), vlsi.kr CXMT, 404k Morgan Stanley legacy-memory downgrades (undated), explainx. No renegotiation dated 28-30 Nov; the Monday memory-equity move (Hynix +11%, Samsung +7%, Kioxia +12%) is in the Asia hit."
+  },
+  {
+   "query": "6. gigawatt deferral data center November 2026 (extended)",
+   "result": "no hit",
+   "note": "fool.com 14 Nov (ousted-CEO '1 GW delay costs USD 10bn a quarter'), aixenergy explainers, basenor SpaceX Colossus 2 TVA 500kV, genloop rulebook, sedaily GS 1.2 GW Donghae groundbreaking (29 Nov - an ADDITION, not a deferral; not a hit), theaiconsultingnetwork 'half of 2026 US DCs delayed' (undated), savrn atlas 19 Nov. No GW deferral 28-30 Nov."
+  },
+  {
+   "query": "7. Treasury auction tail November 2026 (extended)",
+   "result": "no hit",
+   "note": "thestreet 12/25 Nov, roic 7y tail 25 Nov (recorded 11-26), cryptobriefing 10y tail (Nov 12, recorded), helious 26w bill 23 Nov, globaleye24 7y 1bp, fedratecalc, jorgai 23-25 Nov results (fetched - calendar file), cmelitegroup, hererockhill 30y tail 13 Nov. No auction in gate (bills only this week; next coupons 7 Dec)."
+  },
+  {
+   "query": "8. sovereign bond stress November 2026 (extended)",
+   "result": "no hit",
+   "note": "ECB FSR Nov 2026 (PDF + HTML, undated-in-snippet, pre-gate publication), BoE FSR Nov 2026 (recorded 11-27/28 via relay), kurzy/einnews relays, globalmarketsreview ECB sovereign-repricing explainer (undated), Wikipedia SGB. The in-gate sovereign item (Spain election / Monday OAT-free open) came from the supplementary search."
+  },
+  {
+   "query": "supplementary: Spain general election results November 29 2026 bonds markets (extended)",
+   "result": "hit",
+   "note": "tradingeconomics Spain 10y news 605365 (30 Nov 07:21) fetched; admiralmarkets 27 Nov preview fetched (pre-election; Fri 09:31 CET Ibex 19,230.5, 10y 3.864%, EUR 1.0962; 40dB final poll PP 31.8/PSOE 30.9/Vox 17.3); CNN results robots_disallowed; Bloomberg live blog refused; CNBC 30 Nov not attempted. Seat projection from Newsquawk 30 Nov."
+  },
+  {
+   "query": "supplementary: Asian stocks Monday November 30 2026 (extended)",
+   "result": "hit",
+   "note": "Saxo Asia QT 30 Nov, Newsquawk EU equity opening 30 Nov 07:06Z, tradingkey 30 Nov 06:58 (closes), brecorder/Reuters 30 Nov 03:00Z, AP/KSAT 30 Nov 07:27Z fetched; tradingview CNBC-TV18, tokenpost, world-today-news not fetched."
+  },
+  {
+   "query": "supplementary: Jensen Huang Senate Banking hearing (extended)",
+   "result": "hit",
+   "note": "Schedule confirmed inside brecorder/Reuters and AP: developer conference DC Mon 30 Nov, closed-door House sessions Tue 1 Dec, Senate Banking public hearing Thu 3 Dec. Search-surfaced only: Yahoo/Reuters, Engadget, Bloomberg Law (Scott, Warren), cryptobriefing, BigGo, shattered.io ('three Congress sessions from Dec. 1')."
+  }
+ ],
+ "discarded": [
+  "sedaily 'GS breaks ground on 1.2 GW AI data center in Donghae' (29 Nov) - a capacity addition, the opposite sign of the sweep's deferral phrase; not a hit",
+  "workinsiders 'Startup funding in November 2026 so far: 371 rounds, USD 38.2bn' - undated running tally, no repricing",
+  "tradingkey sidebar 'Nasdaq 100 rebalancing: CoreWeave and Nebius could be removed' - undated teaser, body not read; noted inside the calendar deal item only",
+  "Saxo 'Nvidia soared 31% on Monday' - the 24 Nov reinstatement session, pre-gate",
+  "Morgan Stanley Korea OW / KOSPI 7,000 end-2027 target (tradingkey) - undated strategist note; kept as context inside the Asia hit, not an item",
+  "admiralmarkets Spain preview (27 Nov) - pre-election; Friday levels used as the going-in baseline only"
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "Spain general election Sun 29 Nov -> Monday 30 Nov bond open: PP + Vox projected 186 of 350 seats (176 needed) per Newsquawk 07:06Z - 'a combined absolute majority' (tradingeconomics); Sánchez conceded and called Feijóo; no formal coalition agreement yet, both parties 'open to governing together' - the far right would enter central government 'for the first time since Franco' (tradingeconomics teaser); Feijóo pledges: lower taxes, migration curbs, 1m homes; market: Spain 10y 'held relatively unchanged at around 3.86%' (tradingeconomics 07:21) then 'edged lower to 3.82% on Monday', Spain-Bund spread 'fell to around 55 basis points' (later tradingeconomics teaser 605408, time not given) - the result 'had largely been priced in'; going-in Fri 27 Nov: 10y 3.864%, Ibex 19,230.5 at 09:31 CET / closed 19,387 (+1.72%); Spain Nov CPI flash 4.1% 'eased more than expected'; context: France S&P outlook to negative Fri 27 Nov (recorded 11-28) - no Monday OAT/Bund level or OAT-Bund spread in any fetched page; Ibex 35 and EUR Monday moves not printed (EUR/USD 1.0915-1.0929 Asia)",
+   "source": "tradingeconomics Spain 10y news (30 Nov 07:21; teaser 605408); Newsquawk 30 Nov 07:06Z; Saxo Asia QT 30 Nov; admiralmarkets 27 Nov (baseline)",
+   "url": "https://tradingeconomics.com/spain/government-bond-yield/news/605365",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Seat count is a projection in a pre-open note; CNN/Bloomberg results pages unreadable. The France read (the 11-28 file's requested OAT-Bund open) is MISSING, not tightened - the orchestrator should not infer calm in OATs from Spain's 55bp.",
+   "headline": "Spain: PP+Vox absolute majority projected (186/350); Spain 10y 3.86% -> 3.82%, spread to Bunds ~55bp - priced in",
+   "claim": "Spain's Sunday election produced a projected PP-Vox absolute majority and Spanish 10-year yields opened unchanged-to-lower at 3.82-3.86% with the Bund spread near 55bp - a sovereign outcome the market had priced, not a stress print; the French spread after S&P's Friday outlook cut is not in any readable page.",
+   "candidate_dial": "A-debt / sovereign stress (NEGATIVE hit for stress: a priced, orderly result; the live sovereign question is France's Monday OAT open, which is not in hand - the orchestrator should treat the French read as missing, not quiet)"
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "Mon 30 Nov Asia close and Europe pre-open: KOSPI +6.21% to 5,221.17 (record; sidecar triggered - KOSPI 200 futures +5%, program buys halted; opened +3% at 5,064.75), Samsung Electronics +7.04% to 191,700 won, SK Hynix +11.44% to 1,237,000 won, Kioxia +12.38% to 9,496 yen, SoftBank +3.50%, Nikkei 225 +2.32% to 60,070.75 (retested 60,000; November -6.0%), Taiex +4.6%, Hang Seng +0.8% to 22,877.69, Shanghai Comp +1.9% to 3,674.49 (blue chips -0.5% early), ASX +1.1%, MSCI AxJ +0.7% early; Korea's regulator 'will expand the securities market stabilisation fund' (Newsquawk; no size) - the fund Seoul was 'silent' on last week; China NBS Nov PMI: mfg 49.4 (2nd month of contraction), non-mfg 49.7, composite 50.0; US futures +0.5-0.6% early (S&P/Nasdaq), Euro Stoxx 50 futs +0.6%, DAX +0.5%; FX: DXY 104.08 'near 20-month high', USD/JPY 159.5-159.7, EUR 1.0915-1.0929; gold up to +1.4% near $3,700 (third monthly decline); copper -17% in November (LME, ~$11,646 low); 10y UST Fri 4.93-4.94% (no Monday print); Nvidia: developer conference opens in Washington Mon, closed-door transcribed interviews with three House committees Tue 1 Dec, Senate Banking public hearing Thu 3 Dec (Scott/Warren); Hassett: export controls on advanced chips 'would be tightened' if top chips reached China; S&P 'downgrade watch' over governance (CreditWatch, recorded); Nvidia +20% last week, -26% in November, '$2.2tn below its October peak'; Huang reinstated after an ouster 'linked to an affair with Alice Huang, an executive at Singapore-based Megaspeed' (AP); SE Asia server-shipment halt (FT) only in a tradingkey sidebar - no new primary; Morgan Stanley (undated): Korea Overweight, KOSPI 7,000 end-2027 (bull 9,000, bear cut to 4,000), 'difficult short-term period'; deVere's Nigel Green: 'Markets had priced AI for perfection. Now they're pricing in every doubt at once'; Anthropic (ANT) 91.88 Fri (+11%; IPO 83, first-day high 115)",
+   "source": "tradingkey 30 Nov 06:58 (closes); AP/KSAT 30 Nov 07:27Z (closes); brecorder/Reuters 30 Nov 03:00Z (early); Saxo Asia QT 30 Nov (morning); Newsquawk 30 Nov 07:06Z",
+   "url": "https://www.tradingkey.com/analysis/stocks/more/262327193-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Closes from tradingkey and AP agree (Nikkei 60,070.75; KOSPI 5,221.17). No JGB 10y, no Monday UST, no Bund/OAT, no CRWV/NBIS price. Saxo page carries a 27 Nov meta date - treated as the 30 Nov morning note its heading states.",
+   "headline": "Asia Mon 30 Nov: KOSPI +6.2% (sidecar), SK Hynix +11.4%, Samsung +7.0%, Kioxia +12.4%, Taiex +4.6%, Nikkei +2.3% to 60,071; Korea to expand stabilisation fund; China PMI 49.4; Huang's three Congress sessions start Tue, Senate Thu",
+   "claim": "The memory complex gapped higher Monday - SK Hynix +11%, Kioxia +12%, Samsung +7%, KOSPI +6.2% with a sidecar halt - as Korea's regulator said it would expand the stabilisation fund it declined to activate last week, while Nvidia enters a week of three Congressional appearances and a White House warning on export controls.",
+   "candidate_dial": "C-equity (the memory pair's V has become a melt-up: a +6% index day with a program-buy halt is a volatility print in the other direction; the orchestrator should score the Korean stabilisation-fund EXPANSION as the authorities buying the rebound, not stabilising a fall) / memory-no-surface (Hynix/Samsung/Kioxia +7-12% on no printed LTA or price news - the 27 Nov TrendForce 2028-decline note was shrugged off in one session) / B2-capex / supplier (Huang's Tue-Thu Congress schedule and Hassett's tightening line are the week's export-control catalyst; no SE Asia halt primary yet) / business cycle (China mfg PMI 49.4, second month of contraction, alongside the fully-priced Fed hike)"
+  }
+ ]
+}
