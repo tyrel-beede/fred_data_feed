@@ -1,0 +1,155 @@
+{
+ "group": "events",
+ "run_at": "2026-12-01T05:11:00-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (month rolled). Seven of eight returned only pre-gate or undated pages; 'funding round repriced AI lab' surfaced the OpenAI/FT story via longbridge (and a supplementary search confirmed coindesk/dealroom/stockanalysis copies). Fetch failures: marketindex ASX live (client_error); axios (client_error, see standoff). Not in hand: Monday US cash-yield levels beyond the cappnotes/Kitco conflict (4.93 vs ~4.98 10y); no CoreWeave CDS print; the '$6B bank failure' and 'SEC $130M fraud' headlines seen on the BizToc front page are unread and not recorded.",
+ "gate": {
+  "since": "2026-11-30T05:10:00-07:00",
+  "last_as_of": "2026-11-30",
+  "tolerance_days": 2,
+  "note": "New = Mon 30 Nov ~12:10Z through Tue 1 Dec ~12:11Z: the FT's OpenAI round-struggle report (1 Dec); CoreWeave's $4.3bn Meta-tied loan LAUNCH with price talk (30 Nov, PitchBook) - recorded in the calendar file as a deal, cross-referenced here as a hit because of the 18% 2031-bond yield gap; Semafor's Trump-Nvidia-stake report; Monday US close. The 7y auction tail (25 Nov, 1 bp) is pre-gate beyond tolerance and was recorded 11-26 - not repeated. OPEC+ and the Saudi/Houthi items live in the standoff file. Tolerance 2 days: nothing qualified as late. Run 2026-12-01 05:11 MST (Tue)."
+ },
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: Bloomberg Oct-2025 shipping deal, Bond Buyer NYC downsizing (30 Mar 2026, fetched - pre-gate), CoStar Pretium CMBS (Apr 2025, fetched - pre-gate), Paramount Skydance (undated), marketindex ASX 1 Dec (client_error). No in-gate pulled/downsized deal."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: explainer pages (investinglive Apollo ADS 'third straight quarter' - undated page, fetched; Q4 redemption-date lists; a research paper on the 2026 run on semi-liquid credit funds). No new gating announcement dated in gate."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: Microsoft $170bn calendar-2026 capex line (28 Oct earnings call, fetched - pre-gate, already a stage note), PineBridge/FutureSearch analyses, Q3 capex guides. No in-gate cut or deferral by a principal."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "hit",
+   "note": "longbridge/Wallstreetcn relay (1 Dec 05:54Z) of the FT report fetched; supplementary search surfaced coindesk (1 Dec 12:11Z, fetched), dealroom, stockanalysis, thenextweb, benzinga, mlq.ai copies. Recorded as one hit."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: EDAILY (Aug 2026), vlsi.kr CXMT LTA page (undated), memorymarket Kioxia 2026 LTA newsflash (undated), tennis/transport noise. No in-gate renegotiation."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: Goldman/Yahoo 'angry neighbors' (undated), zerohedge 'half of 2026 data centers canceled or delayed' (undated), Oct-2026 research PDF. No dated GW deferral in gate."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: tentative schedules, the 25 Nov 7y (roic.ai fetched: 4.708% vs 4.698% WI = 1 bp tail, b/c 2.43, indirects 58.2% - pre-gate, recorded 11-26), a 10y tail story (undated). Week of 30 Nov is bills only; Germany Bobl b/c 1.39x and UK 2032 gilt b/c 3.25x (Newsquawk 1 Dec) are not US auctions."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: ECB FSR Nov 2026 (PDF, not fetched), OECD, JPM AM France note, Globe and Mail 'bond storm passing' (undated), ucapital 'AI debt and French bonds face a stress' (undated). No in-gate sovereign event; Newsquawk 1 Dec carries no Spain/France bond headline."
+  },
+  {
+   "query": "supplementary: OpenAI struggling to close funding round $20 billion $1.25 trillion valuation Financial Times December 1 2026 (extended)",
+   "result": "hit",
+   "note": "coindesk fetched; eight other copies surfaced."
+  },
+  {
+   "query": "supplementary: CoreWeave $4.5 billion loan launch Meta GPU term loan price talk December 1 2026 (extended)",
+   "result": "hit",
+   "note": "ventureatlas (1 Dec 01:08Z, PitchBook 30 Nov), dataconomy (1 Dec 10:46Z), biggo (25 Nov, pre-launch: 2031 notes at 18%) fetched. Deal item in the calendar file."
+  }
+ ],
+ "discarded": [
+  "letsdatascience 'Microsoft cuts 2026 capex forecast to $170bn' - 28 Oct 2026 earnings call (Hood: 'approximately $170 billion due to the 3P capacity delays'); pre-gate beyond tolerance, a stage note the orchestrator holds",
+  "bondbuyer NYC $2.6bn -> $2.3bn downsizing - March 2026",
+  "costar Pretium $778.5m SFR deal pulled - April 2025",
+  "investinglive Apollo ADS BDC 'third straight quarter' of limited withdrawals - undated explainer; the gating itself was recorded in earlier runs",
+  "roic.ai 7y auction 25 Nov (1 bp tail) - pre-gate, recorded 11-26",
+  "BizToc front-page headlines 'SEC $130M fraud', '$6B bank failure', 'Nvidia 200,000+ GPUs to Israel' - unread, undated, not recorded"
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "OpenAI 'struggling to close' a funding round of up to USD 20bn at a USD 1.25trn valuation - cut from the USD 30bn at >= USD 1.4trn sought in September (FT, Tue 1 Dec); IPO pushed to H1 2027 (filed June); FT figures: operating loss ~USD 13.5bn last quarter incl. stock comp vs USD 567m at Anthropic; 2027 revenue expected USD 105bn vs USD 35bn 2026; USD 122bn raised earlier this year; context: Anthropic's November Nasdaq debut raised ~USD 107bn at USD 1.5trn vs an expected USD 2trn; OpenAI statement: Q3 annualised run-rate +70%+ (no comment on the round)",
+   "source": "coindesk 1 Dec 12:11Z (FT relay); longbridge/Wallstreetcn 1 Dec 05:54Z; dealroom, stockanalysis, benzinga, thenextweb copies",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "FT primary not fetched (paywall); nine relays agree on the figures. Not a pulled deal - a round still open at lower terms. candidate_tell n/a (not a standoff item).",
+   "headline": "OpenAI 'struggling to close' a funding round of up to USD 20bn at a USD 1.25trn valuation - cut from the USD 30bn at >= USD 1.4trn sought in September (FT, Tue ",
+   "claim": "The FT reported Tuesday that OpenAI cannot close a round scaled back from USD 30bn to USD 20bn and from a USD 1.4trn-plus to a USD 1.25trn valuation, and has pushed its listing to 2027 - a down-sized, down-priced round at the largest private lab.",
+   "candidate_dial": "capital/capex cycle - re-priced lab round (the config's 'funding round repriced AI lab' sweep phrase; also the N1 'AI bubble' lane)",
+   "other_urls": [
+    "https://longbridge.com/en/news/307300285",
+    "https://dealroom.co/news/177308-openai-struggles-to-close-its-20b-round-at-1-25t-as-anthropic-s-ipo-sour/",
+    "https://stockanalysis.com/news/openai-struggles-to-close-20b-funding-round/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "CoreWeave launched the Meta-tied GPU delayed-draw term loan Mon 30 Nov (PitchBook): USD 4.3bn (range 'USD 4.3-4.5bn' per dataconomy; USD 4.5bn in the 25 Nov Bloomberg pre-launch), six-year, Morgan Stanley / MUFG, price talk SOFR + 325 bp at 98.5-99 OID (ventureatlas) - vs the 7-7.5% yield early talk; commitments due Thu 3 Dec 5pm ET; collateral GPUs and the Meta take-or-pay contract at Dalton, GA, escrow drawn as GPUs are delivered; IG rating sought on a sub-IG issuer; Bloomberg 25 Nov: IOIs 'already cover the full USD 4.5bn'; CoreWeave 9% 2031 notes yielded ~18% at a record low 25 Nov (Trace), CDS >70% five-year implied default",
+   "source": "ventureatlas 1 Dec 01:08Z (PitchBook 30 Nov); dataconomy 1 Dec 10:46Z; biggo 25 Nov (Bloomberg, pre-gate context)",
+   "url": "https://www.ventureatlas.org/news/2026-11-30-coreweave-meta-gpu-loan",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Deal item with full terms is in dials/calendar/2026-12-01.json; recorded here as a hit because the size trimmed from the pre-launch figure and the 18% bond-yield gap are what the event sweep asks for. Whether a USD 0.2bn trim counts as 'downsized' is the orchestrator's call. candidate_tell n/a.",
+   "headline": "CoreWeave launched the Meta-tied GPU delayed-draw term loan Mon 30 Nov (PitchBook): USD 4.3bn (range 'USD 4.3-4.5bn' per dataconomy; USD 4.5bn in the 25 Nov Blo",
+   "claim": "CoreWeave's bankers launched the Meta-collateralised loan Monday at SOFR+325 and a 1-1.5 point discount, USD 200m below the size trailed last week, while the company's unsecured 2031 notes trade near 18% - the neocloud funding channel is open only through hyperscaler-backed collateral.",
+   "candidate_dial": "capital/capex cycle - neocloud financing (downsized vs the trailed USD 4.5bn, not pulled; book outcome due 3 Dec)",
+   "other_urls": [
+    "https://dataconomy.com/2026/12/01/coreweave-launches-43-billion-gpu-backed-loan/",
+    "https://finance.biggo.com/news/6a44bcbc-252f-4cfb-8e83-4cbb4482b110"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Semafor (via Newsquawk 1 Dec 10:40 GMT): Trump is 'seriously considering' a US government equity stake in Nvidia; not yet raised with the company. Same page: Politico - Nvidia no longer actively opposing chip-export restrictions in the defense bill; Reuters - Megaspeed recorded USD 13.3bn in export-controlled Nvidia hardware contracts. Context: Huang's closed-door House Foreign Affairs / Select Committee on China transcribed interview Tue 1 Dec 09:00 ET (Intelligence Committee withdrew Mon), general counsel Teter Wed, public Senate Banking hearing Thu 3 Dec 10:00 ET",
+   "source": "Newsquawk US open 1 Dec (Semafor, Politico, Reuters relays); thursdaytimes 1 Dec; euronews 1 Dec 05:44 CET",
+   "url": "https://stocknow.ai/en/breaking-news/xfybi698aju9z1ygtuxu9cnj/newsquawk-daily-us-opening-news-1st-december-2026",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Single Semafor report relayed by Newsquawk; the orchestrator should treat as unconfirmed. Huang schedule is in the calendar file as event_date items.",
+   "headline": "Semafor (via Newsquawk 1 Dec 10:40 GMT): Trump is 'seriously considering' a US government equity stake in Nvidia; not yet raised with the company. Same page: Po",
+   "claim": "Semafor reports the White House is weighing an equity stake in Nvidia on the morning Huang begins three days of congressional questioning over chips diverted to China - a state-ownership line on the principal AI supplier, unconfirmed and not raised with the company.",
+   "candidate_dial": "capital/capex cycle - policy lane for NVDA (export controls / state stake); not a pulled deal or a capex cut",
+   "other_urls": [
+    "https://thursdaytimes.com/2026/12/01/news/economy/nvidia-huang-house-panels-closed-doors-china-chips/",
+    "https://euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "Mon 30 Nov US close: S&P 500 7,344.73 (+0.65%; November -3.1%), Nasdaq 24,479.21 (+1.45%), Dow 50,823.73 (+0.10%); 10y 4.93% (-1 bp, cappnotes/CNBC) vs 'toward 4.98%' (Kitco) - conflict; 2y 4.74-4.77 (+5 bp), 2s10s ~19 bp; DXY 104.43 (+0.41%); gold Dec 3,637.70 (Nov -6.4%), silver Nov -12.6%, copper -1.0% Mon (Nov -17% LME); December FOMC (8-9 Dec) 25 bp HIKE priced ~95% (Polymarket) / 'fully priced' (CME via Reuters) / 96.4% (Kitco); Tue: USTs 106-05 (Newsquawk), BoJ Dec hike ~93% priced, bitcoin >60k after a -23% November",
+   "source": "cappnotes Closing Look 30 Nov; Kitco 30 Nov 17:21 EST; Newsquawk 1 Dec",
+   "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Market readings, not an event; recorded because the 11-30 file flagged Monday US yields as not in hand. The 10y level conflict (4.93 vs ~4.98) is not resolved here.",
+   "headline": "Mon 30 Nov US close: S&P 500 7,344.73 (+0.65%; November -3.1%), Nasdaq 24,479.21 (+1.45%), Dow 50,823.73 (+0.10%); 10y 4.93% (-1 bp, cappnotes/CNBC) vs 'toward ",
+   "claim": "Stocks closed November's first two-session win streak in three weeks with the S&P down 3.1% on the month, while a December Fed HIKE is now priced at 95%-plus and the 10-year sits near 4.93-4.98% - a hiking Fed into a 19% oil drawdown is the macro backdrop for the week's data and Huang testimony.",
+   "candidate_dial": "business cycle / rates (Fed-hike pricing and the 10y level for the orchestrator's rate dials; the 10y conflict needs a primary)",
+   "other_urls": [
+    "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock",
+    "https://stocknow.ai/en/breaking-news/xfybi698aju9z1ygtuxu9cnj/newsquawk-daily-us-opening-news-1st-december-2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-01T05:11:00-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "ORCL FQ2 FY2027 date STILL UNVERIFIED inside the ten-day window (fourth run): no 'Sets the Date' notice on investor.oracle.com surfaced (search returns only the Q1 FY27 and Q2 FY26 notices); fru.dev 'Mon 14 Dec, after close, Estimated, moved from Dec 9' (vendor: Nasdaq); lucabytheway 14 Dec 'estimated', Oracle 'has not formally confirmed'. Last year's Q2 notice was issued 2 Dec 2025 for a 10 Dec report - a notice could land today. US IG: no daily tally for Mon 30 Nov in any page (cambonds still No. 226 of 20 Nov - no 27 Nov issue; bwe digest 'week of 23 Nov' gives no supply forecast); seventh run without a daily tally. The Hill (Huang hearing) client_error; fxstreet ISM preview client_error (ISM time/consensus not in hand). Renaissance pages re-read this run. Treasury tentative schedule not re-read (carried verified from 11-24). Bowman's Tue hearing is HOUSE Financial Services (forth.news, Fed schedule) - the 11-30 file's 'bank oversight Tue 1 Dec 10:00 ET' is right, the chamber was not stated.",
+ "gate": {
+  "since": "2026-11-30T05:10:00-07:00",
+  "last_as_of": "2026-11-30",
+  "tolerance_days": 2,
+  "note": "New = Mon 30 Nov ~12:10Z through Tue 1 Dec ~12:11Z: CoreWeave loan launch with terms (30 Nov); the Huang schedule firmed (House Intelligence withdrew Mon; interview Tue 09:00 ET; Teter Wed; Senate Banking Thu 10:00 ET public); Renaissance calendar 'no IPOs this week or in the upcoming weeks' with three small filings (25-27 Nov); Tuesday's data slate (ISM mfg, S&P final PMI, JOLTS Oct, Bowman House FSC 10:00 ET). No bond deal by a registered ticker priced 30 Nov-1 Dec in any fetched page. Tolerance 2 days: nothing kept as late. Run 2026-12-01 05:11 MST (Tue)."
+ },
+ "sources": [
+  {
+   "query": "Oracle 'second quarter fiscal year 2027' earnings release date announcement December 2026 (extended)",
+   "result": "no hit",
+   "note": "Aggregators only (tipranks, fru.dev, lucabytheway, cmelitegroup, earningscountdown, marketbeat, financecalendar); lucabytheway and fru.dev fetched. No Oracle notice."
+  },
+  {
+   "query": "Oracle investor relations events earnings announcement fiscal 2027 second quarter investor.oracle.com (standard)",
+   "result": "no hit",
+   "note": "investor.oracle.com results are the Q1 FY27 'Sets the Date' (Sep 2026) and the Q2 FY26 notice (2 Dec 2025, for 10 Dec 2025). No Q2 FY27 notice indexed."
+  },
+  {
+   "query": "investment grade bond issuance Monday November 30 2026 priced deals week ahead supply (extended)",
+   "result": "no hit",
+   "note": "cambonds category page fetched (latest No. 226, 20 Nov); bwe digest fetched (week of 23 Nov, ~USD 52bn prior week, 'all-time November record with a week left', no forecast); Apple yahoo result is May 2025. No Monday tally."
+  },
+  {
+   "query": "'priced' bond offering senior notes December 1 2026 [registered tickers] (extended)",
+   "result": "no hit",
+   "note": "Only trackers and analyses (aistockwire AI debt tracker, useluminix, S&P Jan 2026). No deal priced 30 Nov-1 Dec by a registered ticker."
+  },
+  {
+   "query": "CoreWeave $4.5 billion loan launch Meta GPU term loan price talk December 1 2026 (extended)",
+   "result": "hit",
+   "note": "ventureatlas (PitchBook 30 Nov) and dataconomy (1 Dec) fetched - launched, terms below."
+  },
+  {
+   "query": "Renaissance Capital IPO news December 1 2026 priced filed IPO calendar this week (extended)",
+   "result": "hit",
+   "note": "Week-ahead 122887 (27 Nov) and the IPO Calendar page fetched; stats page not surfaced (YTD 124 / USD 230.3bn / 223 filings carried from 11/28)."
+  },
+  {
+   "query": "Jensen Huang Senate Banking hearing December 3 2026 Nvidia House interviews Tuesday export controls (extended)",
+   "result": "hit",
+   "note": "thursdaytimes 1 Dec and euronews 1 Dec fetched; thehill client_error; fool.com 30 Nov not fetched."
+  },
+  {
+   "query": "Bowman testimony Senate Banking December 1 2026 Fed bank oversight ISM manufacturing November 2026 release Tuesday (extended)",
+   "result": "hit",
+   "note": "forth.news Fed schedule (27 Nov-6 Dec) and Newsquawk US open 1 Dec fetched; fxstreet ISM preview client_error."
+  },
+  {
+   "query": "Treasury auction tail December 2026 (extended) - sweep query, schedule PDFs",
+   "result": "hit",
+   "note": "Tentative schedule PDFs surfaced (Q4 2026) but not re-read; December coupon dates carried verified from 11-24."
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "US IG new-issue volume - Mon 30 Nov: no deal priced by a registered ticker or any AI-infrastructure issuer in any fetched page; no daily tally printed (cambonds latest No. 226 of 20 Nov - no 27 Nov issue; bwe 'week of 23 Nov' digest: prior week ~USD 52bn, 'all-time monthly record for November issuance with a week still left', no forecast); seventh run without a daily tally. Europe Tue: Germany EUR 3.37bn 2031 Bobl b/c 1.39x avg 3.12%; UK GBP 4.75bn 2032 gilt b/c 3.25x avg 4.944% (Newsquawk)",
+   "source": "cambonds category page; bwe.com/capital-markets (mod 24 Nov); Newsquawk 1 Dec",
+   "url": "https://www.cambonds.com/category/insight/investment-grade-weeky/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "",
+   "series": "ig.new_issue_daily",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-11-30"
+  },
+  {
+   "kind": "deal",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "CoreWeave (CRWV) Meta-tied GPU delayed-draw term loan - LAUNCHED Mon 30 Nov (PitchBook): USD 4.3bn (dataconomy 'USD 4.3-4.5bn'; USD 4.5bn trailed 25 Nov), six-year, Morgan Stanley / MUFG; price talk SOFR + 325 bp, OID 98.5-99; commitments 5pm ET Thu 3 Dec; collateral GPUs + Meta take-or-pay contract, Dalton GA; escrow, staged draws; IG rating sought; Bloomberg 25 Nov: IOIs cover the full USD 4.5bn; comparable: CRWV 9% 2031 notes ~18% yield (25 Nov record low)",
+   "source": "ventureatlas 1 Dec 01:08Z (PitchBook); dataconomy 1 Dec 10:46Z; biggo 25 Nov (Bloomberg)",
+   "url": "https://www.ventureatlas.org/news/2026-11-30-coreweave-meta-gpu-loan",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Launch and talk only; allocation, final spread vs talk and book print after 3 Dec. The SOFR+325 / 98.5-99 talk is ventureatlas-only (AI-assisted site relaying PitchBook); the 7-7.5% yield talk is the Bloomberg figure.",
+   "issuer": "CoreWeave (CRWV)",
+   "size": "USD 4.3bn (range to 4.5bn)",
+   "tranches": "one 6y delayed-draw term loan",
+   "spread_vs_ipt": "talk SOFR+325 @ 98.5-99; final n/a",
+   "book": "IOIs > USD 4.5bn (Bloomberg, 25 Nov); final n/a"
+  },
+  {
+   "kind": "ipo",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "Renaissance IPO calendar, week of 30 Nov: 'No public listings are currently set to price this week or in the upcoming weeks' (Calendar page, 'IPOs This Week - 11/30/2026'); pipeline filings: Spirit SPAC Europa (SSECU) USD 150m filed 27 Nov, Algobizz (ALZZ) USD 20m and CSTS Enterprises (CSTS) USD 46m filed 25 Nov; week-ahead (27 Nov): possible launches Core Specialty (CORE), American Barrick Gold (ABGC); possible late-year TFP, Wella (WELA), SB Energy (SBE), Aggreko (AGKO); five lock-up expirations; Renaissance IPO Index -6.8% YTD vs S&P +5.8% (to 25 Nov). YTD totals carried: 124 pricings / USD 230.3bn / 223 filings (11/28)",
+   "source": "renaissancecapital.com Calendar (fetched); week-ahead 122887 (27 Nov, fetched)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Calendar",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Stats page not re-read; YTD figures carried.",
+   "size": "n/a",
+   "priced": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "ORCL FQ2 FY2027 results date - STILL UNVERIFIED, INSIDE THE TEN-DAY WINDOW (fourth run; aggregator consensus Mon 14 Dec after close = 13 days; earlier estimate 9/10 Dec = 8-9 days). fru.dev: 'Mon, Dec 14, After close, Estimated - moved from Dec 9; the company has not announced it yet' (vendor Nasdaq); lucabytheway (27 Sep): 14 Dec 'best estimate', 'not on Oracle's IR calendar'. Precedent: the Q2 FY26 'Sets the Date' notice was issued 2 Dec 2025 for a 10 Dec report - a notice is plausible today or tomorrow",
+   "source": "earnings.fru.dev/companies/oracle; lucabytheway; investor.oracle.com search (Q2 FY26 notice 2 Dec 2025 as precedent)",
+   "url": "https://earnings.fru.dev/companies/oracle",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Report-rule condition (unverified registered-fork date inside ten days) persists; user already messaged 11-30. No new message unless the skill's rule is read as per-run.",
+   "ticker_or_release": "ORCL FQ2 FY2027",
+   "datetime": "2026-12-14 after close (aggregator estimate; alt 2026-12-09/10)",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "NVDA / Jensen Huang congressional schedule (press, verified:false): Tue 1 Dec 09:00 ET closed-door transcribed interview under oath with House Foreign Affairs (Mast) and the Select Committee on China (Moolenaar) - House Intelligence withdrew Mon 30 Nov; Wed 2 Dec Nvidia GC Tim Teter before the House committees; Thu 3 Dec 10:00 ET public Senate Banking Committee hearing, broadcast live. Context: Megaspeed USD 13.3bn in export-controlled Nvidia hardware contracts (Reuters via Newsquawk); Politico: Nvidia no longer actively opposing export restrictions in the defense bill",
+   "source": "thursdaytimes 1 Dec 16:27 +05; euronews 1 Dec 05:44 CET; Newsquawk 1 Dec; thehill client_error",
+   "url": "https://thursdaytimes.com/2026/12/01/news/economy/nvidia-huang-house-panels-closed-doors-china-chips/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "No committee page fetched - all press.",
+   "ticker_or_release": "NVDA - Huang testimony",
+   "datetime": "2026-12-01 09:00 ET (House, closed); 2026-12-03 10:00 ET (Senate Banking, public)",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Tue 1 Dec US slate (Newsquawk, forth.news; verified:false except Bowman): S&P Global Manufacturing PMI final (Nov), ISM Manufacturing PMI (Nov) - time/consensus not in hand (fxstreet preview client_error; usual 10:00 ET), JOLTS (Oct), Nvidia GTC; Fed Vice Chair for Supervision Bowman - House Financial Services 'Hearing on Oversight of Prudential Regulators', 10:00 ET, Rayburn 2128, livestreamed (Fed board schedule via forth.news, 25 Nov) - Fed blackout otherwise; no US coupon auction (bills only this week); Bessent to convene financial regulators next week; FOMC 8-9 Dec",
+   "source": "stocknow/Newsquawk 1 Dec 10:45Z; forth.news Fed schedule (pub 25 Nov)",
+   "url": "https://stocknow.ai/en/breaking-news/xfybi698aju9z1ygtuxu9cnj/newsquawk-daily-us-opening-news-1st-december-2026",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Bowman's chamber corrected to House FSC (the 11-30 file did not state it). ISM release time is the agency's usual 10:00 ET, not read from ISM this run.",
+   "ticker_or_release": "ISM mfg / JOLTS / Bowman House FSC",
+   "datetime": "2026-12-01 (Bowman 10:00 ET)",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-16",
+   "late": false,
+   "name": "AVGO Q4/FY2026 results Wed 9 Dec after close, call 2pm PT / 5pm ET - carried verified from investors.broadcom.com (read 11-16); 8 days out; same day as the FOMC decision",
+   "source": "investors.broadcom.com (carried)",
+   "url": "https://investors.broadcom.com/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried.",
+   "ticker_or_release": "AVGO Q4 FY2026",
+   "datetime": "2026-12-09 after close, call 17:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-19",
+   "late": false,
+   "name": "MU FQ1 FY2027 results Thu 17 Dec 2026, 2:30pm MT / 4:30pm ET - carried verified from the company GlobeNewswire release (read 11-20); 16 days out",
+   "source": "GlobeNewswire company release (carried)",
+   "url": "https://investors.micron.com/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried.",
+   "ticker_or_release": "MU FQ1 FY2027",
+   "datetime": "2026-12-17 16:30 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-24",
+   "late": false,
+   "name": "UST December coupon auctions carried verified from the Treasury tentative schedule PDF (read 11-24): 3y Mon 7 Dec, 10y R Tue 8 Dec, 30y R Thu 10 Dec (announced Thu 3 Dec, settle 15 Dec); 20y R Tue 22 Dec, 2y FRN R + 5y TIPS R Wed 23 Dec, 2y/5y Mon 28 Dec, 7y Tue 29 Dec; week of 30 Nov = bills only",
+   "source": "home.treasury.gov tentative schedule PDF (carried)",
+   "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried; PDF surfaced by search this run but not re-read.",
+   "ticker_or_release": "UST coupon auctions Dec 2026",
+   "datetime": "2026-12-07 / 12-08 / 12-10 13:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "FOMC Tue-Wed 8-9 Dec 2026 (statement Wed 9 Dec 14:00 ET) - carried from the Fed calendar as recorded in earlier runs; market pricing now a 25 bp HIKE at ~95-96% (cappnotes/Polymarket, Kitco, CME via Reuters). CPI (Nov) and payrolls (Nov) dates as recorded 11-30 from the BLS calendar - not re-read this run",
+   "source": "cappnotes 30 Nov; Kitco 30 Nov; Fed calendar (carried)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried; the pricing is new.",
+   "ticker_or_release": "FOMC Dec 2026",
+   "datetime": "2026-12-09 14:00 ET",
+   "verified": true
+  }
+ ]
+}
