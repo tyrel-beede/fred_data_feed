@@ -1,0 +1,187 @@
+{
+ "group": "events",
+ "run_at": "2026-12-02T05:11:00-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended). Six of eight returned only pre-gate or undated pages; 'sovereign bond stress' surfaced the 1 Dec transatlantic selloff (wisevoter: OAT 4.74%, Belgium 4.336%, Bund 3.321%, UST 5.06%); 'Treasury auction tail' returned only schedules and the 25 Nov 7y (recorded 11-26). Supplementary searches: the 10y-above-5% close (investing.com fetched), The Information's GPU-rent story (dealroom/theinference/tradingview fetched; dated 30 Nov 18:30Z by its X post - inside yesterday's gate but not recorded then, kept once with late:true), Amazon's $13bn convert (calendar file; cross-referenced here), Nasdaq-100 removal risk for CRWV/NBIS (Yahoo fetched; wisevoter rate-limited). Fetch failures: cappnotes Tue close (client_error), steptoe (client_error), NPR (robots), briev (robots), wisevoter NBIS (rate limit), mlq x1. Not in hand: a Tuesday IG daily tally (eighth run); CoreWeave loan book (commitments due Thu 3 Dec); any CDS print.",
+ "gate": {
+  "since": "2026-12-01T05:10:00-07:00",
+  "last_as_of": "2026-12-01",
+  "tolerance_days": 2,
+  "note": "New = Tue 1 Dec ~12:10Z through Wed 2 Dec ~12:11Z: Amazon prices USD 13bn 0.75% converts due 2030 (+USD 2bn option), its first convertible since the dot-com era, 30% premium, capped call to $524.96 - recorded as a deal in the calendar file and as a hit here because it is a principal's funding-mix shift (equity-linked after ~USD 97bn of straight bonds and a USD 17.5bn term loan this year, FCF -USD 42.4bn LTM); US 10y closes 5.056% (+~12 bp) on ISM 55.4 / JOLTS 7.74m with a December hike fully priced; France/Belgium +10 bp; S&P Platts launches daily Nvidia GPU-rent assessments (1 Dec) amid The Information's 30-40% multiyear-rent drop report (30 Nov, late:true); CRWV/NBIS Nasdaq-100 removal risk (ranking locked 30 Nov close, announcement 11 Dec, effective 21 Dec); Tuesday US close. The OpenAI round story (1 Dec) and the CoreWeave loan launch (30 Nov) were recorded 12-01 and are not repeated. Oil and Iran items live in the standoff file. Run 2026-12-02 05:11 MST (Wed)."
+ },
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "bloomberg Oct-2025 pulled shipping deal, bondbuyer NYC (Mar 2026), costar Pretium (2025), CFR buyback piece, journalarta 'Nvidia +4% premarket 2 Dec' (not a deal) - nothing in gate."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "researchsquare paper on the 2026 run on semi-liquid private credit funds, investinglive Apollo ADS explainer, whitesecuritieslaw, oa236 substack, angelinvestorsnetwork, crowdfundedwealth Q4 redemption dates - explainers/undated; no new gating dated 1-2 Dec."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "letsdatascience MSFT $170bn (28 Oct, stage note), futuresearch forecast page, pinebridge, vlsi.kr Goldman 'inflection' piece (undated), dreaming.press 1 Nov - nothing dated in gate."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "longbridge OpenAI story (1 Dec 05:54Z - recorded 12-01), Wikipedia pages, techstartups 1 Dec daily (small rounds), bloomberg DeepSeek robot lab (Oct). Nothing new in gate."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "edaily (Aug), vlsi.kr CXMT LTA (undated), memorymarket Kioxia 2026 LTA 'basically concluded' (undated in result), cryptobriefing Goldman DRAM thresholds (undated) - no in-gate renegotiation."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "aixenergy risks explainer, alicantetechvibes 4 Oct brief, zerohedge/theaiconsultingnetwork 'half of 2026 US data centers delayed' (undated in result), a16z Texas piece, informedclearly 7 GW gap - none dated 1-2 Dec. nodiligence 'Day 74' (1 Dec, fetched via the CoreWeave search) carries the Queensland 60-business-day pause on Anthropic's 1.44 GW Western Downs application (to ~2 Mar 2027) - a permit pause by a state deputy premier, recorded as a hit below."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "Treasury tentative schedule PDFs (Q4 2026 - carried verified), cryptobriefing 10y tail (undated/older), roic.ai 7y 25 Nov (recorded 11-26), aggregator calendars. No auction 1-2 Dec (bills only; not tracked)."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "hit",
+   "note": "wisevoter 2 Dec 09:56Z fetched (1 Dec moves: France 10y +~10 bp to 4.74%, Belgium +~10 to 4.336%, Bund +7 to 3.321%, UST 5.06%; Fitch France outlook negative 30 Oct, S&P negative 27 Nov; ECB hike expected 17 Dec; Brussels Signal credited). ECB FSR Nov, globeandmail, JPM AM France note, discoveryalert, stockmarketwatch Dec report, ucapital 'AI debt and French bonds' - undated/older, not fetched."
+  },
+  {
+   "query": "supplementary: 10-year Treasury yield tops 5% December 1 2026 ISM manufacturing JOLTS Fed hike bond selloff (extended)",
+   "result": "hit",
+   "note": "investing.com 1 Dec 10:52 ET fetched (10y 5.046% +11.9 bp at 10:51 ET; 2y 4.833%; 30y 5.406%; 10y real 2.87%); fxbrokertrust (CNBC close 10y 5.056%, 2y 4.843%); bloomberg 'tops 5% as wagers on Fed hikes mount', tradingeconomics, benzinga, sedaily, mlq - not fetched."
+  },
+  {
+   "query": "supplementary: The Information Nvidia GPU rental prices fell 30-40% multiyear contracts neocloud December 2026 (extended)",
+   "result": "hit",
+   "note": "dealroom summary (30 Nov 00:00Z - page date; X post 30 Nov 18:30Z), theinference 1 Dec 14:09Z (Platts 16 daily GPU-rent assessments launched 1 Dec; first weekly report 4 Dec), tradingview/stocktwits (Burry Mon: 'If true, prices have some catching up to do'), fourweekmba/longbridge/futunn/ctol not fetched."
+  },
+  {
+   "query": "supplementary: Nasdaq-100 annual reconstitution December 2026 CoreWeave Nebius removal announcement December 11 (extended)",
+   "result": "hit",
+   "note": "Yahoo 30 Nov 08:03 PST fetched (rule: outside top-125 at 30 Nov close removed; announce 11 Dec; effective 21 Dec; NBIS ranked ~134th); wisevoter NBIS market cap (1 Dec) RATE_LIMIT; X posts (cut line ~$27.5bn; ANT/GM expected in) not fetched; biggo/coincentral/tipranks not fetched."
+  },
+  {
+   "query": "supplementary: CoreWeave Meta GPU term loan commitments pricing tightened December 2 2026 (extended)",
+   "result": "hit",
+   "note": "nodiligence 'Day 74' (1 Dec) fetched: loan not closed, commitments 3 Dec, SOFR+325 / 98.5-99 = 7.91-8.03% preliminary yield vs the CFO's 7-7.5% guide (10 Nov); CRWV 9.625% 2032s 14.21% (11 Nov), 9% 2031s 18% (25 Nov); Queensland pause on Anthropic Western Downs; Starbase 750 MW turbine permit 16 Nov; SpaceX Bloom 4.3 GW filing. Other relays (fourweekmba, nglobenews, thecircuitry, mlq) launch-day copies."
+  }
+ ],
+ "discarded": [
+  "no1sdigest 'Core Scientific $1.1bn bridge loan' (Weimar Treasury, X) - single X relay, no primary surfaced; not recorded",
+  "no1sdigest 'unpaid P&E bills at AMZN/GOOGL/META +$54.1bn in nine months', 'CCC yields 18.7%', 'bank unrealized losses $486bn', 'Deutsche Bank 3 of 5 signals' - X-sourced stats without a fetched primary; pointers only",
+  "no1sdigest Anthropic 'encryption' / pretraining-delay items - not an event-sweep category",
+  "Semafor 'Nvidia weighing board changes' and 'four days to file the 10-Q' - X-sourced; the Trump-stake item was recorded 12-01",
+  "letsdatascience MSFT $170bn capex (28 Oct) - stage note, beyond tolerance",
+  "roic.ai 7y auction 25 Nov - recorded 11-26",
+  "journalarta 'Nvidia +4% premarket 2 Dec' and 'Brent -4.06% to 91.78' (2 Dec) - the second contradicts every settle/intraday print in hand (Brent 96 at 10:30 GMT); site unreliable, not fetched",
+  "TVG 'Project Vault $10bn EXIM' (30 Nov) - not an event category"
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Amazon (AMZN) priced USD 13.0bn of 0.75% convertible senior notes due 15 Jan 2030 (Tue 1 Dec, after the close; +USD 2.0bn purchaser option; 144A) - its first convertible since the dot-com era (GeekWire via theinference); conversion price ~$341.23 (30% premium to the $262.48 close); capped call to $524.96 (100% premium) costing ~USD 1,385m; net ~USD 12.96bn (14.95bn with the option); closes 4 Dec; GCP incl. capex. Context: ~USD 97bn of straight bonds and a USD 17.5bn term loan already this year; LT debt USD 65.6bn (end-2025) -> 173.1bn (30 Sep); FCF -USD 42.4bn LTM to Sep vs +14.8bn a year earlier; ~USD 220bn 2026 capex, 'meaningfully more in 2027' (Jassy); theinference: after its last bond deal priced at higher rates Amazon 'reportedly told banks it planned no more bond sales this year'. AMZN -1.1% midday Tue",
+   "source": "press.aboutamazon.com 1 Dec (Business Wire); newsroomamerica 2 Dec 03:38Z; stockanalysis 1 Dec 17:21Z; theinference 1 Dec 15:54Z",
+   "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Size was USD 13bn at launch (not upsized); terms (coupon/premium) were unset at the Tuesday-midday stockanalysis read and fixed at pricing. No book or demand figure printed. Not a hard event by the dashboard's definitions.",
+   "headline": "Amazon (AMZN) priced USD 13.0bn of 0.75% convertible senior notes due 15 Jan 2030 (Tue 1 Dec, after the close; +USD 2.0bn purchaser option; 144A) - its first co",
+   "claim": "Amazon switched from straight bonds to a USD 13bn equity-linked deal on Tuesday - a 0.75% coupon bought with a 30% conversion premium and a USD 1.4bn capped call - after USD 97bn of bonds this year and a reported pledge to banks of no more bond sales in 2026; the largest principal is now funding capex through the equity option rather than the credit curve.",
+   "candidate_dial": "capital/capex cycle - principal funding-mix shift (not a pulled or downsized deal; the sweep's issuance dial - recorded as a deal in calendar/2026-12-02.json)",
+   "other_urls": [
+    "https://stockanalysis.com/news/amazon-13b-convertible-notes-offering",
+    "https://theinference.org/article/amazon-to-sell-13-billion-of-convertible-notes-its-first-since-the-dot-com-era",
+    "https://newsroomamerica.com/a/YUYjNOsXyEcS6aYUANvCPxA1FG6/the_notes_were_priced_at_a_roughly_30_premium_to_amazon_s_december_1_closing_price_of_262_48_with_net_proceeds_of_about_12_96_billion_after_capped_call_costs_and_expenses.html"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-11-30",
+   "late": true,
+   "name": "The Information (Mon 30 Nov, X post 18:30Z): rental prices for multiyear contracts on some of Nvidia's most advanced server chips 'have dropped 30% to 40% in a couple of weeks' (one inference-provider executive); Featherless AI's Cheah signed 3-5y B200/B300 leases up to 20% below October averages; Ornn on-demand B200 -8.8% 8-24 Nov; server sellers offering discounts and earlier delivery (Vera Rubin for Feb vs Jul), 8-10 offers a week vs 1-2 a month; drivers: 19 Nov export rules (approval needed for non-China data centres serving Chinese customers >700 H200 / 300 Blackwell), Dell/Supermicro/Gigabyte suspending SE-Asia GPU shipments, Oracle scrapping a ~USD 7bn Tencent deal (FT); caveats: markets fragmented, existing contracts unaffected, Ornn/SemiAnalysis indexes 'recovered in recent days', 'short-term shock'. Burry (Mon): 'If true, prices have some catching up to do'. S&P Global Platts launched 16 daily Nvidia GPU-rent assessments (H100/H200/B200/B300, on-demand and interruptible, $/GPU-hour and $/m tokens) on Tue 1 Dec; first weekly Compute Markets Report 4 Dec. Counter-read (nodiligence 1 Dec, Silicon Data): H100 $3.04/h end-Nov, B300 $7.35/h (22 Oct, up from 4.84 in May), non-hyperscale hourly rents up in Nov",
+   "source": "dealroom (30 Nov); x.com/theinformation (30 Nov 18:30Z, not fetched); theinference 1 Dec 14:09Z; tradingview/stocktwits (Burry); nodiligence 1 Dec",
+   "url": "https://dealroom.co/news/info-nfona8-nvidia-chip-demand-tested-by-unsold-servers-falling-rental-rates/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Dated 30 Nov (X post 18:30Z) - inside the 12-01 gate window but not recorded then; kept once with late:true. The Information primary is paywalled; figures are from the Dealroom and The Inference summaries. Platts has not yet printed a level.",
+   "headline": "The Information (Mon 30 Nov, X post 18:30Z): rental prices for multiyear contracts on some of Nvidia's most advanced server chips 'have dropped 30% to 40% in a ",
+   "claim": "A paid-newsletter exclusive said multiyear rents on top Nvidia chips fell 30-40% in weeks on export-rule fallout and unsold servers, and Platts began printing a daily GPU-rent price the next day - the first public benchmark for the collateral behind the neocloud and GPU-backed loan stack, with CoreWeave's Meta loan in syndication at 7.9-8.0%.",
+   "candidate_dial": "capital/capex cycle - neocloud unit economics / GPU-collateral mark (candidate for the 'digestion' lane; also bears on the CRWV loan and bond readings)",
+   "other_urls": [
+    "https://theinference.org/article/s-p-global-s-platts-starts-daily-prices-for-nvidia-gpu-rents-amid-reports-of-30-40-declines",
+    "https://www.tradingview.com/news/stocktwits:b6fc64e07094b:0-michael-burry-flags-nvidia-stock-risk-after-report-of-40-drop-in-ai-chip-rental-prices/",
+    "https://nodiligence.substack.com/p/day-74-gpu-loans-are-on-offer-while"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Tue 1 Dec rates: US 10y closed 5.056% (CNBC via fxbrokertrust; 5.046% +11.9 bp at 10:51 ET per investing.com; 5.06% per wisevoter) - back above 5% on ISM manufacturing 55.4 (consensus 55.0; new orders 56.9, employment 54.2 highest since 2022, prices 70.2 from 75.2) and JOLTS October openings 7.739m (consensus 7.46m; highest since May 2024); 2y 4.843% (+9.8 bp), 30y 5.406% (+10.4 bp), 10y real 2.87% (+94 bp YTD), 2s10s ~21 bp; Dec 9 hike fully priced, ~11% for 50 bp (Newsquawk), Jan 27 hike 66.6% / Mar 67.5% (FatTail, Mon close); Europe same day: France 10y +~10 bp to 4.74%, Belgium +~10 to 4.336% (spread to Bunds >100 bp), Bund +7 to 3.321% - France budget gridlock (revenue section rejected 4 Nov), S&P outlook negative 27 Nov, Fitch 30 Oct; ECB hike expected 17 Dec; USD/JPY 160.87; equities rallied anyway (S&P +0.81%, Nasdaq +1.31%)",
+   "source": "investing.com 1 Dec 10:52 ET; fxbrokertrust 2 Dec (CNBC); wisevoter 2 Dec 09:56Z (Brussels Signal); fattail 1 Dec; stockanalysis ISM 1 Dec",
+   "url": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "No Treasury auction 1-2 Dec; the 3y/10y/30y are 7/8/10 Dec. The 'first close above 5% since the autumn' phrasing is this file's; the 52-week high is 5.365% (investing.com).",
+   "headline": "Tue 1 Dec rates: US 10y closed 5.056% (CNBC via fxbrokertrust; 5.046% +11.9 bp at 10:51 ET per investing.com; 5.06% per wisevoter) - back above 5% on ISM manufa",
+   "claim": "Hot ISM and JOLTS prints plus a 5% oil day pushed the 10-year back through 5% with a December hike fully priced and January two-thirds priced, while French and Belgian 10-years rose 10 bp on budget gridlock - a synchronized sovereign selloff a week before the FOMC and the 3y/10y/30y auctions.",
+   "candidate_dial": "debt cycle - sovereign stress / term-premium lane (no auction, no tail - a level and a slope reading for the orchestrator)",
+   "other_urls": [
+    "https://www.fxbrokertrust.com/insights/1-dec-markets-oil-jumps-nearly-5-usdjpy-breaks-160",
+    "https://wisevoter.com/world/2026/12/02/french-belgian-bond-yields-jump-december-2026",
+    "https://fattail.ai/ism-manufacturing-nov-jolts-oct-dec-9-hike/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Neocloud index/credit readings, 30 Nov-1 Dec: (a) CoreWeave (CRWV) and Nebius (NBIS) face Nasdaq-100 removal at the annual reconstitution - rankings locked at the Mon 30 Nov close (constituents outside the top 125 eligible by market cap are dropped; NBIS ranked ~134th pre-close; X-sourced cut line ~$27.5bn, ANT/GM expected in), announcement Fri 11 Dec, effective Mon 21 Dec; NBIS +6% to $95.04 and CRWV +6% to $46.66 Monday (Yahoo, 08:03 PST intraday) - X-sourced: neither made the cut; (b) CoreWeave's USD 4.3bn Meta-tied GPU loan in syndication: SOFR+325 at 98.5-99 = 7.91-8.03% preliminary yield vs the CFO's 7-7.5% guide (10 Nov); commitments due Thu 3 Dec; escrow, draw deadline 30 Sep 2027; CRWV 9.625% 2032s 14.21% (11 Nov), 9% 2031s 18% (25 Nov); (c) Queensland deputy premier told the council to hold Anthropic's Western Downs 1.44 GW IT / 2.16 GW peak application for 60 business days (to ~2 Mar 2027) - a permit pause, not a rejection; incoming Texas governor Hinojosa (19 Jan) campaigned on freezing data-centre approvals; Starbase: TCEQ air permit for 35 turbines (~750 MW) 16 Nov, SpaceX filed ~4.3 GW of Bloom fuel cells, city commission 9 Dec",
+   "source": "Yahoo 30 Nov 08:03 PST; nodiligence 'Day 74' 1 Dec; no1sdailydigest 1 Dec (X-sourced)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-gain-6-despite-160325517.html",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "The Nasdaq-100 outcome is not announced until 11 Dec - this is a risk reading, not an event. Loan book/final terms print after 3 Dec. The Queensland item is a planning pause, recorded under the 'gigawatt deferral' sweep phrase as a candidate only.",
+   "headline": "Neocloud index/credit readings, 30 Nov-1 Dec: (a) CoreWeave (CRWV) and Nebius (NBIS) face Nasdaq-100 removal at the annual reconstitution - rankings locked at t",
+   "claim": "Both listed neoclouds likely fell outside the Nasdaq-100's top-125 cut at Monday's close (confirmation 11 Dec, passive selling ~21 Dec), while CoreWeave's GPU loan is being marketed ~50 bp wide of the CFO's guide and a 1.44 GW Anthropic campus in Queensland was put on a 60-business-day hold - three readings on the same neocloud/power lane in one day.",
+   "candidate_dial": "capital/capex cycle - neocloud funding cost and index flow; gigawatt-deferral lane (Queensland hold)",
+   "other_urls": [
+    "https://nodiligence.substack.com/p/day-74-gpu-loans-are-on-offer-while",
+    "https://no1sdailydigest.substack.com/p/daily-digest-2026-12-01"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Tue 1 Dec US close: S&P 500 7,404.20 (+0.81%), Nasdaq 24,800.05 (+1.31%), Dow 50,935.33 (+0.22%); 10y 5.056%, 2y 4.843%; DXY 104.76 (+0.32%), USD/JPY 160.87 (+0.77%, through 160); gold ~3,612 (-0.45%; Dec COMEX 3,664.30 +0.73% at 12:57 GMT midday); Brent Feb 94.79 (+4.81%), WTI Jan 86.41 (+4.87%); Dec hike fully priced (Newsquawk); AMZN -1.1% midday on the convert; NVDA Mon +1.4% (Burry/Information), Tue n/a; Huang House interview Tue (closed), Senate Banking Thu; Trump: Congress should let Huang get 'back to business'",
+   "source": "fxbrokertrust 2 Dec (CNBC/Reuters/Babypips relay); edgeconsultancy 1 Dec; stockanalysis 1 Dec; forbes 1 Dec",
+   "url": "https://www.fxbrokertrust.com/insights/1-dec-markets-oil-jumps-nearly-5-usdjpy-breaks-160",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "cappnotes Closing Look Tue client_error; DXY and gold are Babypips 'approximate close'. Individual registered-ticker closes not in hand.",
+   "headline": "Tue 1 Dec US close: S&P 500 7,404.20 (+0.81%), Nasdaq 24,800.05 (+1.31%), Dow 50,935.33 (+0.22%); 10y 5.056%, 2y 4.843%; DXY 104.76 (+0.32%), USD/JPY 160.87 (+0",
+   "claim": "Equities rallied through a 12 bp Treasury selloff and a 5% oil day - the S&P and Nasdaq both up with the 10-year above 5% and the yen through 160 - a 'run it hot' tape a week before the FOMC.",
+   "candidate_dial": "business cycle / debt cycle - daily close (context for the orchestrator's B1-oil, rates and equity lenses)",
+   "other_urls": [
+    "https://edgeconsultancykw.com/commodities-wrap-1-december-2026/"
+   ]
+  }
+ ]
+}

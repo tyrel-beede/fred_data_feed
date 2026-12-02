@@ -1,0 +1,287 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-02T05:11:00-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "ORCL FQ2 FY2027 date STILL UNVERIFIED (fifth run): no 'Sets the Date' notice surfaced (search returns the Q2 FY26 notice of 2 Dec 2025 and the Q1 FY27 8-K of 10 Sep); fru.dev 'Mon 14 Dec, after close, Estimated - the company has not announced it yet' (updated 22h ago); IG UK preview (2 Dec) 'is set to report on 14 December' without saying Oracle confirmed. 14 Dec is 12 days out (outside the ten-day report window); the older 9/10 Dec estimates are 7-8 days out but have been superseded by every aggregator. US IG: no Tuesday daily tally in any page (cambonds still No. 226 of 20 Nov; no 27 Nov issue) - eighth run; the Amazon convert is the only registered-ticker deal found (144A, no book figure). cappnotes Tue client_error; NPR Huang robots_disallowed; Renaissance Calendar re-read (unchanged header 11/30); week-ahead and stats pages not re-read (YTD carried). BLS December schedule READ from bls.gov this run: payrolls Fri 4 Dec 08:30, CPI Thu 10 Dec 08:30, PPI Tue 15 Dec - verified:true. Treasury tentative schedule and Fed calendar carried verified (not re-read).",
+ "gate": {
+  "since": "2026-12-01T05:10:00-07:00",
+  "last_as_of": "2026-12-01",
+  "tolerance_days": 2,
+  "note": "New = Tue 1 Dec ~12:10Z through Wed 2 Dec ~12:11Z: Amazon USD 13bn 0.75% convertible priced (Tue after close; closes 4 Dec); Huang's closed-door House interview held Tue (Foreign Affairs + China Select; Teter same day; transcript 'within 24 hours' per Mast); Senate Banking public hearing Thu 3 Dec (time not re-confirmed this run; 10:00 ET carried from 12-01); BLS December schedule read from the agency page; ISM 55.4 / JOLTS 7.739m printed Tue 10:00 ET; Platts GPU-rent assessments start 1 Dec, first weekly report Fri 4 Dec; Nasdaq-100 reconstitution announcement Fri 11 Dec / effective Mon 21 Dec; CoreWeave loan commitments Thu 3 Dec 17:00 ET; Starbase city commission 9 Dec. Tolerance 2 days: nothing kept as late. Run 2026-12-02 05:11 MST (Wed)."
+ },
+ "sources": [
+  {
+   "query": "Oracle announces date second quarter fiscal 2027 earnings release December 2026 (extended)",
+   "result": "no hit",
+   "note": "sec.gov ORCL 8-K ex99.1 fetched - it is the Q1 FY27 earnings release (10 Sep), not a date notice; IG UK preview (2 Dec) fetched - '14 December', confirmation not stated; fru.dev fetched - 'Estimated, company has not announced'; tipranks, days.to, cmelitegroup, earningscountdown, financecalendar aggregators not fetched."
+  },
+  {
+   "query": "\"Oracle\" \"second quarter fiscal year 2027\" results \"December\" 2026 announce conference call investor.oracle.com (extended)",
+   "result": "no hit",
+   "note": "Returns the Q2 FY2026 'Sets the Date' notice (2 Dec 2025, for 10 Dec 2025) and the Q2 FY26 results PR/PDF - last year's items; no FY2027 notice on investor.oracle.com as of this search."
+  },
+  {
+   "query": "investment grade bond issuance Tuesday December 1 2026 priced deals supply tally (extended)",
+   "result": "no hit",
+   "note": "cappnotes Tue Closing Look surfaced but client_error; cambonds category page fetched (latest No. 226, 20 Nov: $52bn/33 borrowers vs $35bn est; holiday week est. 'a mere $5bn'); SIFMA, Loomis, old investing.com pieces - no Tuesday tally."
+  },
+  {
+   "query": "\"priced\" senior notes offering December 1 2026 [registered tickers] (extended)",
+   "result": "hit",
+   "note": "Amazon USD 13bn 0.75% converts - press.aboutamazon.com (1 Dec, Business Wire) fetched; newsroomamerica, stockanalysis (launch, 17:21Z), theinference (15:54Z) fetched; gurufocus/seekingalpha/rttnews not fetched. No other registered-ticker deal surfaced."
+  },
+  {
+   "query": "Amazon $13 billion convertible senior notes due 2030 priced upsized demand bookrunners (extended)",
+   "result": "hit",
+   "note": "Primary press release fetched; no bookrunner names or book size in any page; sec.gov result was a 2025 8-K (not this deal)."
+  },
+  {
+   "query": "Renaissance Capital IPO news December 2 2026 priced filed IPO calendar this week (extended)",
+   "result": "hit",
+   "note": "renaissancecapital.com/IPO-Center/Calendar fetched: header still 'IPOs This Week - 11/30/2026', 'No public listings are currently set to price this week or in the upcoming weeks'; filings SSECU/ALZZ/CSTS unchanged. November IPO Market Update (122947) surfaced - not fetched (stats carried)."
+  },
+  {
+   "query": "Jensen Huang House interview Tuesday December 1 2026 Nvidia Senate Banking Thursday hearing time (extended)",
+   "result": "hit",
+   "note": "forbes live (1 Dec 12:41 EST) fetched: closed-door transcribed interview before House Foreign Affairs + Select Committee on China (Intelligence dropped), Teter same day, transcript public 'within 24 hours' (Mast); Senate Banking 'Thursday', time not stated; Huang: Megaspeed 'did not divert chips to China, to the best of my knowledge', 'complied with all applicable export control ... laws'; Nvidia announced its own chip-location verification controls Mon 30 Nov; Politico: Nvidia no longer opposing new restrictions. NPR robots_disallowed; mprnews, aljazeera, nbcnews live, tokenpost not fetched."
+  },
+  {
+   "query": "ISM manufacturing PMI November 2026 result JOLTS October job openings December 1 2026 (extended)",
+   "result": "hit",
+   "note": "stockanalysis (10:26 ET) and fattail fetched: ISM 55.4 (cons 55.0; Oct 55.5), new orders 56.9, production 54.8, employment 54.2, prices 70.2, supplier deliveries 60.2; JOLTS Oct openings 7.739m (cons 7.46m; Sep rev 7.525m), hires 5.365m, quits 3.300m, layoffs 1.567m; FatTail hike odds Mon close: Dec +25 93.5% / +50 6.5%; Jan +25 66.6%."
+  },
+  {
+   "query": "BLS employment situation November 2026 release date December 4 CPI November 2026 release December 10 schedule (extended)",
+   "result": "hit",
+   "note": "bls.gov/schedule/2026/12_sched_list.htm fetched (agency page): JOLTS Tue 1 Dec 10:00; Employment Situation Fri 4 Dec 08:30; Productivity rev Tue 8 Dec 08:30; CPI + Real Earnings Thu 10 Dec 08:30; PPI Tue 15 Dec 08:30; ECEC Wed 16 Dec 10:00; Import/Export prices Thu 17 Dec 08:30; State employment Fri 18 Dec 10:00."
+  },
+  {
+   "query": "CoreWeave Meta GPU term loan commitments pricing tightened December 2 2026 (extended)",
+   "result": "hit",
+   "note": "nodiligence 1 Dec fetched (see events file); no tightening/allocation news - commitments due Thu 3 Dec."
+  },
+  {
+   "query": "Nasdaq-100 annual reconstitution December 2026 CoreWeave Nebius removal announcement December 11 (extended)",
+   "result": "hit",
+   "note": "Yahoo 30 Nov fetched: announcement 11 Dec, effective 21 Dec (aggregator/press dates, verified:false)."
+  }
+ ],
+ "discarded": [
+  "sec.gov Amazon 8-K result (tm2530638d3, 2025) - prior-year filing, not the convert",
+  "investor.oracle.com 'Sets the Date ... Second Quarter Fiscal Year 2026' (2 Dec 2025) - last year's notice; used only as the precedent",
+  "Renaissance November IPO Market Update (122947) - not fetched; YTD totals carried from 11/28",
+  "journalarta 'Nvidia +4% premarket' (2 Dec) - unreliable site, not fetched"
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "US IG new-issue volume - Tue 1 Dec: no daily tally printed in any fetched page (cambonds latest No. 226 of 20 Nov; cappnotes Tue client_error); eighth run without a daily tally. Registered-ticker primary: Amazon USD 13bn convertible (144A, equity-linked - not IG straight supply). Europe Tue: France 10y +10 bp to 4.74%, Belgium 4.336%, Bund 3.321% (no auction)",
+   "source": "cambonds category page; press.aboutamazon.com; wisevoter 2 Dec",
+   "url": "https://www.cambonds.com/category/insight/investment-grade-weeky/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "",
+   "series": "ig.new_issue_daily",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-12-01"
+  },
+  {
+   "kind": "deal",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Amazon.com (AMZN) - USD 13.0bn 0.75% Convertible Senior Notes due 15 Jan 2030, PRICED Tue 1 Dec after the close (Business Wire, Seattle); 144A private offering; initial purchasers' option +USD 2.0bn within 13 days; coupon 0.75% semiannual (15 Jan/15 Jul from 15 Jul 2027); initial conversion rate 2.9306 shares per USD 1,000 = ~$341.23, a ~30% premium to the $262.48 1 Dec close; capped call with cap $524.96 (100% premium), cost ~USD 1,385m (1,598m with option); net ~USD 12.96bn (14.95bn with option); use: capped call, then GCP incl. debt repayment, acquisitions, capex; closes 4 Dec. Launched before the Tuesday open at USD 13bn (not upsized); first Amazon convertible since the dot-com era (GeekWire). No bookrunners named, no book/demand figure in any page. Context (stockanalysis/theinference): FCF -USD 42.4bn LTM to 30 Sep; LT debt USD 173.1bn (from 65.6bn end-2025); ~USD 97bn of straight bonds + USD 17.5bn term loan in 2026; capex ~USD 220bn 2026, 'meaningfully more' 2027",
+   "source": "press.aboutamazon.com 1 Dec; newsroomamerica 2 Dec 03:38Z; stockanalysis 1 Dec 17:21Z; theinference 1 Dec 15:54Z",
+   "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Spread-vs-IPT n/a for a convert: no price talk range surfaced (coupon/premium were unset at the Tuesday-midday read). Cross-referenced in events/2026-12-02.json as a funding-mix hit.",
+   "issuer": "Amazon.com (AMZN)",
+   "size": "USD 13.0bn (+2.0bn option)",
+   "tranches": "one 0.75% convertible senior note due 2030 (144A)",
+   "spread_vs_ipt": "n/a (convert): 0.75% coupon / 30% premium; talk not published",
+   "book": "n/a (no book size printed)",
+   "other_urls": [
+    "https://stockanalysis.com/news/amazon-13b-convertible-notes-offering",
+    "https://theinference.org/article/amazon-to-sell-13-billion-of-convertible-notes-its-first-since-the-dot-com-era"
+   ]
+  },
+  {
+   "kind": "deal",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "CoreWeave (CRWV) USD 4.3bn Meta-tied GPU delayed-draw term loan - IN SYNDICATION (launched Mon 30 Nov, recorded 12-01): Morgan Stanley / MUFG; SOFR+325 (0% floor) at OID 98.5-99 = 7.91-8.03% preliminary yield (nodiligence) vs the CFO's 7-7.5% guide of 10 Nov; six-year; funds into escrow, draw deadline 30 Sep 2027; GPUs at Dalton, GA for Meta; commitments due Thu 3 Dec 17:00 ET; no book figure yet. Comparables: CRWV 9.625% 2032s 14.21% (11 Nov), 9% 2031s 18% (25 Nov)",
+   "source": "nodiligence 'Day 74' 1 Dec; ventureatlas/dataconomy (12-01, carried)",
+   "url": "https://nodiligence.substack.com/p/day-74-gpu-loans-are-on-offer-while",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Status update only; allocation/final terms expected after 3 Dec.",
+   "issuer": "CoreWeave (CRWV)",
+   "size": "USD 4.3bn",
+   "tranches": "one 6y delayed-draw term loan",
+   "spread_vs_ipt": "talk SOFR+325 @ 98.5-99 (7.91-8.03%); final n/a",
+   "book": "n/a (commitments 3 Dec)"
+  },
+  {
+   "kind": "ipo",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Renaissance IPO calendar (read 2 Dec): header still 'IPOs This Week - 11/30/2026'; 'No public listings are currently set to price this week or in the upcoming weeks'; NYSE/Nasdaq calendars empty; pipeline filings unchanged (SSECU USD 150m 27 Nov; ALZZ USD 20m, CSTS USD 46m 25 Nov). YTD totals carried: 124 pricings / USD 230.3bn / 223 filings (11/28)",
+   "source": "renaissancecapital.com Calendar (fetched)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Calendar",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Stats and November update pages not re-read.",
+   "size": "n/a",
+   "priced": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "ORCL FQ2 FY2027 results date - STILL UNVERIFIED (fifth run). fru.dev (updated ~22h before the run): 'Mon, Dec 14, After close, Estimated - the company has not announced it yet' (vendor via nasdaq.com); IG UK preview (2 Dec): 'is set to report on 14 December' (consensus rev ~USD 21.3bn +33%, EPS 1.53; company guide adj. EPS 1.85-1.93) without stating a company confirmation. No 'Sets the Date' notice on investor.oracle.com in two searches (precedent: Q2 FY26 notice issued 2 Dec 2025 for 10 Dec). 14 Dec = 12 days from this run",
+   "source": "earnings.fru.dev; ig.com 2 Dec; investor.oracle.com search (no FY27 notice)",
+   "url": "https://earnings.fru.dev/companies/oracle",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Report rule: the aggregator date is outside ten days (12); the superseded 9/10 Dec estimates would be inside. User was messaged 11-30; no new message this run. If Oracle's notice lands it will be a 'Sets the Date' PR on investor.oracle.com - search that title tomorrow.",
+   "ticker_or_release": "ORCL FQ2 FY2027",
+   "datetime": "2026-12-14 after close (aggregator estimate; alt 2026-12-09/10 superseded)",
+   "verified": false,
+   "other_urls": [
+    "https://www.ig.com/uk/news-and-trade-ideas/oracle-results-preview--can-explosive-ai-cloud-growth-justify-the-huge-investment-bill-261202"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "NVDA / Jensen Huang congressional schedule (press, verified:false): Tue 1 Dec closed-door transcribed interview with House Foreign Affairs (Mast) + Select Committee on China (Moolenaar) HELD (House Intelligence dropped); Tim Teter interview same day; transcript public 'within 24 hours' (Mast); Thu 3 Dec public Senate Banking hearing (10:00 ET carried from 12-01; Forbes gives 'Thursday' only). Huang opening statement: Megaspeed 'did not divert chips to China, to the best of my knowledge'; never received a defensive briefing on Alice Huang; 'deeply sorry'; Nvidia 'has complied with all applicable export control and national security laws'. Nvidia (Mon 30 Nov): chief compliance officer, chief security officer, VP global intelligence, chip-location verification for non-US clouds; Politico: no longer opposing new export restrictions. Trump (Tue): Congress should let Huang get 'back to business'",
+   "source": "forbes live 1 Dec 12:41 EST; TVG 1 Dec (ABC/National News Desk)",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/01/jensen-huang-testifies-live-updates-ceo-says-he-didnt-give-alice-huang-sensitive-information/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Senate Banking time not re-confirmed from the committee page this run; NPR robots_disallowed.",
+   "ticker_or_release": "NVDA - Huang testimony",
+   "datetime": "2026-12-01 (House, closed, held); 2026-12-03 Senate Banking public (10:00 ET carried)",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "Tue 1 Dec US data PRINTED: ISM Manufacturing PMI (Nov) 55.4 (cons 55.0; Oct 55.5) - new orders 56.9, production 54.8, employment 54.2 (highest since 2022), prices 70.2 (from 75.2), supplier deliveries 60.2; JOLTS (Oct) openings 7.739m (cons 7.46m; Sep rev 7.525m), hires 5.365m, quits 3.300m, layoffs 1.567m - both 10:00 ET. Wed 2 Dec: ADP (Nov), ISM services not until Thu 3 Dec (times not verified); BLS: County Employment and Wages Q2 10:00 ET (not market-moving)",
+   "source": "stockanalysis 1 Dec 10:26 ET; fattail 1 Dec; bls.gov December schedule",
+   "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "verified:true for the BLS JOLTS date/time (agency page); the ISM figure is press-relayed (ISM site refused historically).",
+   "ticker_or_release": "ISM mfg Nov / JOLTS Oct (printed)",
+   "datetime": "2026-12-01 10:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "BLS December 2026 schedule READ FROM THE AGENCY PAGE: Employment Situation (Nov) Fri 4 Dec 08:30 ET; Productivity & Costs rev (Q3) Tue 8 Dec 08:30; CPI (Nov) + Real Earnings Thu 10 Dec 08:30 (day after the FOMC); PPI (Nov) Tue 15 Dec 08:30; ECEC Wed 16 Dec 10:00; Import/Export Prices (Nov) Thu 17 Dec 08:30; State Employment Fri 18 Dec 10:00; next JOLTS (Nov) Tue 5 Jan 2027 10:00",
+   "source": "bls.gov/schedule/2026/12_sched_list.htm (fetched)",
+   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Agency page read this run - replaces the carried 11-30 BLS dates.",
+   "ticker_or_release": "BLS payrolls Nov / CPI Nov",
+   "datetime": "2026-12-04 08:30 ET / 2026-12-10 08:30 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-16",
+   "late": false,
+   "name": "AVGO Q4/FY2026 results Wed 9 Dec after close, call 2pm PT / 5pm ET - carried verified from investors.broadcom.com (read 11-16); 7 days out; same day as the FOMC decision",
+   "source": "investors.broadcom.com (carried)",
+   "url": "https://investors.broadcom.com/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried; inside ten days and verified.",
+   "ticker_or_release": "AVGO Q4 FY2026",
+   "datetime": "2026-12-09 after close, call 17:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-19",
+   "late": false,
+   "name": "MU FQ1 FY2027 results Thu 17 Dec 2026, 2:30pm MT / 4:30pm ET - carried verified from the company GlobeNewswire release (read 11-20); 15 days out",
+   "source": "investors.micron.com (carried)",
+   "url": "https://investors.micron.com/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried.",
+   "ticker_or_release": "MU FQ1 FY2027",
+   "datetime": "2026-12-17 16:30 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-24",
+   "late": false,
+   "name": "UST December coupon auctions carried verified from the Treasury tentative schedule PDF (read 11-24): 3y Mon 7 Dec, 10y R Tue 8 Dec, 30y R Thu 10 Dec (announced Thu 3 Dec, settle 15 Dec); 20y R Tue 22 Dec, 2y FRN R + 5y TIPS R Wed 23 Dec; 2y/5y/7y 28-30 Dec. No coupon auction 1-2 Dec",
+   "source": "home.treasury.gov tentative schedule Q4 2026 (carried)",
+   "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried; the Q4 PDF surfaced again in the 'Treasury auction tail' sweep (not re-fetched).",
+   "ticker_or_release": "UST coupon auctions Dec 2026",
+   "datetime": "2026-12-07 / 12-08 / 12-10 13:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-12-01",
+   "late": false,
+   "name": "FOMC Tue-Wed 8-9 Dec 2026 (statement Wed 9 Dec 14:00 ET, SEP meeting) - carried from the Fed calendar; pricing after Tuesday's data: 25 bp HIKE fully priced, ~11% for 50 bp (Newsquawk via fxbrokertrust); FatTail (Mon close) Dec +25 93.5% / +50 6.5%, Jan 27 +25 66.6%, Mar 17 +25 67.5%; Kalshi ~95% (X). Next FOMC Jan 26-27 2027. ECB 17 Dec (hike expected, wisevoter)",
+   "source": "fxbrokertrust 2 Dec; fattail 1 Dec; Fed calendar (carried)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried date; the pricing is new.",
+   "ticker_or_release": "FOMC Dec 2026",
+   "datetime": "2026-12-09 14:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "group": "P8_calendar",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "Other dated items (press, verified:false): Nasdaq-100 annual reconstitution - rankings locked Mon 30 Nov close, announcement Fri 11 Dec, effective Mon 21 Dec (CRWV/NBIS removal risk); S&P Global Platts first weekly Compute Markets Report (GPU rents) Fri 4 Dec; CoreWeave loan commitments Thu 3 Dec 17:00 ET; Amazon convert closes Fri 4 Dec; Starbase city commission on the SpaceX power deal Wed 9 Dec; Eisenkot's mandate to form an Israeli government runs to Sun 6 Dec",
+   "source": "Yahoo 30 Nov; theinference 1 Dec; nodiligence 1 Dec; press.aboutamazon.com; no1sdailydigest",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-gain-6-despite-160325517.html",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "None read from the exchange/agency page; aggregator and press dates.",
+   "ticker_or_release": "Nasdaq-100 reconstitution / Platts GPU report / CRWV loan / AMZN close",
+   "datetime": "2026-12-11 (announce) / 2026-12-21 (effective); 2026-12-04; 2026-12-03 17:00 ET; 2026-12-04",
+   "verified": false
+  }
+ ]
+}
