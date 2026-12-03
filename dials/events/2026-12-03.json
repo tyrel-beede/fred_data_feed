@@ -1,0 +1,129 @@
+{
+ "group": "events",
+ "run_at": "2026-12-03T05:11:13-07:00",
+ "run_weekday": "Thu",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended). Seven of eight returned only pre-gate or undated pages; 'bond deal pulled' surfaced martyau79's 2 Dec macro brief (no pulled deal; close/credit figures used); 'capex cut' surfaced the 28 Oct Microsoft $170bn guide (pre-gate, discarded). The two hits are from supplementary close/issuance searches: the 10y's second close above 5% (two-relay figure; every close-page fetch failed - cappnotes second day, theweekendspread, stockmarketwatch, babypips) and Brink's $3.626bn HY pricing through talk (counter-evidence, creditflowresearch). Fetch failures: cappnotes, theweekendspread, stockmarketwatch, babypips, mlq x2, heygotrade (client_error); NPR (robots); investing.com, wisevoter x2 (rate limit). Not in hand: a Wednesday IG daily tally (ninth run); CoreWeave loan allocation (commitments 17:00 ET today); France/Belgium Wed closes; any CDS print beyond martyau79's CoreWeave >600.",
+ "gate": {
+  "since": "2026-12-02T05:11:00-07:00",
+  "last_as_of": "2026-12-01",
+  "tolerance_days": 2,
+  "note": "New = Wed 2 Dec ~12:11Z through Thu 3 Dec ~12:11Z: 10y 5.076-5.08% second close above 5% (ADP +76k; CME Dec hike 94-99%, Jan ~70%, Mar ~69%; HY OAS 364-376, IG ~98, CDX IG 89th pct, CoreWeave CDS >600); Brink's USD 3.626bn HY priced inside IPT on all three tranches (week 5.626bn, top of range); Dow seven-day streak / Nasdaq -0.45% on Huang's closed-door testimony (lawmakers: he acknowledged some chips were diverted; AG Blanche: Nvidia not a criminal target); Salesforce guide miss -10% AH (not registered); SpaceX-Tesla merger talks with independent committees (WSJ 29 Nov, restated 2 Dec; calendar file). Oil and Iran items live in the standoff file. The Amazon convert, the OpenAI round and the CoreWeave launch were recorded 12-01/12-02 and are not repeated. Nothing kept as late. Run 2026-12-03 05:11 MST (Thu)."
+ },
+ "items": [
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "US 10-year closes above 5% a second straight session, Wed 2 Dec: 5.076% (riotimes live board 23:53Z) / 5.08% (+2 bp, vistapglobal) after Tuesday's 5.056% (first close above 5% since the autumn); ADP Nov +76k (cons 75-80k; Oct revised 86k -> 67k) did not move it; CME FedWatch 94.4-99.4% for +25 bp on 9 Dec (to 4.00-4.25%), ~69.6% Jan 27, ~68.9% Mar 17 (martyau79 2 Dec 15:30Z); 30y 'above 5.40%' after Tuesday (martyau79, conflicting with its own 5.31% Nov-30 table); credit: HY OAS 364-376 bp, IG ~98 bp, CDX IG at the 89th percentile of its range, CoreWeave 5y CDS >600 bp (martyau79). Equities split: Dow +0.63% to 51,257 (seventh straight gain, longest since May 2025), Nasdaq -0.45% on chips (Huang testimony), S&P -0.04% at 7,401.26; VIX 18.38; gold +1.6% to 3,686",
+   "source": "vistapglobal 2 Dec; riotimes 2 Dec board 23:53Z; martyau79 2 Dec 15:30Z",
+   "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "No official close page fetched (cappnotes, theweekendspread, stockmarketwatch, babypips all client_error) - the 10y level is a two-relay figure (5.076/5.08). Not a hard event by the dashboard's definitions. France/Belgium Wed closes not in hand.",
+   "headline": "US 10-year closes above 5% a second straight session, Wed 2 Dec: 5.076% (riotimes live board 23:53Z) / 5.08% (+2 bp, vistapglobal) after Tuesday's 5.056% (first",
+   "claim": "The ten-year held above five percent for a second close with a December hike fully priced and January two-thirds priced - the sovereign-stress query's only in-gate hit is the US curve itself, while the Dow's seven-day streak and an 18-handle VIX say equities have not yet treated it as a regime change.",
+   "candidate_dial": "debt cycle - sovereign stress (US long end: second close >5%; hikes priced through March); capex-credit fuse (CoreWeave CDS >600 bp, from martyau79 - level, not a print)",
+   "other_urls": [
+    "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/",
+    "https://martyau79.substack.com/p/02dec2026-traditional-markets-and"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "US high-yield primary reopened for December with Brink's (BCO, Ba3/BB+/BB+) USD 3.626bn three-tranche 144A deal priced Wed 2 Dec: 3y NC2 1.400bn 6.875% (IPT 7.25% area, talk 7.00% area), 5y NC3 1.226bn 7.25% (IPT 7.375%), 7y NC3 1.000bn 7.50% (IPT 7.75% area) - every tranche inside IPT and inside talk; spreads +199/+233/+252 bp; book size not printed. Week-to-date US HY USD 5.626bn (2 deals) at the top of the desk's 2-6bn range; December MTD 3.626bn vs the 12-22bn full-month estimate; YTD 298.2bn (-2% vs 2025). Pending: Iliad EUR 1.4bn-equiv (late week), Business Integration Partners EUR 510m FRN. No pulled or downsized deal anywhere in the sweep",
+   "source": "creditflowresearch HY Close 2 Dec 19:12 ET",
+   "url": "https://creditflowresearch.com/post-137542",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Recorded because the sweep rule asks for hits only and this is the one dated primary-market print in gate; it is the opposite sign of the dial's event. Not a registered ticker.",
+   "headline": "US high-yield primary reopened for December with Brink's (BCO, Ba3/BB+/BB+) USD 3.626bn three-tranche 144A deal priced Wed 2 Dec: 3y NC2 1.400bn 6.875% (IPT 7.2",
+   "claim": "Credit's answer to a five-percent ten-year was a three-and-a-half-billion high-yield deal pricing through talk on all three tranches - the 'pulled or downsized' query returned nothing in gate, and the only in-gate print went the other way.",
+   "candidate_dial": "issuance (counter-evidence to the pulled/downsized dial: HY pricing inside IPT; no pulled deal in gate) - cross-referenced in calendar/2026-12-03.json"
+  }
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "bloomberg Oct-2025 pulled shipping deal, bondbuyer NYC (Mar 2026), costar Pretium (2025), qz Paramount tightening (Sep 2026), CFR buyback, journalarta Nvidia premarket, martyau79 2 Dec (fetched - no pulled deal; close figures used) - nothing in gate."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "SEC 497 filings (fp0101864 - undated in result, a tender/interval fund supplement; not fetched), researchsquare 'run on semi-liquid private credit funds' paper (undated), investinglive Apollo gate explainer (undated), whitesecuritieslaw / angelinvestorsnetwork BDC-gate explainers ('$15.6B trapped' - undated), crowdfundedwealth Q4 redemption dates. No fund gating dated 2-3 Dec."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "letsdatascience 'Microsoft cuts 2026 capex forecast to $170bn' FETCHED - dated 28 Oct 2026 (Hood, FQ1 call: ~170bn from 175bn on 3P capacity delays) - pre-gate beyond tolerance, the orchestrator already holds it; discarded. Allianz Mar, futuresearch, fourweekmba, Goldman 'inflection' (vlsi.kr, undated), dreaming.press 1 Nov, davefriedman substack. Nothing in gate."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Wikipedia pages, Bloomberg DeepSeek robot lab (12 Oct), funding trackers (aifunding.me 'December 2026: 22 deals, $1.2B', thecollectives 1 Dec surge), workinsiders. No down-round or repricing dated 2-3 Dec."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "edaily Aug 2026 (5-year contracts), vlsi.kr CXMT LTA (undated), memorymarket Kioxia 'LTA for 2026 basically concluded' (undated), cryptobriefing Goldman DRAM-threshold note (undated). No renegotiation dated in gate."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "Yahoo/Goldman 'angry neighbours' (undated), aidatacenterinsights Changelog 20, alicantetechvibes 4 Oct, zerohedge/theaiconsultingnetwork 'half of 2026 US data centers delayed' (undated, pre-gate), informedclearly 7 GW gap. Nothing in gate."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "cryptobriefing 10 Nov (the 10y: 5.020% high yield, 2.46x, 'largest tail since February' - pre-gate, recorded in November) plus schedule pages (saferate, helious, fedratecalc, 500metrics, brinkeradvisor, structurex, cmelitegroup, summitcapnews). No coupon auction 2-3 Dec; the 3y/10y/30y are 7-10 Dec (announcement today 11:00 ET, after the run)."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "ECB FSR Nov 2026 (PDF, not fetched), Globe and Mail 'bond storm may be passing', OMFIF Apr, JPMAM France note (undated), sintro, stockmarketwatch Dec monthly report, discoveryalert, ucapital 'AI debt and French bonds' FETCHED - 22 Oct, no figures; fxstreet 2025. Nothing dated 2-3 Dec; the only in-gate stress reading is the US 10y second close >5% (recorded as a hit from the close searches)."
+  },
+  {
+   "query": "supplementary: stocks close Wednesday December 2 2026 S&P 500 Nasdaq 10-year Treasury yield ADP ISM services Beige Book (extended)",
+   "result": "hit",
+   "note": "vistapglobal 2 Dec fetched (closes, ADP, Huang, Salesforce, SPCX/Tesla, GOOGL, MRVL/LITE, MRK/TECH); riotimes 2 Dec 04:33Z fetched (Tue session + live board 23:53Z 2 Dec: 10y 5.0760%); cappnotes Wed client_error (second day), theweekendspread client_error, stockmarketwatch digest client_error, atlas-stocks/nglobenews/finexus/journalarta not fetched."
+  },
+  {
+   "query": "supplementary: ISM services PMI November 2026 Beige Book December 2 2026 10-year yield close (extended)",
+   "result": "partial",
+   "note": "babypips 10y-above-5% piece client_error; 247wallst not fetched; ismworld calendar fetched (unclear - returns Nov 4 / Dec 1 dates; the Services PMI for Nov prints Thu 3 Dec 10:00 ET per the riotimes calendar, verified:false); 1trader ISM mfg 55.4 (Tue, recorded). No Beige Book summary in any fetched page."
+  },
+  {
+   "query": "supplementary: data center project paused OR canceled OR delayed neocloud financing GPU December 2 2026 (extended)",
+   "result": "no hit",
+   "note": "qovery blog (Microsoft neocloud delays, undated explainer), sedaily 19 Oct, Nscale DRS/A, techcrunch 18 Nov (Nvidia neocloud financing) and 12 Nov (Nebius $40bn), BluSky AI 253G3 filings. Nothing in gate."
+  },
+  {
+   "query": "supplementary: CoreWeave $4.3 billion term loan pricing commitments December 2026 Morgan Stanley Meta GPU loan (extended)",
+   "result": "no hit",
+   "note": "Only the 30 Nov launch coverage (Yahoo x2, fourweekmba, pitchbook, nglobenews, thecircuitry, investorshub); mlq.ai client_error. Commitments due Thu 3 Dec 17:00 ET - no pricing/allocation update in gate. CoreWeave 5y CDS >600 bp per martyau79 (2 Dec) carried in the 10y hit."
+  },
+  {
+   "query": "supplementary: SpaceX Tesla merger special committee all-stock December 2 2026 SPCX (extended)",
+   "result": "partial",
+   "note": "fool.com 2 Dec 14:16 ET fetched (WSJ 29 Nov: all-stock talks; both boards formed independent-director committees; Kalshi 42% by 1 Jan / 73% by 1 Feb; no 8-K); gurufocus 2 Dec 07:31Z fetched (analyst note: ~3.77x ratio, 13.4bn Class A shares, $300 PT); heygotrade 3 Dec client_error; SpaceX 10-Q / S-1/A surfaced (not fetched). Recorded as a dated item in the calendar file (registered principal SPCX), not as a sweep hit - not a pulled deal, gate, cut or repricing."
+  }
+ ],
+ "discarded": [
+  "letsdatascience 'Microsoft cuts 2026 capex forecast to $170bn' - 28 Oct 2026 (FQ1 call), pre-gate beyond tolerance; a principal capex cut the orchestrator already holds from October - NOT a new hard event",
+  "cryptobriefing 10y auction 'largest tail since February' - 10 Nov, recorded then",
+  "ucapital 'AI debt and French bonds face a stress test' - 22 Oct, no figures",
+  "Yahoo/AFP '10 vessels attacked in Hormuz' - March 2026 piece; standoff file discard",
+  "Salesforce (CRM) FQ4 guide below consensus, -10% after hours (vistapglobal) - not a registered ticker and not a sweep category; noted in the calendar file's data-prints item only",
+  "Marvell (MRVL) all-stock Lumentum (LITE) deal, MRVL -6% premarket on dilution (vistapglobal) - M&A, not issuance; not a registered ticker",
+  "Goldman $6.2bn growth-equity fund raise (Anthropic backer) - fundraising, not a sweep category",
+  "SpaceX-Tesla merger talks - calendar file (SPCX dated item), not a sweep hit"
+ ]
+}

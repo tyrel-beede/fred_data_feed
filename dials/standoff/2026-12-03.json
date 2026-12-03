@@ -1,0 +1,592 @@
+{
+ "group": "standoff",
+ "run_at": "2026-12-03T05:11:13-07:00",
+ "run_weekday": "Thu",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "Wed 2 Dec settles clean: Feb Brent 95.33 (+0.54) and WTI Jan 86.99 (+0.58) agreed by thecircuitry (Reuters), fxbrokertrust, discoveryalert; Mar Brent 92.66 from commoditypriceapi ONLY (single source; no Reuters text printed M2). straits.live briefs 2 Dec (second run) AND 3 Dec client_error - no holding count, 69 of 30 Nov carried a third run. cappnotes Closing Look Wed client_error (second day); theweekendspread close client_error; stockmarketwatch digest client_error; US close from vistapglobal + riotimes board. CNBC x2 client_error; mlq x2 client_error; investing.com/Reuters and wisevoter x2 rate-limited; NPR robots; Lloyd's List war-risk page client_error (undated 'double-digit millions per trip' headline unread). Dated Brent null (sixth run); war-risk null (seventh); TD3C null. OFAC: 1 action in gate (UBL UAE 311-style + Butt designation, 2 Dec). UKMTO: 1 warning in gate (229-26 Glasgow LNG). hormuz.now Tue revised 5->9 (third consecutive upward revision).",
+ "gate": {
+  "since": "2026-12-02T05:11:00-07:00",
+  "last_as_of": "2026-12-02",
+  "tolerance_days": 2,
+  "note": "New = Wed 2 Dec ~12:11Z through Thu 3 Dec ~12:11Z: Wednesday settles (Brent Feb 95.33 +0.54, Mar 92.66 single-source, WTI 86.99 +0.58; range 94.62-96.55, faded from 96.06 at 10:30 GMT); EIA w/e 27 Nov crude +3.287 mb, output 14.088 mb/d record, SPR 270.5; Thu morning Brent 94.71 (07:13 GMT) then 93.72; UKMTO 229-26: LNG carrier GLASGOW (Liberia, ADNOC-managed) struck by an unknown projectile exiting Wed, crew safe - first LNG hull hit since 1 Aug; NYT (Swan/Schmitt/Bergman): >=15 escorted merchant ships struck mid-late Nov, US strikes on coastal launch sites every other day for 10 days, 69 US drones lost since Feb (8 in Nov), Pentagon 'most of it inaccurate'; Abdollahi (armed forces chief): Iran will hit regional oil terminals if its energy sites are struck - 'nothing left to pass through' Hormuz; Iran MFA: blockade = aggression; Rubio at NATO: 'no reason for military action at the moment', economy 'worse every week'; Treasury day-100 of Operation Economic Outcast: FinCEN proposed cut of UBL UAE (Pakistani bank's 7 UAE branches, >$775m for Shamkhani fronts) from US correspondent banking + OFAC designation of Omer Farooq Butt; Houthi strike kills 60 Yemeni soldiers near the Saudi border; Riyadh cruise-missile intercept 22:59Z Wed, debris hits an office tower (4 injured); Saudi-Qatar defence pact; Eisenkot deals with Bennett/Lapid, 'finalize this week', Bennett/Lapid wobble late Wed; Japan law to subsidise non-Hormuz crude; hormuz.now Wed 10 crossings (3/7), Tue revised 5->9, 7-day 6.6 (8%); US close S&P 7,401 (-0.04%), Dow 51,257 (+0.63%), Nasdaq 24,689 (-0.45%), 10y 5.076-5.08% second close above 5%, VIX 18.38, gold 3,686; ADP +76k; CME Dec hike 94-99%. No tell scored, no branch weight moved. Run 2026-12-03 05:11 MST (Thu)."
+ },
+ "feeds": [
+  "standoff-watch T/M/O panels",
+  "macro-dials B1-oil, Hormuz fork"
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "ICE Brent February 2027 (M1) settle, Wed 2 Dec: 95.33 (+0.54, +0.6%) - thecircuitry (Reuters text, 21:36Z), fxbrokertrust (Reuters/Newsquawk relay), discoveryalert (Reuters) all agree; no dissent today (commodity-board's page still carried Tuesday's table). Intraday range 94.62-96.55 (Reuters); 10:30 GMT 96.06 (+1.27) then faded into the close. Third straight gain; +4.9% vs the 27 Nov settle (Reuters via discoveryalert). Drivers (Reuters): IRGC two-tanker mine claim overnight Tue, Glasgow LNG carrier hit (UKMTO 229-26), offset by the EIA crude build (+3.287 mb w/e 27 Nov vs +0.36 expected) and record US output 14.088 mb/d",
+   "source": "thecircuitry 2 Dec 21:36Z (Reuters); fxbrokertrust 3 Dec; discoveryalert 3 Dec 08:56Z",
+   "url": "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Clean Feb-to-Feb move. Prior Tue 94.79 (the Reuters majority figure of yesterday's conflict).",
+   "series": "brent.m1.settle",
+   "value": 95.33,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null,
+   "other_urls": [
+    "https://www.fxbrokertrust.com/insights/oil-edges-lower-but-stays-supported-as-usiran-hormuz-tensions-rise",
+    "https://discoveryalert.com/news/oil-prices-hormuz-tanker-attacks-december-2026/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "ICE Brent March 2027 (M2) settle, Wed 2 Dec: 92.66 per commoditypriceapi's Mar-27 tool ('latest settlement 92.66 USD/bbl dated 2 Dec 2026' - exchange official daily settle per the page's own label); single source, no Reuters text printed the second month. First M2 settle in hand since Mon 30 Nov's 88.03 (commodity-board). Thu 3 Dec delayed last 90.98 (-1.67) at 12:04 page time (zone unstated), open 91.80, high 93.82, low 91.75",
+   "source": "commoditypriceapi Brent Mar-27 tool (fetched 3 Dec)",
+   "url": "https://commoditypriceapi.com/tools/brentoil-fut-mar27/prices",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Single-source. M1-M2 is the orchestrator's to compute (95.33 - 92.66). Tuesday's M2 remains unprinted.",
+   "series": "brent.m2.settle",
+   "value": 92.66,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "NYMEX WTI January 2027 (M1) settle, Wed 2 Dec: 86.99 (+0.58, +0.7%) - thecircuitry (Reuters), fxbrokertrust (settled vs 86.41), discoveryalert agree. Intraday 86.03-88.09. vistapglobal's '$87.48 (+1.07)' is an intraday/unsettled figure - dissent noted, not used. Brent(Feb)-WTI(Jan) 8.34 (computed)",
+   "source": "thecircuitry 2 Dec 21:36Z (Reuters); fxbrokertrust 3 Dec; discoveryalert 3 Dec",
+   "url": "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Jan WTI expires mid-December; no roll yet.",
+   "series": "wti.m1.settle",
+   "value": 86.99,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null,
+   "other_urls": [
+    "https://www.fxbrokertrust.com/insights/oil-edges-lower-but-stays-supported-as-usiran-hormuz-tensions-rise",
+    "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-03",
+   "late": false,
+   "name": "Thu 3 Dec intraday, Brent February (M1): 94.71 (-0.62, -0.7%) at 07:13 GMT (Reuters via gazewire); WTI Jan 86.64 (-0.35). Later Asia/Europe: Brent 93.72 at 18:05 Beijing / WTI 85.64 at 19:13 Beijing (fxbrokertrust) - both below the Wed settle after a three-session gain. Reuters drivers: EIA crude build and record production, Hormuz crude flows 'more than 80% of pre-war' in November, incidents 'near October's record'; Pepperstone (Dilin Wu): further escalation could take Brent to 97-100. discoveryalert 'early 3 Dec': Brent 95.37 / WTI 87.06 (earlier, pre-reversal). riotimes live board 23:53Z 2 Dec 'Brent 92.73 (-2.17%)' - contract unlabelled, not used",
+   "source": "gazewire 3 Dec 07:52Z (Reuters); fxbrokertrust 3 Dec; discoveryalert 3 Dec 08:56Z",
+   "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/oil-prices-retreat-as-inventory-build-counters-gulf-shipping-risks",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Intraday only; the Thu settle is tomorrow's reading.",
+   "series": "brent.m1.intraday",
+   "value": 94.71,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-03",
+   "headline": null,
+   "candidate_dial": null,
+   "other_urls": [
+    "https://www.fxbrokertrust.com/insights/oil-edges-lower-but-stays-supported-as-usiran-hormuz-tensions-rise",
+    "https://discoveryalert.com/news/oil-prices-hormuz-tanker-attacks-december-2026/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Dated Brent / physical premium, 2-3 Dec: no dated quote in any fetched page. Null for a sixth run (the ICE 'Dated Brent vs Brent 1st Line' product page surfaced but is a contract spec, not a print)",
+   "source": "none (search only)",
+   "url": "https://www.ice.com/products/6753361/Crude-Diff-Dated-Brent-vs-Brent-1st-Line-Future/expiry",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "Sixth consecutive null.",
+   "series": "dated_brent.premium",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "hormuz.now 7-day average crossings per day (AIS), to 2 Dec (page as of 3 Dec 06:12Z, Day 279): 6.6 (46 in 7 days; '8% of normal' vs 84.8/day baseline) - from 5.7 (40) to 1 Dec; 30-day total 199 (from 194); status 'Restricted (Severely restricted)'. Page's own daily table sums to 48 for 26 Nov-2 Dec (the 46 is the stated figure; the type and route breakdowns sum to 46)",
+   "source": "hormuz.now/traffic (as of 3 Dec 2026 06:12 UTC)",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Stated figure recorded; the daily-table discrepancy (48 vs 46) is the page's, not reconciled here. IMF PortWatch 1-3 Dec 'pending'.",
+   "series": "hormuz.crossings_7d_avg",
+   "value": 6.6,
+   "unit": "crossings/day",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "hormuz.now crossings as percent of pre-crisis baseline (84.8/day): 8% (page; 6.6/84.8 = 7.8%) - up from the 7% label of 1 Dec; 'back to normal' threshold 60/day",
+   "source": "hormuz.now/traffic (3 Dec 06:12Z)",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "",
+   "series": "hormuz.crossings_pct_baseline",
+   "value": 8,
+   "unit": "%",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "hormuz.now daily crossings: Wed 2 Dec = 10 (3 in / 7 out) - the highest single-day count in the trailing 30 days visible on the page; Tue 1 Dec REVISED UP to 9 (3/6) from the 5 (2/3) read at 22:46Z Tuesday - the THIRD consecutive upward revision of the prior day (Sun 3->5, Mon 7->9, Tue 5->9); Thu 3 Dec 0 at 06:12Z (partial). Last 24h 6 (1/5). Last crossing ALIYA outbound 2 Dec 20:05Z; 1,381 vessels visible in region (from 1,424)",
+   "source": "hormuz.now/traffic (3 Dec 06:12Z)",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Revision pattern: the near-complete-day read understates by 2-4 three days running; the orchestrator should treat same-day reads as provisional.",
+   "series": "hormuz.crossings_daily",
+   "value": 10,
+   "unit": "crossings",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "hormuz.now tanker crossings, trailing 7 days to 2 Dec (AIS-visible): 10 (6 product / 1 crude / 2 chemical / 1 other; LNG 0, LPG 0) vs 11 to 1 Dec; 36 cargo ships (bulk 15, general 9, container 9, other 3) vs 29; route: southern 18 / northern 7 / undetermined 21",
+   "source": "hormuz.now/traffic (3 Dec 06:12Z)",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Crude tankers still 1 of 46; LNG 0 despite the Glasgow transit (struck while exiting - counted or not by the page is unknown).",
+   "series": "hormuz.tanker_crossings_7d",
+   "value": 10,
+   "unit": "tankers",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-11-30",
+   "late": false,
+   "name": "straits.live vessels holding position in the Strait/Gulf watch box: NO 2 Dec or 3 Dec reading - briefs/2026-12-02 client_error (second run running) and briefs/2026-12-03 client_error (first attempt); 69 at 15:30Z Mon 30 Nov carried for a third run",
+   "source": "straits.live brief 30 Nov (carried); 1, 2, 3 Dec briefs unreachable",
+   "url": "https://straits.live/briefs/2026-12-03",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "unreachable",
+   "note": "straits.live has failed every fetch since the 30 Nov brief; the search result still lists the pages, so they exist - the site is refusing the fetcher.",
+   "series": "hormuz.vessels_holding",
+   "value": 69,
+   "unit": "vessels",
+   "period_end": "2026-11-30",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "UKMTO numbered warnings published in gate (2 Dec 12:11Z - 3 Dec 12:11Z): 1 - Warning 229-26, LNG carrier GLASGOW (Liberia, 174,000 cbm, ex-GasLog Glasgow, bareboat to GasLog Partners / Equasis manager ADNOC) struck by an unknown projectile while exiting the Strait on Wed 2 Dec; crew safe (India's ports minister; two Indian nationals); cargo status unclear; no attribution (gCaptain 21:15Z; globaltrademag 3 Dec). Context: crude tanker LEADER (Liberia) hit by a drone exiting Tue 1 Dec, crew of 10 Indians safe (reported 1 Dec, inside yesterday's three-hull UKMTO set). NYT (via GV Wire, 2 Dec 21:50Z): 'at least 15' merchant vessels under US escort struck by Iranian drones/missiles mid-to-late November, some left disabled and adrift; Reuters (3 Dec): November incidents 'near October's record' (Washington Institute: 37 vessels attacked in October)",
+   "source": "gcaptain 2 Dec 21:15Z; globaltrademag 3 Dec; GV Wire/NYT 2 Dec 21:50Z; gazewire/Reuters 3 Dec",
+   "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "First LNG carrier hit since GasLog Shanghai (1 Aug). JMIC weekly not re-read this run.",
+   "series": "ukmto.warnings_in_gate",
+   "value": 1,
+   "unit": "warnings",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null,
+   "other_urls": [
+    "https://www.globaltrademag.com/lng-carrier-attacked-in-strait-of-hormuz-as-tanker-incidents-mount/",
+    "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/",
+    "https://www.defconlevel.com/alert/2026-12-02-united-kingdom-maritime-trade-operations-lng-tanker-struck-by-unknown-projectile-while-leaving-strait-of-hormuz"
+   ]
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Iranian claims in gate: 0 NEW distinct tanker-mine claims (the IRIB 'two tankers last night' claim of 06:44Z Wed was recorded yesterday; Wednesday's Iranian references - Times of Israel 10:32 entry, Reuters 'several tankers caught fire', monitor-the-situation 'a tanker caught fire after hitting a sea mine in the eastern strait' - all restate the Tue-night pair). None independently confirmed; UKMTO 229-26 (Glasgow, 'unknown projectile') is not matched by Iran to a mine claim. New in gate instead: Abdollahi (armed forces chief of staff, Wed, state TV at an Army Air Defence unit): if Iran's power, gas or refinery facilities are hit 'we will not leave any infrastructure in the region' and 'we will even hit their oil terminals' so 'there will be nothing left to pass through' Hormuz; Foreign Ministry (Press TV, later Wed): the blockade is 'an act of aggression', any state assisting it bears the consequences",
+   "source": "Yahoo/Reuters 2 Dec 19:03Z; houseofsaud 2 Dec 22:03Z; nation.com.pk 3 Dec 01:35 PKT; timesofisrael liveblog 2 Dec",
+   "url": "https://www.yahoo.com/news/articles/iran-threatens-destroy-regional-energy-190312381.html",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Claims count is distinct new claims only; the threat is a political-plumbing hit (recorded below).",
+   "series": "iran.claims_in_gate",
+   "value": 0,
+   "unit": "claims",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null,
+   "other_urls": [
+    "https://houseofsaud.com/iran-abdollahi-threatens-gulf-oil-terminals-dec2/",
+    "https://www.nation.com.pk/03-Dec-2026/iran-warns-regional-infrastructure-strikes-us-touts-economic-pressure",
+    "https://www.timesofisrael.com/liveblog-december-02-2026/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "CENTCOM / US military actions in gate: no new strike, vessel disabling or statement dated 2-3 Dec in any fetched page. NYT (Swan/Schmitt/Bergman, 2 Dec): US warplanes struck Iranian air-defence and cruise-missile sites along the strait 'roughly every other day' over the past 10 days (officials call them defensive; they 'have not reduced attacks on shipping'); US intercepts ~a dozen Iranian drones a day over the strait; US drone losses 3 in a recent 72h (2 MQ-1C Gray Eagle, 1 MQ-9) = 8 in November, 69 since 28 Feb (18 Gray Eagle / 51 Reaper, >$20m each); Pentagon (Parnell): 'most of the reported information is inaccurate', no figures released since 25 Oct; WH (Kelly): 'more than enough munitions'. Rubio at NATO (Wed, Brussels, Reuters 14:26Z): US keeps the right to defend its forces but sees 'no reason for military action at the moment'",
+   "source": "GV Wire/NYT 2 Dec 21:50Z; arabnews.pk/Reuters 2 Dec 14:26Z",
+   "url": "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "The 'every other day' strike tempo is the NYT's sourcing, disputed in general terms by the Pentagon; recorded as reported.",
+   "series": "centcom.actions_in_gate",
+   "value": 0,
+   "unit": "actions",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null,
+   "other_urls": [
+    "https://www.arabnews.pk/middle-east/rubio-us-will-protect-troops-in-gulf-but-no-need-for-action-against-iran-for-now-3008760"
+   ]
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Gulf war-risk premium, % hull: no quote dated 2-3 Dec. Lloyd's List headline 'Gulf war risk premiums topping double-digit millions of dollars per trip' surfaced (LL1156586) but the page is client_error and the headline is undated in the result; CSIS 'premiums up by a factor of 40 with shorter cover periods' via discoveryalert (undated). Null for a seventh run",
+   "source": "Lloyd's List LL1156586 (unreachable); discoveryalert 3 Dec (CSIS, undated)",
+   "url": "https://www.lloydslist.com/LL1156586/Gulf-war-risk-premiums-topping-double-digit-millions-of-dollars-per-trip",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "unreachable",
+   "note": "The Lloyd's List 'double-digit millions per trip' line is the first per-voyage dollar headline since the 7-9% of hull figure of early November; date unknown until the page can be read.",
+   "series": "war_risk.premium_pct_hull",
+   "value": null,
+   "unit": "% hull",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Baltic TD3C (MEG-China VLCC): no 2-3 Dec print surfaced. Null again",
+   "source": "none",
+   "url": "https://www.lloydslist.com/LL1156586/Gulf-war-risk-premiums-topping-double-digit-millions-of-dollars-per-trip",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "quiet",
+   "note": "",
+   "series": "freight.td3c",
+   "value": null,
+   "unit": "WS",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "OFAC / Treasury Iran actions in gate: 1 - Wed 2 Dec: FinCEN proposed finding that United Bank Limited's UAE branches (UBL UAE / 'UBL Digital Bank', 7 branches) are a 'financial institution of primary money laundering concern' with a special measure barring US correspondent accounts (30-day comment period after FR publication); OFAC designated UBL UAE relationship manager Omer Farooq Butt (E.O. 13902); Treasury: >USD 775m processed since Jan 2024 for front companies of Hossein Shamkhani's network (Shamkhani not designated in this action); timed to the 100th day of Operation Economic Outcast (announced 24 Aug). Bessent (NATO day, via Reuters): the campaign 'halted the regime's oil trade' and pushed the rial to a record low; nation.com.pk cites 'the latest round' at 185 entities / 66 individuals / 31 vessels (UAE, Turkey, China, HK) and ~1,700 designations since Feb 2025 - round date not stated (likely the 20 Nov action). Iran MFA: sanctions a 'crime against humanity'",
+   "source": "forth.news (Treasury release, 2 Dec); al-monitor 2 Dec; nation.com.pk 3 Dec; arabnews.pk/Reuters 2 Dec",
+   "url": "https://www.forth.news/lists/ustreas/Chd6tUon3i4nfF34iYAej",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "First OFAC Iran action recorded since 20 Nov. A 311-style correspondent-banking cut on a Pakistani bank's UAE branches is a mediator-adjacent target (Pakistan is a named mediator channel).",
+   "series": "ofac.iran_actions_in_gate",
+   "value": 1,
+   "unit": "actions",
+   "period_end": "2026-12-02",
+   "headline": null,
+   "candidate_dial": null,
+   "other_urls": [
+    "https://www.al-monitor.com/originals/2026/12/exclusive-us-treasury-moves-block-uae-branches-pakistans-united-bank-limited-over",
+    "https://www.nation.com.pk/03-Dec-2026/iran-warns-regional-infrastructure-strikes-us-touts-economic-pressure"
+   ]
+  },
+  {
+   "kind": "reading",
+   "group": "standoff",
+   "as_of": "2026-11-27",
+   "late": false,
+   "name": "US naval blockade tally - no update 2-3 Dec; stands at 6 vessels disabled / 158 redirected (CENTCOM 27 Nov, via Gulf News 28 Nov)",
+   "source": "gulfnews 28 Nov (CENTCOM X post 27 Nov)",
+   "url": "https://gulfnews.com/world/mena/us-iran-tensions-centcom-rejects-iranian-military-commanders-claims-over-naval-operations-1.500763812",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Carried; no new CENTCOM tally in gate.",
+   "series": "blockade.vessels_disabled_since_july",
+   "value": 6,
+   "unit": "vessels",
+   "period_end": "2026-11-27",
+   "headline": null,
+   "candidate_dial": null
+  },
+  {
+   "kind": "hit",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "US track, 2-3 Dec: (a) Rubio at NATO HQ, Brussels (Wed, Reuters 14:26Z): the US 'will protect troops in the Gulf' and keeps the right to answer threats, but sees no reason for military action 'at the moment' - 'their economy is in a tremendous amount of trouble and is getting worse every week'; (b) Bessent (Wed): Operation Economic Outcast at day 100 - UBL UAE correspondent-banking cut + Butt designation (reading above); (c) Senate Democrats drafted language to block funding for the US-Israel war against Iran (Bloomberg, Tue 1 Dec, via FDD brief) and the Senate votes within days on blocking the US-Saudi civil nuclear agreement (Reuters, 1 Dec); (d) WH (Kelly, to NYT): the war is 'a series of strategic victories', munitions 'more than enough'; (e) Trump-Eisenkot: 'same wavelength' on Iran (Reuters, Tue - recorded yesterday)",
+   "source": "arabnews.pk/Reuters 2 Dec 14:26Z; forth.news 2 Dec; FDD overnight brief 2 Dec; GV Wire/NYT 2 Dec",
+   "url": "https://www.arabnews.pk/middle-east/rubio-us-will-protect-troops-in-gulf-but-no-need-for-action-against-iran-for-now-3008760",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "The Senate funding-block language is dated 1 Dec (inside tolerance, not recorded yesterday) - kept here once.",
+   "headline": "US track, 2-3 Dec: (a) Rubio at NATO HQ, Brussels (Wed, Reuters 14:26Z): the US 'will protect troops in the Gulf' and keeps the right to answer threats, but see",
+   "claim": "Washington's Wednesday line was economic pressure over force - Rubio saw 'no reason' for military action now while Treasury marked the blockade campaign's 100th day by cutting a Pakistani bank's UAE branches off the dollar - the day after Trump said no agreement was needed.",
+   "candidate_dial": "standoff T-panel (US intent: 'no reason for military action at the moment' + sanctions escalation; no talks)",
+   "candidate_tell": "T",
+   "other_urls": [
+    "https://www.forth.news/lists/ustreas/Chd6tUon3i4nfF34iYAej",
+    "https://www.fdd.org/overnight-brief/december-2-2026/",
+    "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Iranian / mediator track, 2-3 Dec: (a) Abdollahi (armed forces chief of staff, Wed, state TV): if Iran's power, gas or refinery facilities are attacked 'we will not leave any infrastructure in the region' - 'we will even hit their oil terminals' so that Hormuz need not be closed because 'there will be nothing left to pass through it' (IRIB/IRNA; Reuters 19:03Z); (b) Foreign Ministry (Press TV, Wed): the blockade is 'an act of aggression', Iran has the right to self-defence, states assisting the blockade bear the consequences; sanctions 'a crime against humanity'; (c) Qatar MFA (Tue, recorded yesterday): communications 'ongoing' to revive talks; no new mediator statement dated 2-3 Dec; (d) Guterres (Reuters, 1 Dec, via FDD): the February attack was 'a clear miscalculation' but he 'sees prospects for a deal'; (e) Aliyev (Tue, with Trump): committed to a peaceful settlement, Iranian proliferation 'unacceptable'; (f) Pezeshkian hosting ECO leaders in Tehran (first in 17 years); Iran negotiating with Turkey to resume flights (The National, 1 Dec); (g) WSJ (via FDD, 2 Dec): Iran moving oil and fuel by land and sea around the blockade for 'a small revenue stream'; WSJ (TOI 10:41): Russian experts helping Iran with ICBM-related technologies",
+   "source": "Yahoo/Reuters 2 Dec 19:03Z; houseofsaud 2 Dec 22:03Z; nation.com.pk 3 Dec; FDD brief 2 Dec; timesofisrael 2 Dec",
+   "url": "https://www.yahoo.com/news/articles/iran-threatens-destroy-regional-energy-190312381.html",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Abdollahi's line is conditional on strikes on Iranian energy sites; recorded as a threat, not an action.",
+   "headline": "Iranian / mediator track, 2-3 Dec: (a) Abdollahi (armed forces chief of staff, Wed, state TV): if Iran's power, gas or refinery facilities are attacked 'we will",
+   "claim": "Tehran answered Trump's 'no agreement needed' with an escalation ladder of its own - the armed forces chief put Gulf oil terminals on the target list if Iranian energy sites are hit - while no mediator produced a dated statement and the only 'prospects for a deal' line came from the UN Secretary-General.",
+   "candidate_dial": "standoff T-panel (Iranian intent: terminal-strike threat; mediator channel quiet)",
+   "candidate_tell": "T",
+   "other_urls": [
+    "https://houseofsaud.com/iran-abdollahi-threatens-gulf-oil-terminals-dec2/",
+    "https://www.nation.com.pk/03-Dec-2026/iran-warns-regional-infrastructure-strikes-us-touts-economic-pressure",
+    "https://www.fdd.org/overnight-brief/december-2-2026/",
+    "https://www.timesofisrael.com/liveblog-december-02-2026/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Maritime regime, 2-3 Dec: (a) UKMTO 229-26 - LNG carrier GLASGOW (Liberia, 174k cbm, ADNOC-managed) hit by an unknown projectile exiting Hormuz Wed; crew safe; first LNG carrier struck since 1 Aug (GasLog Shanghai); (b) NYT (2 Dec): at least 15 escorted merchant vessels struck mid-late November, US strikes on coastal launch sites every other day for 10 days, 69 US drones lost since Feb; Pentagon disputes 'most' of it; (c) hormuz.now Wed 2 Dec 10 crossings (3/7), 7-day 6.6/day (8% of baseline), Tue revised 5->9 - traffic edging up while the hit rate on exits rises; (d) Reuters (3 Dec): Hormuz crude flows 'more than 80% of pre-war' in November by volume (LSEG/Kpler-type measure) vs ~8% by AIS crossings - the two measures diverge because the dark southern-corridor transits (UANI 36/day late Nov) are not in the AIS count; (e) Japan's Diet passed a law subsidising crude purchases from non-Hormuz sources (Japan Times/Anadolu, 2 Dec); (f) EU Atalanta boarded a flagless suspected Russian shadow-fleet tanker in the Arabian Sea (Kallas, 2 Dec) - not Iran-linked; (g) Lloyd's List: Gulf war-risk premiums 'topping double-digit millions of dollars per trip' (undated headline, page unreachable)",
+   "source": "gcaptain 2 Dec 21:15Z; GV Wire/NYT 2 Dec 21:50Z; hormuz.now 3 Dec 06:12Z; gazewire/Reuters 3 Dec; monitor-the-situation 2 Dec",
+   "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "The 80%-of-pre-war flow figure is Reuters' summary of volume trackers; the orchestrator should not net it against the AIS crossing count without the dark-transit series.",
+   "headline": "Maritime regime, 2-3 Dec: (a) UKMTO 229-26 - LNG carrier GLASGOW (Liberia, 174k cbm, ADNOC-managed) hit by an unknown projectile exiting Hormuz Wed; crew safe; ",
+   "claim": "A loaded-or-empty LNG carrier took a projectile leaving the strait on the same day the NYT counted fifteen escorted ships hit in a fortnight - the maritime regime is one of escorted, insured, intermittently struck exits, with AIS-visible traffic at eight percent of normal and volume-based flows claimed above eighty.",
+   "candidate_dial": "standoff M-panel (exit-strike rate; LNG now in the target set; war-risk per-voyage headline)",
+   "candidate_tell": "M",
+   "other_urls": [
+    "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/",
+    "https://hormuz.now/traffic",
+    "https://gazewire.com/energy-climate/oil-gas-petrochemicals/oil-prices-retreat-as-inventory-build-counters-gulf-shipping-risks",
+    "https://monitor-the-situation.com/brief/2026-12-02"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Israel track, 2-3 Dec: Eisenkot signed coalition agreements with Bennett and Lapid (Al Jazeera, 1 Dec) and 'hopes to finalize the government this week' (TOI 08:50 Wed), gaps remaining with UTJ; by late Wed Bennett had 'limited his options' and Lapid's subfaction balked (TOI 22:58-23:48), Eisenkot urging 'patience and composure' - 'change is on the way'; Netanyahu used Tuesday's meeting to re-push a unity offer (TOI lead); Reuters/Manila Times (3 Dec): Eisenkot 'confident' of forming a government; Fox/Yahoo: Eisenkot 'struck deals, talked Iran and Hamas with Trump'; Eisenkot's party endorsed Trump's call to hold off an Iran strike until a government is formed (Al Arabiya, 30 Nov - pre-gate context). No Israeli strike or new strike-planning report dated 2-3 Dec; the Reuters/fxbrokertrust line that Netanyahu 'pushed to resume strikes' with 'some commanders favoring Iranian energy facilities, no consensus' is the Tue AP/NYT reporting restated",
+   "source": "timesofisrael liveblog 2 Dec; manilatimes/Reuters 3 Dec; Yahoo/Fox 2 Dec; aljazeera 1 Dec",
+   "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "",
+   "headline": "Israel track, 2-3 Dec: Eisenkot signed coalition agreements with Bennett and Lapid (Al Jazeera, 1 Dec) and 'hopes to finalize the government this week' (TOI 08:",
+   "claim": "The Israeli strike variable is still gated on government formation - Eisenkot's bloc has signed its deals and says it will finalize this week, and its stated position is Trump's: no strike until the government exists.",
+   "candidate_dial": "standoff T-panel (Israel: strike timing tied to coalition; no action in gate)",
+   "candidate_tell": "T",
+   "other_urls": [
+    "https://www.manilatimes.net/2026/12/03/world/americas-emea/israels-eisenkot-confident-on-forming-govt-after-deals/2482425",
+    "https://www.yahoo.com/news/politics/articles/battle-israel-leadership-takes-turn-165650998.html"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Gulf fronts, 2-3 Dec: (a) Houthi missile strike on Yemeni government troops near the Saudi border killed 60 and wounded ~150 (three Yemeni military sources via AFP/TOI, Al-Monitor, 2 Dec) - the deadliest single Houthi strike of the war by these counts; (b) Saudi coalition intercepted a Houthi cruise missile toward Riyadh early Thu 3 Dec (civil defence responded 01:59 local / 22:59Z Wed); debris struck an office tower in Al-Olaya, four injured (two Saudis, two Egyptians) - second Riyadh tower hit in nine days (24 Nov financial-district tower, 11 injured); (c) Saudi Arabia and Qatar signed a defence cooperation agreement (Khalid bin Salman on X, Tue); (d) Houthi media: Saudi strike on Sanaa damaged homes; (e) 'Houthis target Ras Tanura again' (houseofsaud, 2 Dec) - not confirmed by a coalition statement in any fetched page; not recorded as a reading",
+   "source": "24newshd 3 Dec 10:26 PKT (AFP); al-monitor 2 Dec; timesofisrael 2 Dec; FDD brief 2 Dec",
+   "url": "https://24newshd.tv/03-Dec-2026/saudi-coalition-intercepts-houthi-missile-fired-towards-riyadh",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "",
+   "headline": "Gulf fronts, 2-3 Dec: (a) Houthi missile strike on Yemeni government troops near the Saudi border killed 60 and wounded ~150 (three Yemeni military sources via ",
+   "claim": "The Yemen front produced the war's deadliest single Houthi strike (60 soldiers) and a second cruise-missile debris hit on a Riyadh office tower within nine days - the Saudi side is now absorbing damage in the capital on a weekly cadence.",
+   "candidate_dial": "standoff T/M-panel (Gulf escalation; Saudi energy-infrastructure exposure)",
+   "candidate_tell": "T",
+   "other_urls": [
+    "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border",
+    "https://www.fdd.org/overnight-brief/december-2-2026/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "standoff",
+   "as_of": "2026-12-02",
+   "late": false,
+   "name": "Oil structure, Wed 2 Dec settles and Thu 3 Dec morning: Feb Brent 95.33 (+0.54, +0.6%; range 94.62-96.55); Mar Brent 92.66 (commoditypriceapi, single source) - M1 over M2 by 2.67; WTI Jan 86.99 (+0.58); Brent-WTI 8.34; EIA w/e 27 Nov: crude +3.287 mb (vs +0.36 exp), products built, output 14.088 mb/d record, SPR 270.5 mb (lowest since Aug 1982); Thu: Brent 94.71 at 07:13 GMT, 93.72 later (fxbrokertrust) - giving back the week; US close Wed (vistapglobal/riotimes board): S&P 7,401.26 (-0.04%), Dow 51,257.32 (+0.63%, seven-day streak), Nasdaq 24,689.01 (-0.45%, chips on the Huang testimony), Russell 2,781 (+0.55%), VIX 18.38; 10y 5.076-5.08% (+1-2 bp) - second close above 5%; gold 3,686 (+1.6%); ADP Nov +76k (Oct rev 67k); CME FedWatch 94-99% for +25 on 9 Dec, Jan ~70%, Mar ~69% (martyau79, 2 Dec 15:30Z); credit (martyau79): HY OAS 364-376, IG ~98, CoreWeave CDS >600 bp",
+   "source": "thecircuitry 2 Dec (Reuters); commoditypriceapi; gazewire 3 Dec; fxbrokertrust 3 Dec; vistapglobal 2 Dec; riotimes 2 Dec; martyau79 2 Dec",
+   "url": "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "cappnotes Closing Look Wed client_error (second day) - US close figures are vistapglobal plus the riotimes 23:53Z board (10y 5.0760%); vistapglobal's '10y 5.08%' and WTI '87.48' are its own stamps. M2 single-source.",
+   "headline": "Oil structure, Wed 2 Dec settles and Thu 3 Dec morning: Feb Brent 95.33 (+0.54, +0.6%; range 94.62-96.55); Mar Brent 92.66 (commoditypriceapi, single source) - ",
+   "claim": "Oil's third up-day was a fade - Brent closed fifty cents higher after a ninety-six-fifty high, the March contract settled two-and-two-thirds under February, and by Thursday morning the whole move since Tuesday's spike was being given back on a three-million-barrel EIA build and record US output, while the ten-year held its second close above five percent.",
+   "candidate_dial": "B1-oil (structure: M1 +0.54, M2 in hand at 92.66; EIA build vs Hormuz premium; 10y second close >5%)",
+   "candidate_tell": "O",
+   "other_urls": [
+    "https://commoditypriceapi.com/tools/brentoil-fut-mar27/prices",
+    "https://gazewire.com/energy-climate/oil-gas-petrochemicals/oil-prices-retreat-as-inventory-build-counters-gulf-shipping-risks",
+    "https://www.fxbrokertrust.com/insights/oil-edges-lower-but-stays-supported-as-usiran-hormuz-tensions-rise",
+    "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/",
+    "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/",
+    "https://martyau79.substack.com/p/02dec2026-traditional-markets-and"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "query": "Brent crude settle Wednesday December 2 2026 February contract WTI close Hormuz (extended)",
+   "result": "hit",
+   "note": "thecircuitry (Reuters text: Brent 95.33 +0.54, WTI 86.99 +0.58; ranges), fxbrokertrust 3 Dec (settles agree; Thu Beijing-time intraday; NYT/Pentagon lines; EIA +3.287 mb, 14.088 mb/d), gazewire 3 Dec 07:52Z (Reuters 07:13 GMT: Brent 94.71 -0.62, WTI 86.64; SPR 270.5; Pepperstone), discoveryalert 3 Dec 08:56Z (settles; 'early 3 Dec' 95.37/87.06; Washington Institute 37 vessels Oct; CSIS 40x), commodity-board (still Tuesday's table - not updated), fxempire 2 Dec 06:51 GMT (pre-settle intraday), CNBC 2 Dec client_error, Bloomberg/ICE/barchart not fetched."
+  },
+  {
+   "query": "\"Brent\" \"settled\" \"$95.33\" OR \"95.33\" December 2 2026 oil Reuters (extended)",
+   "result": "hit",
+   "note": "thecircuitry 2 Dec 21:36Z fetched (Reuters text). wisevoter 3 Dec (StanChart OPEC+ rifts) rate-limited x2; tradingview/kucoin/wikipedia not fetched."
+  },
+  {
+   "query": "Brent March 2027 contract settle December 2 2026 ICE Brent spread backwardation Dated Brent premium (extended)",
+   "result": "hit",
+   "note": "commoditypriceapi Mar-27 tool fetched (settle 92.66 dated 2 Dec; delayed 90.98 at 12:04 3 Dec). ICE product pages (Brent futures, Brent 1st Line, Dated Brent diff) surfaced - contract specs, no prints. commodity-board 1 Dec 'backwardated curve' pieces are editorial; macropulseresearch substack not fetched."
+  },
+  {
+   "query": "hormuz.now traffic crossings 7-day average December 2 2026 (extended)",
+   "result": "hit",
+   "note": "hormuz.now/traffic fetched ('as of 3 Dec 2026 06:12 UTC', Day 279): Wed 10 (3/7), Tue REVISED 9 (3/6), 7-day 6.6 (46), 30-day 199, 8% of 84.8, tankers 10/7d, cargo 36, route S18/N7/U21, last crossing ALIYA 20:05Z, 1,381 visible; the page's own daily table sums to 48. hormuz.data-tracking.net, tankermap, globaloilshock not fetched."
+  },
+  {
+   "query": "straits.live Hormuz daily brief December 2 2026 (extended)",
+   "result": "partial",
+   "note": "straits.live/briefs/2026-12-02 client_error (second run) and /2026-12-03 client_error (first) - no holding count. FDD overnight brief 2 Dec fetched (Reuters/WSJ/AFP items with dates); monitor-the-situation brief 2 Dec fetched (UKMTO 229-26, Abdollahi, Ghalibaf, UBL sanctions, Japan law, Atalanta boarding; no figures). CBS live, intelligenceoriginal not fetched."
+  },
+  {
+   "query": "Strait of Hormuz tanker UKMTO advisory December 2 2026 incident (extended)",
+   "result": "hit",
+   "note": "gcaptain 2 Dec 21:15Z fetched (Glasgow / UKMTO 229-26 / Leader drone 1 Dec / GasLog Shanghai precedent); globaltrademag 3 Dec fetched (same, no counts); defconlevel x2, gsmglobalnews, aa.com.tr, kayhanlife, menafn, arabtimes not fetched; wisevoter 2 Dec rate-limited."
+  },
+  {
+   "query": "UKMTO warning 229-26 Glasgow LNG carrier Hormuz Leader tanker drone December 2 2026 Windward Kpler transits (extended)",
+   "result": "hit",
+   "note": "globaltrademag fetched; Yahoo/AFP '10 vessels attacked' fetched - it is the MARCH 2026 week-one piece (IMO nine attacks 2-6 Mar), undated in the result: pre-gate, discarded. ctol.digital, cbnc.com, defconalerts not fetched."
+  },
+  {
+   "query": "New York Times Hormuz conflict highest intensity since summer Pentagon disputes 15 merchant vessels struck December 2 2026 (extended)",
+   "result": "hit",
+   "note": "GV Wire 2 Dec 21:50Z fetched (full NYT detail: 15 ships, 69 drones, every-other-day strikes, Parnell/Kelly quotes). SBS, politicalwire, mediaite/Yahoo, lapresse, eastoranews, nacionale not fetched (same story). CNBC 3 Dec 'Iran threatens to retaliate regionwide' client_error."
+  },
+  {
+   "query": "Netanyahu Iran strike energy facilities Abdollahi warns oil terminals December 2 2026 (extended)",
+   "result": "hit",
+   "note": "Yahoo/Reuters 2 Dec 19:03Z fetched (Abdollahi + MFA); houseofsaud 2 Dec 22:03Z fetched (timeline incl. Rubio, 'Trump threatened Pickaxe Mountain' - see discarded); investing.com/Reuters rate-limited; mlq.ai 'incidents hit 150' client_error; GV Wire threat page, middleeasteye, rallies.ai not fetched."
+  },
+  {
+   "query": "Iran talks mediator Qatar Oman Pakistan Araghchi Witkoff IAEA negotiations December 3 2026 (extended)",
+   "result": "no hit",
+   "note": "Nothing dated 2-3 Dec: axios/newsquawk 20 Nov (Witkoff-Kushner-Qatar Berlin), armscontrol Dec issue (background), TRT/menafn 1 Dec (Qatar 'upbeat' - recorded yesterday), middleeastmonitor 26 Nov, houseofsaud 'no deal' 1 Dec. No mediator statement in gate."
+  },
+  {
+   "query": "Rubio NATO Brussels Iran \"no reason\" military action Trump Pickaxe Mountain December 2 2026 (extended)",
+   "result": "hit",
+   "note": "arabnews.pk/Reuters 2 Dec 14:26Z fetched (Rubio, Bessent); nation.com.pk 3 Dec 01:35 PKT fetched (Abdollahi, Rubio, Trump/Aliyev, 185/66/31 round, ECO summit); timesofisrael liveblog 2 Dec fetched (first 100k chars: coalition entries, 10:32 Iran mines, 10:41 WSJ Russia-ICBM, 11:17 NSC Hanukkah warning; no Trump-Iran entry in the read portion); ynet, alarabiya, energynow, dailydigest copies not fetched."
+  },
+  {
+   "query": "Trump \"Pickaxe Mountain\" Iran December 2 2026 (extended)",
+   "result": "no hit",
+   "note": "The statement is Fri 27 Nov (Mar-a-Lago: 'If we did anything, we would absolutely hit Pickaxe Mountain' - iranintl 202611274175, eurasiantimes, ynet) - pre-gate beyond tolerance; houseofsaud's 2 Dec page re-dates it to 1 Dec without a quote. Not recorded."
+  },
+  {
+   "query": "CENTCOM Iran strike Hormuz blockade vessel December 3 2026 statement (extended)",
+   "result": "no hit",
+   "note": "Only pre-gate items: gulfnews 28 Nov (CENTCOM rejects Iranian claims; 6/158 tally; Pacific Archer), jpost USV strike (29 Nov), ynet blockade-runner, Yahoo/ABC live 30 Nov, Wikipedia pages. No CENTCOM action dated 2-3 Dec."
+  },
+  {
+   "query": "Eisenkot government sworn Netanyahu Iran strike Trump Israel coalition December 3 2026 (extended)",
+   "result": "hit",
+   "note": "timesofisrael liveblog 2 Dec (fetched, partial); manilatimes/Reuters 3 Dec, Yahoo/Fox 2 Dec, rte 2 Dec, aljazeera 1 Dec (deals with Bennett/Lapid), alarabiya/brecorder 30 Nov (Eisenkot party backs Trump's hold-off call) - the latter three not fetched (headlines dated in results)."
+  },
+  {
+   "query": "IAEA Grossi Iran inspectors enriched uranium December 2026 (extended)",
+   "result": "no hit",
+   "note": "Only 13 Nov (Isfahan/never-inspected plant), 28 Oct, June items. No IAEA statement dated 2-3 Dec."
+  },
+  {
+   "query": "OFAC Treasury sanctions United Bank Limited UAE branches Iran December 2 2026 (extended)",
+   "result": "hit",
+   "note": "forth.news (Treasury release text, 2 Dec) and al-monitor 2 Dec fetched; jpost, newsroomamerica, moderndiplomacy, einpresswire copies not fetched. Operation Economic Outcast day-100 action."
+  },
+  {
+   "query": "Gulf war risk insurance premium tanker Hormuz Lloyd's List Kpler transits December 2026 (extended)",
+   "result": "no hit",
+   "note": "Lloyd's List LL1156586 'double-digit millions of dollars per trip' client_error (undated in result); the rest are explainers (insurancebusinessmag, thebostonreport Oct, globaloilshock glossary, irregularwarfare, geo-trends, easternherald Jul, houseofsaud). No dated December quote; war-risk null a seventh run."
+  },
+  {
+   "query": "Houthi missile attack Saudi border 60 soldiers killed Yemen December 2 2026 Saudi coalition intercepts (extended)",
+   "result": "hit",
+   "note": "24newshd/AFP 3 Dec fetched (Riyadh interception 22:59Z Wed, tower debris, four injured); al-monitor/brecorder/tribune/TOI (60 killed, ~150 wounded) - headlines dated 2 Dec, al-monitor not fetched; france24 live 2 Dec not fetched; houseofsaud 'Riyadh says nothing' not fetched."
+  }
+ ],
+ "discarded": [
+  "houseofsaud 'Trump threatened to bomb Pickaxe Mountain (2 Dec)' - the 27 Nov Mar-a-Lago remark re-dated; pre-gate beyond tolerance",
+  "Yahoo/AFP '10 vessels attacked in Hormuz Strait: analysts' - the first week of March 2026 (IMO list 2-6 Mar); undated in the search result, pre-gate",
+  "wisevoter 2 Dec (Brent near 96 on tanker strikes) and 3 Dec (StanChart OPEC+ rifts) - rate-limited on both attempts, unread",
+  "vistapglobal 'WTI $87.48 (+1.07)' - not the settle (Reuters 86.99); dissent noted in the WTI reading only",
+  "riotimes live board 'Brent 92.73 (-2.17%)' at 23:53Z 2 Dec - contract unlabelled (likely a later-month or stale quote), conflicts with every settle; not used",
+  "riotimes 'US 10-year 5.074% +11.5 bp' for Tue 1 Dec - the arithmetic conflicts (4.939 -> 5.074 = 13.5 bp); Tuesday's close was recorded yesterday from CNBC (5.056%); not re-recorded",
+  "houseofsaud 'Houthis target Ras Tanura again (2 Dec)' - no coalition statement or Aramco item in any fetched page; not recorded as a reading",
+  "discoveryalert 'CSIS: war-risk premiums up 40x' - undated analysis; context only",
+  "Reuters/fxbrokertrust 'Netanyahu pushed to resume strikes, some commanders favour energy facilities, no consensus' - the Tue AP/NYT reporting restated; recorded 12-02",
+  "monitor-the-situation 'EU Atalanta boards Russian shadow-fleet tanker' - not Iran-linked; noted in the maritime hit only",
+  "FDD brief WSJ/JPost/Washington Examiner op-eds (Ibrahim, Medad, Blitz) - opinion, not plumbing",
+  "nation.com.pk / Press TV '36 US service members killed or wounded in the March Kuwait drone strike' - investigation finding (WaPo 1 Dec) on a March event; not a standoff reading"
+ ]
+}
