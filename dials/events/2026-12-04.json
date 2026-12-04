@@ -1,0 +1,200 @@
+{
+ "group": "events",
+ "run_at": "2026-12-04T05:10:49-07:00",
+ "run_weekday": "Fri",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended). Six of eight returned only pre-gate or undated pages; 'bond deal pulled' surfaced briefs.co's CoreWeave pricing (counter-evidence) and the CFR/NBC Treasury-buyback pieces (September); 'capex cut' surfaced the 28 Oct Microsoft guide again (discarded) plus no1sdailydigest 3 Dec (social aggregation; the Zankore stall and '25 GW for 2027' leads came from it). Hits: (1) WSJ Thu evening - OpenAI ~USD 50bn annualized end-Nov, ~20% below internal Q4 outlook, GPT-6.2 debut lackluster; Fri premarket Nasdaq-100 futures -2.2 to -2.6%, CRWV/NBIS/IREN -6 to -7.5%, NVDA -4.3%, AVGO -4.5%, AMD -6.3%, SoftBank -8.8% Tokyo; (2) Zankore USD 3.1bn Nvidia-backstopped GPU loan syndication stalled >1 month (Bloomberg 2 Dec 19:14 PST = 3 Dec 03:14Z, inside tolerance - late:true), BIS clearance now required, S&P may cut NVDA's AA; (3) CoreWeave USD 4.3bn DDTL priced S+300/98.75 on >10bn orders (counter-evidence); (4) Oracle bondholder class action survives dismissal (2 Dec ruling, inside tolerance - late:true); (5) 10y third session at/above 5.06% with 30y 5.40-5.415% and claims at a 1969 low. Fetch failures: cappnotes (third day), CNBC x3, mlq, runtimewire (API page) client_error; NPR, nbcnews robots. Not in hand: a Thursday IG daily tally (tenth run); the USD 12.5bn Thursday buyback result; any CDS print; the tokenpost '25 GW' forecast's author (1 Dec, pre-gate - discarded).",
+ "gate": {
+  "since": "2026-12-03T05:11:00-07:00",
+  "last_as_of": "2026-12-02",
+  "tolerance_days": 2,
+  "note": "New = Thu 3 Dec ~12:11Z through Fri 4 Dec ~12:11Z: WSJ OpenAI revenue shortfall (Thu evening) and the Friday premarket AI selloff; CoreWeave DDTL priced through talk; Treasury 3y/10y/30y sizes 58/39/22bn; ISM services 55.8, claims 181k; 10y 5.059-5.0744% Thu close, 30y 5.403-5.4151%, 2y 4.852-4.858%; FedWatch 91.5% +25 / 8.5% +50. Inside the previous gate window (no older than 2 days before 3 Dec 12:11Z) and kept once with late:true: Zankore USD 3.1bn loan stall (Bloomberg 2 Dec 19:14 PST) and the Oracle bondholder ruling (2 Dec, reported 3 Dec). Oil and Iran items live in the standoff file; the Huang hearing and the Oracle date live in the calendar file. Run 2026-12-04 05:10 MST (Fri)."
+ },
+ "items": [
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-03",
+   "late": false,
+   "name": "WSJ (Thu 3 Dec evening; Reuters relay 23:39 CT via KELO; SA 4 Dec 01:16 ET): OpenAI ended November at ~USD 50bn annualized revenue, 'barely changed since late September' and nearly 20% below its internal Q4 outlook; sales stalled after Q3 on the 'lackluster debut' of GPT-6.2 with consumer and enterprise spend below plan; IPO plans already pushed to 2027. Q3 revenue ~USD 10bn (+50%) with steep operating losses (earlier WSJ); no1sdailydigest (3 Dec, social): 2026 burn ~USD 45bn vs 25bn forecast. Reaction: Oracle -4.1% overnight (Stocktwits); Tokyo: SoftBank -8.8%; Fri 4 Dec premarket (Reuters 04:55 ET / cryptobriefing 05:02 ET): Nasdaq-100 E-minis -2.19% (kalkine/mlq headlines -2 to -2.5%, cryptobriefing -2.6%), S&P -0.97%, Dow -0.3%; CoreWeave -7.5%, Nebius -7%, IREN -6%, AMD -6.3%, Intel -5.8%, Broadcom -4.5%, Nvidia -4.3%, SpaceX -2.9%, Tesla -2.8%. Neoclouds carry ~USD 22.4bn of committed OpenAI contracts (cryptobriefing). OpenAI did not respond; Reuters could not verify",
+   "source": "KELO/Reuters 3 Dec 23:39 CT; seekingalpha 4 Dec 01:16 ET; cryptobriefing 4 Dec 05:02 ET; duke.fm/Reuters 4 Dec 04:55 ET; financefeeds 4 Dec 06:49Z",
+   "url": "https://kelo.com/2026/12/03/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Not a pulled deal, gate, capex cut or repricing by the sweep's categories - a demand-side revenue miss at the anchor AI lab with a dated market reaction; the orchestrator decides whether it is an event. The premarket moves are pre-open prints, not closes; the Friday close is tomorrow's reading. CNBC and mlq pages client_error.",
+   "headline": "WSJ (Thu 3 Dec evening): OpenAI ended November at ~USD 50bn annualized revenue, nearly 20% below its internal Q4 outlook; sales stalled after Q3 on the lackluster GPT-6.2 debut; Fri premarket Nasdaq-100 -2.2%, neoclouds -6 to -7.5%",
+   "claim": "The lab whose contracts underwrite the neocloud and Oracle build-out reportedly stopped growing for two months and is a fifth short of its own quarter - and the market's first answer was to mark the suppliers of its compute down six to eight percent before the open.",
+   "candidate_dial": "capex-credit fuse / AI-lab demand (OpenAI revenue stall; neocloud contract concentration ~22.4bn; ORCL RPO exposure); equity lens (Nasdaq-100 -2.2% premarket)",
+   "other_urls": [
+    "https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports",
+    "https://cryptobriefing.com/neocloud-stocks-slide-openai-revenue-miss/",
+    "https://duke.fm/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-2/",
+    "https://financefeeds.com/oracle-orcl-stock-108-friday-openai-revenue-report-results-date-unannounced-bull-114-bear-99/",
+    "https://no1sdailydigest.substack.com/p/daily-digest-2026-12-03"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-02",
+   "late": true,
+   "name": "Zankore (Indonesian AI-infrastructure start-up, Ooredoo 49% / Nokia / Nvidia shareholders) USD 3.1bn five-year senior term loan at S+330 bp, announced 9 Sep, underwritten by Citi, ING, Natixis, QNB and UOB: syndication to other underwriters was due by end-October and remains incomplete 'over a month' later (Bloomberg, Chuang/Lee, Wed 2 Dec 19:14 PST; cryptobriefing Thu 3 Dec 15:52 ET). Nvidia's backstop - a six-year commitment to buy up to 100 MW of unsold compute plus revenue-sharing - is not finalized; Zankore has not signed off the financial model lenders need for credit approval; new restrictions require lead banks to obtain Bureau of Industry and Security clearance via outside counsel before resuming work; S&P Global has said it may cut Nvidia's AA on management and governance. Banks declined or did not respond; Zankore and Nvidia did not respond. No repricing or restructuring reported",
+   "source": "Bloomberg via Yahoo 2 Dec 19:14 PST; cryptobriefing 3 Dec 15:52 ET",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Bloomberg's timestamp (3 Dec 03:14Z) is nine hours before the gate opened - inside tolerance, kept once with late:true. A stalled syndication is not a pulled deal; the loan has not been withdrawn. Nvidia-backstopped GPU lending is the financing mechanism the capex-credit fuse watches.",
+   "headline": "Zankore USD 3.1bn Nvidia-backstopped GPU loan: syndication stalled for over a month - backstop terms unsettled, financial model unsigned, BIS clearance now required for the lead banks (Bloomberg 2 Dec)",
+   "claim": "The first visible crack in Nvidia's vendor-backstop model is a three-billion-dollar loan that five banks underwrote in September and have been unable to sell down since October - with the guarantee itself still unsigned and export-control counsel now gating the banks' work.",
+   "candidate_dial": "capex-credit fuse (GPU-backed lending: stalled syndication; vendor backstop in question) - not a pulled deal; counter-weight: CoreWeave 4.3bn priced through talk the next day",
+   "other_urls": [
+    "https://cryptobriefing.com/nvidia-backed-zankore-chip-loan-syndication-stalls/",
+    "https://news.futunn.com/en/post/1006503991/is-the-backstop-from-the-ai-central-bank-failing-a"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-03",
+   "late": false,
+   "name": "CoreWeave USD 4.3bn Meta-tied GPU delayed-draw term loan priced Thu 3 Dec at S+300 bp (25 bp inside the S+325 talk) and 98.75 OID (midpoint) on orders above USD 10bn (>2.3x); six-year, escrow-funded Nvidia GPUs for the Dalton, GA site; investment-grade-structured and off balance sheet though CoreWeave itself is junk-rated by all three agencies (Bloomberg; briefs.co prints 4.35bn). All-in 'less than half' the 15.2% yield on CoreWeave's 2032 HY bond. Fri premarket CRWV -7.5% on the OpenAI report; 5y CDS >600 bp (2 Dec, martyau79)",
+   "source": "Bloomberg via Yahoo UK 3 Dec 11:23 PST; briefs.co 3 Dec",
+   "url": "https://uk.finance.yahoo.com/news/coreweave-cuts-4-3-billion-192309013.html",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Recorded as the one dated US primary print in gate - counter-evidence to the pulled/downsized dial (priced inside talk, oversubscribed). Cross-referenced in calendar/2026-12-04.json. Registered neocloud.",
+   "headline": "CoreWeave USD 4.3bn Meta-tied GPU loan priced S+300 / 98.75 on >USD 10bn of orders - 25 bp inside talk (Bloomberg, 3 Dec)",
+   "claim": "The same week a Nvidia-backstopped loan stalled in syndication, a Meta-contracted one priced twenty-five basis points through talk on a book more than twice its size - the GPU-lending market is discriminating by offtaker, not closing.",
+   "candidate_dial": "issuance (counter-evidence: GPU-backed loan priced through talk; no pulled deal in gate) - capex-credit fuse context",
+   "other_urls": [
+    "https://www.briefs.co/news/coreweave-clinches-4-35-billion-investment-grade-loan-as-dem/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-02",
+   "late": true,
+   "name": "Oracle bondholder class action over the September 2025 USD 18bn six-tranche notes offering survives: NY State Supreme Court (Justice Andrew Borrok, Manhattan) denied Oracle's motion to dismiss on Tue 2 Dec (reported Thu 3 Dec). Plaintiffs (incl. Ohio Carpenters' Pension Plan; filed 14 Jan 2026 under the 1933 Act; defendants Oracle, Ellison, Catz, Smith and 16 underwriters) allege the offering documents hid the USD 38bn of data-center loans taken ~7 weeks later and the 'heavy dependence' on OpenAI (~USD 300bn of USD 455.3bn RPO as of Aug 2025); the judge wrote Oracle 'could not speak a half-truth' about the RPO increase. Damages unspecified; no ruling on the merits",
+   "source": "247wallst 3 Dec",
+   "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Ruling dated 2 Dec - inside tolerance, kept once with late:true. A litigation milestone on a registered principal's AI-capex debt, dated the day before the OpenAI revenue report; not a sweep category by itself.",
+   "headline": "Oracle must face bondholders' class action over its Sep 2025 USD 18bn notes - motion to dismiss denied 2 Dec (OpenAI concentration, undisclosed borrowing plans)",
+   "claim": "A New York court let bondholders argue that Oracle sold eighteen billion of notes while hiding both its OpenAI dependence and the thirty-eight billion of loans it took weeks later - the first judicial foothold on the disclosure side of the hyperscaler debt wave.",
+   "candidate_dial": "capex-credit fuse / debt cycle (ORCL: bond-market litigation over AI-capex disclosure; RPO concentration on OpenAI)"
+  },
+  {
+   "kind": "hit",
+   "group": "events",
+   "as_of": "2026-12-03",
+   "late": false,
+   "name": "US 10-year holds above 5% a third session, Thu 3 Dec: 5.0744% (+1.21 bp, longbridge) / 5.059% (-1.7 bp, theweekendspread) / 5.08% (unch, vistapglobal) - intraday low 5.0057%; 30y 5.4151% (+1.06 bp) / 5.403% / 5.41% ('+10 bp', martyau79 - conflicts); 2y 4.8581%; 2s10s +21.4 bp; MOVE 91.72 (+2.56%). Drivers: ISM services 55.8 (new orders 61.9, prices 68.5), initial claims 181k (lowest since May 1969), Treasury 3y/10y/30y 58/39/22bn announced; a USD 12.5bn buyback was scheduled Thu (Barchart via no1sdailydigest; result not found). FOMC 9 Dec: 91.5% +25 / 8.5% +50; Citi sees Dec and Jan hikes. Global long ends: UK 30y 5.65%, JGB 30y 4.00% (martyau79); USD/JPY above 160. Equities Thu: S&P +0.06/+0.14%, Nasdaq +0.34/+0.51%, Dow -0.20/-0.27% (streak ends); VIX 18.40-18.46; gold 3,751-3,768 (+2.4-2.5%); bitcoin -12% on the NSA/CISA quantum-cryptography advisory (cybersecurity +14-16%)",
+   "source": "longbridge 3 Dec; theweekendspread 3 Dec; vistapglobal 3 Dec; martyau79 3 Dec; no1sdailydigest 3 Dec",
+   "url": "https://longbridge.com/en/news/307657746",
+   "fetched_how": "WebFetch (search-surfaced link)",
+   "status": "ok",
+   "note": "Three close-relays disagree on the 10y by 1.5-2 bp and on the day's direction; recorded as a range, no official close page fetched (cappnotes third day). Not a hard event by the dashboard's definitions; the buyback result is the missing piece.",
+   "headline": "US 10-year closes 5.059-5.0744% Thu 3 Dec, a third session above 5%; 30y 5.40-5.415%; claims 181k (1969 low); ISM services 55.8; Dec hike 91.5% priced",
+   "claim": "The long end did not flinch at a 1969-low claims print and a 55.8 services ISM - the ten-year sat a third day over five percent and the thirty-year over five-forty while the market finished pricing December's hike and started pricing January's.",
+   "candidate_dial": "debt cycle - sovereign stress (US long end: third close >5%; UK 30y 5.65%, JGB 30y 4.00%); business cycle (claims 181k, ISM services 55.8 - counter-evidence to slowdown)",
+   "other_urls": [
+    "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026",
+    "https://martyau79.substack.com/p/03dec2026-au79-holdings-and-thesis",
+    "https://no1sdailydigest.substack.com/p/daily-digest-2026-12-03"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "partial",
+   "note": "briefs.co CoreWeave 'clinches 4.35bn' FETCHED (counter-evidence, recorded); NBC 'Treasury surprise move' robots_disallowed (date unknown) and CFR buyback piece - the Yahoo/Bloomberg buyback item is 10 Sep (discarded); bloomberg Oct-2025 shipping deal, bondbuyer NYC, costar Pretium, briefs.co family offices, prospect.org 4 Dec essay - no pulled deal in gate."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "Same set as prior runs: SEC 497 supplements (fp0101864, undated), researchsquare paper, investinglive Apollo explainer, whitesecuritieslaw / angelinvestorsnetwork BDC-gate explainers, theleadpc, crowdfundedwealth Q4 dates. Nothing dated 3-4 Dec."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "partial",
+   "note": "no1sdailydigest 3 Dec FETCHED (social aggregation: OpenAI burn 45bn, Zankore stall lead, 'half of America freezing new data centers' (zerohedge, undated), Marvell capex growth ~20% by 2028, Tencent redirecting Nvidia budget, data-center construction +94% y/y to 105.2bn) - leads only, no primary capex cut; letsdatascience Microsoft 28 Oct (discarded again); Allianz Mar, futuresearch, vlsi.kr Goldman, valueaddvc, MGM/Sable SEC filings irrelevant."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Wikipedia pages, dev.to 4 Dec digest (Baseten USD 3bn close - an up-round, not a repricing), funding trackers (agenccy 3.14bn/101 rounds, aifunding.me, rclabs, superpowerdaily). The OpenAI revenue miss (recorded) is not a round repricing."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "edaily Aug 2026, vlsi.kr CXMT, memorymarket Kioxia, moomoo post (undated), Wikipedia noise. No renegotiation dated in gate."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "tokenpost 1 Dec FETCHED ('2027 planned new load revised to ~25 GW from >30 GW on power constraints and selective financing' - no author named, no projects, pre-gate by two days beyond tolerance - discarded); Yahoo/Goldman neighbours, aidatacenterinsights, alicantetechvibes 4 Oct, shiporskip 'half of 2026 US data centers delayed' (undated), a16z Texas, Wikipedia Hyperion/NextDC. Nothing in gate."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "cryptobriefing 10 Nov (recorded then) plus schedule pages (helious, saferate, fedratecalc, 500metrics, structurex, brinkeradvisor, cmelitegroup, summitcapnews). No coupon auction 3-4 Dec; sizes for 7-10 Dec recorded in the calendar file."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "partial",
+   "note": "martyau79 3 Dec FETCHED (10y 5.06, 30y 5.41, gilt 30y 5.65, JGB 30y 4.00, SOFR 4.02 vs IORB 3.90, BoJ 87%); ECB FSR Nov PDF, Globe and Mail, qz/IMF, seekingalpha EM Asia monthly, JPMAM France, discoveryalert, news-usa.today French banks/Moody's (undated), fxstreet 2025 not fetched. US long end recorded as a hit from the close searches."
+  },
+  {
+   "query": "supplementary: stocks close Thursday December 3 2026 S&P 500 Nasdaq 10-year Treasury yield ISM services jobless claims (extended)",
+   "result": "hit",
+   "note": "theweekendspread, vistapglobal, longbridge fetched (closes/yields disagree by 1.5-2 bp on the 10y); cappnotes client_error (third day); babypips, swingfolio, ceoeconomy, stockmarketwatch, stl.news, orientink, marketscholars not fetched."
+  },
+  {
+   "query": "supplementary: OpenAI $50 billion annualized revenue November 20% below internal outlook WSJ December 3 2026 (extended)",
+   "result": "hit",
+   "note": "KELO/Reuters fetched; seekingalpha fetched; financefeeds fetched (ORCL -4.1% overnight); CNBC 4 Dec client_error; mlq client_error; runtimewire returned an API page; Bloomberg 4 Dec, investing.com, superpowerdaily, newcome not fetched."
+  },
+  {
+   "query": "supplementary: Nebius CoreWeave Oracle shares fall Friday December 4 2026 OpenAI revenue report premarket (extended)",
+   "result": "hit",
+   "note": "cryptobriefing 4 Dec 05:02 ET fetched (CRWV -7.5, NBIS -7, IREN -6, NQ -2.6%); duke.fm/Reuters 04:55 ET fetched (NQ -2.19%, ES -0.97%, AMD -6.3, INTC -5.8, AVGO -4.5, NVDA -4.3, SPCX -2.9, TSLA -2.8; payrolls cons +90k); oninvest, roic, invezz, kalkine, mlq, gazewire not fetched."
+  },
+  {
+   "query": "supplementary: $3.1 billion AI chip loan stalled Nvidia backstop December 2026 (extended)",
+   "result": "hit",
+   "note": "Yahoo/Bloomberg 2 Dec 19:14 PST fetched; cryptobriefing 3 Dec 15:52 ET fetched; futunn, gigantum, globaleye24 copies, Bloomberg newsletter 3 Dec, NVDA 8-K/10-Q not fetched."
+  },
+  {
+   "query": "supplementary: Treasury buyback Bessent surprise debt repurchase December 3 2026 yields fall (extended)",
+   "result": "no hit",
+   "note": "Yahoo/Bloomberg 'takes less than expected' fetched - 10 Sep 2026 (5.19bn of 6bn; 10y 4.95%); CNBC 19 Aug doubling; hngn 10 Sep; zerohedge/blockonomi (undated); NBC x2 robots. The Thursday USD 12.5bn operation's result is not in any fetched page."
+  },
+  {
+   "query": "supplementary: Nvidia OR Oracle OR Meta OR Alphabet OR Amazon OR Microsoft bond offering priced December 3 2026 notes tranches (extended)",
+   "result": "partial",
+   "note": "247wallst Oracle bondholder ruling fetched (recorded, late:true); WaPo 3 Dec AI-financing piece not fetched; no registered-ticker bond deal dated 3-4 Dec."
+  },
+  {
+   "query": "supplementary: high yield bond priced Thursday December 3 2026 creditflowresearch HY close (extended)",
+   "result": "no hit",
+   "note": "creditflowresearch Europe IG 3 Dec fetched (no US figures); no US HY Close for 3 Dec surfaced; DHY fund items irrelevant."
+  }
+ ],
+ "discarded": [
+  "letsdatascience 'Microsoft cuts 2026 capex forecast to $170bn' - 28 Oct 2026, pre-gate; held by the orchestrator since October - NOT a new hard event",
+  "tokenpost 'AI data center capacity forecast falls below 30 GW for 2027' (~25 GW) - 1 Dec 2026, two days before the previous gate window (beyond tolerance), no author or projects named; context only",
+  "Yahoo/Bloomberg 'Treasury takes less than expected at buyback' (5.19bn of 6bn) - 10 Sep 2026; hngn 'buyback backfires' 10 Sep - pre-gate",
+  "no1sdailydigest social items ('half of America freezing new data centers', Tencent redirecting Nvidia budget, repo injection figures) - undated single-source social posts; leads only, not recorded",
+  "dev.to digest 'Baseten closes $3bn' - an up-round, not a repricing; not a registered name",
+  "Salesforce -4.93% / Snowflake -5.07% on guidance and EPS misses (theweekendspread) - not registered tickers, not a sweep category",
+  "Bitcoin -12% / cybersecurity +14-16% on the NSA-CISA post-quantum advisory - not a sweep category; noted in the 10y hit's equity line only",
+  "SPCX lockup expiry 8-9 Dec and Tesla chair 'no agreement' - calendar file (SPCX dated item), not a sweep hit",
+  "Huang Senate testimony and the Lutnick subpoena - calendar file (NVDA event item), not a sweep hit"
+ ]
+}
