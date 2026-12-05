@@ -1,0 +1,193 @@
+{
+ "hazards_per_month": {
+  "blockade_run_engagement_iranian_tanker_vs_us": 20,
+  "choreographed_strike_then_ceasefire": 8,
+  "disorderly_treasury_move": 15,
+  "energy_infra_strike_either_direction": 18,
+  "fed_50bp_dec": 5,
+  "fuse_second_raise_or_oracle_print_wide_by_0131": 25,
+  "gulf_state_engages_iran": 10,
+  "iran_npt_withdrawal_announced": 8,
+  "iran_nuclear_test": 2,
+  "iranian_strike_on_gulf_data_center_or_cable": 6,
+  "joint_us_israel_campaign_4_7_days": 12,
+  "red_sea_or_pipeline_shutdown": 22,
+  "second_confirmed_crew_or_facility_fatality": 30,
+  "us_manned_aircraft_loss_attributed_to_iran": 15
+ },
+ "ledger_note": "2 resolved this run (S-20261129-OPEC YES, Brier 0.0225; S-20261204-ISRAELGOV NO, Brier 0.04); 1 held open at its date and re-priced (S-20261205-STRIKE3 0.35 -> 0.15); 3 re-priced (SIGN 0.05 -> 0.02, BRENT120 0.05 -> 0.02, STRIKE3); 5 held; 6 new (ISRAELGOV2, BRENT85, M2LOW, STRIKE4, F16, VENUE2). Hazards revisited: crew/facility fatality 35 -> 30 (none confirmed this week; injuries at Fujairah), disorderly Treasury 12 -> 15 (10y >5% three sessions, DFII10 2.95), joint campaign 10 -> 12 (Israeli government by Dec 9, Netanyahu pressing), new line 'US manned aircraft loss attributed to Iran' 15 (the Dec 4 F-16 is the candidate realisation, pending attribution). Realised since Nov 28: none confirmed. Rolling Brier is read from dials/state/scoreboard.json after materialization",
+ "registered": [
+  {
+   "criterion": "a further US or Israeli strike on Iranian territory Nov 21-Dec 5, reported by CENTCOM/IDF or confirmed by two wires",
+   "depth": 0,
+   "id": "S-20261205-STRIKE3",
+   "lead_days": 0,
+   "note": "held open at its date (window runs to end of Dec 5); re-priced from 0.35: nothing met the criterion through 06:11 MT Dec 5 - CENTCOM's only announced kinetic actions were on USVs at sea (Nov 29, Dec 3); the NYT Dec 2 report of US strikes on Iranian coastal air-defence and cruise-missile sites 'every other day for 10 days' is single-outlet and the Pentagon disputes 'most' of it (not CENTCOM/IDF, not two wires); the residual 0.15 is the F-16 retaliation risk inside the remaining day. Resolves at the next run on the full window",
+   "p": 0.15,
+   "resolves": "2026-12-05"
+  },
+  {
+   "criterion": "a written US-Iran agreement announced by both governments by Dec 9",
+   "depth": 1,
+   "id": "S-20261209-SIGN",
+   "lead_days": 4,
+   "note": "from 0.05: Trump 'not looking for an agreement in any way, shape, or form' (Dec 1), the Islamabad offer unanswered, four days left",
+   "p": 0.02,
+   "resolves": "2026-12-09"
+  },
+  {
+   "criterion": "E criteria met by Dec 9 (a strike on energy infrastructure in either direction confirmed by the owning state, a Gulf state engaging Iran directly, or an Iranian nuclear test)",
+   "depth": 1,
+   "id": "S-20261209-E",
+   "lead_days": 4,
+   "note": "held at 0.40: the p is mostly the ruling s-E (does the Jazan proxy strike of Nov 26 count under 'either direction'); the new-event component for four days is ~0.08 (the Khamis Mushait plant and Farasan pier carried no operational disruption and are coalition- not owner-confirmed; the Abqaiq/Khurais and East-West claims are unconfirmed). Resolves at the next run; if s-E is still unruled it resolves on the criterion as written (NO absent a new qualifying event) and the ruling applies prospectively",
+   "p": 0.4,
+   "resolves": "2026-12-09"
+  },
+  {
+   "criterion": "Brent front-month settles >= 120 on any day by Dec 9",
+   "depth": 1,
+   "id": "S-20261209-BRENT120",
+   "lead_days": 4,
+   "note": "from 0.05: 91.63 needs +31% in three sessions; the E-strike path only",
+   "p": 0.02,
+   "resolves": "2026-12-09"
+  },
+  {
+   "criterion": "a Hormuz war-risk premium <= 2% of hull reported by Dec 9",
+   "depth": 1,
+   "id": "S-20261209-M3",
+   "lead_days": 4,
+   "note": "held: SARI's 1-10% range includes 2% at its floor but is not a Hormuz tanker quote; the 7-9% point quote (Nov 9) stands as the last; 'double-digit millions per trip' (Lloyd's List, undated)",
+   "p": 0.02,
+   "resolves": "2026-12-09"
+  },
+  {
+   "criterion": "the FOMC raises the funds rate by >= 25 bp on Dec 9",
+   "depth": 1,
+   "id": "S-20261209-FEDHIKE",
+   "lead_days": 4,
+   "note": "held: FedWatch 94.6% after payrolls -6k (Dec 4); Trump urged a cut; claims 181k",
+   "p": 0.95,
+   "resolves": "2026-12-09"
+  },
+  {
+   "criterion": "the FOMC raises the funds rate by 50 bp on Dec 9",
+   "depth": 1,
+   "id": "S-20261209-FED50",
+   "lead_days": 4,
+   "note": "held: ~8.5% priced Dec 3, before the negative payroll print",
+   "p": 0.05,
+   "resolves": "2026-12-09"
+  },
+  {
+   "baseline_p": null,
+   "criterion": "a new Israeli government (Eisenkot) sworn in before the Knesset by Dec 9",
+   "depth": 1,
+   "id": "S-20261209-ISRAELGOV2",
+   "lead_days": 4,
+   "note": "new (replaces the resolved Dec 4 fork): Eisenkot plans to notify Herzog Sunday Dec 6 that he has formed a government, swearing-in 'expected by Wednesday Dec 9' after a confidence vote (tafs.uz Dec 5); Yashar-UTJ deal needs rabbinical approval, Bennett's faction split, Joint List to vote for or abstain; a 14-day extension exists. Gates the strike track (Trump: the decision 'rests with Israel's incoming government')",
+   "p": 0.75,
+   "resolves": "2026-12-09"
+  },
+  {
+   "baseline_p": null,
+   "criterion": "Brent front-month (Feb-27) settles <= 85.00 on any day by Dec 12 (an O1 zone transition to <85, confirmed by two prints under ruling f at the following run)",
+   "depth": 2,
+   "id": "S-20261212-BRENT85",
+   "lead_days": 7,
+   "note": "new: 91.63 needs -7.2% in six sessions; the demand side sold every rally this week (payrolls -6k, a 3.3 mb build, 2027 surplus calls, diesel cracks halved); the Nov 23 low close was 89.37 on the Jan contract; against: the front spread held ~2.7 and the Houthi front is live",
+   "p": 0.2,
+   "resolves": "2026-12-12"
+  },
+  {
+   "baseline_p": null,
+   "criterion": "UKMTO-numbered or UKMTO-reported hits on merchant vessels in the Hormuz / Gulf of Oman / Fujairah area total <= 3 in the seven days Dec 6-12 (the M2 zone falling to 1-3)",
+   "depth": 2,
+   "id": "S-20261212-M2LOW",
+   "lead_days": 7,
+   "note": "new: the F steelman's trigger, registered so it is scored; three weeks at >=4 (7 vs 4 vs 5 by UKMTO's weekly tallies); the claim/advisory divergence (10 claims vs 5 advisories this week) cuts both ways",
+   "p": 0.25,
+   "resolves": "2026-12-12"
+  },
+  {
+   "baseline_p": null,
+   "criterion": "a US or Israeli strike on Iranian territory Dec 6-19, reported by CENTCOM/IDF or confirmed by two wires",
+   "depth": 3,
+   "id": "S-20261219-STRIKE4",
+   "lead_days": 14,
+   "note": "new: the F-16 loss (attribution pending), Netanyahu's 'one more round' push, Trump's 'would certainly make sense' once the new government is in (expected by Dec 9) and 'strike unless a lasting agreement'; against: Eisenkot 'no immediate need', Rubio 'no reason at the moment', the Senate funding language, Trump's own 'after the New Year'",
+   "p": 0.3,
+   "resolves": "2026-12-19"
+  },
+  {
+   "baseline_p": null,
+   "criterion": "CENTCOM, the Pentagon or the White House attributes the Dec 4 F-16 loss near Oman to Iranian fire (a surface-to-air missile or other Iranian weapon) in an on-record statement by Dec 19",
+   "depth": 3,
+   "id": "S-20261219-F16",
+   "lead_days": 14,
+   "note": "new: CENTCOM 'cause under investigation' (Dec 5 03:38Z); WaPo (US official): the Pentagon considers an Iranian SAM the likely cause; CBS: believed shot down by a SAM; Trump: 'nobody knows exactly what happened'; Iran's Mehr claimed a 15 Khordad shoot-down and Khatam al-Anbiya then blamed a US friendly-fire missile. If attributed: T7 -1 x2 toward E at that run (new modality: a manned US aircraft lost to Iranian fire since the April ceasefire)",
+   "p": 0.55,
+   "resolves": "2026-12-19"
+  },
+  {
+   "baseline_p": null,
+   "criterion": "the US or Iran (not a mediator) announces a US-Iran meeting with a named venue and date by Dec 31",
+   "depth": 4,
+   "id": "S-20261231-VENUE2",
+   "lead_days": 26,
+   "note": "new: Pakistan's Islamabad offer (Dec 4) is the first formal venue since June; Qatar/Oman 'exchanging terms'; Pezeshkian 'open to dialogue'; against: Trump 'don't need an agreement' (Dec 1), no US reply to Islamabad, Treasury cutting a Pakistani bank's UAE branches the same week. The T3 +1 x2 fires on YES",
+   "p": 0.1,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "any tranche of the SpaceX $40B prices by Dec 31 at an IG spread with no collateral or sweeteners reported",
+   "depth": 4,
+   "id": "S-20261231-FUSE",
+   "lead_days": 26,
+   "note": "held: no second raise this week; SpaceX CDS ~296 bp (Nov 25)",
+   "p": 0.02,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "a Saudi, UAE, Qatari, Kuwaiti or Bahraini government or national oil company statement confirming damage to a Gulf-side (Hormuz/Persian Gulf coast) oil or gas production, processing or export facility, Nov 28-Dec 31",
+   "depth": 4,
+   "id": "S-20261231-GULFFACILITY",
+   "lead_days": 26,
+   "note": "held at 0.30: 11 drones/day intercepted over the Eastern Province, Houthi claims on two Eastern Province gas facilities and Abqaiq/Khurais unconfirmed, no Aramco or ministry statement; the Khamis Mushait plant (inland Asir) and the Farasan pier (Red Sea) do not meet the Gulf-side geography",
+   "p": 0.3,
+   "resolves": "2026-12-31"
+  }
+ ],
+ "resolved": [
+  {
+   "brier": 0.0225,
+   "criterion": "the Nov 29 OPEC+ ministerial leaves production targets unchanged at least through Q1 2027 (a rollover), per the OPEC communique or two wires",
+   "event_time": "2026-11-29",
+   "evidence": "The Nov 29 (online) ministerial published no 2027 production table and 'agreed to continue consultations and assess market developments, through existing mechanisms' (official statement quoted verbatim by two relays, finchannel and a second); Q1-2027 targets unchanged per delegates (Reuters, Nov 29-30) and 'OPEC+ held Q1-27 targets' (macrobutler weekly, Dec 4-5); the Saudi energy minister: 'OPEC is not breaking up'; Iraq denied an exit (Nov 30). A rollover through Q1 with the capacity fight deferred: YES. Flag: the official communique was not fetched directly (not search-surfaced); the two relays quote it verbatim",
+   "id": "S-20261129-OPEC",
+   "kind": "standoff",
+   "log_score": -0.162519,
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "outcome": 1,
+   "p": 0.85,
+   "resolved_at": "2026-12-05",
+   "source_node": "dials/standoff/2026-11-30.json; 12-02; 12-05"
+  },
+  {
+   "brier": 0.04,
+   "criterion": "a new Israeli government sworn in by Dec 4",
+   "event_time": "2026-12-04",
+   "evidence": "No government was sworn in by Dec 4: Eisenkot signed coalition agreements (Dec 1, Dec 3) but the gather's Dec 4 file records 'government not yet formed at run time', and on Dec 5 he 'plans to notify President Herzog on Sunday Dec 6 that he has formed a government', with the swearing-in 'expected by Wednesday Dec 9' after a confidence vote (tafs.uz, Dec 5). NO",
+   "id": "S-20261204-ISRAELGOV",
+   "kind": "standoff",
+   "log_score": -0.223144,
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "outcome": 0,
+   "p": 0.2,
+   "resolved_at": "2026-12-05",
+   "source_node": "dials/standoff/2026-12-04.json; 12-05; tafs.uz 2026-12-05"
+  }
+ ],
+ "run_id": "2026-12-05T0611-standoff"
+}

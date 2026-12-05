@@ -1,0 +1,336 @@
+{
+ "grade_the_gap": null,
+ "maritime": [
+  {
+   "event_time": "2026-12-04",
+   "field": "IRGC authorization/toll regime",
+   "id": "M1",
+   "note": "hardened, same zone",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": "in force",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-02.json; 12-04; 12-05",
+   "value": "closure 'will remain closed until Iran's seven conditions are fully met' (Rezaei, Dec 4); PGSA non-compliance list 273 vessels (148 high-risk), tug ban extended (+26, list 266); IRGC: mines against 'non-compliant' traffic on the 'unauthorized southern route'; US-escorted lane continues",
+   "zone": "in force"
+  },
+  {
+   "event_time": "2026-11-28/2026-12-05",
+   "field": "UKMTO attacks, weekly",
+   "id": "M2",
+   "note": "zone held at >=4 for a third week; the F steelman's trigger (a week in 1-3) did not fire. Claim/advisory divergence: ~10 IRGC mine claims vs 5 advisories, and the two Fujairah hits are outside the strait",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": ">=4",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-01.json; 12-03; 12-05; iranintl 2026-12-05",
+   "value": "4-5 UKMTO-numbered or UKMTO-reported hits in the seven days to Dec 5 06:00 MT: 226-26 and 227-26 (tanker and tug, Nov 28, published Nov 30, 'unknown projectile'), 229-26 (LNG carrier Glasgow, Dec 2), 230-26 (tanker 9 nm E of Fujairah, Dec 4, injuries), and a tanker 18 nm E of Fujairah 04:56Z Dec 5; UKMTO weekly tally 7 vs 4 the prior week (Reuters Nov 30); JMIC: 207 incidents since Mar 1, official reports list projectiles not mines; Gibson: 30+ tanker hits in November; Reuters: 18 tankers attacked in November",
+   "zone": ">=4"
+  },
+  {
+   "event_time": "2026-12-04",
+   "field": "War-risk premium, % of hull",
+   "id": "M3",
+   "note": "first quote in nine gather runs; a range, not a cut - no event (a cut >=30% needs a point quote against the 7-9% base)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": ">0.7 stress",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-05.json; 12-03",
+   "value": "SARI Global (Dec 4): 1%-10% of hull value vs ~0.25% pre-conflict (a range; upper bound 10%); OPEC+ delegates: war-risk insurance 'more than a third of cargo value' for some voyages; Lloyd's List: premiums 'topping double-digit millions of dollars per trip' (undated headline, page unreachable); prior point quote 7-9% (Lloyd's List, Nov 9)",
+   "zone": ">0.7 stress"
+  },
+  {
+   "event_time": "2026-12-05",
+   "field": "Mine clearance",
+   "id": "M4",
+   "note": "",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": "none",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-05.json",
+   "value": "none announced; the mine layer, not the mines, is what the US is striking (two USVs destroyed Nov 29 and Dec 3); Iran claims mines, UKMTO reports projectiles",
+   "zone": "none"
+  },
+  {
+   "event_time": "2026-12-05",
+   "field": "Qatar LNG",
+   "id": "M5",
+   "note": "pure Hormuz tell unchanged; no lifting",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": "FM",
+   "score": 0,
+   "source_node": "thenationalnews 2026-12-05; dials/standoff/2026-12-03.json",
+   "value": "force majeure in place and may be extended on some contracts ('contingent on what happens with the war and the strait' - Al-Kaabi, Doha Forum Dec 5); the two damaged Ras Laffan trains back ~mid-2029 at the earliest; Pearl GTL back 'in a few weeks'; November loadings ~51% of pre-war (Kpler, carried from Nov 27); LNG carrier Glasgow struck exiting the strait Dec 2",
+   "zone": "FM"
+  },
+  {
+   "event_time": "2026-12-05",
+   "field": "Gulf airspace and routing",
+   "id": "M6",
+   "note": "",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": "partial",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-02.json; 12-04; gulfnews 2026-12-05",
+   "value": "Riyadh region intercepts three consecutive nights (Dec 3-5); Eastern Province airspace disrupted on drone days; Dhahran Al Janoub sirens (first); US Level 3 travel alerts for Saudi Arabia, Kuwait, Bahrain (Dec 3 headline); Iran negotiating with Turkey to resume flights",
+   "zone": "partial"
+  },
+  {
+   "event_time": "2026-11-25 (JMIC); 2026-12-04 (AIS)",
+   "field": "Transit calls per day, 7-day MA (UKMTO/JMIC series per s-M7)",
+   "id": "M7",
+   "note": "zone carried on the JMIC count; the AIS count is a different denominator (dark transits excluded) and is reported, not zoned",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": "20-60",
+   "score": 0,
+   "source_node": "dials/standoff/2026-11-30.json; 12-03; 12-04; 12-05",
+   "value": "JMIC US-assisted 32/day (Nov 25, carried - no new JMIC daily count); Reuters/UKMTO (Nov 30): transits 'rose in the last seven days'; LLI (Dec 3): 113 non-Iranian-linked transits in Nov 16-22 (16/day, 75 tanker+gas) vs 100; AIS-visible (hormuz.now): 7-day 6.6/day (8% of the 84.8 baseline) from 5.6 on Nov 27, daily 9/9/10/7 Mon-Thu then a partial 2 Fri, tankers 9 of 46 (1 crude); UANI: ~36 dark southern-corridor transits/day late Nov; straits.live 86 vessels holding (Dec 4, from 69 Nov 30)",
+   "zone": "20-60 (carried)"
+  },
+  {
+   "event_time": "2026-11-25/2026-12-04",
+   "field": "Hormuz crude flows, mb/d",
+   "id": "M8",
+   "note": "ruling s-M8 still requested; by the Reuters/Vortexa measures the zone is 13-15, by Kpler's clearance measure <10 - not scored",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": "source split (unscored)",
+   "score": 0,
+   "source_node": "dials/standoff/2026-11-30.json; 12-02; 12-03; 12-04",
+   "value": "Kpler regional exports 9.5 mb/d w/e Nov 25 (55% of pre-war) vs ANZ ~12.5; Reuters (Dec 3): Hormuz crude flows 'more than 80% of pre-war' in November by volume; Vortexa: Middle East crude exports 15.94 mb/d in Nov vs 19.05 Oct (the first printed Nov-vs-Oct decline); Kpler via Reuters: Gulf producers' exports ~15 mb/d in Sep-Oct, mostly via Yanbu/Fujairah bypass",
+   "zone": "source split (unscored)"
+  },
+  {
+   "event_time": "2026-11-30/2026-12-05",
+   "field": "Bypass: East-West, Fujairah, Red Sea leg",
+   "id": "M9",
+   "note": "no owner-confirmed shutdown or attack on a bypass line or export terminal this week; the pier and gas-plant hits are the Jazan modality at lower severity (stage note under s-T7)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev_zone": "Red Sea leg attacked (Jazan)",
+   "score": 0,
+   "source_node": "gulfnews 2026-12-01; gulfnews 2026-12-05; dials/standoff/2026-12-02.json; 12-04",
+   "value": "Farasan Port floating pier hit (coalition-confirmed, limited material damage, Red Sea); Khamis Mushait civilian gas plant limited fire (coalition, no disruption; inland Asir); Houthi claims on the East-West pipeline (Dec 3), Jeddah port, two Eastern Province gas facilities and Abqaiq/Khurais - no Saudi/Aramco confirmation; Jazan refinery restart status still unprinted (ninth day); SPR 270.5 mb (lowest since 1982); OPEC+ rolled Q1-27 targets, no 2027 table",
+   "zone": "flowing, under fire"
+  }
+ ],
+ "mode": "full",
+ "musk_panel": "not run (event mode only); X3 lock-up full Dec 9 and the Dec 3 Tesla AGM were stage events in the gather window, not read here",
+ "oil": {
+  "O1": {
+   "brent_front": "Feb-27 91.63 (Fri Dec 4; Reuters via AsiaOne: -1.31, -1.4%; agreeing with tradingeconomics/Yahoo/energynow; official ICE settle page not read)",
+   "brent_jan_expiry": "95.66 (Nov 30), November -18.7%",
+   "brent_path_feb": "90.84 (Nov 27) -> 90.44 (Nov 30) -> 94.79 (Dec 1, +4.8% on Riyadh/Eastern Province drones and five IRGC mine claims) -> 95.33 (Dec 2) -> 92.94 (Dec 3, EIA +3.3 mb build, surplus calls) -> 91.63 (Dec 4, payrolls -6k)",
+   "brent_wti": "~8.5 (from 12.36 on the Jan contract Nov 27 - the roll, not a move)",
+   "d1m": "Brent front 95.44 (Nov 4 ~) -> 91.63: the November drop was -19% on the Jan contract",
+   "event_time": "2026-12-04",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "source_node": "dials/standoff/2026-12-01.json ... 12-05; asiaone (Reuters) 2026-12-05",
+   "wk_chg_pct_feb_to_feb": 0.87,
+   "wk_chg_pct_front_continuous": -4.0,
+   "wti_front": "Jan-27 83.15 (Dec 4; -1.21); week +0.2%",
+   "zone": "85-100",
+   "zone_change": "held every session (Feb low 90.44 Nov 30, high 95.33 Dec 2)"
+  },
+  "O2": {
+   "event_time": "2026-12-03",
+   "m1_m2": "Feb-Mar 2.67 (Dec 3; 92.94 - 90.27, Mar single-source commoditypriceapi), 2.67 Dec 2, 2.41-2.55 Nov 30; Fri Dec 4 Mar settle not in hand (intraday ~88.2 would put it near 3.3 - NOT computed)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "prev": "Jan-Feb 4.60 at the Nov 27 settles (expiry-distorted)",
+   "read": "a clean ~2.7 backwardation on the new front spread, flat through a +4.8% day and a -2.5% day - scarcity premium stable, not rebuilding; Feb/Jun 'in excess of $8'; Brent open interest lowest since Sep 2024 (Bloomberg)",
+   "source_node": "dials/standoff/2026-12-03.json; 12-04; 12-05"
+  },
+  "O3": {
+   "dated_proxy": "FRED DCOILBRENTEU (Europe Brent spot FOB, EIA): 98.28 (Dec 1) vs Feb futures 94.79 = +3.49 physical premium; 99.13 (Nov 30) vs Feb 90.44 = +8.7 across the roll; 99.91 (Nov 27) vs Jan 95.44 = +4.5",
+   "event_time": "2026-12-01",
+   "note": "no Platts/Argus Dated assessment in eight gather runs; Reuters (Dec 3): 'Oman and Dubai crude premiums weakened' (direction only); a trader expectation of Dated +6.75 over front in December circulated (X-sourced, not a value)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "source_node": "data/fred/DCOILBRENTEU.csv"
+  },
+  "O4": {
+   "event_time": "2026-12-03",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "ovx": "41.76 (Dec 3) from 48.04 (Nov 25) and 45.86 (Nov 27) - a new sequence low every session this week",
+   "read": "the escalation branch keeps being de-priced in vol while the E weight sits at 75 - the market and the tell board disagree on tempo",
+   "skew": "not read",
+   "source_node": "data/fred/OVXCLS.csv"
+  },
+  "O5": {
+   "event_time": "2026-12-01",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "source_node": "dials/standoff/2026-12-02.json",
+   "td3c": "unmeasured (no print since Sep 14); direction: empty-tanker capacity into the Gulf -40% since late Aug (Reuters); tug day-rates $18k -> $120k (WSJ); active tugs 172 (-15%, Windward)"
+  },
+  "O6": {
+   "event_time": "2026-11-28",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "rial": "2,992,000/USD record (Nov 28, Bonbast via relay); official inflation 88.7%, food 112.6% (X-sourced); Trump: currency 'lost 80% of its value' in 10 months",
+   "source_node": "dials/standoff/2026-11-30.json; 12-02"
+  },
+  "O7": {
+   "cds": "not read this run (Saudi/Qatar/Israel CDS, shekel, Tadawul unmeasured)",
+   "event_time": null,
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "source_node": "none"
+  },
+  "O8": {
+   "event_time": "2026-12-04",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "source_node": "dials/standoff/2026-12-03.json; 12-05",
+   "us_fuel": "AAA not read; diesel crack ~$63/bbl from ~120 in September, diesel futures lowest since early July (Reuters); EIA: US output 14.088 mb/d record, crude +3.3 mb w/e Nov 27, SPR 270.5 mb"
+  },
+  "O9": {
+   "event_time": "2026-12-04",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "oil_spx_sign": "month: negative (Brent front -19% in November while the S&P rose from 7237 on Nov 23 to 7297 Dec 4 and 7404 on Dec 1) = supply shock, carried; week: mixed - Dec 1 oil +4.8% / SPX +0.8%, Dec 4 oil -1.4% / SPX -1.5% on a payrolls print, so the week's drivers were demand-side (payrolls -6k, EIA build, 2027 surplus calls of 1.25-3 mb/d) and the Gulf fronts did not hold the bid",
+   "shock_type": "supply",
+   "source_node": "data/fred/SP500.csv; dials/standoff/2026-12-05.json"
+  }
+ },
+ "run_at": "2026-12-05T06:11:17-07:00",
+ "run_id": "2026-12-05T0611-standoff",
+ "stage_notes": [
+  "No tell reached a scoreable tier Nov 28-Dec 5: every confirmed event repeats a modality scored on Nov 21 or Nov 28 at equal or lower severity (ruling s-T7); the weights carry at the Nov 28 exact values",
+  "The authority side turned kinetic against the mine layer: CENTCOM destroyed two IRGC mine-laying unmanned surface vessels in the strait (Nov 29, Dec 3) - the first US strikes on mine-laying platforms since August; Iran's reply was to claim ~10 mined tankers it will not name and a captured US unmanned vessel it has not shown",
+  "A manned US aircraft was lost near Oman (F-16, Dec 4; pilot rescued by an unmanned boat): if CENTCOM attributes it to Iranian fire it is the first such loss of the standoff since the April ceasefire and a new modality for T7; Iran's two contradictory accounts (15 Khordad shoot-down; then a US friendly-fire missile) are themselves choreography-ambiguous",
+  "The US rhetoric regime cycled inside five days - 'after the New Year unless a deal' (Nov 21) -> 'don't need an agreement in any way, shape, or form' (Dec 1) -> 'Israeli strikes after the new government would certainly make sense' (Dec 3-4) -> 'strike again unless a lasting agreement' (Dec 5) - with Rubio's 'no reason for military action at the moment' (Dec 2) and the Senate drafting war-funding limits: the two clocks are both audible in Washington",
+  "The strike track is now gated on Israeli government formation (Eisenkot to notify Herzog Dec 6; swearing-in expected by Dec 9); Netanyahu pressed for an energy-and-civilian-infrastructure campaign, Eisenkot says no immediate need, Trump defers the decision to the incoming government - the H2 horizon date (Dec 9) is now also the date the Israeli variable resolves",
+  "Mediation produced a venue without a date: Pakistan re-offered Islamabad (Dec 4), Qatar and Oman are 'exchanging terms', Oman carried a letter from the Sultan (Dec 5), Araghchi went to Doha - and Washington answered none of it in public; Treasury cut a Pakistani bank's UAE branches off the dollar the same week",
+  "Oil decoupled from the fronts: Brent Feb ended the week +0.9% (Feb-to-Feb) after a +4.8% Houthi day, with the demand side (payrolls -6k, a 3.3 mb crude build, 1.25-3 mb/d 2027 surplus calls, diesel cracks halved since September) selling every rally; OVX made a sequence low every session; the front spread held ~2.7 through both directions",
+  "Transmission moved without oil: the ten-year closed above 5% three sessions running, the real ten-year reached 2.95 (one print from the 3.0 line), breakevens fell, credit tightened - the rate channel is now running on the Fed path and the term premium, not the floor",
+  "The Houthi front is the Saudi front: Riyadh three nights running, a coalition-confirmed hit on a Farasan Port pier and a Khamis Mushait gas plant (both without operational disruption), 11 drones a day over the Eastern Province, unconfirmed claims on Abqaiq/Khurais and the East-West line; Jazan's restart status is still unprinted nine days on",
+  "Flows: AIS crossings edged up to 6.6-7.0/day (8% of baseline; daily reads revised up 2-4 three days running) and vessels holding rose to 86; Reuters' '>80% of pre-war by volume' and Vortexa's Nov-vs-Oct decline (15.94 from 19.05 mb/d) both stand - the M8 ruling is still needed to zone the series",
+  "Resolved: S-20261129-OPEC YES (rollover, Q1-27 targets held, no 2027 table; Brier 0.0225) and S-20261204-ISRAELGOV NO (no government by Dec 4; Brier 0.04); S-20261205-STRIKE3 held open at its date (criterion unmet through 06:11 MT Dec 5; the NYT 'every other day' report is single-outlet and Pentagon-disputed)"
+ ],
+ "tells": [
+  {
+   "event_time": "2026-11-29/2026-12-05",
+   "field": "Blockade posture",
+   "id": "T1",
+   "note": "no written change in rules of engagement on either side; enforcement is now kinetic against mine-layers at sea (first US strikes on mine-laying platforms since August) - a stage note on the authority side, not a seizure event; the IRGC USV-capture claim scores when confirmed",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "score": 0,
+   "source_node": "dials/standoff/2026-11-30.json; 12-04; 12-05; iranintl liveblog 2026-12-05",
+   "status": "US: CENTCOM 163 vessels redirected (Dec 3, from 158 Nov 27; 6 disabled unchanged); two IRGC mine-laying unmanned surface vessels destroyed in the strait (Nov 29 and Dec 3, 'the second this week'); Treasury (Dec 4): no Iranian oil loaded onto ships since Aug 25; Trump (Reagan Forum, Dec 4): 'exporting zero barrels', 'not one ship has gotten through'. Iran: closure 'until the seven conditions are fully met' (Rezaei Dec 4); IRGC Navy claims it captured a US unmanned vessel overnight Dec 4-5 (unverified, no US response); lawmaker Moghtadaei: 'sooner or later the US blockade will be broken'"
+  },
+  {
+   "event_time": "2026-12-02/2026-12-04",
+   "field": "Treasury plumbing",
+   "id": "T2",
+   "note": "plumbing moving toward pressure, not relief; the UBL action lands on a Pakistani bank's branches the week Pakistan re-offered Islamabad as a venue - noted, not scored",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-03.json; 12-05",
+   "status": "FinCEN proposed 311 finding on United Bank Ltd's UAE branches (Dec 2; 'Operation Economic Outcast' day 100, Bessent); Treasury 'no oil loaded since Aug 25' (Dec 4); no general license, waiver, escrow or humanitarian channel; rial record 2.99m/USD (Nov 28, Bonbast via relay); official inflation 88.7% (X-sourced)"
+  },
+  {
+   "event_time": "2026-12-01/2026-12-05",
+   "field": "Venue, date, principals",
+   "id": "T3",
+   "note": "a venue is on the table for the first time since the June Islamabad MoU, but a mediator's venue offer without a date, principals or a US acceptance is 'exchanged papers' under the T3 rule = 0; the T3 +1 x2 fires on a US- or Iran-announced meeting with venue and date (S-20261231-VENUE2 registered)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-02.json; 12-05; iranintl 2026-12-05; gulfnews 2026-12-05; thenationalnews 2026-12-05",
+   "status": "Pakistan PM Sharif met Pezeshkian in Tehran (ECO summit, Dec 4) and RENEWED THE OFFER TO HOST US-IRAN TALKS IN ISLAMABAD ('ready to host negotiations'); Pezeshkian 'remains open to dialogue' but accused Washington of attacking Iran during previous negotiations; no US reply; no date; Qatar MFA (Dec 1): 'ongoing communications among all parties aimed at reviving the negotiation process'; straits.live (undated): Washington and Tehran 'exchanging terms through Qatari and Omani mediators'; Oman's FM delivered a letter from Sultan Haitham to Pezeshkian (Dec 5); Araghchi and Gargash in Doha for the Doha Forum (Dec 5, no mediation role reported); Al-Kaabi: Qatar 'trusts' both sides 'to make the right decision at the right time'"
+  },
+  {
+   "event_time": "2026-12-01/2026-12-05",
+   "field": "Rhetoric regime",
+   "id": "T4",
+   "note": "mixed and unscored: the US line moved from 'after the New Year unless a deal' to 'don't need an agreement' and back to 'strike unless a lasting agreement' inside five days - the T4 +1 x1.5 needs a 'they want a deal' turn, and 'finish the job' language alone is 0; Iran's 'priority is dialogue' sits beside a terminal-strike threat",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-02.json; 12-03; 12-04; 12-05; singjupost transcript (Reagan Forum); iranintl 2026-12-03 liveblog",
+   "status": "Trump Dec 1 (Oval Office): 'We don't think we need an agreement any longer... not looking for an agreement in any way, shape, or form', wants to end the war 'for the long term'; Dec 3-4: renewed Israeli strikes once a new Israeli government is in 'would certainly make sense', 'the decision rests with Israel's incoming government'; Dec 4 (Reagan Forum): 'they talk, talk, talk, but they never get a deal', the US could 'go in very quickly, very soon', 'we're trying to be nice'; Dec 5 (Fox): the US would strike Iran again unless a lasting agreement is reached, expects the war to end before his term ends; Dec 4: urged the Fed to cut. Rubio Dec 2: no reason for military action 'at the moment', Iran's economy 'getting worse every week'. Iran: Qalibaf 'our priority is certainly dialogue' (Dec 1); Abdollahi: if Iran's energy facilities are attacked 'we will even hit their oil terminals' (Dec 2); Rezaei: closed until seven conditions met (Dec 4); IRGC: 'stronger response' to any new attack"
+  },
+  {
+   "event_time": "2026-12-01/2026-12-05",
+   "field": "Personnel",
+   "id": "T5",
+   "note": "T5 is an Iranian-side tell; the Israeli change of government is carried in the fork table (S-20261209-ISRAELGOV2) and gates the strike track - 0 here",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-02.json; 12-04; 12-05; tafs.uz 2026-12-05",
+   "status": "Iran: no negotiator empowered or sidelined; Israel: Eisenkot signed coalition deals with Bennett and Lapid (Dec 1), reached a Yashar-UTJ deal (Dec 3), plans to notify Herzog Sunday Dec 6 that he has formed a government, swearing-in expected by Dec 9 (tafs.uz, Dec 5); Eisenkot: no immediate need for renewed conflict; Netanyahu (via NYT/Swan) pressed Washington for 'one more round' including an energy-and-civilian-infrastructure campaign; Trump: Eisenkot has 'a very similar attitude on Iran as Bibi'"
+  },
+  {
+   "event_time": "2026-11-29/2026-12-05",
+   "field": "China lean",
+   "id": "T6",
+   "note": "0; resupply flight tempo not read",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "score": 0,
+   "source_node": "dials/standoff/2026-12-02.json; 12-03; 12-05",
+   "status": "nothing surfaced on China; Russia conveyed readiness to help diplomatically (Iran Intl) while the WSJ reports Russian experts assisting Iran with ICBM-related technology; ECO summit in Tehran drew only two other top leaders of nine"
+  },
+  {
+   "event_time": "2026-11-28/2026-12-05",
+   "field": "Escalation choreography",
+   "id": "T7",
+   "note": "0 under ruling s-T7: every confirmed event this week repeats a modality already scored (Nov 21: hull hits with injuries, Gulf-capital strikes; Nov 28: a proxy hit on a Saudi energy facility) at equal or lower severity - the Khamis Mushait plant and the Farasan pier carry no operational disruption, the Fujairah hits are injuries not deaths, the LNG hit repeats August. The one candidate NEW modality - Iranian fire downing a manned US aircraft - is unattributed (CENTCOM investigating, Iran contradicting itself) and is registered as a fork (S-20261219-F16) rather than scored; if CENTCOM attributes it, it scores -1 x2 toward E at that run (a casualty-free loss, choreography-ambiguous). No de-escalation choreography either: no warnings, no empty targets",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "score": 0,
+   "source_node": "dials/standoff/2026-11-30.json ... 12-05; iranintl 2026-12-05; gulfnews 2026-12-05 (x2)",
+   "status": "Houthi front: Riyadh targeted three consecutive nights (Dec 3 debris hit an Al-Olaya office tower, four wounded - the second Riyadh tower in nine days; Dec 4 and Dec 5 intercepts, no damage); Khamis Mushait civilian gas plant drone hit (coalition: 'limited fire, no casualties or disruption to operations', Nov 30); Farasan Port floating pier hit by a ballistic missile (coalition: limited material damage, no casualties; Red Sea); a Houthi strike on a Saudi naval base killed four Syrian officers (Dec 3); a Houthi missile killed ~60 Yemeni government troops near the border (Dec 2); 11 drones/day intercepted over the Eastern Province; Houthi claims on Jeddah port, two Eastern Province gas facilities, Abqaiq/Khurais and the East-West pipeline - none owner-confirmed. Strait: LNG carrier GLASGOW struck exiting Hormuz (UKMTO 229-26, Dec 2; crew safe; first LNG hit since Aug 1); two tankers struck at Fujairah anchorage outside the strait (UKMTO 230-26 Dec 4, engine-room fire, injuries; Dec 5 04:56Z 18 nm E of Fujairah, fire extinguished; India: MT Desh Viraat, 33 crew safe); IRGC claimed ~10 tanker-mine hits Nov 28-Dec 5, none named, UKMTO/JMIC 'had not confirmed'. US F-16 lost near Oman's coast Dec 4 - pilot rescued by an unmanned boat, CENTCOM 'cause under investigation'; WaPo/CBS: an Iranian surface-to-air missile the likely cause; Iran's Mehr claimed a 15 Khordad shoot-down, then Khatam al-Anbiya said another US F-16 fired the missile by mistake. Iran disowned nothing this week; no US or Israeli strike on Iranian territory confirmed by CENTCOM/IDF"
+  }
+ ],
+ "transmission": {
+  "F1": {
+   "cpi": "Oct CPI headline +0.35% m/m (337.476/336.298), core +0.30% (339.9/338.896) - carried; Oct core PCE 3.3% y/y (carried); Nov CPI prints Dec 10",
+   "event_time": "2026-10-01",
+   "floor_months": "9 (floor from March 2026)",
+   "marker": "core >=0.4 twice: NOT met (0.30 Oct)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "source_node": "data/fred/CPIAUCSL.csv; CPILFESL.csv"
+  },
+  "F2": {
+   "event_time": "2026-12-04",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "read": "expectations fell through an oil-up week - anchored",
+   "source_node": "data/fred/T5YIE.csv; T5YIFR.csv",
+   "t5yie": "2.12 (Dec 4) from 2.16 (Nov 27); 2.20 peak Dec 1",
+   "t5yifr": "2.10 (Dec 4) from 2.14",
+   "umich_1y": "not read"
+  },
+  "F3": {
+   "dgs2": "4.86 (Dec 3) from 4.69 (Nov 27), +17 bp",
+   "event_time": "2026-12-04",
+   "fedwatch_dec": "25 bp 94.6% (CME FedWatch after the Nov payrolls, Dec 4; from 92.5%); 50 bp ~8.5% (Dec 3); Jan ~70%, Mar ~69% (Dec 2)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "payrolls": "Nov -6,000 vs +90,000 expected, prior two months -78,000, unemployment 4.0% (from 4.1%); initial claims 181k (lowest since 1969, w/e Nov 28); ISM mfg 55.4 (prices 70.2), services 55.8 (prices 68.5, employment 48.9); ADP +76k; Trump urged a cut Dec 4",
+   "read": "a hike into a negative payroll print with claims at a 57-year low - the curve prices Dec and ~two more; the dovish surprise is the cheap one, and Friday's print is the first data against it",
+   "source_node": "finscans 2026-12-04; dials/standoff/2026-12-03.json; 12-04; data/fred/DGS2.csv; ICSA.csv"
+  },
+  "F4": {
+   "dfii10": "2.95 (Dec 3) from 2.79 (Nov 27), +16 bp in a week - one print from the macro-dials 3.0 event line",
+   "dgs10": "5.08 (Dec 3) from 4.94 (Nov 27): three consecutive closes above 5% (Dec 1-3, the first since the autumn), ~5.02-5.04 Fri after payrolls (ticker, not FRED)",
+   "dgs30": "5.42 (Dec 3) from 5.33",
+   "event_time": "2026-12-03",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "read": "orderly but one-directional: the ten-year repriced +14 bp in a week in which oil ended flat (Feb-to-Feb) and breakevens fell - a real-rate move, not an oil move; USD/JPY through 160; Bund +7, OAT +10",
+   "source_node": "data/fred/DGS10.csv; DGS30.csv; DFII10.csv; dials/standoff/2026-12-05.json"
+  },
+  "F5": {
+   "event_time": "2026-12-03",
+   "fuse": "strained (priced, collateralised) - carried from Nov 28: ~$44B of SpaceX notes priced Nov 20 through the chip-collateralised Saturn Funding Trust SPV, largest tranche ~8.3% / ~T+345, KBRA A- / Moody's A3",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "read": "the fuse did not burn further this week; the spread tightening is the macro-dials object",
+   "source_node": "247wallst 2026-11-28; dials/standoff/2026-12-03.json; data/fred/BAML*.csv",
+   "this_week": "no second raise, no Oracle deal; SpaceX 5y CDS ~296 bp and Oracle 5y CDS ~377 bp (Nov 25, 24/7 Wall St, carried); CoreWeave CDS >600 bp (martyau79 Dec 2); IG OAS 0.93 (Dec 3, -4 bp wk from 0.97), HY 3.48 (-20 bp wk from 3.68), single-B 3.81 (-23), CCC 13.50 (-59) - credit tightened through the rate move; NVDA on S&P CreditWatch Negative (carried); Musk Nov 21 'cash shortage ... nuts next year' (carried)"
+  },
+  "F6": {
+   "equities": "S&P 7,297.07 (Fri Dec 4, -1.47%; week flat), 7,404.20 (Dec 1), 7,405.98 (Dec 3); Nasdaq -2.37% Fri; Russell 2,772.90",
+   "event_time": "2026-12-04",
+   "fms": "Nov 6-12 carried: cash 3.6%, tech net OW 12 (from 37), short-Treasuries crowded 10%, rotation ten-year level 5.8% (the ten-year is now 5.0-5.08), top tail risk AI bubble 34%",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "read": "the 'hold' camp named 6%/5.8% for rotation; the ten-year has closed above 5% three sessions and the index is flat on the week - the named level is 80 bp away, not 200",
+   "source_node": "dials/standoff/2026-12-05.json; prior run (FMS)"
+  },
+  "F7": {
+   "deal_markets": "US-Iran deal / blockade-end markets not re-read (Nov 17: deal by Dec 31 5.5%, blockade end by Dec 31 18.5%)",
+   "drift": "the crowd's 50% point now prints as Jul 2028 (51%) - between the Jan 2028 (33%) and Jan 2029 (63%) rungs read Nov 22; no further slip in two weeks, and Dec 2027 30% from 31%",
+   "event_time": "2026-12-05",
+   "kalshi_normal_by": "7-day MA >60 (IMF PortWatch): Jan 1 2027 1%, Mar 1 5%, Jun 1 13%, Dec 1 2027 30%, Jan 1 2028 32%, Jul 1 2028 51%, Jan 1 2029 59% (straits.live ladder, Dec 5 13:00Z)",
+   "observed_time": "2026-12-05T06:11:17-07:00",
+   "polymarket": "normal by Dec 31 2026: 2% (from 3% Nov 17)",
+   "read": "crowd read only; +/-10 on fork probabilities at most, none applied this run",
+   "source_node": "straits.live 2026-12-05"
+  }
+ }
+}
