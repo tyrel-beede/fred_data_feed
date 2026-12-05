@@ -1,0 +1,369 @@
+{
+ "H2": [
+  90.5,
+  8.9,
+  0.6
+ ],
+ "H2_5_95_B": [
+  4,
+  14
+ ],
+ "H2_A_IQR": [
+  88,
+  93
+ ],
+ "H2_IQR_B": [
+  6.5,
+  11.1
+ ],
+ "H3": [
+  83.3,
+  16.0,
+  0.6
+ ],
+ "H3_5_95_B": [
+  8,
+  24
+ ],
+ "H3_A_IQR": [
+  80,
+  87
+ ],
+ "H3_IQR_B": [
+  11.9,
+  19.5
+ ],
+ "N": 40000,
+ "P_B_conf": 0.096,
+ "P_C_conf": 0.0,
+ "applied": [],
+ "capped": [
+  "F-20261219-C7 registered at 0.30 implied p|B 0.95 - re-priced to 0.15 (p|B 0.47) before publication"
+ ],
+ "cone_validity": "H2 usable (four days to Dec 9; the horizon rolls to the Jan 27 FOMC at the next run), H3 indicative, beyond: scenarios only. The B band (6.5-11.1) is the tightest of the sequence because one non-event moved it and nothing fired; the layer-2 B tail [0-74] shows the fork table (OILE 0.40, AVGO 0.30, C7, OPENAI) is where the width is",
+ "confirmation": {
+  "B_elements": [
+   "IG115",
+   "GOOGL-TPU",
+   "ORCL restraint",
+   "C7 tracker print",
+   "hyperscaler deal pulled/<2x",
+   "GPU rental -20% (hazard)"
+  ],
+  "C_elements": [
+   "30y tail Dec 10"
+  ],
+  "P_B_conf_by_2026-12-09": 0.096,
+  "P_C_conf_by_2026-12-09": 0.0,
+  "comonotone_B": 0.1,
+  "gap_note": "state-weight B 9 vs P(B conf) 0.10: no gap - the confirmation set and the state agree for the first time since Nov 14, because the forks that carried B's weight above its confirmation (IG100 0.55, the loan at x4) resolved or were re-priced",
+  "independence_B": 0.07,
+  "ledger_hand": {
+   "B_confirmed": 0.08,
+   "C_confirmed": 0.03
+  }
+ },
+ "drift_B": 0.8,
+ "flip": true,
+ "flip_cause": "the computed non-event LR (0.43 on B odds) for F-20261130-CRWV-LOAN resolving NO: the $4.3bn Meta-tied GPU loan priced inside talk on 2.3x - B 18.6 -> 8.9, s2 0.40 -> 0.00, s3 0.55 -> 0.00; no positive A evidence was scored",
+ "flips_this_month": 1,
+ "leverage": {},
+ "martingale": "mean end-horizon B 9.7 vs start 8.9 -> +0.8 (coherent)",
+ "nonevents": [
+  {
+   "lr": 4,
+   "name": "F-20261130-CRWV-LOAN NO: the $4.3bn Meta-tied GPU loan launched Nov 30 and priced Dec 3 at S+300 / 98.75 OID (~7.2% all-in) on >$10bn of orders (>2.3x) - not failed, not >9%, not below $4bn; the same loan's terms fork F-20261231-CRWV-TERMS resolves NO early on the same print and its non-event LR (0.73) is absorbed under the same-story rule (the larger applied once)",
+   "p": 0.25,
+   "target": "B",
+   "tier": "strong",
+   "w_at": 0.186
+  }
+ ],
+ "odds_arithmetic": "B prior 18.6 -> odds 0.2285; x0.43 (CRWV loan non-event; the TERMS fork's 0.73 absorbed, same story) -> odds 0.0983 -> B 8.95; A takes the remainder in prior proportion (80.9 : 0.5) -> A 90.5 / C 0.6; layer-1 medians H2 A 90.5 / B 8.9 (6.5-11.1) / C 0.6; H3 83.3 / 16.0 (11.9-19.5) / 0.6",
+ "per_item": [
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261208-10YR",
+   "nonfire_lr": 0.57,
+   "p": 0.3,
+   "p_rest": 0.3,
+   "p_target": 0.6,
+   "target": "C"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261210-30YR",
+   "nonfire_lr": 0.57,
+   "p": 0.3,
+   "p_rest": 0.3,
+   "p_target": 0.6,
+   "target": "C"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261209-IG100",
+   "nonfire_lr": 0.84,
+   "p": 0.15,
+   "p_rest": 0.14,
+   "p_target": 0.28,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261209-IG115",
+   "nonfire_lr": 0.97,
+   "p": 0.03,
+   "p_rest": 0.03,
+   "p_target": 0.06,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "F-20261209-REAL3",
+   "nonfire_lr": 0.6,
+   "p": 0.15,
+   "p_rest": 0.12,
+   "p_target": 0.47,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261209-FOMC",
+   "nonfire_lr": 0.99,
+   "p": 0.01,
+   "p_rest": 0.01,
+   "p_target": 0.02,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261209-HORMUZ",
+   "nonfire_lr": 0.99,
+   "p": 0.02,
+   "p_rest": 0.01,
+   "p_target": 0.02,
+   "target": "A"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261209-OILE",
+   "nonfire_lr": 0.42,
+   "p": 0.4,
+   "p_rest": 0.37,
+   "p_target": 0.73,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 1.5,
+   "name": "F-20261210-CPI",
+   "nonfire_lr": 0.87,
+   "p": 0.22,
+   "p_rest": 0.21,
+   "p_target": 0.32,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261209-AVGO",
+   "nonfire_lr": 0.62,
+   "p": 0.3,
+   "p_rest": 0.28,
+   "p_target": 0.55,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "F-20261209-GOOGL-TPU",
+   "nonfire_lr": 0.74,
+   "p": 0.1,
+   "p_rest": 0.08,
+   "p_target": 0.32,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "F-20261210-ORCL",
+   "nonfire_lr": 0.77,
+   "p": 0.09,
+   "p_rest": 0.07,
+   "p_target": 0.28,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261209-NVDA10Q",
+   "nonfire_lr": 0.9,
+   "p": 0.1,
+   "p_rest": 0.09,
+   "p_target": 0.18,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261217-MU",
+   "nonfire_lr": 0.78,
+   "p": 0.2,
+   "p_rest": 0.18,
+   "p_target": 0.37,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "F-20261219-C7",
+   "nonfire_lr": 0.6,
+   "p": 0.15,
+   "p_rest": 0.12,
+   "p_target": 0.47,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "F-20261231-OPENAI",
+   "nonfire_lr": 0.53,
+   "p": 0.35,
+   "p_rest": 0.32,
+   "p_target": 0.64,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "F-20261231-PCGATE",
+   "nonfire_lr": 0.74,
+   "p": 0.1,
+   "p_rest": 0.08,
+   "p_target": 0.32,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "neocloud / AI-credit event (default, failed re",
+   "nonfire_lr": 0.9,
+   "p": 0.04,
+   "p_rest": 0.03,
+   "p_target": 0.13,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "frontier-lab round down-priced or delayed furt",
+   "nonfire_lr": 0.94,
+   "p": 0.06,
+   "p_rest": 0.06,
+   "p_target": 0.11,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "hyperscaler deal pulled or booked < 2x",
+   "nonfire_lr": 0.93,
+   "p": 0.03,
+   "p_rest": 0.02,
+   "p_target": 0.09,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 4.0,
+   "name": "GPU rental -20% q/q printed by a tracker (Plat",
+   "nonfire_lr": 0.88,
+   "p": 0.05,
+   "p_rest": 0.04,
+   "p_target": 0.16,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "Nvidia: 10-Q restatement, SEC action, or the e",
+   "nonfire_lr": 0.94,
+   "p": 0.06,
+   "p_rest": 0.06,
+   "p_target": 0.11,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 1.5,
+   "name": "hyperscaler SPV / lease-accounting / AI-financ",
+   "nonfire_lr": 0.95,
+   "p": 0.1,
+   "p_rest": 0.1,
+   "p_target": 0.14,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 1.5,
+   "name": "sovereign stress (JGB 30y auction Dec 8 with t",
+   "nonfire_lr": 0.93,
+   "p": 0.12,
+   "p_rest": 0.12,
+   "p_target": 0.18,
+   "target": "C"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "basis-trade unwind (P4 extreme + repo stress +",
+   "nonfire_lr": 0.98,
+   "p": 0.02,
+   "p_rest": 0.02,
+   "p_target": 0.04,
+   "target": "C"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "Fed-independence shock (Trump urging a cut fiv",
+   "nonfire_lr": 0.97,
+   "p": 0.03,
+   "p_rest": 0.03,
+   "p_target": 0.06,
+   "target": "C"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "oil +20% in a month (Hormuz E / Gulf facility",
+   "nonfire_lr": 0.97,
+   "p": 0.03,
+   "p_rest": 0.03,
+   "p_target": 0.06,
+   "target": "B"
+  },
+  {
+   "flag": "",
+   "lr_used": 2.0,
+   "name": "oil -20% in a month (settlement or surplus)",
+   "nonfire_lr": 0.99,
+   "p": 0.02,
+   "p_rest": 0.01,
+   "p_target": 0.02,
+   "target": "A"
+  }
+ ],
+ "s2": 0.0,
+ "s3": 0.0,
+ "source": "cone.py (skill text, numpy 2.5.3), N=40000, seed 7, rho 0.5; full output in cone_output.txt",
+ "state": "A"
+}

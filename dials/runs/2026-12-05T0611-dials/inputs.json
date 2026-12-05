@@ -1,0 +1,109 @@
+{
+ "fetch_rule": "no page fetched by this stage; every reading is from the repository files or the sub-skills' dated outputs; the standoff stage's search-surfaced fetches (FedWatch, payrolls, Kalshi, Qatar, F-16) are carried through its export; no memory tool called",
+ "files": [
+  {
+   "as_of": "2026-11-06",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (rulings a-n read; no memory tool called)",
+   "path": "dials/FEED.md; dials/config.json; dials/rulings.md"
+  },
+  {
+   "as_of": "2026-12-05 (after stage 1)",
+   "commit": "d01b74d (after stage 1)",
+   "gate": "fresh",
+   "path": "dials/state/latest.json; ledger.json; scoreboard.json; register.json"
+  },
+  {
+   "as_of": "2026-11-28",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (state.prev TRANSITION; priors = layer-1 medians)",
+   "path": "dials/runs/2026-11-28T0611-dials/cone.json; forecasts.json; readings.json; report.md; lens.json; spec.json"
+  },
+  {
+   "as_of": "2026-12-05",
+   "commit": "d01b74d (after stage 1)",
+   "gate": "fresh, partial (stage 1 of this sequence)",
+   "path": "dials/runs/2026-12-05T0611-standoff/export.json"
+  },
+  {
+   "as_of": "2026-12-05T03:48Z",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (all sources ok; treasury:auctions file ends 2026-10-08 - November/December results absent)",
+   "path": "data/_status_main.json"
+  },
+  {
+   "as_of": "2026-12-03/04 (weekly series 11-25/12-02)",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh; zones computed on 6y (BAML 3y) windows",
+   "path": "data/fred/*.csv (DGS2/10/30, DFII10, T5YIE, T5YIFR, BAML*, ICSA, CCSA, SP500, VIXCLS, OVXCLS, GVZCLS, DTWEXBGS, DCOILWTICO, DCOILBRENTEU, WALCL, RRPONTSYD, WTREGEN, SOFR, IORB, WRESBAL, WMTSECL1, TOTCI, DRTSCILM, CPIAUCSL, CPILFESL, NFCI, STLFSI4, MORTGAGE30US)"
+  },
+  {
+   "as_of": "2026-12-04",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh",
+   "path": "data/prices/*.csv (lens ETFs, baskets, top-8, VIX, SKEW)"
+  },
+  {
+   "as_of": "2026-12-01 (released Dec 4)",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (P4 via the gather, Dec 5)",
+   "path": "data/cftc/tff_*.json; disagg"
+  },
+  {
+   "as_of": "2026-12-04",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (private_credit: 7 zero days - unmeasured)",
+   "path": "data/gdelt/*_timelinevol.json"
+  },
+  {
+   "as_of": "2026-11-25 / 2026-12-03 / 2026-10-08",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh / fresh / stale (auctions)",
+   "path": "data/nyfed/pd_positions.csv; data/treasury/tga.json; data/treasury/auctions_results.csv"
+  },
+  {
+   "as_of": "2026-11-19",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "stale (no implied move for the Dec 9 AVGO print from the session before)",
+   "path": "data/options/*_surface.csv, *_chain.csv"
+  },
+  {
+   "as_of": "2026-12-05",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "gate applied: fresh - voices (Dec 2), consensus (Nov 29, partial), P2 (Dec 2, partial), P4 (Dec 1), P5 (Dec 3, partial), P6 (Oct 31), P8 (Dec 4, partial), P9 (Dec 2), P12 (Nov 17), events (Dec 4), standoff (Dec 4, partial); carried - P1 ICI (Nov 24 MF/ETF, combined Nov 18), P11 H.8 (Nov 25); not gathered - P3, P7",
+   "path": "dials/_status_*.json (14 groups)"
+  },
+  {
+   "as_of": "2026-12-05",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (P6, P1, P5+P9, P2+P4+P11)",
+   "path": "dials/flows/2026-11-30.json; 12-03; 12-04; 12-05"
+  },
+  {
+   "as_of": "2026-12-02",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (N5 arguments, N6 positions)",
+   "path": "dials/voices/2026-11-30.json; 2026-12-03.json"
+  },
+  {
+   "as_of": "2026-11-29",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh, partial (N3 JPM $1.27trn anchor; N4 ratings; four October copies)",
+   "path": "dials/consensus/2026-11-30.json"
+  },
+  {
+   "as_of": "2026-12-05",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh, partial (ORCL date unverified; no US IG daily tally for an eleventh run)",
+   "path": "dials/calendar/2026-11-30.json ... 2026-12-05.json"
+  },
+  {
+   "as_of": "2026-12-04",
+   "commit": "0ecf6811f4b86aef358086eb7f2c29c7bacd029d",
+   "gate": "fresh (date gate Nov 28 06:11 -> Dec 5 06:11)",
+   "path": "dials/events/2026-11-30.json ... 2026-12-05.json"
+  }
+ ],
+ "pages": [],
+ "run_id": "2026-12-05T0611-dials"
+}
