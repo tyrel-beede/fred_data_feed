@@ -1,0 +1,48 @@
+{
+ "group": "flows",
+ "run_at": "2026-12-07T05:10:49-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "",
+ "gate": {
+  "since": "2026-11-30T05:11:00-07:00",
+  "last_as_of": "2026-10-31",
+  "tolerance_days": 35,
+  "note": "FINRA margin statistics are monthly; record only if the page shows a month newer than Oct-26. It does not (Nov-26 expected ~third week of December). Run 2026-12-07 05:10 MST (Mon)."
+ },
+ "groups": [
+  "P6_margin"
+ ],
+ "notes": [
+  "Monday: only P6_margin is due among the P-groups. P8_calendar, events and standoff are written to their own folders."
+ ],
+ "sources": [
+  {
+   "query": "FINRA margin statistics debit balances November 2026 (extended)",
+   "result": "no new month",
+   "note": "finra.org margin-statistics page FETCHED (7 Dec 09:51Z): newest row Oct-26 - debit 1,448,360 / cash free credit 210,290 / margin free credit 212,890 (USD m); Sep-26 1,480,054 / 215,328 / 218,581; Aug-26 1,453,832 / 207,641 / 217,499. gurufocus/thetrading.tools relays also at Oct-26."
+  }
+ ],
+ "discarded": [],
+ "items": [
+  {
+   "kind": "reading",
+   "group": "P6_margin",
+   "as_of": "2026-10-31",
+   "late": false,
+   "name": "FINRA margin statistics check Mon 7 Dec - no month newer than Oct-26 on the page (latest row Oct-26: debit balances 1,448,360; free credit cash 210,290; free credit margin 212,890, USD m - already recorded 11-16); nothing new",
+   "source": "finra.org margin statistics",
+   "url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "note": "Nov-26 expected ~third week of December",
+   "series": "finra.margin_debit",
+   "value": 1448360,
+   "unit": "USD m",
+   "period_end": "2026-10-31"
+  }
+ ]
+}

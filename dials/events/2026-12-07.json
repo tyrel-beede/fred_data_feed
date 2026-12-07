@@ -1,0 +1,140 @@
+{
+ "group": "events",
+ "run_at": "2026-12-07T05:10:49-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), weekend gate (Sat 5 - Mon 7 Dec, markets closed). Hits: BI neocloud capex forecast -40% (7 Dec; a sell-side cut, not a principal's); Oracle 5y CDS ~400 bp record / SoftBank 585 / CRWV unsecured ~15% (credit readings); CoreWeave S+300 / 98.75 / >10bn book detail on the 3 Dec loan (late:true). No pulled deal, no principal capex cut, no new fund gate, no repriced lab round, no LTA renegotiation, no GW deferral, no auction in gate, no new sovereign item. Not in hand: a weekly IG/HY issuance total (JBI table is an image); the BI note itself (paywalled).",
+ "gate": {
+  "since": "2026-12-05T05:10:52-07:00",
+  "last_as_of": "2026-12-04",
+  "tolerance_days": 2,
+  "note": "New = Sat 5 Dec ~12:11Z through Mon 7 Dec ~12:11Z. Weekend: no market session; hits are Monday-morning (BI note) and weekend credit write-ups describing Friday. tolerance_days 2 -> late window back to 3 Dec."
+ },
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-07",
+   "name": "Bloomberg Intelligence (Mandeep Singh, Vasu Kasibhotla; note dated 7 Dec per relays, full note paywalled) CUT ITS CUMULATIVE 2027-2030 NEOCLOUD CAPEX FORECAST ~40% to USD 754.8bn from USD 1.27tn (-515bn); capex growth seen falling from ~40% in 2027 to high single digits in 2028. Reasons stated: financing (elevated Treasury yields, HY credit pressure raising debt costs), slow grid connections, electrical-component supply, local permitting, construction capacity - 'nearly every enabling condition has since weakened'; explicitly NOT weaker demand. Names CoreWeave, Nebius, Nscale, IREN. Nebius 2027 guidance USD 40-45bn vs street ~28.8bn; its Vineland NJ site (Microsoft, up to USD 19.4bn) delayed, pushing 2026 revenue to the bottom of the range; Bloomberg: Microsoft 'tightening oversight of third-party projects' (no cancellation). One relay only: Microsoft trimmed 11% / Amazon 2% (unverified). A SELL-SIDE FORECAST CUT, not a company capex cut - recorded as a hit for the orchestrator to classify",
+   "source": "Bloomberg Intelligence via chipdispatch (mlq.ai) + explainx (claimed-vs-verified)",
+   "url": "https://chipdispatch.com/articles/bloomberg-intelligence-cuts-neocloud-ai-capex-forecast-40-to-754-8-billion",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "BI cuts 2027-30 neocloud capex forecast 40% to USD 754.8bn - financing and physical bottlenecks, 'not demand'",
+   "candidate_dial": "K-capex (neocloud lane: a forecast cut by a sell-side house, not a principal's cut; the Nebius/Microsoft Vineland delay inside it is the nearest thing to a deferral)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://explainx.ai/blog/bloomberg-intelligence-neocloud-capex-forecast-cut-40-percent-754-billion-2030-claimed-vs-verified-december-2026",
+    "https://stockanalysis.com/news/neocloud-spending-forecast-cut-40-percent/",
+    "https://runtimewire.com/article/bloomberg-cuts-neocloud-spending-forecast-by-40-to-754-8b-through-2030"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-04",
+   "name": "Credit-stress readings in the JunkBondInvestor weekly (6 Dec) and The Inference (5 Dec): ORACLE 5-YEAR CDS ~400 bp, an all-time high (financefeeds 7 Dec: 'record CDS into a Fed hike week', ORCL 97.52); SoftBank 5y CDS +45 bp Friday to ~585; CoreWeave 9.625% 2032s at 79.25 (trough 71.75), unsecured yield ~15%, CDS more than double June; US software leveraged-loan index ~90.5 / ~12% yield (from >95 a year ago); Qualtrics 1L 78.5 -> 72.8 Friday. Registered-ticker relevance: ORCL (principal), CRWV (neocloud). Readings, not events - no deal pulled",
+   "source": "JunkBondInvestor Credit Weekly + The Inference",
+   "url": "https://www.junkbondinvestor.com/p/credit-weekly-open-for-the-right",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Oracle 5y CDS ~400 bp record; SoftBank 585; CoreWeave unsecured ~15% yield",
+   "candidate_dial": "D-credit (spread/CDS stress at a registered principal and a registered neocloud - a reading for the credit dial, not an event)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://theinference.org/article/coreweave-borrows-4-35-billion-on-meta-s-credit-as-its-own-bonds-trade-at-79-cents",
+    "https://financefeeds.com/oracle-orcl-stock-97-monday-record-cds-fed-hike-week-bull-108-bear-88/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-03",
+   "name": "CoreWeave USD 4.35bn six-year SPV loan (Meta-contract collateral, ~60,000 Nvidia GPUs at Core Scientific's Dalton GA campus; Moody's Baa1 / Fitch A-): priced Thu 3 Dec at S+300, 98.75 OID (~7.4-7.7% yield), orders >USD 10bn (>2x) from >200 buyers; vs CoreWeave's own DDTL 5.0 (May, S+450) and 5.5 (Aug, S+550). Deal already recorded 12-04; this adds spread, OID and book. Inside the previous gate window - late:true. Index funds 'set to sell CoreWeave in December' (The Inference, separate piece, not fetched)",
+   "source": "The Inference + JunkBondInvestor",
+   "url": "https://theinference.org/article/coreweave-borrows-4-35-billion-on-meta-s-credit-as-its-own-bonds-trade-at-79-cents",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "CoreWeave's Meta-backed USD 4.35bn loan priced S+300 at 98.75, >USD 10bn book",
+   "candidate_dial": "K-capex / D-credit (financing OPEN for contracted neocloud paper at IG levels while the issuer's own unsecured trades ~15% - the bifurcation reading)",
+   "candidate_tell": null,
+   "late": true,
+   "note": null,
+   "other_urls": [
+    "https://www.junkbondinvestor.com/p/credit-weekly-open-for-the-right"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "results all stale: Bloomberg Oct-2025 pulled shipping deal, Bond Buyer NYC downsizing (Mar 2026, fetched and discarded), CoStar Pretium CMBS (Apr 2025, fetched and discarded), CFR buyback piece, TheStreet week-ahead (fetched for the calendar)."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "BCRED 9%-vs-5% proration already recorded 12-05 (wtaq/wisevoter relays of the same Reuters story); SEC 497 filings unexamined; investinglive Apollo-gates explainer undated; no NEW gating in gate."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "hit",
+   "note": "BI neocloud forecast cut (chipdispatch fetched, explainx fetched); letsdatascience 'Microsoft cuts to 170bn' fetched - 28 Oct earnings-call item, discarded as stale; tradingkey ASML -3.28% 4 Dec not fetched; futuresearch, kucoin, luminix not fetched."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "i10x weekly (Cognition, Baseten, Discovery Loop) and agenccy tracker are round LISTS, not repricings; not fetched; no down-round named in any title."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "wukong123 structural note (already noted 12-05), Kioxia 2026 LTA 'basically concluded' (memorymarket, undated), TrendForce Samsung-Apple 4-5y LTA (18 Nov, a signing not a renegotiation) - none in gate."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "strisker weekly briefing (30 Nov-3 Dec) fetched: local moratoriums (Denton TX 90d, Orange County FL 12m >=20 MW, Bulloch GA to Jun-27, Maui referral), Sprigg Twp OH zoning body urging a stop-work on Amazon's 1.3 GW / USD 10bn site, Augusta vote deferred to 5 Jan, Mountain City TN BluSky cancelled (8 acres) - all below the GW-deferral bar or pre-gate; zerohedge 'half of 2026 US data centers cancelled or delayed' undated/not fetched."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "no coupon auction in gate (3y Mon 7 Dec 13:00 ET is after this run); results all schedule pages; the Treasury tentative schedule PDF surfaced (Q3 2026 file)."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "ECB FSR Nov-26, martyau79 3 Dec (already recorded), JPM AM France note undated, Globe and Mail 'bond storm may be passing' not fetched; OAT/BTP widening recorded 12-05 late:true, not repeated. JGB 30y auction Tue 8 Dec remains the watch item (calendar file)."
+  },
+  {
+   "query": "CoreWeave OR Nebius OR Meta OR Oracle bond offering priced December 2026 notes (extended)",
+   "result": "hit",
+   "note": "The Inference 5 Dec fetched; JunkBondInvestor 6 Dec fetched (HY new-issue table is an image - weekly totals not readable); CNBC 1 Dec SpaceX/CoreWeave structured-deals piece not fetched; dslevy 'tale of two credits' not fetched."
+  }
+ ],
+ "discarded": [
+  "letsdatascience 'Microsoft cuts 2026 capex forecast to USD 170bn' - Amy Hood, 28 Oct FQ1 call (3P capacity delays); pre-gate by five weeks, already known to the orchestrator",
+  "Bond Buyer NYC GO downsizing USD 2.6bn -> 2.3bn - March 2026",
+  "CoStar Pretium/Progress Residential USD 778.5m CMBS pulled - April 2025",
+  "Qualtrics/Press Ganey USD 5.3bn hung debt - banks paused a USD 2bn bond sale in November (bids <80); pre-gate, a stage note not a late event; the 1L price move Friday is in the credit-readings hit",
+  "Crux AI loan upsized USD 22bn -> 29bn (week before 6 Dec) - an upsizing, not a cut; not a hit",
+  "explainx relay 'Microsoft trimmed 11%, Amazon 2%' - single outlet, unverified; carried in the BI hit text as unverified only",
+  "strisker local moratoriums and rezonings - below the GW-deferral bar"
+ ]
+}
