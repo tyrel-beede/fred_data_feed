@@ -1,0 +1,287 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-08T05:10:34-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "ORCL FQ2 FY2027 date NOW VERIFIED: Oracle 'Sets the Date' PR Newswire release dated 7 Dec - Mon 14 Dec after close, call 4:00pm CENTRAL (not ET as aggregators had), webcast oracle.com/investor; tenth run closes the item. 3y auction Mon 7 Dec: 4.819% high, STOPPED THROUGH 0.8 bp vs 4.827% WI, b/c 2.74, indirects 70.2% - no tail. 30y JGB Tue 8 Dec: b/c 4.33x (from 3.36), tail 0.18 (from 0.35), avg 3.931% - firm. NVDA 10-Q: Semafor - some directors want more time past the Wed 9 Dec deadline; finance team expects to file Wed; still unfiled. Tesla 8-K (7 Dec): SpaceX (SPCX, registered principal) combination talks TERMINATED over valuation. BKV USD 475m equity offering WITHDRAWN (8-K 7 Dec, 'adverse market conditions') - not a registered ticker. US IG: no daily/weekly tally (THIRTEENTH run; Bloomberg 'AI debt binge' piece robots_disallowed). Renaissance: 4 Dec Week Ahead confirmed 'no IPOs scheduled'; YTD totals still not printed. 10y R auction is this afternoon - result next run.",
+ "gate": {
+  "since": "2026-12-07T05:10:49-07:00",
+  "last_as_of": "2026-12-07",
+  "tolerance_days": 2,
+  "note": "New = Mon 7 Dec ~12:11Z through Tue 8 Dec ~12:10Z (one US session, Mon 7 Dec)."
+ },
+ "items": [
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-07",
+   "name": "ORCL FQ2 FY2027 results date - VERIFIED from the company's own 'Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement' release (AUSTIN, Texas, Dec. 7, 2026 /PRNewswire/): results Monday 14 December 2026 after the close of market; conference call 4:00 p.m. CENTRAL Time (= 5:00 p.m. ET - aggregators had '4pm ET', which was wrong); live webcast at www.oracle.com/investor. Read from a PR Newswire repost on TradingView (the wire text itself; stocktitan/newsfilter/marketscreener/Yahoo carry the same release). Oracle's ~8-day notice pattern held (7 Dec for 14 Dec). Six days out",
+   "source": "Oracle Corporation press release (PR Newswire, via TradingView repost)",
+   "url": "https://www.tradingview.com/news/prnewswire:8f9fbc54aaf17:0-oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "company wire release, not an aggregator; closes the nine-run unverified item",
+   "ticker_or_release": "ORCL FQ2 FY2027",
+   "datetime": "2026-12-14 after close; call 16:00 CT / 17:00 ET",
+   "verified": true,
+   "other_urls": [
+    "https://www.stocktitan.net/news/ORCL/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-l6uhr7b1tkes.html",
+    "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-07",
+   "name": "UST 3-year note auction, Mon 7 Dec 13:00 ET, USD 58bn: high yield 4.819% vs 4.827% when-issued = STOP-THROUGH of 0.8 bp (no tail); bid-to-cover 2.74 (Nov 2.53; 6-month avg 2.64; 10-auction avg 2.62); indirects 70.2% ('largest share since April'; avg 61.8%), directs 21.9% (avg 27.2%), dealers 7.9% (Nov 9.5%; avg 11.0%). TheStreet: 'a strong auction right across the board'. Nov auction high yield was 4.637% - +18 bp m/m in yield",
+   "source": "helious.io + TheStreet + RTTNews",
+   "url": "https://helious.io/news/auc-91282CSB8-2026-12-07/3-year-note-auction-strong",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "ust.auction_tail_bp",
+   "value": -0.8,
+   "unit": "bp (negative = stop-through)",
+   "period_end": "2026-12-07",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "tail sign: negative is a stop-through; the orchestrator's auction-tail dial threshold is >= +2 bp",
+   "other_urls": [
+    "https://pro.thestreet.com/stock-market-today/2026-12-07#update-wp:36720",
+    "https://www.rttnews.com/3721040/three-year-note-auction-attracts-above-average-demand.aspx"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-08",
+   "name": "Japan MOF 30-year JGB auction, Tue 8 Dec (JPY 462.8bn sold): bid-to-cover 4.33x (prev 3.36x); tail 0.18 in price (prev 0.35); average yield 3.931% (prev 3.847%); lowest accepted price 103.50 (prev 104.55), average 103.68 (prev 104.90) - FIRM, the watch item passed. Context (note.com 8 Dec, Dec 7 close): 30y 3.99% (-2.9 bp), 40y 4.18%, 10y 2.74%, 2y 1.86% (+1.1); USD/JPY 160.34 (161 = intervention talk); BoJ 17-18 Dec hike to ~1.50% 'almost fully priced'; Japan FX reserves -0.9% in Nov to USD 1.1684tn (lowest since 2011). Bloomberg headline agrees ('firmer demand than 12-month average')",
+   "source": "Newsquawk US open 8 Dec (stocknow mirror) + note.com Japan Market Report",
+   "url": "https://stocknow.ai/en/breaking-news/rkf31bll7c6pf15msxn8uoiu/newsquawk-daily-us-opening-news-8th-december-2026",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "jgb.30y_auction_bid_to_cover",
+   "value": 4.33,
+   "unit": "x",
+   "period_end": "2026-12-08",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "tail 0.18 price; prior 0.35. The investinglive '3.14x / tail 0.15' page surfaced is the Jan-2026 auction - discarded",
+   "other_urls": [
+    "https://note.com/hirokimiyano/n/n31abb0de1946?hl=en"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-08",
+   "name": "NVDA 10-Q (FQ3 FY2027) under NT 10-Q extension - deadline Wed 9 Dec (five calendar days from 4 Dec; a company gets only one such extension). Semafor (via stockanalysis, 8 Dec 02:48 ET): some directors 'would prefer more time' to settle questions about financial reporting and controls; the finance team still expects to finish the 10-Q Wednesday but the documents are not final; possible changes range from wider risk/controls disclosures to RECLASSIFYING REVENUE tied to Megaspeed (Singapore; US trade blacklist since Nov); the board investigation of Huang concerns his relationship with a former Megaspeed executive. Newsquawk Asia-Pac 8 Dec: Nvidia confirmed the delay and is reviewing certain Taiwan shipments for US-rule compliance; NVDA +2.5% pre-market Tue. Consequence of missing Wed: 'legally late' - cannot file shelf registrations, limits on capital raising and buybacks. STILL UNFILED as of this run",
+   "source": "Semafor via stockanalysis + Newsquawk (stocknow mirror)",
+   "url": "https://stockanalysis.com/news/nvidia-directors-weigh-further-10-q-delay/",
+   "fetched_how": "search-surfaced",
+   "status": "partial",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "deadline from the NT 10-Q rule, not an Nvidia-printed date; the filing is the verification",
+   "ticker_or_release": "NVDA 10-Q (FQ3 FY2027) late filing",
+   "datetime": "2026-12-09 (extension deadline)",
+   "verified": false,
+   "other_urls": [
+    "https://stocknow.ai/en/breaking-news/wgyywj7kbd9drj7yivduxmoj/newsquawk-daily-asia-pac-opening-news-8th-december-2026"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-07",
+   "name": "SPCX (registered principal) / Tesla: Tesla 8-K Item 8.01 dated 7 Dec 2026 - the special committees of Tesla and SpaceX 'could not reach agreement, including among other things, with respect to valuation'; 'the companies have terminated discussions regarding a potential business combination'; the Tesla Special Committee dissolved and advisor engagements terminated. TSLA -10.4% Monday (heygotrade). SPCX lockup items (expiry Mon 8 Dec / early release Wed 9 Dec, carried from 12-03, no 8-K) now stand WITHOUT a merger overhang. Filed by Tesla, read from sec.gov",
+   "source": "SEC EDGAR (Tesla 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "verified from the 8-K; SPCX's own filing not surfaced",
+   "ticker_or_release": "SPCX / TSLA combination talks terminated",
+   "datetime": "2026-12-07",
+   "verified": true,
+   "other_urls": [
+    "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+   ]
+  },
+  {
+   "kind": "deal",
+   "as_of": "2026-12-07",
+   "name": "BKV Corp (NYSE: BKV, Denver natural-gas producer - NOT a registered ticker, not AI-infrastructure) WITHDREW a proposed USD 475m public offering of common stock, 8-K filed 7 Dec 21:35 ET, citing 'adverse market conditions'; pulled in full, not downsized. Recorded here as the only pulled deal in the gate; also in the events file as a hit",
+   "source": "secwatch.observer (8-K relay)",
+   "url": "https://secwatch.observer/filing/0001104659-26-135363",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "issuer": "BKV Corp",
+   "size": "USD 475m (withdrawn)",
+   "tranches": "1 (common stock)",
+   "spread_vs_ipt": "n/a - withdrawn",
+   "book": "not printed"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-07",
+   "name": "US IG new-issue volume, Mon 7 Dec: no daily or weekly tally in any fetched page - THIRTEENTH run. Bloomberg 'AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market' (7 Dec) surfaced but robots_disallowed. Newsquawk US open 8 Dec lists only sovereign supply (UK GBP 4bn 2036 gilt b/c 3.31x, avg 5.135%; Germany EUR 3.049bn 2028 Schatz b/c 2.04x). No registered-ticker bond or equity deal priced Mon 7 Dec in any fetched page. Big Six bank post-earnings supply (~USD 60bn, wisevoter 7 Dec) remains forward-looking",
+   "source": "Newsquawk (stocknow mirror); Bloomberg not fetched",
+   "url": "https://stocknow.ai/en/breaking-news/rkf31bll7c6pf15msxn8uoiu/newsquawk-daily-us-opening-news-8th-december-2026",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "ig.weekly_volume_usd_bn",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-12-07",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "thirteenth run without a tally"
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-04",
+   "name": "Renaissance IPO calendar, week of 7 Dec: the 4 Dec 'US IPO Week Ahead: Calendar looks muted as the 2026 IPO window narrows' - no IPOs currently scheduled, smaller issuers may join; 4 Dec Weekly Recap '2 SPACs debut in quiet start to December'; Football Manager SPAC priced a DOWNSIZED USD 80m IPO (4 Dec); C&K Group (USD 17m) and Kingtitan (USD 19m) withdrew (4 and 3 Dec). News index read 8 Dec: no new edition, no pricing or filing dated 5-8 Dec. YTD count and proceeds still not printed (Stats page charts only)",
+   "source": "Renaissance Capital (IPO-Center/News index)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News",
+   "fetched_how": "search-surfaced",
+   "status": "partial",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no IPOs this week confirmed from the News index; YTD totals chart-only",
+   "size": null,
+   "priced": false
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-03",
+   "name": "FOMC Dec 2026: statement Wed 9 Dec 14:00 ET, SEP, presser 14:30 - carried verified (Fed calendar). Newsquawk 8 Dec: a hike 'fully priced'; BofA expects three consecutive hikes through H2 2027; Trump: would respond 'unhappily' to a hike. Same day: AVGO Q4 after close (carried verified 11-16), NVDA 10-Q deadline, BoC. CPI Thu 10 Dec 08:30 ET (verified 12-07, bls.gov). Tue 8 Dec calendar: 10y R USD 39bn 13:00 ET (carried verified), Bessent Iran press conference 09:30 ET, ADP weekly, Oct trade balance, EIA STEO; Synopsys/AutoZone/Lululemon earnings",
+   "source": "Fed calendar (carried) + Newsquawk (stocknow mirror)",
+   "url": "https://stocknow.ai/en/breaking-news/rkf31bll7c6pf15msxn8uoiu/newsquawk-daily-us-opening-news-8th-december-2026",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "verified carried; pricing commentary verified:false",
+   "ticker_or_release": "FOMC Dec 2026",
+   "datetime": "2026-12-09 14:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-07",
+   "name": "Israel: Eisenkot formally notified the Knesset speaker he has formed a government - confidence vote NO LATER THAN Mon 14 Dec (ibtimes/Axios); same day as ORCL results. Knesset vote date is a statutory deadline, not an announced sitting",
+   "source": "IBTimes (Axios relay)",
+   "url": "https://www.ibtimes.com/us-officials-reject-joint-israeli-american-strike-iran-3810622",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "Knesset confidence vote (Eisenkot government)",
+   "datetime": "by 2026-12-14",
+   "verified": false
+  }
+ ],
+ "sources": [
+  {
+   "query": "Oracle announces date second quarter fiscal 2027 earnings release December 2026 (extended)",
+   "result": "hit",
+   "note": "TradingView PR Newswire repost FETCHED - 14 Dec after close, call 4pm CT, webcast oracle.com/investor; stocktitan, newsfilter, marketscreener, Yahoo, wisevoter, gsmglobalnews carry the same release (not fetched); rollingout 'lawsuit, target cut, credit stress' (7 Dec) not fetched."
+  },
+  {
+   "query": "Treasury 3-year note auction results December 7 2026 tail high yield bid-to-cover (extended)",
+   "result": "hit",
+   "note": "helious.io FETCHED (stop-through 0.8 bp, 70.2/21.9/7.9); RTTNews FETCHED; TheStreet market-today FETCHED (WI 4.827%); tokenpost/wisevoter/squawknews not fetched."
+  },
+  {
+   "query": "Japan 30-year JGB auction result December 8 2026 bid-to-cover tail (extended)",
+   "result": "hit",
+   "note": "result taken from the Newsquawk US-open mirror (4.33x / tail 0.18 / 3.931%); nvdium page server_error; investinglive page fetched but is the Jan-2026 auction (3.14x) - discarded; Bloomberg 'firmer demand than 12-month average' headline agrees, not fetched; futunn '4.43x' not fetched (likely an older sale)."
+  },
+  {
+   "query": "Nvidia 10-Q delay Semafor board investigation Huang file by Wednesday December 2026 (extended)",
+   "result": "hit",
+   "note": "stockanalysis Semafor relay FETCHED; CNBC 4 Dec, Yahoo, stocktwits not fetched; no 10-Q on EDGAR surfaced (the FY2026 Q1/Q2 10-Qs surfaced are old)."
+  },
+  {
+   "query": "Tesla SpaceX end merger talks special committee dissolved SEC filing December 7 2026 (extended)",
+   "result": "hit",
+   "note": "Tesla 8-K FETCHED from sec.gov; ABC, WaPo, TechCrunch, CBS, Bloomberg not fetched."
+  },
+  {
+   "query": "investment grade bond issuance Monday December 7 2026 high-grade deals priced syndicate (extended)",
+   "result": "no hit",
+   "note": "Bloomberg 'AI debt binge' robots_disallowed; investmentgrade.com explainer, SIFMA stats, luminix, helious 26-week bill (4.390%, in line) - no daily tally; no registered-ticker deal."
+  },
+  {
+   "query": "Renaissance Capital IPO week ahead December 7 2026 (extended)",
+   "result": "partial",
+   "note": "IPO-Center/News index FETCHED (no new edition after 4 Dec; Football Manager SPAC downsized USD 80m; two withdrawals); Stats page not fetched (charts); ceoeconomy 'OpenAI waits until 2027 to list' (WSJ) not fetched."
+  },
+  {
+   "query": "Newsquawk US market open December 8 2026 Asia-Pac (extended)",
+   "result": "hit",
+   "note": "US open and Asia-Pac open mirrors FETCHED (JGB result, calendar, NVDA, Tesla/SpaceX, Micron downgrade); European open, Saxo, Tickmill not fetched."
+  }
+ ],
+ "discarded": [
+  "investinglive 'Japan 30-year JGB auction weakens... 3.14x, tail 0.15' - URL dated 20260108; it is the January 2026 sale, not today's",
+  "Chicago STSC 'deal falls flat' (Bond Buyer) - 21 Nov 2025; NYC Mamdani downsizing - Mar 2026; Pretium CMBS - Apr 2025; all stale",
+  "wisevoter/Bloomberg bank Q4 dates (JPM 8 Dec etc.) - still unreconciled with mid-January reporting; not repeated",
+  "aggregator '4:00pm ET' Oracle call time - the company release says 4:00 p.m. Central",
+  "Bernstein downgrade of MU (8 Dec, memory prices to peak within 12 months) - a rating action, recorded in the events file context only"
+ ]
+}

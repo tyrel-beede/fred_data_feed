@@ -1,0 +1,147 @@
+{
+ "group": "events",
+ "run_at": "2026-12-08T05:10:34-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), one-session gate (Mon 7 Dec). Hits: BKV USD 475m common-stock offering WITHDRAWN (8-K 7 Dec, 'adverse market conditions' - a pulled equity deal, non-registered, non-AI); Tesla/SpaceX combination talks terminated over valuation (8-K 7 Dec; SPCX is a registered principal); Bernstein MU downgrade + memory selloff on Altman 'capacity constraints should ease' (8 Dec; a reading); 3y auction STOP-THROUGH 0.8 bp and 30y JGB firm (4.33x) - auction-tail query NEGATIVE both sides. No principal capex cut, no new fund gate (BCRED lower redemptions 4 Dec already recorded), no repriced lab round, no LTA renegotiation, no GW deferral, no new sovereign stress item (BIS Quarterly Review Dec-2026 surfaced, not fetched). Not in hand: weekly IG/HY totals; Bloomberg AI-debt piece (robots).",
+ "gate": {
+  "since": "2026-12-07T05:10:49-07:00",
+  "last_as_of": "2026-12-07",
+  "tolerance_days": 2,
+  "note": "New = Mon 7 Dec ~12:11Z through Tue 8 Dec ~12:10Z. tolerance_days 2 -> late window back to 5 Dec."
+ },
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-07",
+   "name": "BKV Corp (NYSE: BKV, natural-gas producer; not a registered ticker, not AI-infrastructure) WITHDREW its proposed USD 475m public offering of common stock - 8-K filed 7 Dec 21:35 ET, reason 'adverse market conditions'; pulled in full. Context: Monday S&P -1.02%, NDX -1.64%, RUT -1.81% (Newsquawk). The only pulled deal in the gate; the query's first in-gate equity pull since the sweep began",
+   "source": "secwatch.observer (8-K relay)",
+   "url": "https://secwatch.observer/filing/0001104659-26-135363",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "BKV pulls USD 475m stock offering on 'adverse market conditions'",
+   "candidate_dial": "D-credit / K-capex window (a pulled EQUITY deal by a mid-cap energy issuer on a -1% day - a window-closing reading, not a hyperscaler pull; the orchestrator decides whether it clears the bar)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-07",
+   "name": "Tesla 8-K (Item 8.01, 7 Dec): Tesla and SpaceX (SPCX, registered principal) 'have terminated discussions regarding a potential business combination' - the special committees 'could not reach agreement, including... with respect to valuation'; Tesla's committee dissolved, advisers released. TSLA -10.4% Monday; Nasdaq-100 -1.64%. A valuation disagreement at the largest registered principal, not a financing event",
+   "source": "SEC EDGAR (Tesla 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Tesla-SpaceX combination talks end over valuation; TSLA -10%",
+   "candidate_dial": "K-capex / equity lens (a registered principal's valuation could not be agreed by two insider committees - a valuation-discipline reading for the SPCX fork, not a capex or credit event)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-08",
+   "name": "Memory lane reading, Tue 8 Dec (Newsquawk Asia-Pac): Bernstein DOWNGRADED Micron (MU, registered supplier), expecting memory prices to peak within 12 months; the memory sector fell after Sam Altman said data-centre capacity constraints 'should ease'. A rating action and a narrative turn, not an LTA renegotiation or a capex cut - the LTA query itself returned nothing in gate",
+   "source": "Newsquawk Asia-Pac 8 Dec (stocknow mirror)",
+   "url": "https://stocknow.ai/en/breaking-news/wgyywj7kbd9drj7yivduxmoj/newsquawk-daily-asia-pac-opening-news-8th-december-2026",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Bernstein downgrades Micron on a memory-price peak within 12 months; Altman says capacity constraints should ease",
+   "candidate_dial": "K-capex (memory sub-dial: the first sell-side 'peak within 12 months' call on a registered supplier; a digestion-language reading, not an event)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-07",
+   "name": "UST 3-year auction, Mon 7 Dec: 4.819% high vs 4.827% WI = STOP-THROUGH 0.8 bp; b/c 2.74 (from 2.53); indirects 70.2%, largest since April; dealers 7.9%. Tue 8 Dec 30y JGB: b/c 4.33x (from 3.36), tail 0.18 (from 0.35) - firm. Both auction-tail watch items passed WITHOUT a tail; 10y R (Tue) and 30y R (Thu) still ahead. 10y UST ~5.00-5.01% (7 Dec)",
+   "source": "helious.io + TheStreet + Newsquawk",
+   "url": "https://helious.io/news/auc-91282CSB8-2026-12-07/3-year-note-auction-strong",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "3y stops through 0.8 bp with 70% indirects; 30y JGB firm at 4.33x - no tail on either side",
+   "candidate_dial": "D-debt (auction dial: a NEGATIVE reading on the tail query - demand strong at 4.8% front-end yields; the orchestrator's >= 2 bp tail threshold not approached)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://pro.thestreet.com/stock-market-today/2026-12-07#update-wp:36720",
+    "https://stocknow.ai/en/breaking-news/rkf31bll7c6pf15msxn8uoiu/newsquawk-daily-us-opening-news-8th-december-2026"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "hit",
+   "note": "BKV 8-K withdrawal (secwatch) FETCHED - in gate; Chicago STSC (Bond Buyer) fetched - Nov 2025, discarded; NYC Mamdani (Mar 2026), Pretium CMBS (Apr 2025), SoftBank USD 11.1bn, Paramount Skydance USD 30bn (tightened, not pulled) stale/not in gate; note.com Japan report fetched for the calendar."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "Blackstone BCRED 'fewer withdrawal requests' (4 Dec, mymixfm/wisevoter/wtvbam) - a LOWER-redemption story, already recorded 12-05; investinglive Apollo explainer, BDC-gates explainers, crowdfundedwealth Q4 tender calendar undated; no new gating in gate."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "BI neocloud -40% (chipdispatch/time.news/shattered) recorded 12-07, not repeated; letsdatascience MSFT 170bn (28 Oct) stale; cxotoday 'chip shortage to glut' research note undated, not fetched; ASML -3.28% 4 Dec pre-gate. Bernstein MU downgrade recorded as a reading from the Newsquawk fetch."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "i10x weekly (Cognition, Baseten, Discovery Loop to 6 Dec), agenccy 'USD 3.14bn across 101 rounds' tracker, White Circle USD 60m (8 Dec, an up-round) - no repricing named; ceoeconomy 'Cognition and ElevenLabs seek sharply higher valuations' (WSJ) is the opposite sign, not fetched."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "same set as 12-07 (wukong123 Q4 note, Kioxia LTA concluded, Samsung-Apple 4-5y LTA 18 Nov, explainx 'sold out to 2029'); CXMT 'signed or negotiating' (vlsi.kr) undated; nothing in gate."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "strisker weekly (30 Nov-3 Dec) already read 12-07; TheValueist 5 Dec digest (Google Rincon GA land purchase - a launch, not a deferral) not fetched; AWS '750 MW unlocked' (kucoin) is an acceleration; zerohedge 'half of 2026 DCs cancelled or delayed' undated."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "no tail: the in-gate 3y STOPPED THROUGH (recorded as a negative reading from the calendar search); cryptobriefing 10y 'highest tail since Feb' and roic 7y tail (25 Nov) are pre-gate; schedule pages otherwise."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "BIS Quarterly Review December 2026 (bis.org PDF) surfaced - a dated publication, not fetched; ECB FSR Nov-26, Robeco French-stress note (Nov), Globe and Mail 'bond storm passing', martyau79 7 Dec (fetched: 10y UST 5.01%, no sovereign item) - nothing in gate; 30y JGB firm (calendar file)."
+  }
+ ],
+ "discarded": [
+  "Chicago Sales Tax Securitization USD 454m 'falls flat' - Bond Buyer 21 Nov 2025",
+  "Paramount Skydance USD 30bn bond sale 'tightens spreads' - a strong deal, not a pull; date not checked",
+  "BCRED 'fewer withdrawal requests' (4 Dec) - lower redemptions, already recorded 12-05",
+  "investinglive Japan 30y 'weakens, 3.14x' - January 2026 auction (URL 20260108)",
+  "martyau79 7 Dec geopolitical note - CES Intelligence war-risk 6-10% band and PGSA non-compliance list 273 used in the standoff file; no financial-event hit",
+  "BIS Quarterly Review Dec 2026 - a publication, not an event; not fetched"
+ ]
+}
