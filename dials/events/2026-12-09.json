@@ -1,0 +1,110 @@
+{
+ "group": "events",
+ "run_at": "2026-12-09T05:10:00-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), one-session gate (Tue 8 Dec). Hits: 10y auction STOP-THROUGH 0.9 bp (auction-tail query NEGATIVE, second day); sedaily 9 Dec relay - Bernstein halves Samsung/SK hynix targets, Oracle CDS record 384.87 bp (readings). No pulled/downsized deal, no new fund gate, no principal capex cut, no repriced lab round, no LTA renegotiation, no GW deferral, no sovereign stress item in gate. The 'Microsoft cuts 2026 capex to USD 170bn' headline that surfaced is the 28 Oct FQ1 call item - stale. Not in hand: weekly IG/HY totals.",
+ "gate": {
+  "since": "2026-12-08T05:10:34-07:00",
+  "last_as_of": "2026-12-08",
+  "tolerance_days": 2,
+  "note": "New = Tue 8 Dec ~12:10Z through Wed 9 Dec ~12:10Z. tolerance_days 2 -> late window back to 6 Dec."
+ },
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "everhint 7 Dec evening update FETCHED - only the Tesla/SpaceX collapse (recorded 12-08) and a Fitch Chicago muni downgrade; NYC Mamdani (Mar 2026), Pretium CMBS (Apr 2025), SoftBank USD 11.1bn, Paramount Skydance (tightened) stale; nothing new in gate."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "investinglive Apollo Debt Solutions explainer FETCHED - undated (image dated Mar 2026), 'third straight quarter' of ~5% cap vs ~15% requests - context, not an in-gate gating; BCRED lower redemptions (4 Dec) already recorded; SEC 497 filing not fetched."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "hit",
+   "note": "sedaily 9 Dec FETCHED (target cuts, Oracle CDS record); longbridge/Wallstreetcn 8 Dec 01:27 FETCHED (BI neocloud cut detail - already recorded 12-07); letsdatascience 'Microsoft cuts 2026 capex forecast to USD 170bn' FETCHED - 28 Oct 2026 (Hood, FQ1 call: ~170bn vs 175bn on 3P capacity delays) - stale, discarded; moomoo, cxotoday, time.news relays of the BI note."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "parsers.substack week of 1-7 Dec FETCHED - no repriced/down/pulled round; largest: Baseten USD 3bn at 30bn, Cognition USD 3bn, Discovery Loop USD 1.2bn seed, Core Scientific USD 1.125bn; agenccy/codew trackers not fetched."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "techstock01 (22 Nov) FETCHED - no renegotiation, LTA counts rising, NAND spot -20% in two weeks (TrendForce 17 Nov); wukong123, trendforce Samsung-Apple LTA (18 Nov), memorymarket Kioxia - prior gate."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "strisker weekly briefing 30 Nov-3 Dec FETCHED - local cancellations/moratoria (BluSky Mountain City, Amazon Sprigg Twp 1.3 GW stop-work urged, Orange County FL moratorium) - prior gate and zoning-level; zerohedge 'half of 2026 data centers delayed' undated; nothing in gate."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "hit",
+   "note": "10y stop-through (helious/TheStreet, 8 Dec) - a NEGATIVE reading recorded as a hit; cryptobriefing 'largest tail since Feb' FETCHED - 10 Nov, stale; roic 7y tail - 25 Nov, prior gate."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results undated or pre-gate (leprivatebanker gilts 11 Nov, SMM JGB, substack essays); no in-gate sovereign item. 30y JGB firm (8 Dec) recorded 12-08."
+  }
+ ],
+ "discarded": [
+  "Microsoft 'cuts 2026 capex forecast to USD 170bn' (letsdatascience) - 28 Oct 2026 FQ1 call item (Hood: ~170bn vs 175bn, 3P capacity delays); stale, not an in-gate hit",
+  "Fitch downgrade of Chicago (everhint 7 Dec) - municipal, not sovereign",
+  "Apollo Debt Solutions BDC proration - undated explainer, quarterly pattern already known",
+  "strisker local data-center moratoria - zoning, prior gate",
+  "cryptobriefing 10y 'largest tail since Feb' - 10 Nov auction",
+  "Bloomberg Intelligence neocloud capex cut - recorded 12-07, not re-counted"
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-08",
+   "name": "UST 10-year reopening, Tue 8 Dec: 4.977% high vs 4.986% WI = STOP-THROUGH 0.9 bp; b/c 2.64 (from 2.46); indirects 73.4%, directs 22.6% (avg 16.7%), dealers 4.0%. Second stop-through of the week (3y -0.8 bp Mon). The auction-tail watch item passed WITHOUT a tail on Fed eve; 30y reopening Thu 10 Dec still ahead. 10y 5.003% close",
+   "source": "helious.io + TheStreet",
+   "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "10y auction stops through 0.9 bp on Fed eve - no tail",
+   "candidate_dial": "D-term-premium / auction-tail (NEGATIVE reading: second consecutive stop-through; the orchestrator's tail rule is not triggered)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://pro.thestreet.com/stock-market-today/2026-12-08"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-09",
+   "name": "Memory / AI-capex lane reading, Wed 9 Dec KST (Seoul Economic Daily): six investment banks cut Samsung/SK hynix targets 'over the past month' - Bernstein Samsung 440,000 -> 230,000 won, SK hynix 2.7m -> 1.6m won; Bloomberg Intelligence 2027-30 neocloud capex forecast -40% (USD 1.27tn -> 754.8bn; Kasibhotla: 'financing and delivery constraints will limit new cloud expansion before 2030') - the BI cut itself was recorded 12-07; NEW in this relay: Oracle CDS 'surged to an all-time high of 384.87 basis points'. No principal (MSFT/GOOGL/META/AMZN/ORCL) cut its own capex guidance",
+   "source": "Seoul Economic Daily (AI-translated) + Longbridge/Wallstreetcn",
+   "url": "https://en.sedaily.com/economy/2026/12/09/wall-street-cuts-ai-capex-outlook-40-percent-slashes",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Bernstein halves Samsung/SK hynix targets; Oracle CDS at a record 384.87 bp; BI neocloud capex -40% (already recorded)",
+   "candidate_dial": "K-capex sell-side / D-credit ORCL (analyst forecast cuts and a CDS record - readings, not a principal capex cut; the orchestrator decides whether the ORCL CDS level clears a credit-event bar)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "Oracle CDS figure is from an AI-translated relay; not independently printed in gate",
+   "other_urls": [
+    "https://longbridge.com/en/news/307937793"
+   ]
+  }
+ ]
+}

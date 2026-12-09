@@ -1,0 +1,181 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-09T05:10:00-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "10y auction Tue 8 Dec: 4.977% high, STOPPED THROUGH 0.9 bp vs 4.986% WI, b/c 2.64 (from 2.46), indirects 73.4%, directs 22.6%, dealers 4.0% - no tail; 10y closed 5.003%. NVDA 10-Q: NOT FILED as of Tue 20:25 PT; deadline is TODAY Wed 9 Dec; Semafor - second delay possible (directors want more time). No registered-ticker or AI-infra deal in gate; US IG tally absent (FOURTEENTH run); Oracle CDS ATH 384.87 bp (sedaily relay). Renaissance: only a USD 20m LibertyStream uplisting terms item (8 Dec); YTD totals still not printed. FOMC 14:00 ET today (hike ~95% priced), AVGO after close, 30y auction + CPI Thu, ORCL Mon 14 Dec (verified) - all after this run. Knesset vote possibly Thu 10 Dec (unverified sitting).",
+ "gate": {
+  "since": "2026-12-08T05:10:34-07:00",
+  "last_as_of": "2026-12-08",
+  "tolerance_days": 2,
+  "note": "New = Tue 8 Dec ~12:10Z through Wed 9 Dec ~12:10Z (one US session, Tue 8 Dec)."
+ },
+ "sources": [
+  {
+   "query": "Treasury 10-year note auction results December 8 2026 high yield tail bid-to-cover indirects (extended)",
+   "result": "hit",
+   "note": "helious FETCHED (4.977%, stop-through 0.9, 2.64, 73.4/22.6/4.0); TheStreet FETCHED (WI 4.986%); financialmarkets.com FETCHED (closes, Fed odds); investinglive, tradingview, tokenpost, rttnews, fixedincomenews not fetched."
+  },
+  {
+   "query": "Nvidia 10-Q filed December 9 2026 board directors delay NT 10-Q deadline (extended)",
+   "result": "hit",
+   "note": "Yahoo/Investing.com 8 Dec 20:25 PT FETCHED - not filed, second delay possible; fourweekmba, stockanalysis (4 Dec), SEC exhibits are prior quarters."
+  },
+  {
+   "query": "Nvidia 10-Q latest news today quarterly report filing Huang investigation material weakness (extended)",
+   "result": "no hit",
+   "note": "Only old SEC exhibit pages and the 4 Dec delay story; nothing dated 9 Dec."
+  },
+  {
+   "query": "investment grade bond sale December 8 2026 priced tranches order book data center OR hyperscaler OR Oracle OR Meta OR Alphabet OR Amazon OR CoreWeave (extended)",
+   "result": "no hit",
+   "note": "vervebrief 7 Dec FETCHED (no deal 7-9 Dec; YTD totals); Meta USD 25bn (Oct 2025), Defiance AIBN ETF launch, Apollo liquidity piece, Oracle spread pieces undated/older; no in-gate deal."
+  },
+  {
+   "query": "Renaissance Capital IPO week ahead December 2026 US IPO calendar priced (extended)",
+   "result": "hit",
+   "note": "News index FETCHED (8 Dec LibertyStream uplisting terms only); 'IPO market kicks off final stretch of 2026 with a quiet week' edition not fetched (title only; likely 4 Dec)."
+  }
+ ],
+ "discarded": [
+  "cryptobriefing '10-year auction... highest yield tail since Feb' - 10 Nov 2026 auction, stale",
+  "investinglive '10-year at 4.683%' - older auction",
+  "tradersagency/business-standard Meta USD 25bn bond sale - Oct 2025",
+  "Bloomberg Intelligence neocloud capex cut (7 Dec) - already recorded in events 12-07; sedaily 9 Dec is a relay",
+  "wisevoter/Bloomberg bank Q4 dates (JPM 8 Dec etc.) - still unreconciled; not repeated"
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-08",
+   "name": "UST 10-year note auction (reopening), Tue 8 Dec 13:00 ET, USD 39bn: high yield 4.977% vs 4.986% when-issued = STOP-THROUGH of 0.9 bp (no tail); bid-to-cover 2.64 (Nov 2.46; avg 2.60); indirects 73.4% (avg 76.2%), directs 22.6% (avg 16.7%), dealers 4.0% (avg 7.1%). helious verdict 'in line'; fixedincomenews: 'direct bidders step up before Fed decision'. 10y closed 5.003% (Cboe 3pm; Mon 5.005%), 30y 5.367%, 5y 4.837%. 30y bond reopening Thu 10 Dec 13:00 ET - next watch item",
+   "source": "helious.io + TheStreet + financialmarkets.com",
+   "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "ust.10y_auction_tail_bp",
+   "value": -0.9,
+   "unit": "bp (negative = stop-through)",
+   "period_end": "2026-12-08",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://pro.thestreet.com/stock-market-today/2026-12-08",
+    "https://www.financialmarkets.com/article/the-10-year-yield-slipped-back-under-5-on-fed-eve-homebuilders-fell-anyway"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-08",
+   "name": "NVDA 10-Q (FQ3 FY2027) under the one-time NT 10-Q extension - deadline TODAY Wed 9 Dec. As of Tue 8 Dec 20:25 PT (Investing.com via Yahoo) NOT FILED; Semafor: some directors prefer more time, 'a second delay is possible'; disclosed control language: senior management 'failed to set an appropriate tone at the top', relationships not reported per the Code of Conduct; Megaspeed reclassification scenarios (Semafor). Filing or a second NT would land after this run - next run reads EDGAR",
+   "source": "Investing.com via Yahoo Finance + Semafor relay",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html",
+   "fetched_how": "search-surfaced",
+   "status": "partial",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "deadline verified from the NT 10-Q rule (5 calendar days from 4 Dec); filing status unverified at run time",
+   "ticker_or_release": "NVDA 10-Q FQ3 FY2027",
+   "datetime": "2026-12-09 (NT 10-Q extended deadline)",
+   "verified": true,
+   "other_urls": [
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-08",
+   "name": "US IG new-issue volume, Tue 8 Dec: no daily or weekly tally in any fetched page - FOURTEENTH run. No registered-ticker or AI-infrastructure bond or equity deal priced in gate surfaced (one extended search). Context readings in gate: Oracle CDS 'surged to an all-time high of 384.87 bp' (sedaily 9 Dec, Bernstein/BI piece); vervebrief (7 Dec) YTD hyperscaler SEC-registered bonds USD 288.6bn from five builders (Yield Theory, 3 Dec) / USD 279bn (LSEG via Reuters, 2 Dec); CoreWeave Meta-backed loan SOFR+300 at 98.75 (IFR 5 Dec; recorded 12-07)",
+   "source": "vervebrief + sedaily (context)",
+   "url": "https://www.vervebrief.com/2026/12/the-borrowing-bill-what-420-billion-of.html",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "ig.daily_volume",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-12-08",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no tally; no new deal",
+   "other_urls": [
+    "https://en.sedaily.com/economy/2026/12/09/wall-street-cuts-ai-capex-outlook-40-percent-slashes"
+   ]
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-08",
+   "name": "Renaissance IPO calendar, week of 7 Dec: News index read 9 Dec - one item dated 8 Dec: 'Lithium extraction tech developer LibertyStream Infrastructure Partners sets terms for $20 million Nasdaq uplisting'; no pricing, no new filing, no Week Ahead edition beyond 4 Dec ('no IPOs scheduled'). YTD count and proceeds still not printed on the index",
+   "source": "Renaissance Capital (IPO-Center/News index)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News",
+   "fetched_how": "search-surfaced",
+   "status": "partial",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "micro-cap uplisting only; YTD totals chart-only",
+   "size": "USD 20m (terms set, uplisting)",
+   "priced": false
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-03",
+   "name": "FOMC Dec 2026: statement Wed 9 Dec 14:00 ET, SEP, presser 14:30 - carried verified (Fed calendar). Futures price a hike ~95% (financialmarkets.com, 8 Dec close). Same day: AVGO FQ4 after close (carried verified 11-16), NVDA 10-Q deadline, EIA weekly. CPI Thu 10 Dec 08:30 ET (verified 12-07, bls.gov); 30y auction Thu 10 Dec 13:00 ET; ORCL Mon 14 Dec after close (verified 12-08); Knesset confidence vote possibly Thu 10 Dec, deadline Mon 14 Dec",
+   "source": "Federal Reserve calendar (carried) + financialmarkets.com",
+   "url": "https://www.financialmarkets.com/article/the-10-year-yield-slipped-back-under-5-on-fed-eve-homebuilders-fell-anyway",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "verification carried from the 12-03 read of federalreserve.gov; no change",
+   "ticker_or_release": "FOMC Dec 2026",
+   "datetime": "2026-12-09 14:00 ET statement; 14:30 presser",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-08",
+   "name": "Israel: Knesset confidence vote on the Eisenkot government - 'could take place as early as Thursday' 10 Dec (World Israel News, Tue); statutory deadline Mon 14 Dec. Not an announced sitting",
+   "source": "World Israel News",
+   "url": "https://worldisraelnews.com/israeli-minister-trump-urged-eisenkot-to-hold-off-on-forming-govt-in-order-to-strike-iran/",
+   "fetched_how": "search-surfaced",
+   "status": "partial",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "Knesset confidence vote (Eisenkot)",
+   "datetime": "2026-12-10 possible; by 2026-12-14",
+   "verified": false
+  }
+ ]
+}
