@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-08T07:52:10Z",
+ "run_utc": "2026-12-08T23:59:51Z",
  "ok": [
   "fred:DGS2",
   "fred:DGS5",
@@ -17,8 +17,6 @@
   "fred:BAMLH0A1HYBB",
   "fred:BAMLH0A2HYB",
   "fred:BAMLH0A3HYC",
-  "fred:ICSA",
-  "fred:CCSA",
   "fred:CPIAUCSL",
   "fred:CPILFESL",
   "fred:UNRATE",
@@ -138,6 +136,8 @@
   "eia"
  ],
  "failed": {
+  "fred:ICSA": "HTTPError: HTTP Error 500: Internal Server Error",
+  "fred:CCSA": "HTTPError: HTTP Error 500: Internal Server Error",
   "options:SPY": "HTTPError: HTTP Error 403: Forbidden",
   "options:QQQ": "HTTPError: HTTP Error 403: Forbidden",
   "options:RSP": "HTTPError: HTTP Error 403: Forbidden",
