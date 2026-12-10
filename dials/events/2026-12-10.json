@@ -1,0 +1,128 @@
+{
+ "group": "events",
+ "run_at": "2026-12-10T05:10:44-07:00",
+ "run_weekday": "Thu",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), one-session gate (Wed 9 Dec). HITS: (1) NSCALE PAUSES the USD 45bn Anthropic Monarch campus over unsecured financing - Nvidia credit-backstop talks slow, IPO pushed to 2027, Anyscale USD 1.65bn deal dropped, financing 'Q1 2027'; Nasdaq futures -1.3/-1.5%, neoclouds -1.5 to -4% pre-market (candidate: pulled deal / GW deferral / capex-credit fuse; not a hyperscaler); (2) NVDA 10-Q filed on deadline with material weaknesses (governance, not a sweep category); (3) 3y auction stop-through 0.8 bp (7 Dec, late: true, negative reading). No new fund gate, no principal capex cut, no repriced lab round, no LTA renegotiation, no sovereign stress item in gate. Not in hand: weekly IG/HY totals; 30y auction and CPI land after this run.",
+ "gate": {
+  "since": "2026-12-09T05:10:00-07:00",
+  "last_as_of": "2026-12-09",
+  "tolerance_days": 2,
+  "note": "New = Wed 9 Dec ~12:10Z through Thu 10 Dec ~12:10Z. tolerance_days 2 -> late window back to 7 Dec."
+ },
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "Au79 9 Dec FETCHED - no pulled/downsized deal (auction and credit-spread readings only); bondbuyer Chicago STSC / NYC Mamdani, Pretium CMBS, SoftBank, Paramount - prior gate or 2025; closinglook 4 Dec prior gate."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "SEC 497 (Roundhill UNH WeeklyPay ETF) FETCHED - a 27 Nov liquidation notice (closes to creations 9 Dec, liquidates 16 Dec), not a gating; BCRED lower redemptions (4 Dec) recorded; angelinvestorsnetwork/whitesecurities explainers undated."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "hit",
+   "note": "The in-gate hit came from the P8 sweep, not this query: NSCALE Monarch pause (coindesk, stockanalysis, Bloomberg via swissinfo, investing.com, Yahoo - all FETCHED). This query returned the stale Microsoft 170bn item (28 Oct), the BI neocloud -40% note (recorded 12-07), futuresearch, useluminix, cxotoday - nothing new."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "agenccy December tracker (USD 3.14bn / 101 rounds), Tacit Labs USD 48m A, World Mechanics USD 30m pre-seed, LiteLLM USD 24.7m - no repriced/down round. Nscale dropping the Anyscale USD 1.65bn acquisition is an M&A withdrawal, carried inside the Nscale hit."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "wukong123 Q4 memory-expert note, edaily five-year contract, trendforce Samsung-Apple LTA (18 Nov), memorymarket Kioxia, explainx 'sold out to 2029' - no renegotiation dated in gate."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "hit",
+   "note": "The Nscale Monarch pause is the in-gate GW-deferral candidate (capacity in GW not printed; Bloomberg: >=USD 30bn to complete). Query results themselves (comparethecloud UK queue, tech-insider 7 GW, zerohedge 'half delayed', aidatacenterinsights changelog) undated or prior gate."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "hit",
+   "note": "Au79 9 Dec FETCHED: 3y (7 Dec) STOP-THROUGH 0.8 bp (negative reading, recorded as a hit); 10y stop-through recorded 12-09; 30y today after this run. cryptobriefing (10 Nov) and roic 7y (25 Nov) stale."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "Yahoo/Bloomberg 'French debt lost more than any other major bond market' FETCHED - dated 8 Dec (prior gate; OAT -10% USD terms YTD, OAT-Bund ~125 bp from 178 peak, no December rating action); BIS QR Dec 2026 and ECB FSR are periodicals; UK 30y 5.57%, JGB 30y 3.90% (Au79) readings, no stress event."
+  }
+ ],
+ "discarded": [
+  "Roundhill UNH WeeklyPay ETF liquidation (SEC 497, 27 Nov) - fund closure, not a gate",
+  "French OAT underperformance piece (Bloomberg 8 Dec) - prior gate, no event",
+  "Microsoft 'cuts 2026 capex forecast to USD 170bn' - 28 Oct item, stale (third day surfacing)",
+  "Bloomberg Intelligence neocloud capex -40% - recorded 12-07",
+  "LPL 2027 big-six capex +54% estimate (Au79) - forecast, not an event",
+  "Au79 '10y stop-through 0.5 bp' - 0.9 bp (helious/TheStreet) already recorded 12-09"
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-09",
+   "name": "NSCALE pauses the USD 45bn Anthropic 'Monarch Compute Campus' (West Virginia) - company statement late Wed 9 Dec: a 'staged slowdown' while it arranges project financing ('work will pause in stages, there will not be an immediate sitewide stop'; critical crews stay for safety/compliance); full financing 'not yet secured and current market conditions are causing it to take more time'; financing now expected to close in Q1 2027, construction to resume after. Bloomberg: Nscale has had trouble securing a credit backstop from Nvidia (an investor) for a bridge loan; it scrapped/pushed its planned IPO to 2027 (confirmed days earlier); completing the campus costs >=USD 30bn. Same day Nscale dropped its USD 1.65bn acquisition of Anyscale. Anthropic's commitment: USD 45bn over six years, with an exit right if compute is delivered late. Reaction: Nasdaq 100 futures -1.3% to -1.5%, S&P futures -0.8%, chip ETF -1.9% overnight; pre-market CRWV -1.7/-2%, NBIS -1.5/-2%, IREN -1.5/-3%, APLD -0.5/-2%, NCLD ETF -4%, ORCL <-1%; AVGO +1.9% on its guide capped the chip loss. WSJ headline cited: 'Wall Street's AI Revival Is Running on Fumes'",
+   "source": "Nscale statement via stockanalysis + coindesk + Bloomberg (swissinfo) + investing.com",
+   "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Nscale pauses construction of its USD 45bn Anthropic data-centre campus over unsecured financing (Nvidia backstop talks slow, IPO pushed to 2027, Anyscale deal dropped); neoclouds and Nasdaq futures fall",
+   "candidate_dial": "capex-credit fuse / neocloud financing (a deferred ~USD 30-45bn project financing with an Nvidia guarantee that did not close, an IPO withdrawal and a dropped acquisition in one day - reads as a pulled deal and a GW deferral at once; the counterparty is a lab, not a registered principal, and Nscale is not a hyperscaler by the dashboard's definition - the orchestrator decides whether it is an event and which dial)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "hit, not scored. Capacity in GW not printed by any fetched source; the 'financing in Q1 2027' line is the company's and unverified",
+   "other_urls": [
+    "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+    "https://www.swissinfo.ch/eng/stocks-fall-as-nscale-highlights-ai-funding-strain:-markets-wrap/92516573",
+    "https://www.investing.com/news/stock-market-news/neocloud-stocks-fall-afterhours-as-nscale-delays-45-bln-anthropic-project-5078184",
+    "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-09",
+   "name": "NVDA 10-Q filed on the NT deadline (Wed 9 Dec) with MATERIAL WEAKNESSES in internal control: management 'failed to set an appropriate tone at the top'; prior ICFR conclusions and PwC's attestation 'should no longer be relied upon'; SEC, DOJ, Commerce and state reviews of Megaspeed, export controls, Huang's relationships and disclosures; grand-jury subpoena; board investigation since 8 Nov; class actions. No misstatement found; revenue 115.8bn for the quarter. A governance event, not a demand or capex event - the orchestrator decides whether it belongs on any dial (it was the gating item for the 'second delay' scenario, which did not happen)",
+   "source": "SEC EDGAR 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Nvidia files its delayed 10-Q on deadline, disclosing material weaknesses and multi-agency investigations; no second delay",
+   "candidate_dial": "governance / supplier confidence (registered supplier NVDA; not one of the eight sweep categories - recorded because the 12-09 calendar file carried the deadline as a watch item)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "hit, not scored; stock reaction not in hand"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-07",
+   "name": "UST 3-year note auction, Mon 7 Dec, USD 58bn: STOPPED THROUGH 0.8 bp at 4.819%, indirects 70.2% - a NEGATIVE reading for the auction-tail query, like Tuesday's 10y. Not recorded on 12-08/12-09 (the 3y was not surfaced then); inside the late window (tolerance 2 days from the 9 Dec gate), so recorded once with late: true. 30y USD 22bn reopening Thu 10 Dec 13:00 ET lands after this run",
+   "source": "Au79 Daily Market Intelligence (relay)",
+   "url": "https://martyau79.substack.com/p/09dec2026-au79-daily-market-intelligence",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "3y auction stops through 0.8 bp (7 Dec) - no tail; third consecutive coupon stop-through this week (3y, 10y)",
+   "candidate_dial": "Treasury auction tail (negative reading: demand strong on Fed-hike eve; secondary relay, not Treasury's results page)",
+   "candidate_tell": null,
+   "late": true,
+   "note": "late flag: dated 7 Dec, found 10 Dec; secondary source"
+  }
+ ]
+}

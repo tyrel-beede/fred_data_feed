@@ -1,0 +1,272 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-10T05:10:44-07:00",
+ "run_weekday": "Thu",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "FOMC DONE: +25 bp to 4.00-4.25%, 12-0, dots two more hikes in 2027, Warsh presser; 10y 4.94-4.96. AVGO FQ4: revenue 35.4bn (+97%), AI semis 22.3bn (+245%), Q1 guide 38.7bn / AI 26.0bn, FY27 AI guide raised to 125bn; +1.9% pre-market. NVDA 10-Q FILED Wed 9 Dec on the NT deadline (no second delay): material weaknesses ('tone at the top'), prior ICFR and PwC reports no longer reliable, SEC/DOJ/Commerce/states reviewing Megaspeed etc. NSCALE paused the USD 45bn Anthropic Monarch campus after the close (financing not secured, Nvidia bridge-loan guarantee talks slow, IPO pushed to 2027, Anyscale deal dropped; financing now 'Q1 2027') - Nasdaq futures -1.3/-1.5%, neoclouds -1.5 to -4% pre-market; recorded as an events hit. No registered-ticker or AI-infra deal in gate; US IG tally absent (FIFTEENTH run). Renaissance: nothing dated 9-10 Dec; YTD totals still not printed. 3y auction (7 Dec) stop-through 0.8 bp added from Au79. ORCL Mon 14 Dec re-verified. CPI 08:30 ET and 30y auction 13:00 ET today, Knesset vote 17:30 local today - all after this run.",
+ "gate": {
+  "since": "2026-12-09T05:10:00-07:00",
+  "last_as_of": "2026-12-08",
+  "tolerance_days": 2,
+  "note": "New = Wed 9 Dec ~12:10Z through Thu 10 Dec ~12:10Z (one US session, Wed 9 Dec: FOMC, AVGO after close, NVDA 10-Q filed, Nscale pause after close)."
+ },
+ "sources": [
+  {
+   "query": "FOMC decision December 9 2026 rate hike statement Powell press conference dot plot (extended)",
+   "result": "hit",
+   "note": "federalreserve.gov statement PDF FETCHED (official: +25 bp to 4.00-4.25, 12-0); longbridge FETCHED (SEP/dots, Warsh presser, market reaction); foxbusiness, CNBC live, chase, fxbrokertrust, piqmarkets not fetched."
+  },
+  {
+   "query": "Broadcom AVGO fiscal Q4 2026 earnings results December 9 2026 AI revenue guidance (extended)",
+   "result": "hit",
+   "note": "SEC 8-K ex99 (avgo-11012026) FETCHED (official figures); Yahoo call highlights FETCHED (FY27 AI guide 125bn, RVG support ~50bn); CNBC client_error; benzinga/stockanalysis transcripts, investors.broadcom.com not fetched."
+  },
+  {
+   "query": "Nvidia 10-Q filed December 9 2026 OR second delay NT 10-Q SEC (extended)",
+   "result": "hit",
+   "note": "SEC 10-Q nvda-20261025.htm FETCHED in three passes (cover, Item 4, risk factors, signature dated 9 Dec 2026 - Kress); CNBC 'files delayed 10-Q' client_error."
+  },
+  {
+   "query": "Nvidia files delayed 10-Q December 9 2026 material weakness shares reaction Huang (extended)",
+   "result": "hit",
+   "note": "Only SEC exhibits, the 4 Dec stockanalysis delay piece and the CNBC piece (unreadable); stock reaction not in hand."
+  },
+  {
+   "query": "Nscale pause AI trade stocks December 10 2026 (extended)",
+   "result": "hit",
+   "note": "Yahoo/GuruFocus FETCHED; investing.com FETCHED (second try); Bloomberg wrap via swissinfo FETCHED (Nvidia credit backstop, IPO scrapped, futures); coindesk FETCHED (Anyscale USD 1.65bn deal dropped, Q1-27 financing, IPO pushed); stockanalysis FETCHED (staged slowdown statement, Bloomberg >=30bn to finish, Nvidia bridge-loan guarantee talks); investinglive server_error; gazewire (AI-synthesised) low value."
+  },
+  {
+   "query": "investment grade bond sale priced December 9 2026 tranches order book data center hyperscaler Oracle Meta Alphabet Amazon CoreWeave (extended)",
+   "result": "no hit",
+   "note": "All results undated or older (Meta Oct-25, Defiance AIBN, vervebrief 7 Dec recorded, yieldtheory tracker, marketscreener 2026 outlook); no deal priced 9 Dec surfaced; no IG daily tally (FIFTEENTH run)."
+  },
+  {
+   "query": "Renaissance Capital IPO week ahead December 2026 US IPO calendar priced (extended)",
+   "result": "partial",
+   "note": "News index FETCHED (no item dated 9-10 Dec; latest 8 Dec LibertyStream); 'Calendar looks muted as the 2026 IPO window narrows' FETCHED - dated 4 Dec: no IPOs scheduled; SB Energy, Aggreko, Wella, Tailored Brands on file; DayOne and Nscale 'looking to early 2027'; YTD totals not printed (IPO Index +2.1% YTD at 3 Dec)."
+  },
+  {
+   "query": "Oracle earnings date December 2026 fiscal Q2 2027 results investor relations (extended)",
+   "result": "hit",
+   "note": "PR Newswire via Yahoo FETCHED (7 Dec release: Mon 14 Dec after close, call 16:00 CT) - re-verified; SEC 8-Ks are prior quarters."
+  },
+  {
+   "query": "Treasury auction tail December 2026 (extended)",
+   "result": "hit",
+   "note": "Au79 9 Dec FETCHED: 3y (Mon 7 Dec) USD 58bn stopped through 0.8 bp at 4.819%, indirects 70.2%; 10y stop-through quoted as 0.5 bp (vs 0.9 recorded 12-09 from helious/TheStreet - WI source difference, both stop-throughs); 30y USD 22bn reopening Thu 10 Dec 13:00 ET (author base case within 1.0 bp of ~5.38% WI); 20y/FRN/TIPS 22-23 Dec; 2/5/7y 28-29 Dec; USD 119bn coupon settlement Tue 15 Dec."
+  }
+ ],
+ "discarded": [
+  "primexbt/commodity-board Brent settles - standoff file",
+  "Au79 '10y stop-through 0.5 bp' - helious/TheStreet 0.9 bp recorded 12-09 stands (WI snapshot differs); not re-recorded",
+  "Nscale 'ANT +1.48%' ticker widgets on Yahoo/investing.com - untimed, contradict the body",
+  "gazewire Nscale piece - AI-synthesised aggregator, no primary detail",
+  "Au79 LPL '2027 big-six capex USD 1.44tn (+54%)' - strategist estimate, not an event"
+ ],
+ "items": [
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-09",
+   "name": "FOMC Dec 2026 - DONE Wed 9 Dec 14:00 ET: +25 bp to 4.00-4.25% (second hike), vote 12-0, no dissents. Statement: activity 'expanding at a strong pace', 'productivity growth is strong and capital investment is robust', 'inflation remains elevated', 'today's policy action will help support a timely return of inflation to the Committee's 2 percent goal'; ample-reserves regime continues (bill purchases when appropriate). IORB 4.15%, SRF 4.25%, ON RRP 4.00%, primary credit 4.25% from 10 Dec. SEP (longbridge): 2027 median two more hikes (9 of 18 at two, 8 at three, 1 at two cuts), 2028 two cuts, 2029 one cut; longer-run 3.4% (+0.2); GDP 2026 2.9% (+0.6), 2027 2.5%; PCE 2026 3.7%, 2027 2.4%; core PCE 2026 3.3%, 2027 2.7%; unemployment 4.2% through 2029. Chair Warsh presser: 'second withdrawal of accommodation', action stops only when underlying inflation is 'clearly and sufficiently moving toward the target', 'independent does not mean isolated', working groups report from January. Reaction (Beijing 05:25): 10y flat 4.96%, 2y +2 bp 4.80%, DXY 104.6, gold +1.3% 3,861.8; Thu 09:00Z 10y 4.94%",
+   "source": "Federal Reserve (statement PDF) + longbridge",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "statement read from federalreserve.gov; SEP figures from a secondary relay (the SEP PDF was not fetched)",
+   "ticker_or_release": "FOMC Dec 2026",
+   "datetime": "2026-12-09 14:00 ET (done)",
+   "verified": true,
+   "other_urls": [
+    "https://longbridge.com/en/news/308284553"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-09",
+   "name": "AVGO FQ4 FY2026 (quarter ended 1 Nov) - REPORTED Wed 9 Dec after close (SEC 8-K ex99): revenue 35.4bn (+97% y/y; guide 34.8bn), GAAP EPS 3.22 / non-GAAP 3.91; AI semiconductor revenue 22.3bn (+245%, 63% of revenue); semis 26.5bn (+140%), software 8.9bn (+28%); FCF 13.3bn (38%; capex 0.9bn); dividend 0.72 (+11%). Q1 FY27 guide: revenue ~38.7bn (+100%), AI semis 26.0bn (+209%), non-GAAP op margin ~66%. Call: FY2027 AI revenue guide RAISED to 125bn from 115bn; XPU customers 3 (2026) -> 4 (2027) -> >=5 next-gen (2028); residual-value-guarantee support to two customers could reach ~50bn by end-FY27. Stock +1.9% Thu pre-market (Bloomberg) - capped the chip-ETF -1.9% on Nscale",
+   "source": "SEC 8-K exhibit 99 + Yahoo/GuruFocus call highlights + Bloomberg wrap",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "AVGO FQ4 FY2026",
+   "datetime": "2026-12-09 after close (done)",
+   "verified": true,
+   "other_urls": [
+    "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html",
+    "https://www.swissinfo.ch/eng/stocks-fall-as-nscale-highlights-ai-funding-strain:-markets-wrap/92516573"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-09",
+   "name": "NVDA 10-Q (FQ3 FY2027, quarter ended 25 Oct) - FILED Wed 9 Dec 2026 (signed Colette Kress, dated 9 Dec; accession 0001045810-26-000101) on the NT 10-Q deadline - no second delay. Revenue 115,844m (vs 57,006m). Item 4: MATERIAL WEAKNESSES - senior management 'failed to set an appropriate tone at the top' and did not report relationships under the Code of Conduct; hotline reports on a former executive not escalated; prior ICFR conclusions (10-K FY26, Q1, Q2) and PwC's ICFR report 'should no longer be relied upon'; no misstatement found; remediation (Chief Compliance Officer, training) timing uncertain. Risk factors: SEC, DOJ, Commerce and multiple state authorities reviewing Megaspeed, export-control compliance, Huang's relationships, internal controls and disclosures; grand-jury subpoena (NDCA, Dec 2025) on Megaspeed; congressional inquiries incl. whether the CEO was a foreign-intelligence target; board investigation since 8 Nov 2026 (Huang / former Megaspeed executive; Puri / former Super Micro sales leader); securities class actions and derivative suits Nov-Dec 2026. Stock reaction not in hand",
+   "source": "SEC EDGAR 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "read directly from EDGAR; CNBC piece unreadable",
+   "ticker_or_release": "NVDA 10-Q FQ3 FY2027",
+   "datetime": "2026-12-09 (filed)",
+   "verified": true
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-09",
+   "name": "US IG new-issue volume, Wed 9 Dec (Fed day): no daily or weekly tally in any fetched page - FIFTEENTH run; no registered-ticker or AI-infrastructure bond or equity deal priced in gate surfaced. Credit context (Au79): HY OAS 3.48% (3 Dec, -20 bp from late Nov), IG OAS 0.94% (4 Dec); BNEF/IEA (7 Dec): USD 1.8tn cumulative data-centre financing, 56% of colocation capital from private credit, >=USD 1tn of data-centre debt maturing in five years, neocloud 2029-30 refinancing wall. NEOCLOUD FINANCING EVENT after the close: Nscale paused its USD 45bn Anthropic Monarch campus (West Virginia) - financing 'not yet secured', Nvidia bridge-loan guarantee talks slower than expected, IPO pushed to 2027, Anyscale USD 1.65bn acquisition dropped; financing now expected Q1 2027 (full hit in events file)",
+   "source": "Au79 + stockanalysis + coindesk",
+   "url": "https://martyau79.substack.com/p/09dec2026-au79-daily-market-intelligence",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "ig.daily_volume",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-12-09",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no tally; no new deal; the Nscale item is a pulled/deferred financing, recorded in events",
+   "other_urls": [
+    "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+    "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
+   ]
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-09",
+   "name": "Renaissance IPO calendar: News index read 9 Dec 12:36Z - no item dated 9-10 Dec (latest 8 Dec LibertyStream USD 20m uplisting terms). Week Ahead (4 Dec): no IPOs scheduled; on file SB Energy, Aggreko, Wella, Tailored Brands; DayOne Data Centers and NSCALE 'looking to early 2027' - Nscale confirmed Wed it pushed its IPO to next year (coindesk). YTD count/proceeds still not printed; Renaissance IPO Index +2.1% YTD (3 Dec) vs S&P +9.1%",
+   "source": "Renaissance Capital (IPO-Center/News + Week Ahead 4 Dec) + coindesk",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/123011/us-ipo-week-ahead-calendar-looks-muted-as-the-2026-ipo-window-narrows",
+   "fetched_how": "search-surfaced",
+   "status": "partial",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no pricing in gate; Nscale IPO deferral is an IPO-calendar item as well as an events hit",
+   "size": null,
+   "priced": false,
+   "other_urls": [
+    "https://www.renaissancecapital.com/IPO-Center/News",
+    "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-07",
+   "name": "UST 3-year note auction, Mon 7 Dec, USD 58bn: stopped through 0.8 bp at 4.819%, indirects 70.2% (Au79 relay; not recorded 12-08/12-09). 10y Tue 8 Dec stop-through recorded 12-09 (0.9 bp helious; Au79 says 0.5). Next: 30y bond reopening Thu 10 Dec 13:00 ET, USD 22bn (5.375% Nov-2056s), WI ~5.38%; 20y, 2y FRN, 5y TIPS 22-23 Dec; 2y 69bn / 5y 70bn / 7y 44bn 28-29 Dec; USD 119bn coupon settlement Tue 15 Dec. Closes Wed: 10y ~4.96-5.03, 30y 5.35-5.38; UK 30y 5.57%, JGB 30y 3.90%; BoJ 18 Dec hike to 1.50% reported (Kyodo)",
+   "source": "Au79 Daily Market Intelligence (relay)",
+   "url": "https://martyau79.substack.com/p/09dec2026-au79-daily-market-intelligence",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "ust.3y_auction_tail_bp",
+   "value": -0.8,
+   "unit": "bp (negative = stop-through)",
+   "period_end": "2026-12-07",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "secondary relay; 30y result lands after this run"
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-07",
+   "name": "ORCL FQ2 FY2027: Mon 14 Dec 2026 after market close, call 16:00 CT - re-verified (PR Newswire release 7 Dec). Inside ten days: verified",
+   "source": "Oracle via PR Newswire / Yahoo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "company press release relay; oracle.com/investor not fetched",
+   "ticker_or_release": "ORCL FQ2 FY2027",
+   "datetime": "2026-12-14 after close; call 16:00 CT",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-09",
+   "name": "Scheduled releases inside six weeks (carried verified unless noted): CPI Nov Thu 10 Dec 08:30 ET (bls.gov, verified 12-07) - after this run; 30y auction Thu 10 Dec 13:00 ET (Treasury tentative schedule, carried) - after this run; IEA OMR Fri 11 Dec; ORCL Mon 14 Dec (verified); coupon settlement Tue 15 Dec; BoJ Fri 18 Dec (Kyodo: hike to 1.50%, unverified); 20y Tue 22 Dec / 2y FRN + 5y TIPS Wed 23 Dec; 2y/5y/7y Mon-Tue 28-29 Dec (Au79 relay, unverified against treasury.gov this run); FOMC next Jan 27-28 2027 (Fed calendar, carried). Knesset vote Thu 10 Dec 17:30 local (Al Jazeera/ToI - verified sitting, not an official page: verified false)",
+   "source": "Au79 + Al Jazeera + carried verifications",
+   "url": "https://martyau79.substack.com/p/09dec2026-au79-daily-market-intelligence",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "aggregator dates for the late-December auctions and BoJ; official pages not re-read this run",
+   "ticker_or_release": "release calendar (6 weeks)",
+   "datetime": "see item",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-10",
+   "name": "Israel: Knesset confidence vote on the Eisenkot government - Thu 10 Dec, session opens 17:30 local (15:30Z), vote not before 20:00 local, likely much later (Times of Israel 12:05 local). Result lands after this run",
+   "source": "Al Jazeera + Times of Israel",
+   "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "Knesset confidence vote (Eisenkot)",
+   "datetime": "2026-12-10 17:30 local session; vote >=20:00 local",
+   "verified": false,
+   "other_urls": [
+    "https://www.timesofisrael.com/liveblog_entry/knesset-session-to-approve-new-government-set-to-last-late-into-the-night/"
+   ]
+  }
+ ]
+}
