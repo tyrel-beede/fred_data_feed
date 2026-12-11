@@ -1,0 +1,312 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-11T05:10:00-07:00",
+ "run_weekday": "Fri",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "CPI Nov DONE Thu 08:30 ET (bls.gov): -0.1% m/m, 3.7% y/y; core +0.2% / 2.9% (smallest core gain since July); energy -4.6%, gasoline -8.6%, shelter +0.4%; next CPI Wed 13 Jan 2027 (verified). 30y auction DONE: 5.300%, tail 1.1 bp, b/c 2.57, indirects 70.8% (third straight tail). US equities -2.9%, VIX 26.23, HY OAS 3.65% (9 Dec print). DEALS: two registered/AI-infra deals missed by the 12-08..12-10 runs recorded LATE - CoreWeave (CRWV) USD 3.0bn units to Jane Street priced Mon 7 Dec at USD 60 (7m shares + 43m pre-funded warrants + 50m USD 95 warrants to Dec 2031; 25% premium to the 4 Dec close; closed Wed 9 Dec; ~USD 2.96bn net; up to 17.6% dilution) - stock closed Thu at 43.92, 27% below the unit price; Applied Digital ComputeCo 4 USD 1.49bn Meta-tenant secured notes priced Mon 8 Dec at 8.5% / 95.607 (~9.6%). TeraWulf USD 5.25bn Anthropic/Hawesville bond not yet priced. No deal priced Thu 10 Dec in gate; US IG tally absent (SIXTEENTH run). Renaissance: only a 9 Dec SPAC filing (Judys, USD 105m); nothing 10-11 Dec; YTD totals still not printed. ORCL Mon 14 Dec verified (carried, 3 days out). TIC October: release Tue 15 Dec 16:00 ET (treasury.gov release-dates page, verified). Jobless claims 193k (10 Dec). G20 Miami 14-15 Dec (Trump-Xi). BoJ 18 Dec unverified. Knesset vote DONE (58-50-11).",
+ "gate": {
+  "since": "2026-12-10T05:10:00-07:00",
+  "last_as_of": "2026-12-09",
+  "tolerance_days": 2,
+  "note": "New = Thu 10 Dec ~12:10Z through Fri 11 Dec ~12:20Z (one US session, Thu 10 Dec: CPI, 30y auction, -2.9% equity day). Late window back to 8 Dec: the CoreWeave (7 Dec pricing / 9 Dec close) and APLD (8 Dec) deals are kept once with late: true."
+ },
+ "discarded": [
+  "Fed Up Report '1.4 bp tail' - helious/tokenpost/TheStreet 1.1 bp vs 5.289 WI carried",
+  "Au79 auction dating (3y 'Dec 8', 10y 'Dec 9') - 7/8 Dec stands",
+  "Yahoo ticker widgets (CRWV +2.23%, NVDA +0.68%, 'ANT +1.53%') - untimed, contradict the bodies",
+  "TheStreet 'NVDA supply commitments USD 390bn' - 10-Q disclosure already in the 12-10 NVDA item's filing; not a calendar item",
+  "Au79 geopolitical 'Knesset vote no later than 14 Dec' - superseded",
+  "UBS 'capex indigestion' note - strategist view, not an event or a date"
+ ],
+ "sources": [
+  {
+   "query": "stocks Thursday December 10 2026 market wrap VIX S&P 500 Nasdaq selloff CPI 30-year auction (extended)",
+   "result": "hit",
+   "note": "Fed Up Report closing recap FETCHED (closes, auction, CPI, credit, CoreWeave/Jane Street, BCRED, Basel III, Musk); CNBC live, Bloomberg, marketscholars, investrade, stockmarketwatch, tldrdailynews not fetched."
+  },
+  {
+   "query": "30-year bond auction December 10 2026 results tail yield 5.300% bid-to-cover indirect (extended)",
+   "result": "hit",
+   "note": "helious result page FETCHED (1.1 bp, 2.57, 70.8/21.1/8.1); tokenpost 72879 FETCHED (WI 5.289, third straight tail, largest since June); TheStreet 10 Dec FETCHED (1.1 bp, seventh in nine); rttnews, cryptobriefing, wisevoter, globaleye not fetched."
+  },
+  {
+   "query": "CoreWeave Jane Street $3 billion stock warrants December 10 2026 (extended)",
+   "result": "hit",
+   "note": "SEC 8-K ex99.1 pricing release FETCHED (7 Dec; terms, closing 9 Dec); stockanalysis FETCHED (Jane Street, dilution, USD 4.3bn loan, CFO guide); qz, tokenpost 72642, fxbrokertrust, Yahoo not fetched."
+  },
+  {
+   "query": "BLS CPI November 2026 release December 10 2026 consumer price index all items core shelter energy (extended)",
+   "result": "hit",
+   "note": "bls.gov cpi.nr0 FETCHED (official figures, next release 13 Jan 2027); housingwire, usinflationcalculator, maseconomics etc. not fetched."
+  },
+  {
+   "query": "investment-grade bond offering priced December 10 2026 notes Meta OR Oracle OR Amazon OR Alphabet OR Microsoft OR Nebius OR CoreWeave data center (extended)",
+   "result": "partial",
+   "note": "aistockwire FETCHED (APLD terms, TeraWulf pipeline, secondary levels); fool.com Musk piece FETCHED; follow-up search surfaced the APLD 8-K ex99-1 - FETCHED (8 Dec, 95.607, closing 11 Dec). No deal priced Thu 10 Dec; no IG tally. sellthenews, neoteo, chipdispatch, useluminix not fetched."
+  },
+  {
+   "query": "Applied Digital 8-K December 2026 ComputeCo 4 notes 8.5% 2031 Delta Forge Meta sec.gov (extended)",
+   "result": "hit",
+   "note": "SEC ex99-1 (000149315226055870) FETCHED; launch 8-K ex99-2 (055548), metatrader, secondorder substack, kalkine, secwatch not fetched."
+  },
+  {
+   "query": "renaissancecapital.com IPO news December 10 2026 OR December 11 2026 IPO priced week ahead (extended)",
+   "result": "partial",
+   "note": "IPO-Center/News FETCHED (12:40Z Thu copy: 9 Dec Judys SPAC filing only; no YTD totals); week-ahead pages prior; seekingalpha recap old."
+  },
+  {
+   "query": "Treasury International Capital TIC data October 2026 release December 2026 foreign holdings Treasuries (standard)",
+   "result": "hit",
+   "note": "treasury.gov release-dates page FETCHED (15 Dec); TIC press notices Oct/Nov are prior releases."
+  },
+  {
+   "query": "martyau79 10Dec2026 OR 11Dec2026 Au79 daily market intelligence traditional markets (extended)",
+   "result": "partial",
+   "note": "Au79 10 Dec traditional-markets FETCHED (pre-close; spreads 3 Dec, auction recap, UK/JGB yields, USD/JPY) - no IG tally, no deals; Au79 geopolitical 10 Dec FETCHED for the standoff file; holdings/frontier/crypto notes not fetched."
+  }
+ ],
+ "items": [
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-10",
+   "name": "CPI November 2026 - RELEASED Thu 10 Dec 08:30 ET (bls.gov): all items -0.1% m/m SA, +3.7% y/y NSA; core +0.2% m/m, +2.9% y/y ('smallest core gain since July'); energy -4.6% m/m (+13.9% y/y), gasoline -8.6% m/m; food +0.5% m/m (+3.4% y/y); shelter +0.4% m/m (+3.7% y/y). In line with consensus (-0.1 / +0.2; Morgan Stanley: core above ~0.23% would put January hikes 'on the table'). Next: December CPI Wed 13 Jan 2027 08:30 ET (stated on the release)",
+   "source": "BLS (primary)",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "CPI Nov 2026",
+   "datetime": "2026-12-10 08:30 ET (done)",
+   "verified": true,
+   "other_urls": [
+    "https://pro.thestreet.com/stock-market-today/2026-12-10"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-10",
+   "name": "UST 30-year bond reopening, Thu 10 Dec 13:00 ET, USD 22bn (5.375% Nov-2056s): high yield 5.300% (5.441% prior), TAIL 1.1 bp vs 5.289% WI; bid-to-cover 2.57 (2.36-2.40 prior); indirects 70.8%, directs 21.1%, dealers 8.1%. Third consecutive 30y tail, largest since June, seventh in nine. Week: 3y Mon 7 Dec stop-through 0.8 bp; 10y Tue 8 Dec stop-through 0.9 bp (helious). Closes Thu: 10y 4.929%, 5y 4.775%, 30y 5.303%. Next coupon auctions (carried from the 12-10 item, unverified against treasury.gov this run): 20y Tue 22 Dec, 2y FRN + 5y TIPS Wed 23 Dec, 2y/5y/7y Mon-Tue 28-29 Dec; USD 119bn coupon settlement Tue 15 Dec; bills Mon 14 Dec 13w USD 95bn / 26w USD 82bn (helious)",
+   "source": "helious + tokenpost + Fed Up Report",
+   "url": "https://helious.io/news/auc-912810UY2-2026-12-10/30-year-bond-auction-in-line",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "ust.30y_auction_tail_bp",
+   "value": 1.1,
+   "unit": "bp (positive = tail)",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "secondary sources; TheStreet 1.1 bp agrees, Fed Up Report 1.4 bp (different WI snapshot) discarded",
+   "other_urls": [
+    "https://www.tokenpost.com/news/investing/72879",
+    "https://helious.io/auctions",
+    "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday"
+   ]
+  },
+  {
+   "kind": "deal",
+   "as_of": "2026-12-07",
+   "name": "LATE: CoreWeave (CRWV, registered neocloud) USD 3.0bn registered equity offering PRICED Mon 7 Dec (8-K ex99.1, closed Wed 9 Dec): units at USD 60.00 = 7,000,000 Class A shares + pre-funded warrants on 43,000,000 shares (USD 0.000005 exercise, 5-year) + detachable warrants on 50,000,000 shares at USD 95.00 (98% premium; expire 19 Dec 2031; 9.9% ownership cap). Unit price a 25% PREMIUM to the 4 Dec close of 47.94; buyer Jane Street (customer and existing holder; Bloomberg citing the company - not named in the release); net ~USD 2.96bn, general corporate purposes, 'funds the operations backlog through end-2027'; dilution 8.8% (shares + pre-funded) / 17.6% if the USD 95 warrants are exercised, on ~567.5m shares; 60-day lock-up. Priced half an hour after a mixed shelf; JPM lead, GS/MS/Citi/DB/MUFG joint. Stock: -12.2% Fri 4 Dec, -7% pre-market Mon, closed Thu 10 Dec 43.92 (-6%) - 27% below the unit price. Prospectus: up to ~USD 4.3bn equipment loan for one large customer (= the USD 4.35bn Meta-collateral SPV loan recorded 12-07). CFO (10 Nov): 'less than USD 5bn in incremental parent-level capital through 2027'. Not recorded on 12-08..12-10 (the shelf and loan were); inside the late window",
+   "source": "SEC 8-K ex99.1 + stockanalysis (Bloomberg relay) + Fed Up Report",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001769628/000176962826000490/exhibit991-pricingpressrel.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": true,
+   "note": "late: true - priced 7 Dec, closed 9 Dec, found 11 Dec; the warrants are the orchestrator's to weigh against the 'raise < USD 5bn parent capital' guide",
+   "issuer": "CoreWeave, Inc. (CRWV)",
+   "size": "USD 3.0bn (7m shares + 43m pre-funded warrants at USD 60; 50m USD 95 warrants attached)",
+   "tranches": [
+    "common stock 7.0m @ 60.00",
+    "pre-funded warrants 43.0m @ 60.00 (5y)",
+    "detachable warrants 50.0m @ 95.00 strike (to 2031-12-19)"
+   ],
+   "spread_vs_ipt": "n/a (equity; +25% to the 4 Dec close, single-buyer placement)",
+   "book": "single buyer (Jane Street) - no book",
+   "other_urls": [
+    "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/",
+    "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday",
+    "https://github.com/tyrel-beede/fred_data_feed/blob/main/data/prices/CRWV.csv"
+   ]
+  },
+  {
+   "kind": "deal",
+   "as_of": "2026-12-08",
+   "name": "LATE: Applied Digital (APLD; AI-infrastructure issuer, Meta tenant) - APLD ComputeCo 4 LLC USD 1.49bn senior secured notes due 2031 PRICED Mon 8 Dec: 8.500% coupon, issue price 95.607 (~9.6% YTM per aistockwire), first-priority liens on the Delta Forge 1 (Boyce, LA) 150 MW critical-IT-load building and guarantor equity; tenant 'hyperscale off-taker' = Meta subsidiary (press); proceeds repay the 20 Nov secured bridge loan, fund the DSRA, pay fees; closing on or about 11 Dec. Fitch BB- expected (fool.com). IPT, book and spread vs talk not printed; aistockwire secondary table 477 bp. Comparable APLD paper: ComputeCo 2 (Oracle) 91.49 / 9.20%, ComputeCo 3 (CoreWeave) 90.27 / 9.71%",
+   "source": "SEC 8-K ex99.1 + aistockwire + fool.com",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001144879/000149315226055870/ex99-1.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": true,
+   "note": "late: true - priced 8 Dec, found 11 Dec",
+   "issuer": "APLD ComputeCo 4 LLC (Applied Digital)",
+   "size": "USD 1.49bn",
+   "tranches": [
+    "8.500% senior secured notes due 2031 @ 95.607"
+   ],
+   "spread_vs_ipt": "not printed (secondary ~477 bp per aistockwire)",
+   "book": "not printed",
+   "other_urls": [
+    "https://aistockwire.com/blog/ai-data-center-bonds-single-b-junk-applied-digital-terawulf-december-2026"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-10",
+   "name": "US IG new-issue volume, Thu 10 Dec (CPI / 30y day, equities -2.9%): no daily or weekly tally in any fetched page - SIXTEENTH run; no registered-ticker or AI-infrastructure deal priced Thu in gate surfaced. Credit: HY OAS 3.65% (9 Dec print, +17 bp from the 3 Dec 3.48% trough), CCC 13.69%, IG 0.95%, BBB 1.20% (Fed Up Report); Thursday's move not yet in a spread print. Pipeline: TeraWulf USD 5.25bn Hawesville/Anthropic bonds (Google lease backstop, BB-range expected; Bloomberg 7 Dec 'as soon as this week') not priced as of 9-10 Dec. Musk (X, Thu): if Meta 'struggles to raise debt', non-IG firms have 'little hope'",
+   "source": "Fed Up Report + aistockwire + fool.com",
+   "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "ig.daily_volume",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no tally; no new deal Thursday; two late deals recorded as separate items",
+   "other_urls": [
+    "https://aistockwire.com/blog/ai-data-center-bonds-single-b-junk-applied-digital-terawulf-december-2026"
+   ]
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-09",
+   "name": "Renaissance IPO calendar: News index read 10 Dec 12:40Z - one item dated 9 Dec (SPAC Judys Acquisition files for a USD 105m IPO, JUDYU); nothing dated 10-11 Dec; no pricing, withdrawal or postponement. Week Ahead (4 Dec, carried): no IPOs scheduled; Nscale IPO pushed to 2027 (recorded 12-10). YTD count/proceeds still not printed on the index page",
+   "source": "Renaissance Capital (IPO-Center/News)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News",
+   "fetched_how": "search-surfaced",
+   "status": "partial",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no pricing in gate; the Friday weekly recap lands after this run",
+   "size": null,
+   "priced": false,
+   "other_urls": [
+    "https://www.renaissancecapital.com/IPO-Center/News/123011/us-ipo-week-ahead-calendar-looks-muted-as-the-2026-ipo-window-narrows"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-07",
+   "name": "ORCL FQ2 FY2027: Mon 14 Dec 2026 after market close, call 16:00 CT - verified 12-10 (PR Newswire release 7 Dec), carried; three days out",
+   "source": "Oracle via PR Newswire / Yahoo (carried)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "carried verification; not re-read this run",
+   "ticker_or_release": "ORCL FQ2 FY2027",
+   "datetime": "2026-12-14 after close; call 16:00 CT",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-10",
+   "name": "TIC monthly data for October 2026: Tue 15 Dec 2026 16:00 ET (treasury.gov 'Release Dates of TIC Data' page - monthly and quarterly releases the same day; US gross external debt 31 Dec; next monthly 19 Jan 2027). Verified from the agency page",
+   "source": "US Treasury (primary)",
+   "url": "https://home.treasury.gov/data/treasury-international-capital-tic-system/release-dates-of-tic-data",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "TIC Oct 2026",
+   "datetime": "2026-12-15 16:00 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-10",
+   "name": "Scheduled releases inside six weeks (carried verified unless noted): ORCL Mon 14 Dec (verified); G20 Miami Sun-Mon 14-15 Dec, Trump-Xi meeting (roic/Reuters relay, unverified); TIC Oct Tue 15 Dec 16:00 ET (verified this run); coupon settlement Tue 15 Dec; BofA FMS ~Tue 15 Dec (expected, unverified); MOF weekly Thu 17 Dec (verified, mof.go.jp schedule); BoJ Fri 18 Dec (Kyodo: hike to 1.50%, unverified); 20y Tue 22 Dec / 2y FRN + 5y TIPS Wed 23 Dec; 2y/5y/7y Mon-Tue 28-29 Dec (Au79 relay, unverified); CPI Dec Wed 13 Jan 2027 08:30 ET (verified, BLS release); FOMC Jan 27-28 2027 (Fed calendar, carried). Jobless claims Thu 10 Dec 193k (roic relay)",
+   "source": "BLS + Treasury + MOF + relays",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "aggregator dates for G20, BoJ, late-December auctions; official pages not re-read",
+   "ticker_or_release": "release calendar (6 weeks)",
+   "datetime": "see item",
+   "verified": false,
+   "other_urls": [
+    "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/schedule.htm",
+    "https://www.roic.ai/news/trump-says-iran-wants-a-deal-but-only-one-that-works-12-10-2026"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-10",
+   "name": "Israel: Knesset confidence vote DONE Thu 10 Dec - 58 for / 50 against / 11 abstain / 1 absent; Eisenkot sworn in as PM (full item in the standoff file)",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "press tally, not the Knesset's page",
+   "ticker_or_release": "Knesset confidence vote (Eisenkot)",
+   "datetime": "2026-12-10 evening local (done)",
+   "verified": false
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "group": "events",
+ "run_at": "2026-12-11T05:10:00-07:00",
+ "run_weekday": "Fri",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), one-session gate (Thu 10 Dec). HITS: (1) ERCOT disqualifies 18 large-load projects (11,237 MW) from Batch Zero in the Abbott-ordered audit (10 Dec; 344 / 180 GW cleared) - GW deferral candidate, no names; (2) Rowan Digital 'Project Stampede' (Temple TX, 300 MW of a USD 4.2bn complex) paused on grid-connection delays (Bloomberg via Yahoo, 11 Dec) - GW deferral; (3) US equity rout Thu: S&P -2.91%, Nasdaq -3.03%, SOX -4.67%, VIX 26.23, HY OAS 3.65% (9 Dec print, +17 bp from 3 Dec) - Fed Up Report calls it 'a growth scare, not an inflation scare', Musk on X: non-IG neoclouds have 'little hope' of raising debt if Meta struggles; (4) 30y auction TAILS 1.1 bp at 5.300% (third straight 30y tail, largest since June, seventh in nine) - BELOW the 2 bp hard-event line, recorded as a hit for the auction-tail query; (5) LATE: Applied Digital ComputeCo 4 USD 1.49bn Meta-linked secured notes priced 8 Dec at 8.5% / 95.607 (~9.6% YTM; Fitch BB- expected) - a priced deal at a junk yield, not a pulled one, recorded as a reading in the calendar file and noted here for the capex-credit fuse. No new fund gate (Roundhill 497 is a liquidation; BCRED proration recorded 12-05), no principal capex cut, no repriced lab round, no LTA renegotiation, no sovereign stress item in gate. TeraWulf USD 5.25bn Anthropic/Hawesville bond still not priced (Bloomberg 7 Dec 'as soon as this week'). Weekly IG/HY totals not in hand (sixteenth run).",
+ "gate": {
+  "since": "2026-12-10T05:10:00-07:00",
+  "last_as_of": "2026-12-10",
+  "tolerance_days": 2,
+  "note": "New = Thu 10 Dec ~12:10Z through Fri 11 Dec ~12:20Z. tolerance_days 2 -> late window back to 8 Dec."
+ },
+ "discarded": [
+  "Roundhill UNH WeeklyPay ETF 497 - liquidation (27 Nov), not a gate (second day surfacing)",
+  "BCRED 9% requests / 55% fill - recorded 12-05; the Fed Up Report restates it",
+  "Microsoft 'cuts 2026 capex to USD 170bn' - 28 Oct item (fourth day surfacing)",
+  "Nscale Monarch pause - recorded 12-10; the 'into 2027' and 8 GW details are carried inside the Rowan hit as context",
+  "CoreWeave Jane Street USD 3bn units (priced 7 Dec, closed 9 Dec) - a registered-ticker equity deal, recorded in the calendar file (late), not an events hit",
+  "Nebius -10%, CRWV -6%, Dell -6% - price moves inside the rout hit, not separate items",
+  "Au79 'Nvidia supply commitments USD 390bn' (TheStreet) - 10-Q disclosure, not a sweep category"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "TheStreet 10 Dec FETCHED - no pulled/downsized deal (auction preview, NVDA USD 390bn commitments); bondbuyer NYC Mamdani, Pretium CMBS, SoftBank, Bloomberg Oct-2025, closinglook 4 Dec - prior gate or old. Au79 10 Dec traditional-markets FETCHED (pre-close): no deal items, no IG tally."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "SEC 497 (Roundhill UNH WeeklyPay ETF) FETCHED - 27 Nov liquidation notice, not a gating; BCRED 9%-vs-5% proration (4 Dec) recorded 12-05 - the Fed Up Report repeats it (fills ~55%, USD 2.0bn of 3.7bn); crowdfundedwealth / angelinvestorsnetwork explainers undated."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "hit",
+   "note": "UBS note via investinglive FETCHED ('capex indigestion' = timing, no company action; 10y 4.89% Fri); the in-gate GW items came from query 6 and the Yahoo piece, not this query. letsdatascience Microsoft 170bn (28 Oct, stale), futuresearch, cxotoday, heynatively, particle/Goldman, useluminix - undated or prior."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "agenccy December tracker, Tacit Labs USD 48m A (Fortune 10 Dec), LiteLLM USD 24.7m, doomers 4 Dec, superpowerdaily - no repriced or down round; Wikipedia pages irrelevant. Not fetched."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "Kioxia 'LTA for 2026 basically concluded' (memorymarket, undated), Samsung-Apple 4-5-year DRAM LTA (TrendForce 18 Nov), edaily Aug piece, MojoTrick X post - no renegotiation in gate. Not fetched."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "hit",
+   "note": "Yahoo/Sozzi FETCHED (ERCOT 18, Rowan Stampede 300 MW, Nscale 8 GW); Bloomberg 'Texas grid postpones 18 AI projects' (10 Dec) surfaced, paywalled; follow-up search: energynewsbeat FETCHED (11,237 MW / 344 cleared / Batch Zero / 3 Aug letter), investinglive ERCOT piece SERVER_ERROR; zerohedge 'half of US data centers delayed' undated; SpaceX Colossus 3 approval is the opposite sign."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "hit",
+   "note": "helious auctions FETCHED (3y -0.8, 10y -0.9, 30y +1.1; next coupon auctions not listed beyond bills to 17 Dec); 30y detail from the helious result page and tokenpost (prior search). roic 7y 25 Nov prior; schedule pages not fetched."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "BIS Quarterly Review Dec-2026 PDF, BNP fixed-income focus, Robeco French-stress (Nov), Globe and Mail 'bond storm passing', Yahoo 'French debt lost more than any other' (8 Dec, prior gate), Au79 7 Dec - no in-gate stress event. Au79 10 Dec: UK 30y 5.55%, JGB 30y 3.90%, USD/JPY ~160.9 near intervention zone - readings, not events."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-10",
+   "name": "ERCOT DISQUALIFIES 18 large-load (data-centre) projects totalling 11,237 MW from its first study batch ('Batch Zero') after the audit Governor Abbott ordered on 3 Aug 2026; 344 projects / 180,072 MW keep their place (incl. 110 energised loads exempt from review); notices by 17:00 on 14 Dec, ADR waived; the 18 'may seek interconnection through a future batch study'. No project or sponsor named. Bloomberg's framing: 'Texas grid delays 18 AI projects'; Reuters uses ERCOT's 'disqualified'. Yahoo (Sozzi, Fri): data-centre delays and grid fears are why AI stocks are being hammered; Sacks/Musk exchange on a data-centre moratorium",
+   "source": "ERCOT market notice via Energy News Beat + Yahoo Finance",
+   "url": "https://energynewsbeat.co/ai/texas-grid-operator-disqualifies-18-large-load-projects-about-11-gigawatts-from-its-first-study-batch/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "ERCOT drops 18 data-centre projects (11.2 GW) from Batch Zero after the Abbott audit; 180 GW of 344 projects proceed",
+   "candidate_dial": "GW deferral (grid-side, 11.2 GW pushed to a later batch; no hyperscaler named - the orchestrator decides whether an unnamed interconnection disqualification is an event)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "hit, not scored; ERCOT's own report not fetched (relay of the market notice)",
+   "other_urls": [
+    "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+    "https://bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-10",
+   "name": "Rowan Digital Infrastructure pauses 'Project Stampede' (Temple, Texas) - 300 MW, part of a planned USD 4.2bn complex - after grid-connection delays (Bloomberg via Yahoo Finance, Fri 02:21 PT). Same piece: Nscale's Monarch campus (8 GW planned; ~1/3 of an initial 1.38 GW to Anthropic) pause 'could extend into 2027'. Tenant and financing for Stampede not stated",
+   "source": "Bloomberg via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Rowan Digital pauses 300 MW Project Stampede in Texas on grid delays; Nscale Monarch pause may run into 2027",
+   "candidate_dial": "GW deferral (developer-side, 0.3 GW; second Texas grid item in the same gate)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "single relay; date of the pause itself not given (reported 10-11 Dec)"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-10",
+   "name": "US equity rout Thu 10 Dec: S&P 500 7,046.57 (-2.91%), Nasdaq 23,334.34 (-3.03%), Dow -1,586.58 (-3.13%, worst since 5 Nov), Russell -2.99%, SOX -4.67%, KBW banks -3%, KRE down an eighth day; VIX 26.23 (VIX/VIX3M 1.0155, backwardation day 1); gold -2.3%, BTC -6.2%, DXY 105.76 (+1.06%). Treasuries held (10y 4.929%, -0.8 bp) while HY sold off: HY OAS 3.65% for 9 Dec (+5 bp d/d, +17 bp from 3 Dec), CCC 13.69%, IG 0.95% flat - 'not yet in any official spread print' for Thursday. Stated drivers: AI financing stress (Nscale pause, CoreWeave's Jane Street terms, Musk on X early Thu - if Meta 'struggles to raise debt', non-IG firms without other income have 'little hope'), a Fed that just hiked with firm core CPI; Trump: Fed's 'Interest Rate Policy is INSANE!'; Potomac's Snyder: 'maybe you're hiking into a slowdown'. Neoclouds: CRWV -6% to 43.92 (vs the USD 60 Jane Street unit price), NBIS ~-10% to ~90; Caterpillar -8%; Ciena -10.9%; AVGO faded from +9.3%. Basel III finalised 4-3 (CET1 -4.1% to -7.9%, effective 1 Jan 2028). Friday: Nikkei/Kospi -3 to -4% at the open",
+   "source": "Fed Up Report (Weisberger) + fool.com + UBS via investinglive",
+   "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "S&P -2.9%, Nasdaq -3%, SOX -4.7%, VIX 26 and curve inverted as AI-financing stress meets a hiking Fed; junk sells off while Treasuries hold",
+   "candidate_dial": "capex-credit fuse / business-cycle 'growth scare' reading (market move, not a sweep category by itself; the Musk line and HY widening are the parts the fuse test reads)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "Fed Up Report figures are Yahoo 1-minute bars and labelled draft; index closes agree with repo IDX_GSPC (7,046.57) and IDX_VIX (26.23)",
+   "other_urls": [
+    "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/",
+    "https://investinglive.com/stocks/ubs-says-the-ai-spending-scare-is-about-timing-not-demand-and-sticks-with-stocks/",
+    "https://www.thetrading.tools/vix-term-structure"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-10",
+   "name": "UST 30-year bond reopening, Thu 10 Dec, USD 22bn: TAILED 1.1 bp - high yield 5.300% vs 5.289% WI; bid-to-cover 2.57 (2.36-2.40 prior; avg 2.44-2.45); indirects 70.8% (68.1% prior), directs 21.1% (highest since Aug), dealers 8.1%. Third straight 30y tail, 'largest since June', seventh in the past nine (tokenpost); helious grades it IN LINE; Fed Up Report and TheStreet print 1.4 bp / 1.1 bp respectively (WI snapshots differ) - 1.1 bp carried. Stocks sold off as the result printed. BELOW the dashboard's 2 bp hard-event line",
+   "source": "helious + tokenpost + TheStreet",
+   "url": "https://helious.io/news/auc-912810UY2-2026-12-10/30-year-bond-auction-in-line",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "30y auction tails 1.1 bp at 5.300% - third straight long-bond tail, largest since June, but under the 2 bp line",
+   "candidate_dial": "Treasury auction tail (1.1 bp; not a hard event by the >=2 bp definition - orchestrator applies its threshold)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "secondary sources; treasurydirect results page not fetched",
+   "other_urls": [
+    "https://www.tokenpost.com/news/investing/72879",
+    "https://pro.thestreet.com/stock-market-today/2026-12-10",
+    "https://helious.io/auctions"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-08",
+   "name": "LATE: Applied Digital's APLD ComputeCo 4 LLC priced USD 1.49bn senior secured notes due 2031 on Mon 8 Dec at an 8.500% coupon and 95.607 issue price (~9.6% YTM per aistockwire; Fitch expected BB- per fool.com); first-priority liens on the Delta Forge 1 (Boyce, Louisiana) 150 MW building leased to a Meta subsidiary; proceeds repay the 20 Nov bridge loan and fund the DSRA; closing ~11 Dec. Secondary (8 Dec, JNK holdings): ComputeCo 2 (Oracle) 437 bp / 9.20%, ComputeCo 3 (CoreWeave) 487 bp / 9.71%, Galaxy Helios (CoreWeave) 854 bp / 13.38%, Cipher Black Pearl (Amazon) 179 bp. TeraWulf's USD 5.25bn Anthropic/Hawesville deal (Google backstop; BB-range expected) not yet priced as of 9 Dec. Not recorded 12-09/12-10; inside the late window",
+   "source": "SEC 8-K ex99.1 + aistockwire + fool.com",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001144879/000149315226055870/ex99-1.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Applied Digital prices USD 1.49bn Meta-tenant data-centre notes at 8.5% / 95.6 (~9.6%) - a cleared deal at a single-B-adjacent yield",
+   "candidate_dial": "capex-credit fuse (a PRICED deal, not pulled or downsized: evidence on the price of hyperscaler-tenant data-centre debt; IPT and book not printed)",
+   "candidate_tell": null,
+   "late": true,
+   "note": "late: true - dated 8 Dec, found 11 Dec; press release gives no IPT, book or rating",
+   "other_urls": [
+    "https://aistockwire.com/blog/ai-data-center-bonds-single-b-junk-applied-digital-terawulf-december-2026",
+    "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/"
+   ]
+  }
+ ]
+}
