@@ -1,0 +1,35 @@
+{
+ "built_from": "2026-12-12T0610-dials",
+ "built_from_status": "partial",
+ "error": "built from a partial dials run (its unmeasured list carried); the LOAN-VS-BOND grade rests on a relay quote (~17.5%) whose convention differs from the Dec 4 15.2% - flagged in the grade; Oracle's implied move indicative only (chain stale Nov 19); post_mode pr - PR URL recorded below once post_column.py runs",
+ "freshness": "fresh: dials run_at 2026-12-12T06:11 > last column built_from 2026-12-05T0611-dials; run_at is today; no scheduled fork passed between run_at and now; dials status partial (not failed)",
+ "headline": "Twelve Dogs Didn't Bark. One Did.",
+ "inputs_commit": "27a0ed2 (after stage 2)",
+ "kind": "column",
+ "length_note": "5953 words vs the 2,600-3,400 target: nine graded pigs, one obituary, nine status lines and five new items lengthen the Pigs and Scoreboard sections; the narrative sections are inside their budgets",
+ "mode": "weekly",
+ "pigs_added": 5,
+ "pigs_graded": 9,
+ "pigs_retired": 1,
+ "post_mode": "pr (dials/config.json column.post_mode)",
+ "post_url": null,
+ "repo_commit": "7046d318c5b0226dde170098ea4a675938db023b",
+ "run_at": "2026-12-12T06:11:00-07:00",
+ "run_id": "2026-12-12T0610-column",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 3,
+  "task": "dials-weekly"
+ },
+ "skill_version": "macro-column SKILL.md, repository-state version (dials/column/<RUN_ID>.md), synced skill folder 2026-12-12",
+ "status": "partial",
+ "tally": {
+  "cost": 22,
+  "paid": 7,
+  "void": 1
+ },
+ "test_note": "dials/tools/test_materialize.py: state/ rebuilt byte-for-byte, no Brier mismatch; the hard-coded 'dials Brier 0.121, n=12' assertion fails by construction (pre-existing on main)",
+ "words": 5953
+}

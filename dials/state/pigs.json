@@ -4,7 +4,8 @@
   "2026-11-14T0611-column",
   "2026-11-21T0611-column",
   "2026-11-28T0611-column",
-  "2026-12-05T0611-column"
+  "2026-12-05T0611-column",
+  "2026-12-12T0610-column"
  ],
  "graded": [
   {
@@ -148,6 +149,30 @@
    "id": "PG-20261030-UNOWNED-OIL"
   },
   {
+   "basis": "Brent front-month settled inside 85-105 every day Nov 14-Dec 9 (low 89.37 Nov 23, high 96.57); 84.77 printed Dec 11, two sessions after the date",
+   "grade": "cost",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "right on direction, wrong on date: the cost of a dated pig; the back end narrowed (M1-M2 2.67 -> 2.01) before the front gapped",
+   "id": "PG-20261114-BACK-END"
+  },
+  {
+   "basis": "IG OAS peaked at 99 on Nov 25-26 and 97 on Dec 10; no print >= 100 by Dec 9",
+   "grade": "cost",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "one point short, twice; the instrument did move (89 -> 99 -> 93 -> 97) - the line, not the thesis, decided it; re-registered as PG-20261212-IG-LINE",
+   "id": "PG-20261114-IG-UNMOVED"
+  },
+  {
+   "basis": "20y Nov 18 on the screws (0.0); 30y Dec 10 tail 1.1 bp - below the 2 bp paid line; the strict cost condition (both stop through) also unmet; graded cost on the paid criterion",
+   "grade": "cost",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "the shape without the size: three 30y tails running, none at 2 bp; the long end said 'otherwise' in direction and not in magnitude",
+   "id": "PG-20261114-LONG-END"
+  },
+  {
    "basis": "F-20261117-NVDA-BACKSTOP fired (neocloud commitments $36bn -> $32bn, made conditional; flagged marginal in the dials run); F-NVDA-GUIDE did not (guide $130bn vs ~$110bn); NVDA -2.89% Nov 18",
    "flag": "marginal",
    "grade": "paid",
@@ -155,6 +180,22 @@
    "graded_on": "2026-11-21",
    "hindsight": "paid on the weaker leg; the stock's -14% came two days later on the SEC report, outside the pig's window - direction right, mechanism different",
    "id": "PG-20261114-NVDA-GUIDE"
+  },
+  {
+   "basis": "DFII10 peaked 2.95 (Dec 3), 2.80 on Dec 10; never > 3.0; the kill (Nov core CPI <= 0.2) fired Dec 10",
+   "grade": "cost",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "the regime line was 5 bp away for one day; the Fed hiked and the real yield fell - the bond hedged",
+   "id": "PG-20261114-REAL3"
+  },
+  {
+   "basis": "FQ1 guide ~38.7bn above consensus, FY27 AI raised to 125bn, no TPU cut; AVGO closed 322.66 on Dec 10 from 316.37 (higher)",
+   "grade": "cost",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "the rumour-priced name was relieved, as the cost side said; the asymmetry was real and the answer went the other way",
+   "id": "PG-20261121-AVGO-DEC9"
   },
   {
    "basis": "kill fired: the 4-week average of initial claims fell to 194,000 (w/e Nov 28; the weekly print 181k, the lowest since May 1969), below the 195,000 kill line, on the morning payrolls printed -6,000",
@@ -165,132 +206,62 @@
    "id": "PG-20261121-CLAIMS-UNMOVED"
   },
   {
+   "basis": "the $4.35bn loan priced Dec 3 at S+300 / 98.75 (~7.2% all-in) on >$10bn; 5y CDS quoted >600 bp (Dec 2) <= 1,000",
+   "grade": "paid",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "real in the instrument named (CDS) and only there: the unsecured 2032s widened to ~17.5% and the stock fell 15% the following week",
+   "id": "PG-20261121-CRWV-LOAN"
+  },
+  {
+   "basis": "the dials run covering Dec 9 (2026-12-12T0610-dials) labels the state A; SPX 7,258.07 on Dec 9 >= 6,910.39",
+   "grade": "paid",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "the non-event discipline vindicated on its own terms; the tape's answer (-3.2% the week after) arrived outside the window",
+   "id": "PG-20261121-STATE-VS-TAPE"
+  },
+  {
    "basis": "kill fired: IG OAS 94 on Dec 2 and 93 on Dec 3, below the 95 kill line, with the VIX at 18.4-21.7 against the 30 needed; credit tightened through a +14 bp ten-year week",
    "grade": "cost",
    "graded_in_run": "2026-12-05T0611-column",
    "graded_on": "2026-12-05",
    "hindsight": "the equity premium was cheap and stayed cheap because the credit leg reversed within five sessions of the IG stress print; a conditional that failed on its condition - the cheapest way to lose and the most common this ledger",
    "id": "PG-20261128-VOL-VS-CREDIT"
+  },
+  {
+   "basis": "+25 bp (12-0) with 2027 dots at two to three more hikes and the 2y at 4.78 on Dec 9 - between the paid line (<= 4.65) and the cost line (>= 4.85)",
+   "grade": "void",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "the front end moved toward the pig (2y 4.86 -> 4.78) and the dots moved away; neither condition obtained",
+   "id": "PG-20261205-FED-HOLD"
+  },
+  {
+   "basis": "CoreWeave unsecured quoted ~17.5% on Dec 11 (Au79 relay; +557 bp 3m), >= the 17.0 cost line; the Dec 4 figure was 15.2% on the 2032s (quote conventions differ - graded on the reading the dials recorded)",
+   "grade": "cost",
+   "graded_in_run": "2026-12-12T0610-column",
+   "graded_on": "2026-12-12",
+   "hindsight": "the convergence ran the wrong way: the secured lender took the collateral and the contract, the bondholder kept the rent risk; the equity raise at $60 did not help the unsecured layer",
+   "id": "PG-20261205-LOAN-VS-BOND"
   }
  ],
- "n_open": 19,
+ "n_open": 14,
  "open": [
-  {
-   "claim": "oil fell 27% without a deal and the back of the curve has not moved",
-   "criterion": "paid if Brent front-month settles outside $85-105 on any day by Dec 9; cost otherwise",
-   "first_seen_run": "2026-11-14T0611-column",
-   "id": "PG-20261114-BACK-END",
-   "kill": "a confirmed energy-infrastructure strike (resolves E instead)",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "Brent 95.84, M1-M12 +15.57; standoff H2 R+5/R-15/F35/E45; signing by Dec 9 0.15; Kalshi normal-traffic 50% point ~late 2027",
-   "payoff": "pays on either resolution (settlement collapses the back end, a strike gaps the front); costs on a drifting status quo",
-   "resolves": "2026-12-09",
-   "status_1114": "new",
-   "status_1121": "Brent 92.57 (Nov 20), week low 91.95; inside the band; standoff E 60 / fork 0.35",
-   "status_1128": "Brent 89.37-96.57 settles this week, inside the band; standoff E 75 / fork 0.40; Dec 9",
-   "status_1205": "Brent Feb 90.44-95.33 on the week (Jan expired 95.66), inside 85-105; standoff E 75 / S-E 0.40 pending ruling s-E; four sessions to Dec 9; reaches its four-week carry limit next column"
-  },
-  {
-   "claim": "if the bears are right, the price that has not moved is investment grade",
-   "criterion": "paid if IG OAS >= 100 on any day by Dec 9; cost otherwise",
-   "first_seen_run": "2026-11-14T0611-column",
-   "id": "PG-20261114-IG-UNMOVED",
-   "kill": "IG < 85 with SpaceX tranches priced inside 7.75-8.75%",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "IG 89 vs IG100 fork 0.30 / IG115 0.08; B weight 19",
-   "payoff": "the unmoved instrument pays most on transmission and costs least if books stay full",
-   "resolves": "2026-12-09",
-   "status_1114": "new",
-   "status_1121": "IG 94 (Nov 19-20), +7 1m; SpaceX priced inside (8.259%) but IG is not < 85 - not killed; fork IG100 raised to 0.40",
-   "status_1128": "IG 99 (Nov 25-26) vs the 100 line; from 94; not killed; fork IG100 0.55; Dec 9",
-   "status_1205": "IG peaked 99 (Nov 25-26), 93 on Dec 3 after five sessions tighter; kill (IG < 85 with SpaceX inside) not fired; IG100 fork cut 0.55 -> 0.15; against; Dec 9"
-  },
-  {
-   "claim": "the long end is priced for nothing (C weight 1) and three auctions just said otherwise",
-   "criterion": "paid if the 20y (Nov 18) or the 30y reopening (Dec 10) tails >= 2 bp; cost if both stop through",
-   "first_seen_run": "2026-11-14T0611-column",
-   "id": "PG-20261114-LONG-END",
-   "kill": "20y stop-through with indirects > 65%",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "C weight 1 vs 20y tail fork 0.30",
-   "payoff": "many times the weight on a disorderly long end; the premium if the 20y clears clean (dashboard 0.70)",
-   "resolves": "2026-12-10",
-   "status_1114": "new",
-   "status_1121": "20y leg lost: tail 0.0 (on the screws, not a stop-through), indirects 60.2 (< 65, kill not fired); 30y Dec 10 remains; C weight 0",
-   "status_1128": "30y leg (Dec 10) remains; 10y reopening Dec 8 forks 0.30 each; crunch cluster fired on quantities (custody, indirects); 7y tailed 1.0",
-   "status_1205": "30y reopening Dec 10 ($22bn) remains, 10y reopening Dec 8 ($39bn) before it; forks 0.30 each; dealers +15% w/w, $75.8bn offered into the $6bn buyback; 10y >5% three closes"
-  },
-  {
-   "claim": "a half-point hike is an 11% tail and the real-yield regime line is 14 bp away",
-   "criterion": "paid if DFII10 > 3.0 on any day by Dec 9; cost otherwise",
-   "first_seen_run": "2026-11-14T0611-column",
-   "id": "PG-20261114-REAL3",
-   "kill": "Nov core CPI <= 0.2 on Dec 10",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "DFII10 2.86; dashboard REAL3 0.20 (from 0.09); FedWatch 50 bp 11.2%",
-   "payoff": "pays in B and C at once (x4 both) and in the rate-sensitive rally; costs if the hike is 25 and the curve relaxes",
-   "resolves": "2026-12-09",
-   "status_1114": "new",
-   "status_1121": "DFII10 2.88 (Nov 19), peak 2.92 Nov 16; 50 bp odds 4.3%; fork REAL3 cut to 0.12",
-   "status_1128": "DFII10 2.73 (Nov 25) vs 3.0; from 2.88; against; fork cut to 0.06",
-   "status_1205": "DFII10 2.95 (Dec 3) vs 3.0, +16 bp on the week; fork raised 0.06 -> 0.15; kill (Nov CPI <= 0.2) tests Dec 10, after the date; for"
-  },
-  {
-   "claim": "if the bulls are right, the asymmetry is in the suppliers that have already lost the rent",
-   "criterion": "paid if the E6 one-month spread >= +3 on Dec 17 with no B element; cost if <= -3; void if a B element fires",
-   "first_seen_run": "2026-11-14T0611-column",
-   "id": "PG-20261114-SUPPLIER-RENT",
-   "kill": "a memory contract price cut or any B element",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "SUP basket 96.3, E6 1m -3.3 / 3m -19.5; state TRANSITION (bust unconfirmed) vs stage 6 of 7",
-   "payoff": "mean reversion of a priced stage if the state does not confirm; costs on a Micron guide or LTA cut",
-   "resolves": "2026-12-17",
-   "status_1114": "new",
-   "status_1121": "E6 1m -8.7 / 3m -21.9; SUP 79.7; against unless a B element fires (then void)",
-   "status_1128": "E6 1m -16.2 / 3m -17.2; SUP 84.68; against unless a B element fires (then void); Dec 17",
-   "status_1205": "E6 1m +3.5 (from -16.2) with no B element fired; SUP 92.88 (from 84.68); for; Dec 17; four-week limit next column"
-  },
-  {
-   "claim": "Broadcom on Dec 9 is the week's binary and the stock has already shown how it punishes the answer",
-   "criterion": "paid if F-20261209-AVGO or F-20261209-GOOGL-TPU fires; cost if the FQ1 guide is at or above consensus and AVGO closes higher on Dec 10",
-   "first_seen_run": "2026-11-21T0611-column",
-   "id": "PG-20261121-AVGO-DEC9",
-   "kill": "Alphabet confirms the cut before Dec 9 (the pig becomes a different trade)",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "AVGO -11.4% Nov 20 on an analyst survey (Google TPU 8i orders ~-20%, unconfirmed) vs dashboard 0.30 (guide/confirmation) and 0.15 (confirmed cut, x4 B element)",
-   "payoff": "a confirmed cut is the first principal defection (x4) and a periphery reprice; a denial on FOMC day is a relief in a rumor-priced name",
-   "resolves": "2026-12-09",
-   "status_1121": "new",
-   "status_1128": "AVGO 312.34 (+2.6% wk); Google TPU cut uncorroborated a second week; forks 0.30 / 0.12; Dec 9",
-   "status_1205": "AVGO 317.18 (+1.6% wk), -4.5% premarket Fri on the OpenAI report; forks AVGO 0.30 / GOOGL-TPU 0.10; implied move unmeasured (chain stale Nov 19); Dec 9 after close"
-  },
   {
    "claim": "the debt-crunch branch is priced at zero and its insurance just got cheaper",
    "criterion": "paid if gold >= +10% from ~3,515 (Nov 20) by Dec 31 with DGS10 > 5.0 the same day; cost if gold is lower on Dec 31",
    "first_seen_run": "2026-11-21T0611-column",
    "id": "PG-20261121-C-TAIL",
    "kill": "30y reopening stop-through with indirects above average",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "gold -14.8% 1m / -23.7% 3m, DFII10 2.88 (99th pct), dollar +2% vs C weight 0, sovereign-stress hazard 0.15, Dec 8 / Dec 10 reopening tails 0.25 each",
    "payoff": "many times the premium if a December auction tails into the hike and the stock-bond correlation flips; a further drift in an asset already down a quarter if not",
    "resolves": "2026-12-31",
    "status_1121": "new",
    "status_1128": "gold 3,668.50 (Nov 27) = +4.4% from 3,515 vs +10; DGS10 4.94 Fri (needs > 5.0); 30y not yet auctioned; Dec 31",
-   "status_1205": "gold ~3,783 Fri (+7.6% from 3,515) vs +10 (3,866.5) with DGS10 5.02-5.08 (> 5.0 met); kill (30y stop-through with indirects above average) tests Dec 10; for"
-  },
-  {
-   "claim": "the CoreWeave loan is a nine-day binary the credit market has decided and the dashboard has not",
-   "criterion": "paid if the >= $4bn IG secured loan prices by Nov 30 at or below 9% with 5y CDS <= 1,000 bp on any day by Dec 9; cost if F-20261130-CRWV-LOAN fires; void if neither by Dec 9",
-   "first_seen_run": "2026-11-21T0611-column",
-   "id": "PG-20261121-CRWV-LOAN",
-   "kill": "a silent extension past Nov 30 with no launch",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "CDS 1,233-1,289 bp (>65% five-year default odds), 2031s ~16% vs fork 0.30 that the loan fails (p|B 0.90 / p|rest 0.23)",
-   "payoff": "if the loan prices, the distance from 1,233 toward 900; if it fails, bounded further downside in a distressed name against a x4 B signal",
-   "resolves": "2026-12-09",
-   "status_1121": "new",
-   "status_1128": "loan slipped to the week of Nov 30 ($4.5bn, talk 7-7.5%, IOIs in line - reported, not silent: kill not fired); CDS 1,314 vs the 1,000 condition; grades Dec 9",
-   "status_1205": "loan launched Nov 30, priced Dec 3 at S+300 / 98.75 (~7.2% all-in, <= 9%) on >$10bn; the 'prices by Nov 30' leg was met by launch, not pricing; CDS '>600 bp' (martyau79 Dec 2; quoting convention unclear vs 1,314 Nov 25) vs <= 1,000; F-CRWV-LOAN did NOT fire; grades Dec 9: paid if a dated CDS print <= 1,000 confirms, else void"
+   "status_1205": "gold ~3,783 Fri (+7.6% from 3,515) vs +10 (3,866.5) with DGS10 5.02-5.08 (> 5.0 met); kill (30y stop-through with indirects above average) tests Dec 10; for",
+   "status_1212": "gold 3,742.9 Fri (Fed Up) = ~+6.5% from 3,515 vs +10 needed; DGS10 4.93 (needs > 5.0 the same day); GLD -6.7% 1m; the 30y tailed 1.1 so the kill (stop-through with indirects above average) did not fire; against on both legs; Dec 31"
   },
   {
    "claim": "if the bulls are right, the asymmetry is in the neoclouds sold to distress, not in the index",
@@ -298,27 +269,14 @@
    "first_seen_run": "2026-11-21T0611-column",
    "id": "PG-20261121-NEO-MIRROR",
    "kill": "any B element firing",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "NEO 64.14 vs HYP 89.40 (base 100 Oct 16); E7 1m -24.9 / 3m -40.5; state TRANSITION (B 11) vs stage 6 of 7",
    "payoff": "mean reversion of a 36% drawdown if the confirmation set stays empty; the next leg down if the CoreWeave loan fails",
    "resolves": "2026-12-17",
    "status_1121": "new",
    "status_1128": "NEO 69.84 (from 64.14) vs 75 on Dec 17; no B element fired; CRWV +12% wk",
-   "status_1205": "NEO 71.86 (from 69.84) vs 75 on Dec 17; no B element fired; CRWV +8.6% / NBIS +13.6% wk, ORCL -9%; for"
-  },
-  {
-   "claim": "the dashboard versus the tape: which one was lagging",
-   "criterion": "paid if the Dec 9 dials run labels the state A and SPX closes >= 6,910.39 on Dec 9; cost if the label is TRANSITION or B-LEANING and SPX < 6,910.39; void otherwise",
-   "first_seen_run": "2026-11-21T0611-column",
-   "id": "PG-20261121-STATE-VS-TAPE",
-   "kill": "an event-mode run that re-scores the window",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "cone B 11 (6-19), s2 0.22 / s3 0.27 (one point from A) vs SPX in correction, NDX at bear territory, FMS 52% expecting a capex cut",
-   "payoff": "pays if the non-event discipline is vindicated against the tape (the rarer outcome by market pricing); costs the opposite",
-   "resolves": "2026-12-09",
-   "status_1121": "new",
-   "status_1128": "state TRANSITION (s2 0.40 from 0.22), SPX 7,297.49 vs 6,910.39: void on today's readings; grades on the Dec 9 run",
-   "status_1205": "state A (s2 0.00) on the Dec 5 run, SPX 7,297.07 vs 6,910.39: paid on today's readings; grades on the first run after Dec 9 (Dec 12) using the Dec 9 close and label"
+   "status_1205": "NEO 71.86 (from 69.84) vs 75 on Dec 17; no B element fired; CRWV +8.6% / NBIS +13.6% wk, ORCL -9%; for",
+   "status_1212": "NEO 64.37 (from 71.86) vs >= 75 paid / <= 55 cost on Dec 17; no B element fired; CRWV -15% / NBIS -17% wk on the Jane Street units and the Nscale pause; against"
   },
   {
    "claim": "the absorber blinked",
@@ -326,12 +284,13 @@
    "first_seen_run": "2026-11-28T0611-column",
    "id": "PG-20261128-ABSORBER",
    "kill": "BofA/EPFR equity ETF inflows > $50bn in any week",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "Lipper US equity -30.57bn w/e Nov 25 (largest since Sep 9) after +45.71; tech -9.27; MMF -18.15 (3rd wk); P1 MA4 carried; margin -2.1% m/m",
    "payoff": "the inelastic-markets multiplier on a second and third outflow; a week of being early if inflows resume",
    "resolves": "2026-12-17",
    "status_1128": "new",
-   "status_1205": "Lipper US equity +0.69bn w/e Dec 2 (after -30.57) - the first of the two further consecutive outflows did not print; weeks to Dec 9 and Dec 16 remain; kill (EPFR equity ETF > $50bn) not printed; SPX 7,297.07 = the reference; against"
+   "status_1205": "Lipper US equity +0.69bn w/e Dec 2 (after -30.57) - the first of the two further consecutive outflows did not print; weeks to Dec 9 and Dec 16 remain; kill (EPFR equity ETF > $50bn) not printed; SPX 7,297.07 = the reference; against",
+   "status_1212": "Lipper US equity -20.92bn w/e Dec 9 (after +0.69) - one of the two further outflows printed; w/e Dec 16 decides; SPX 7,066.17 < 7,297.49; kill (EPFR equity ETF > $50bn) came within $2bn (+48.0) and did not fire"
   },
   {
    "claim": "Micron is the next last node, and the Street has already cut",
@@ -339,12 +298,13 @@
    "first_seen_run": "2026-11-28T0611-column",
    "id": "PG-20261128-MU-DEC17",
    "kill": "SK hynix or Samsung disclosing a contract-price cut first",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "MU 646.95, -34% 1m, +7.6% Nov 27; BNP PT 775 vs consensus 1,562; >75% of 2027 output committed, $134bn contracted minimum; fork 0.20 (from 0.15), x2 B",
    "payoff": "a renegotiation is the first supplier-tier defection and reprices memory; a clean guide in a pre-cut name is a relief rally",
    "resolves": "2026-12-17",
    "status_1128": "new",
-   "status_1205": "MU 727.08 (+12.4% wk), Hynix +11% Nov 30; fork held 0.20; kill (Hynix/Samsung contract-price cut) not fired; Dec 17"
+   "status_1205": "MU 727.08 (+12.4% wk), Hynix +11% Nov 30; fork held 0.20; kill (Hynix/Samsung contract-price cut) not fired; Dec 17",
+   "status_1212": "MU 756.75 (+4.1% wk); Bernstein downgrade on 'a peak within 12 months', Samsung/Hynix targets halved; fork held 0.20 (p|B 0.40); kill (Hynix/Samsung contract-price cut) not fired; date verified Dec 17 16:30 ET"
   },
   {
    "claim": "oil insurance is at its cheapest of the war while the standoff dial is at its most escalated",
@@ -352,12 +312,13 @@
    "first_seen_run": "2026-11-28T0611-column",
    "id": "PG-20261128-OIL-VOL",
    "kill": "a written US-Iran agreement (standoff fork 0.05)",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "OVX 48.04 (Nov 25; 28th pct 1y) from 54; Brent 95.44, M1-M2 4.90; standoff E 75, S-E 0.40, energy-strike hazard 18%/mo, Gulf-facility fork 0.30; dials OILE 0.40 x2 B",
    "payoff": "many times the premium on a Gulf-side hit; the premium if the floor holds and the surplus narrative wins",
    "resolves": "2026-12-31",
    "status_1128": "new",
-   "status_1205": "Brent Feb 91.63, OVX 41.76 (sequence low, from 48.04); standoff E 75, Gulf-facility fork 0.30, energy-strike hazard 18/mo; kill (signing, 0.02) not fired; against so far; Dec 31"
+   "status_1205": "Brent Feb 91.63, OVX 41.76 (sequence low, from 48.04); standoff E 75, Gulf-facility fork 0.30, energy-strike hazard 18/mo; kill (signing, 0.02) not fired; against so far; Dec 31",
+   "status_1212": "Brent Feb 84.77 vs >= 110 by Dec 31; OVX 36.71 (lowest of the war); standoff E 75 held, floor provisional <85; kill (signing, 0.05) not fired; against"
   },
   {
    "claim": "if the bears are right, the price that has not moved is the principals' own",
@@ -365,12 +326,13 @@
    "first_seen_run": "2026-11-28T0611-column",
    "id": "PG-20261128-PRIN-LAST",
    "kill": "the two-leg rule holding with RSP rising on the month",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "PRIN 91.05 vs NEO 69.84 / SUP 84.68 (base 100 Oct 16); META +2.7% / AMZN -0.2% 1m vs MU -34 / NBIS -51; B elements P 0.09 by Dec 9",
    "payoff": "a 10-point catch-down in the least-moved basket; a bounded give-back if the dual resolution holds",
    "resolves": "2026-12-31",
    "status_1128": "new",
-   "status_1205": "PRIN 89.72 (from 91.05) vs <= 82 paid / >= 95 cost; no B element fired; kill (RSP rising on the month) not met (RSP -1.6%); for, narrowly; Dec 31"
+   "status_1205": "PRIN 89.72 (from 91.05) vs <= 82 paid / >= 95 cost; no B element fired; kill (RSP rising on the month) not met (RSP -1.6%); for, narrowly; Dec 31",
+   "status_1212": "PRIN 89.99 (from 89.72) vs <= 82 paid / >= 95 cost on Dec 31; no B element fired; kill (RSP rising on the month) not met (RSP -4.8%); for, narrowly"
   },
   {
    "claim": "$124 billion went to cash in a week the index was flat",
@@ -378,23 +340,12 @@
    "first_seen_run": "2026-12-05T0611-column",
    "id": "PG-20261205-DRY-POWDER",
    "kill": "a TGA swing above $100bn in a week (a plumbing artefact)",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "Lipper US MMF +124.27bn w/e Dec 2 (largest since Apr 2020), US equity +0.69bn, tech -1.09bn; EPFR cash +96.3bn, tech first outflow in 10 weeks, IG out a third week; G3 revealed side 'not leaving' (AM +15k ES), corner PRIMED; SPX -6.5% from its high",
    "payoff": "the inelastic-markets multiplier either way: the cash returns through the FOMC and the index gaps, or it was the first of several weeks out",
    "resolves": "2026-12-16",
-   "status_1205": "new"
-  },
-  {
-   "claim": "the hike is fully priced into a negative payroll; the front end is not priced for the Fed noticing",
-   "criterion": "paid if the FOMC holds on Dec 9, or hikes 25 bp with the SEP's 2027 median at or below one further hike and the 2y closing <= 4.65 on Dec 9; cost if 25 bp with the 2y >= 4.85 on Dec 9; void otherwise",
-   "first_seen_run": "2026-12-05T0611-column",
-   "id": "PG-20261205-FED-HOLD",
-   "kill": "none before the meeting (the CPI prints Dec 10)",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "FedWatch 94.6% +25 / 8.5% +50 after payrolls -6k (rev -78k), claims 181k; futures peak 4.70% (three and a quarter hikes); dashboard scores only the claims leg (F-20261209-FOMC 0.01); 2y 4.86 (+25 bp 1m)",
-   "payoff": "the 2y toward 4.60 in a session on a hold or a flat dot plot; a few bp of carry if the priced outcome prints with the priced dots",
-   "resolves": "2026-12-09",
-   "status_1205": "new"
+   "status_1205": "new",
+   "status_1212": "Lipper US MMF +8.98bn w/e Dec 9 (first of two weeks; needs -$50bn over the two to Dec 16 with SPX >= 7,400, or +$50bn with SPX < 7,297.07 for cost); SPX 7,066.17; kill (TGA swing > $100bn) came within $5bn (-95.2) and did not fire; leaning cost"
   },
   {
    "claim": "the price that moved first is the one no dial carries",
@@ -402,23 +353,12 @@
    "first_seen_run": "2026-12-05T0611-column",
    "id": "PG-20261205-GPU-RENT",
    "kill": "a tracker printing a q/q rise",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "The Information Nov 30: multiyear contract prices -30-40% in weeks, 3-5y leases -20% vs October, on-demand B200 -8.8% (one executive, a few deals) vs the dashboard's fork 0.15 (x4 B, element); Platts' first weekly Compute Markets report Dec 4 unread",
    "payoff": "several times the premium if the index prints (the first strong B element; every GPU-backed loan and Nvidia's ~$700bn order book reprice); the premium if the anecdote was the export shock's one-off",
    "resolves": "2026-12-19",
-   "status_1205": "new"
-  },
-  {
-   "claim": "the same company borrowed at 7 and trades at 15",
-   "criterion": "paid if CoreWeave's 9.625% 2032 notes yield <= 12.0% on any day by Dec 31 with no B confirmation element fired; cost if they yield >= 17.0% on any day by Dec 31; void if a B element fires first",
-   "first_seen_run": "2026-12-05T0611-column",
-   "id": "PG-20261205-LOAN-VS-BOND",
-   "kill": "a going-concern note, covenant event or default (void)",
-   "last_seen_run": "2026-12-05T0611-column",
-   "market_vs_dashboard": "loan priced Dec 3 at S+300 / 98.75 (~7.2% all-in) on >$10bn vs the 2032s at 15.2% and 5y CDS >600 bp; the dashboard carries CRWV as the C6 bellwether (acute) and scored the loan as a non-event (x0.43 on B)",
-   "payoff": "ten points of convergence on the unsecured layer if the secured print is the right price; the next leg wider if the lenders end up owning GPUs whose rent fell",
-   "resolves": "2026-12-31",
-   "status_1205": "new"
+   "status_1205": "new",
+   "status_1212": "no tracker read this run; fork held 0.15 (x4 B element); Dec 19"
   },
   {
    "claim": "the Street already cut Oracle below its own guidance; the stock is priced for the cut and the dashboard for the language",
@@ -426,22 +366,90 @@
    "first_seen_run": "2026-12-05T0611-column",
    "id": "PG-20261205-ORCL-DEC14",
    "kill": "a 'Sets the Date' notice naming Dec 10 (FOMC day; the reaction test changes)",
-   "last_seen_run": "2026-12-05T0611-column",
+   "last_seen_run": "2026-12-12T0610-column",
    "market_vs_dashboard": "consensus FQ2 EPS 1.53 vs the company's 1.85-1.93 and revenue $21.3bn; ORCL 97.52, -21% 1m, -9% wk on the OpenAI stall; ~$300bn of RPO on OpenAI (bondholder suit survived Dec 2); fork 0.09 (x4 B, element); date Dec 14 per aggregators, UNVERIFIED (eighth run)",
    "payoff": "a relief rally in a principal priced for a miss the Street wrote itself; the first principal defection (x4) if the language turns",
    "resolves": "2026-12-14 (unverified)",
-   "status_1205": "new"
+   "status_1205": "new",
+   "status_1212": "date VERIFIED Dec 14 after close, call 16:00 CT (Oracle PR Newswire Dec 7); kill (a Dec 10 notice) did not fire; ORCL 97.18 (-0.4% wk); CDS 406 record; forks 0.09 (restraint) and new 0.15 (RPO/commitment); implied move ~12.9% indicative (chain stale)"
+  },
+  {
+   "claim": "the floor is breaking without the deal that was supposed to break it",
+   "criterion": "paid if Brent front-month settles <= 80.00 on any day by Jan 28 with no written US-Iran agreement; cost if it settles >= 95.00 on any day by Jan 28; void on a signing",
+   "first_seen_run": "2026-12-12T0610-column",
+   "id": "PG-20261212-FLOOR-NO-DEAL",
+   "kill": "a written US-Iran agreement (void: the pig becomes a different trade)",
+   "last_seen_run": "2026-12-12T0610-column",
+   "market_vs_dashboard": "Brent Feb 84.77 (Dec 11; -7.5% wk, lowest since August), one print below the standoff's 85-100 zone (provisional, Dec 14 confirms); standoff H2 R+5/R-5/F15/E75, signing by Jan 28 0.05; S-20270128-BRENT75 0.20; oil desks' 2027 average $78; IEA 2027 surplus 2.5 mb/d; Dated proxy +10.6 over futures; Aramco record OSP discount",
+   "payoff": "if the floor falls without a settlement every war-premium position is wrong at once; a Gulf-side facility strike (0.28 by Dec 31) or an E event gaps the front month back above 100",
+   "resolves": "2027-01-28",
+   "status_1212": "new"
+  },
+  {
+   "claim": "the line is three points away and the dashboard gives it a one-in-three chance",
+   "criterion": "paid if IG OAS (BAMLC0A0CM) prints >= 100 on two consecutive days by Jan 28; cost if IG <= 90 on Jan 28; void otherwise",
+   "first_seen_run": "2026-12-12T0610-column",
+   "id": "PG-20261212-IG-LINE",
+   "kill": "IG < 90 with a clean hyperscaler bond print",
+   "last_seen_run": "2026-12-12T0610-column",
+   "market_vs_dashboard": "IG 97 (Dec 10; 99th pct 1y, 86th of 3y) vs the 100 line (x2 B) and the fork F-20270128-IG100 at 0.35 (p|B 0.69); HY 376 (98th), single-B 417 (+70 1m, 1y high); IG fund outflows -19bn/4wk (largest since Apr 2025); ~$60bn of bank IG supply expected after Q4 reports",
+   "payoff": "the instrument that moves last moves most on transmission; a few points of carry if spreads hold under 100 through the January calendar",
+   "resolves": "2027-01-28",
+   "status_1212": "new (succeeds PG-20261114-IG-UNMOVED, cost at 99)"
+  },
+  {
+   "claim": "if the bears are right, the price that has not moved is Nvidia's guarantee",
+   "criterion": "paid if F-20270128-NSCALE fires (Anthropic cancels or materially cuts its commitment, Nvidia declines the guarantee, or the West Virginia campus is sold) by Jan 28; cost if Nvidia guarantees the bridge loan and construction resumes by Jan 28; void if Nscale closes conventional financing without a vendor guarantee",
+   "first_seen_run": "2026-12-12T0610-column",
+   "id": "PG-20261212-NVIDIA-GUARANTEE",
+   "kill": "conventional financing closes without a vendor guarantee (void)",
+   "last_seen_run": "2026-12-12T0610-column",
+   "market_vs_dashboard": "dashboard 0.30 (p|B 0.60, x2 B); Anthropic ~$45bn/6yr commitment cancellable if late; Nvidia bridge-loan guarantee talks unresolved, financing 'Q1 2027'; NEO basket 64.37 (-34% 1m); the hazard it follows fired this run (x2 B)",
+   "payoff": "a failure is the first counterparty break (G2 -> 3) and reprices every GPU-backed loan; a rescue is a relief in the sold names and a new S4 vendor-financing line on Nvidia",
+   "resolves": "2027-01-28",
+   "status_1212": "new"
+  },
+  {
+   "claim": "if the bulls are right, the asymmetry is in the chips the hike sold",
+   "criterion": "paid if the E5 (SMH - QQQ) one-month spread >= +3 on Jan 28 with no B confirmation element fired; cost if <= -5; void if a B element fires first",
+   "first_seen_run": "2026-12-12T0610-column",
+   "id": "PG-20261212-SEMIS-MIRROR",
+   "kill": "Micron Dec 17 (fork 0.20) or the C7 print (0.15) - either fires an element and voids",
+   "last_seen_run": "2026-12-12T0610-column",
+   "market_vs_dashboard": "E5 1m -8.55 / 3m -14.49 (Dec 11); SOX +4.15% Fri on Broadcom's raise (FY27 AI $125bn; AVGO +10.6% wk); state A 99 vs P(B conf by Jan 28) 0.16; the 2016/2023 periphery-first false-positive pattern",
+   "payoff": "mean reversion of a three-month 15-point relative drawdown if no element fires; another leg down on a Micron guide cut or a rental-price print",
+   "resolves": "2027-01-28",
+   "status_1212": "new"
+  },
+  {
+   "claim": "the most crowded short in the Treasury market is in the branch the dashboard weights at zero",
+   "criterion": "paid if DGS10 <= 4.60 on any day by Jan 28 with SOFR-IORB <= 5 bp that day; cost if DGS10 >= 5.15 on any day by Jan 28; void otherwise",
+   "first_seen_run": "2026-12-12T0610-column",
+   "id": "PG-20261212-TY-SQUEEZE",
+   "kill": "a 20y or 30y tail >= 2 bp",
+   "last_seen_run": "2026-12-12T0610-column",
+   "market_vs_dashboard": "TY leveraged-fund net short -2.617m (Dec 8), 0.6th pct of 3y - a new extreme; DGS10 4.93 (-15 bp wk through a hike); C weight 0.2; SOFR-IORB 0-1 bp; 20y Dec 22 tail fork 0.30, 10y/30y Jan 12-13 0.25/0.30",
+   "payoff": "a squeeze through 4.60 is many times the carry on the short; a 2 bp tail at the Dec 22 20y pays the short and feeds the crunch cluster",
+   "resolves": "2027-01-28",
+   "status_1212": "new"
   }
  ],
- "retired": [],
+ "retired": [
+  {
+   "id": "PG-20261114-SUPPLIER-RENT",
+   "obituary": "retired at the four-week carry cap on Dec 12, five days short of its Dec 17 date, with E6 1m at -5.05 against the +3 needed and no B element fired: it would have cost. Right that the stage was priced, wrong that the state would catch up in four weeks",
+   "retired_in_run": "2026-12-12T0610-column",
+   "retired_on": "2026-12-12"
+  }
+ ],
  "tally_logged": {
-  "cost": 16,
-  "paid": 5,
-  "void": 0
+  "cost": 22,
+  "paid": 7,
+  "void": 1
  },
  "tally_recomputed": {
-  "cost": 16,
-  "paid": 5,
-  "void": 0
+  "cost": 22,
+  "paid": 7,
+  "void": 1
  }
 }
