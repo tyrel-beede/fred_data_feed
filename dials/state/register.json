@@ -2,105 +2,105 @@
  "P11_h8": {
   "error": "",
   "group": "P11_h8",
-  "last_as_of": "2026-11-25",
-  "last_file": "dials/flows/2026-12-05.json",
-  "last_run_at": "2026-12-05T05:10:52-07:00",
+  "last_as_of": "2026-12-02",
+  "last_file": "dials/flows/2026-12-12.json",
+  "last_run_at": "2026-12-12T05:10:54-07:00",
   "status": "ok"
  },
  "P12_fms": {
-  "error": "2026-12-02 run: no newer BofA Global FMS than the November survey (fielded 6-12 Nov, published 17 Nov; recorded in flows/2026-11-18.json) - one extended search ('BofA global fund manager survey December 2026 Hartnett cash level most crowded trade') returned only Dec-2025 and older relays (macenews Dec-2025 'run-it-hot', investing.com, tipranks, biggo). Next survey expected ~Tue 15 Dec. No flows file written today; last_as_of unchanged (15 days old, tolerance 35).",
+  "error": "2026-12-09 run: no newer BofA Global FMS than the November survey (fielded 6-12 Nov, published 17 Nov; flows/2026-11-18.json) - one extended search ('BofA global fund manager survey December 2026 Hartnett cash level most crowded trade tail risk') returned only Dec-2025 and older relays (macenews/TradingView Dec-2025 'run-it-hot', Yahoo, biggo, benzinga 2025). Next survey expected ~Tue 15 Dec. No flows file written today; last_as_of unchanged (22 days old, tolerance 35).",
   "group": "P12_fms",
   "last_as_of": "2026-11-17",
   "last_file": "dials/flows/2026-11-18.json",
-  "last_run_at": "2026-12-02T05:11:00-07:00",
+  "last_run_at": "2026-12-09T05:10:00-07:00",
   "status": "ok"
  },
  "P1_ici": {
-  "error": "Combined MF+ETF page (ici.org/research/stats/combined_flows) served the 2026-11-25 release (latest week 11-18) although ICI's listing page lists the 2 Dec release and summary xls as posted - the combined 11-24 week is NOT recorded; the summary xls (combined_flows_data_2026.xls) raised WebFetch PROVENANCE_REQUIRED again (the URL came from a WebFetch result, not a WebSearch). MMF page served the 2026-11-25 release (week ended 11-24) - the 3 Dec release (week ending 2 Dec) is not out at 05:11 MST and is NOT recorded. MF-only (2 Dec release, week 11-24) and ETF net issuance (1 Dec release, week 11-24) read in full.",
+  "error": "P1_ici OK: combined MF+ETF (9 Dec release, weeks 12-02..11-04), MF-only (9 Dec release), ETF net issuance (8 Dec release) and MMF (3 Dec release, week ending Wed 2 Dec, eight-day period) all read in full from ici.org via search-surfaced links. The combined 11-24 week that was missing on 12-03 is now in (-20,515 total; -3,080 commodity). Latest week 12-02: combined total -4,015, equity +9,604 (domestic +7,001, world +2,604), bond -10,230 (taxable -7,233, muni -2,996); MF -41,433 / ETF +37,418. MMF total 8,075.61bn (+96.74 on the week, a record; government institutional +91.93). Sanity bound: ici_combined.municipal_bond 2026-12-02 = -2996 vs 5x trailing MA4 (abs) 2570 - flagged rows are recorded with flag 'sanity_bound', not dropped. The 10 Dec MMF release (week ending 9 Dec) is not out at 05:10 MST and is recorded as missing.",
   "group": "P1_ici",
-  "last_as_of": "2026-11-24",
-  "last_file": "dials/flows/2026-12-03.json",
-  "last_run_at": "2026-12-03T05:11:13-07:00",
-  "status": "partial"
+  "last_as_of": "2026-12-02",
+  "last_file": "dials/flows/2026-12-10.json",
+  "last_run_at": "2026-12-10T05:10:44-07:00",
+  "status": "ok"
  },
  "P2_epfr": {
-  "error": "Flow Show week to 2 Dec reached via relays only: MMF +96.3bn, tech -1.4bn (first outflow in 10 weeks), 'USD 22bn to stocks' single-relay; bonds/IG negative with no level; US equity, HY, gold, EM, ETF/active, Bull & Bear not printed. beincrypto client_error. Lipper US and global fully printed (Investing.com 5067137; freedom969).",
+  "error": "",
   "group": "P2_epfr",
-  "last_as_of": "2026-12-02",
-  "last_file": "dials/flows/2026-12-05.json",
-  "last_run_at": "2026-12-05T05:10:52-07:00",
-  "status": "partial"
+  "last_as_of": "2026-12-09",
+  "last_file": "dials/flows/2026-12-12.json",
+  "last_run_at": "2026-12-12T05:10:54-07:00",
+  "status": "ok"
  },
  "P4_cftc": {
   "error": "",
   "group": "P4_cftc",
-  "last_as_of": "2026-12-01",
-  "last_file": "dials/flows/2026-12-05.json",
-  "last_run_at": "2026-12-05T05:10:52-07:00",
+  "last_as_of": "2026-12-08",
+  "last_file": "dials/flows/2026-12-12.json",
+  "last_run_at": "2026-12-12T05:10:54-07:00",
   "status": "ok"
  },
  "P5_sentiment": {
-  "error": "CBOE total/equity put/call not printed for the 2026-12-03 session (thetrading.tools posts T+1; 12-02 printed on the main page only, 11-25..12-01 on the manual's dated table). VIX9D/VIX6M/VIX1Y not printed on the thetrading.tools term-structure page (VIX9D and VVIX from repo price files only). SKEW web page prints the latest close only, 12-02 (12-03 from the repo). Repo FRED VIXCLS/VXVCLS run through 12-02 only. VX settlements printed for 12-03 and 12-02 only (no 11-27..12-01 settlements). IDX_VIX.csv carries a 2026-12-04 vendor row (20.45) captured pre-session, noted and not recorded.",
+  "error": "partial - CBOE put/call not printed for the 2026-12-10 session (T+1; 12-09 on the main page, 12-03..12-08 on the manual's dated table); VIX9D/VIX6M/VIX1Y not printed on the web term-structure page (VIX9D from the repo file); SKEW web prints the 12-10 close only (12-04..12-09 from the repo); repo FRED VIXCLS through 12-09 only; VX settlements printed for 12-10 and 12-09 only. Headline: VIX 26.23, VIX/VIX3M 1.0155 = backwardation day 1 on Thu 10 Dec; AAII (closed Wed) still net bullish +5.7.",
   "group": "P5_sentiment",
-  "last_as_of": "2026-12-03",
-  "last_file": "dials/flows/2026-12-04.json",
-  "last_run_at": "2026-12-04T05:10:49-07:00",
+  "last_as_of": "2026-12-10",
+  "last_file": "dials/flows/2026-12-11.json",
+  "last_run_at": "2026-12-11T05:10:00-07:00",
   "status": "partial"
  },
  "P6_margin": {
   "error": "",
   "group": "P6_margin",
   "last_as_of": "2026-10-31",
-  "last_file": "dials/flows/2026-11-30.json",
-  "last_run_at": "2026-11-30T05:11:00-07:00",
+  "last_file": "dials/flows/2026-12-07.json",
+  "last_run_at": "2026-12-07T05:10:49-07:00",
   "status": "ok"
  },
  "P8_calendar": {
-  "error": "ORCL FQ2 FY2027 date STILL UNVERIFIED (eighth run), 9 days out if 14 Dec - inside the ten-day window, user messaged; the Oracle-notice search returned only aggregators (Barchart/Yahoo states 14 Dec without attribution), investor.oracle.com not re-fetched. US IG: no Friday/weekly tally (eleventh run; IFR result was a 2024 page; cambonds stale at No. 226). NVDA NT 10-Q filed Fri with material weaknesses - 10-Q now due inside a five-day extension (~9 Dec, not printed). Payrolls -6k / 4.0% recorded from secondary pages (bls.gov not fetched). Treasury buyback result from macrobutler only (verified:false). Renaissance: no IPOs scheduled for 7-11 Dec; 4 IPOs + 2 SPACs withdrew; DayOne and Nscale delayed; YTD carried (charts only). No new registered-ticker bond or equity deal priced Fri in any fetched page.",
+  "error": "Fri 11 Dec: no deal priced in gate (no registered-ticker or AI-infra bond/equity deal surfaced; TeraWulf USD 5.25bn still unpriced per all 10-11 Dec pages); US IG tally absent (SEVENTEENTH run). Session: S&P +0.28% to 7,066.17 (week -3.16%), Nasdaq +1.09%, SOX +4.15%, VIX 23.62, 10y 4.883%, HY OAS 3.76% (10 Dec print, +11 bp w/w); Brent -6% to 84.77, WTI 77.20. FOMC result recorded LATE: 9 Dec hike 25 bp to 4.00-4.25%, 12-0 (relay; the 12-10/12-11 files did not carry it). Renaissance weekly recap: zero pricings week of 7 Dec, Barrick/Core Specialty holding off, IPO index -4.6% YTD; YTD totals still not printed. ORCL Mon 14 Dec verified (carried, 2 days out). MU Thu 17 Dec 16:30 ET VERIFIED from investors.micron.com (new this run; was missing from the six-week lists). Treasury tentative schedule read from the agency PDF: 20y 22 Dec, FRN + 5y TIPS 23 Dec, 2y/5y 28 Dec, 7y 29 Dec, 3y/10y/30y 11-13 Jan (verified). BoJ 18 Dec and G20 14-15 Dec unverified.",
   "group": "P8_calendar",
-  "last_as_of": "2026-12-04",
-  "last_file": "dials/calendar/2026-12-05.json",
-  "last_run_at": "2026-12-05T05:10:52-07:00",
+  "last_as_of": "2026-12-11",
+  "last_file": "dials/calendar/2026-12-12.json",
+  "last_run_at": "2026-12-12T05:10:54-07:00",
   "status": "partial"
  },
  "P9_custody": {
   "error": "",
   "group": "P9_custody",
-  "last_as_of": "2026-12-02",
-  "last_file": "dials/flows/2026-12-04.json",
-  "last_run_at": "2026-12-04T05:10:49-07:00",
+  "last_as_of": "2026-12-09",
+  "last_file": "dials/flows/2026-12-11.json",
+  "last_run_at": "2026-12-11T05:10:00-07:00",
   "status": "ok"
  },
  "consensus": {
-  "error": "Pages read for all 14 tickers, but the stockanalysis copies served for SPCX (Oct 27), GEV (Oct 30), VRT and ANET (Oct 26) are the same copies read on 2026-11-09 and 2026-11-23 (stale ratings, price and PT; see each item's as_of and notes); ORCL is now fresh (Nov 23). No post-Q3 multi-bank 2027 capex consensus per principal found; the Nov 29 five-company $1.27T and GOOGL $353bn / MSFT $233bn figures are a single-bank (J.P. Morgan) estimate, the four-company $934.5bn total remains the 2026-08-05 pre-Q3 compile.",
+  "error": "Pages read for all 14 tickers; fresh December copies for GOOGL, META, AMZN, SPCX, NVDA, MU, VRT, AVGO. Stale stored copies served again (retried with a second search phrasing, identical copy): MSFT (2026-11-24), ORCL (2026-11-23), GEV (2026-10-30), ANET (2026-10-26), CRWV (2026-11-20), NBIS (2026-11-23); GEV and ANET are the same pre-November copies read on 11-09, 11-23 and 11-30 (fourth run running). 2027 capex: only post-Q3 consensus-labelled per-principal figure is META ~$210bn (TIKR Nov 30 relay of the JPM note); the Dec 3-4 World Trade Securities $1.52T five-company / per-company figures are single-broker; the $1.62T cloud+neocloud 'consensus' has no named compiler. Still no multi-bank post-Q3 per-principal consensus for MSFT/GOOGL/AMZN/ORCL.",
   "group": "consensus",
-  "last_as_of": "2026-11-29",
-  "last_file": "dials/consensus/2026-11-30.json",
-  "last_run_at": "2026-11-30T04:48:33-07:00",
+  "last_as_of": "2026-12-04",
+  "last_file": "dials/consensus/2026-12-07.json",
+  "last_run_at": "2026-12-07T04:49:02-07:00",
   "status": "partial"
  },
  "events": {
-  "error": "Sweep queries run with 'December 2026' (extended). Hits: NVDA NT 10-Q / material weaknesses (-7.8%); payrolls -6k / 4.0% into a priced hike; BCRED Q4 9% requests vs 5% cap (prorated); DayOne IPO on hold + Aolani loan frozen + Nscale IPO delayed (macrobutler/Renaissance); OAT/BTP widening 3 Dec (late:true) with gilt 30y 5.71 / JGB 30y 4.02 into the 8 Dec MOF auction; Flow Show tech-fund first outflow in 10 weeks (reading). No pulled deal, no principal capex cut, no auction in gate, no repriced lab round, no LTA renegotiation (wukong123 structural note only), no GW deferral (local siting items below the bar). Fetch failures: intelligenceoriginal, beincrypto, theweekendspread, swingfolio, kellyabbott, goodman-macro, cnbc client_error; rigzone server_error. Not in hand: the NT 10-Q filing itself (sec.gov search returned the July 10-Q); a Friday IG tally (eleventh run).",
+  "error": "Sweep queries run with 'December 2026' (extended), one-session gate (Fri 11 Dec). HITS: (1) Nscale follow-on - 'could not secure funding', Nvidia bridge-loan talks unresolved (Q1-27 close expected), USD 1.65bn Anyscale deal dropped 9 Dec, board weighing a SALE of the West Virginia campus (WSJ/FT via headlinesbriefing 11 Dec); Anthropic ~USD 45bn/6yr commitment cancellable if late - recorded as an update to the 12-10 hit, not a new event; (2) Texas 'most proposed data centres have no customers' (FT survey, 11 Dec) + ERCOT/Rowan restatements - context; (3) credit read-through: HY OAS 3.76% (10 Dec, +11 bp w/w), ORCL 5y CDS 406 bp (9 Dec), CRWV unsecured ~17.5%, IREN convert at 54% of par - readings for the fuse. NO pulled or downsized bond deal, NO fund gate (Blackstone/MS North Haven redemption requests FELL - opposite sign), NO principal capex cut (Bloomberg Intelligence '40% cut to neocloud spending outlook' is a 7 Dec forecast, prior gate, not a company action), NO repriced lab round (Crusoe USD 3.9bn Series F is September), NO LTA renegotiation, NO auction tail (no coupon auction Fri; 30y 1.1 bp was Thu, recorded 12-11), NO sovereign stress item in gate (JGBs/ACGBs rallied; Brazil panda bond priced). TeraWulf USD 5.25bn still unpriced. Weekly IG/HY totals not in hand (seventeenth run). No hard-event hit by the dashboard's definitions.",
   "group": "events",
-  "last_as_of": "2026-12-04",
-  "last_file": "dials/events/2026-12-05.json",
-  "last_run_at": "2026-12-05T05:10:52-07:00",
+  "last_as_of": "2026-12-11",
+  "last_file": "dials/events/2026-12-12.json",
+  "last_run_at": "2026-12-12T05:10:54-07:00",
   "status": "ok"
  },
  "standoff": {
-  "error": "Fri 4 Dec settles NOT read from a wire: Rigzone/Bloomberg 'Oil Ends Week Lower' server_error twice, energynow and mlq client_error; Brent Feb 91.63 / WTI Jan 83.15 from tradingeconomics CFD + Yahoo ticker + energynow HEADLINE (three agree, none official; tradingeconomics stats box 83.07 dissent). Mar Brent settle null (martyau79 intraday ~88.26 only) - M1-M2 not computable. straits.live 4 Dec brief FETCHED (86 holding, first count since 30 Nov); 5 Dec brief client_error. US close from AP/stl.news + Yahoo ticker (theweekendspread, swingfolio, goodman-macro, cnbc client_error). UKMTO 230-26 (Fujairah fire) via Shafaq; Desh Viraat projectile account via discoveryalert - possibly the same incident, unreconciled. War-risk: first quote in nine runs (SARI 1-10% hull, a range). Dated Brent null (eighth run); TD3C null. OFAC 0 in gate (pages not fetched). hormuz.now read 22:42Z - Fri count (2) partial.",
+  "error": "Fri 11 Dec settles IN HAND: Brent Feb 84.77 (-5.41, -6.0%; Reuters via Nation Thailand, financefeeds, repo BZ_F agree), WTI Jan 77.20 (-4.71; repo CL_F agrees) - lowest closes since August, week -7.5% / -7.2%. Brent Mar (M2) Friday settle NOT published on commoditypriceapi at read time (Thu 88.17 carried) - M1-M2 unmeasured for Friday. Dated Brent: no 9-11 Dec print (FRED still 8 Dec 101.36). hormuz.now: Thu 10 Dec FINAL 6 (from 2 partial), Fri 11 Dec 7, 7-day 13.9/day (16%); tankers 40/7d (7 crude); PortWatch still 6 Dec. straits.live count resumed: 41 holding (AIS degraded); brief 11 Dec fetched. UKMTO in gate: 240-26 ATTACK - tanker hit by a projectile 15 nm NE of Khasab Fri 15:35Z (first numbered Hormuz attack since 7 Dec); 239-26 skiff attack SW of Aden. IRGC claims two tankers mined + a third US UUV seized (Tasnim 11 Dec; unconfirmed). T-panel: Trump to Axios 'no major Iran decisions before January' (11 Dec); Senate H.R.1520 vote omits Iran munitions (Au79); Eisenkot government took office; G20 Miami 14-15 Dec bilaterals expected; no talks date. LATE: OFAC designated two shadow tankers (Salute Legend, Hao Fan) 8 Dec - missed by 12-09..12-11. War-risk, TD3C null (fifth day). IAEA: no new item (Grossi 8-9 Dec stockpile detail added as context). CENTCOM: 0 actions; tally carried.",
   "group": "standoff",
-  "last_as_of": "2026-12-04",
-  "last_file": "dials/standoff/2026-12-05.json",
-  "last_run_at": "2026-12-05T05:10:52-07:00",
+  "last_as_of": "2026-12-11",
+  "last_file": "dials/standoff/2026-12-12.json",
+  "last_run_at": "2026-12-12T05:10:54-07:00",
   "status": "partial"
  },
  "voices": {
-  "error": "",
+  "error": "Owned page unreadable: olaughlin (fabricatedknowledge.com ROBOTS_UNREACHABLE; dormant since Aug 13 - stale-roster flag, second run running; CNBC Dec 9 video appearance unreadable). Date gate: after 2026-12-07 (last_as_of of 2026-12-07 run); a few Dec 6-7 items that went up after that run read (Setser Dec 7, Burry Dec 7, Krugman Dec 6/7, Tooze TL1308, Slok Dec 7, Mackintosh Dec 6, Grant ADG Dec 7 noted only) are recorded and so marked. FOMC hike to 4.00-4.25% was Wed Dec 9 (12-0); Dec 10 CPI and the $22bn 30-year reopening had not printed at gather time. Stale copies: Tooze feed (Dec 5), Dalio archive (Dec 7), Krugman feed (Dec 10 05:29 UTC) - a Dec 10 post cannot be excluded for Substack voices. x.com robots-blocked, cnbc.com video and youtube.com unreadable throughout. Consensus group not due (Thursday).",
   "group": "voices",
-  "last_as_of": "2026-12-02",
-  "last_file": "dials/voices/2026-12-03.json",
-  "last_run_at": "2026-12-03T04:48:50-07:00",
-  "status": "ok"
+  "last_as_of": "2026-12-10",
+  "last_file": "dials/voices/2026-12-10.json",
+  "last_run_at": "2026-12-10T04:48:39-07:00",
+  "status": "partial"
  }
 }

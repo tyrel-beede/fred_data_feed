@@ -1,0 +1,36 @@
+{
+ "error": "gather group standoff status partial every day Dec 7-12; unmeasured this run: Brent Mar-27 settle for Fri Dec 11 not published at read time (commoditypriceapi still 'latest settlement 88.17, 10 Dec'; delayed last trade 83.04 at 12:02Z Dec 12 is indicative only) - M1-M2 unmeasured for Friday, last computed 2.01 (Dec 10); the Fri Dec 11 Brent/WTI closes (84.77 / 77.20) are Reuters-via-relay and repo BZ_F/CL_F rows agreeing, not a read ICE/NYMEX settle page; Dated Brent: no Platts/Argus assessment for Dec 9-11 (FRED DCOILBRENTEU last 101.36 on Dec 8; Morgan Downey/WetBarrels cash 94.75 with DFL +5.42 on Dec 8 is the only broker-type Dated print in eleven gather runs); M3 war-risk: no broker quote for a fifth day (consultancy bands CES 6-10% / SARI 1-10%, Dec 7); O5 TD3C null; O7 CDS not read; UKMTO WARNING 238-26 (Dec 8) content unknown (X robots-blocked, product not surfaced) - counted in the M2 tally only as 'content unknown'; 235-26 (Sohar, Dec 6) is probably CENTCOM's FOGAS disabling, not an Iranian hit; M8 source split persists (IEA Nov Hormuz flows 11.8 mb/d vs Kpler 9.5 mb/d regional exports w/e Nov 25 vs Vortexa >80% by volume) - zone 10-13 under the IEA series, no transition under any series, ruling s-M8 still open (fourth request); M7 zone carried (JMIC 32/day Nov 25; UANI/Au79 US-facilitated 34.5/day Dec 6-9 is a campaign high but not the s-M7 UKMTO weekly series); S-20261209-E resolved NO on the criterion as written (ruling s-E unruled through four runs: proxy strikes on Saudi facilities do not meet 'in either direction' as written) - a [stated] ruling the other way is a superseding resolution at the next attended run; FMS positioning carried from Nov 6-12 (December survey not in gate); straits.live holding count AIS-degraded (41 at 20:30Z Dec 11, page says receivers hear fewer ships)",
+ "grade_the_gap": null,
+ "inputs_commit": "7046d318c5b0226dde170098ea4a675938db023b",
+ "kind": "standoff",
+ "mode": "full",
+ "preconditions": "checked before any skill ran: main (7046d31) has dials/tools/materialize.py, dials/tools/post_column.py, dials/state/latest.json, dials/rulings.md; all three SKILL.md texts are the repository-state versions (dials/runs/<RUN_ID>/ x2, dials/column/<RUN_ID>.md)",
+ "repo_commit": "7046d318c5b0226dde170098ea4a675938db023b",
+ "run_at": "2026-12-12T06:11:00-07:00",
+ "run_id": "2026-12-12T0610-standoff",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 1,
+  "task": "dials-weekly"
+ },
+ "skill_version": "standoff-watch SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2026-12-12",
+ "state_prev": {
+  "H2": {
+   "E": 75,
+   "F": 15,
+   "R+": 5,
+   "R-": 5
+  },
+  "H2_exact": {
+   "E": 77.24,
+   "F": 14.486,
+   "R+": 2.756,
+   "R-": 5.518
+  },
+  "run_id": "2026-12-05T0611-standoff"
+ },
+ "status": "partial",
+ "test_materialize": "run after writing; the test's hard-coded migration anchor (dials Brier 0.121, n=12) is outgrown since 2026-11-14 and fails on main independently of this folder (pre-existing; tools are not edited by a scorer run) - the byte-for-byte reproduction check is the one that matters and is reported in the commit message"
+}
