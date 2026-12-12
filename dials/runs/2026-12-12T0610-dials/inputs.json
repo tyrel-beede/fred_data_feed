@@ -1,0 +1,145 @@
+{
+ "fetch_rule": "no page fetched by this stage; every reading is from the repository files or the sub-skills' dated outputs; the standoff stage's six search-surfaced fetches (FOMC live page, CPI/FedWatch, Kalshi, Oracle/SpaceX CDS, IEA OMR, Umm Slal/Ras Laffan) are carried through its export and report; no memory tool called",
+ "files": [
+  {
+   "as_of": "2026-11-06",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (rulings a-n read; ruling l for the percentile bands, f for hysteresis; no memory tool called)",
+   "path": "dials/FEED.md; dials/config.json; dials/rulings.md"
+  },
+  {
+   "as_of": "2026-12-12 (after stage 1)",
+   "commit": "79351f2 (after stage 1)",
+   "gate": "fresh (24 open dials forks incl. the F-202612xx-MU duplicate; dials Brier 0.131 n=26 before this run)",
+   "path": "dials/state/latest.json; ledger.json; scoreboard.json; register.json"
+  },
+  {
+   "as_of": "2026-12-05",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (prior = layer-1 medians; state.prev A)",
+   "path": "dials/runs/2026-12-05T0611-dials/cone.json; forecasts.json; readings.json; lens.json; spec.json; report.md"
+  },
+  {
+   "as_of": "2026-12-12",
+   "commit": "79351f2 (after stage 1)",
+   "gate": "fresh (stage 1, status partial - used, labeled)",
+   "path": "dials/runs/2026-12-12T0610-standoff/export.json; report.md"
+  },
+  {
+   "as_of": "2026-12-12T11:58Z",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (all FRED series ok)",
+   "path": "data/_status_main.json"
+  },
+  {
+   "as_of": "2026-12-10/11",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh",
+   "path": "data/fred/*.csv (DFII10, T5YIFR, T5YIE, DGS2/10/30, BAMLC0A0CM, BAMLC0A4CBBB, BAMLH0A0HYM2, BAMLH0A1HYBB, BAMLH0A2HYB, BAMLH0A3HYC, ICSA, SP500, NASDAQCOM, DTWEXBGS, DCOILWTICO, DCOILBRENTEU, VIXCLS, OVXCLS, GVZCLS, NFCI, STLFSI4, MORTGAGE30US, WALCL, RRPONTSYD, WTREGEN, WRESBAL, SOFR, IORB, EFFR, TOTCI, DRTSCILM, WMTSECL1, CPIAUCSL, CPILFESL, UNRATE, PAYEMS)"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh",
+   "path": "data/prices/<T>.csv (lens ETFs, baskets, top-8, BZ_F, CL_F, IDX_*)"
+  },
+  {
+   "as_of": "2026-12-08",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (Dec 8 report in repo; percentiles computed over 156 rows)",
+   "path": "data/cftc/tff_es/nq/rty/tu/fv/ty/tn/us/wn/vx.json; disagg_gc/cl.json"
+  },
+  {
+   "as_of": "2026-12-08",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh file, thin series (AI bubble 2 complete days of 7, dc-capex 1, term premium 0 - flagged)",
+   "path": "data/gdelt/*_timelinevol.json"
+  },
+  {
+   "as_of": "2026-11-19",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "stale (no pull since Nov 19)",
+   "path": "data/options/ORCL_surface.csv; ORCL_chain.csv"
+  },
+  {
+   "as_of": "2026-12-02",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (ICI combined/MF/ETF/MMF read in full; the Dec 10 MMF release missing)",
+   "path": "dials/_status_P1_ici.json; dials/flows/2026-12-10.json"
+  },
+  {
+   "as_of": "2026-12-09",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (Flow Show via Tickmill; Lipper US and global in full)",
+   "path": "dials/_status_P2_epfr.json; dials/flows/2026-12-12.json"
+  },
+  {
+   "as_of": "2026-12-08",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh",
+   "path": "dials/_status_P4_cftc.json"
+  },
+  {
+   "as_of": "2026-12-10",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh, partial (CBOE P/C Dec 10 not printed)",
+   "path": "dials/_status_P5_sentiment.json; dials/flows/2026-12-11.json"
+  },
+  {
+   "as_of": "2026-10-31",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "carried (tolerance 35 days; November due ~3rd week)",
+   "path": "dials/_status_P6_margin.json"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh, partial (IG tally absent)",
+   "path": "dials/_status_P8_calendar.json; dials/calendar/2026-12-07..12.json"
+  },
+  {
+   "as_of": "2026-12-09",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (H.4.1 Dec 10; MOF week to Dec 5)",
+   "path": "dials/_status_P9_custody.json"
+  },
+  {
+   "as_of": "2026-12-02",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh (H.8 of Dec 11)",
+   "path": "dials/_status_P11_h8.json"
+  },
+  {
+   "as_of": "2026-11-17",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh by tolerance (35 days); December survey ~Dec 15",
+   "path": "dials/_status_P12_fms.json"
+  },
+  {
+   "as_of": "2026-12-04",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh, partial (six stale copies)",
+   "path": "dials/_status_consensus.json; dials/consensus/2026-12-07.json"
+  },
+  {
+   "as_of": "2026-12-10",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh, partial (O'Laughlin unreadable, dormant since Aug 13)",
+   "path": "dials/_status_voices.json; dials/voices/2026-12-07.json; 2026-12-10.json"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh",
+   "path": "dials/_status_events.json; dials/events/2026-12-07..12.json"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "7046d318c5b0226dde170098ea4a675938db023b",
+   "gate": "fresh, partial (read by stage 1)",
+   "path": "dials/_status_standoff.json; dials/standoff/2026-12-07..12.json"
+  }
+ ],
+ "pages": [],
+ "run_id": "2026-12-12T0610-dials"
+}

@@ -1,0 +1,40 @@
+{
+ "error": "carried or unmeasured this run: P6 margin (Oct 31; November due ~Dec 17-20); P12 FMS (Nov 17; December survey ~Dec 15); consensus copies for MSFT (Nov 24), ORCL (Nov 23), GEV (Oct 30), ANET (Oct 26), CRWV (Nov 20), NBIS (Nov 23); D2 term premium unmeasured; D1 tail vs when-issued from relays (helious/Au79 disagree 0.9 vs 0.5 on the 10y; data/treasury/auctions_results.csv ends 2025-11-25); P9 dealer inventories unmeasured (data/nyfed/pd_positions.csv ends 2013); C7 rental rates: no tracker print read (Platts Compute Markets weekly not fetched); B5 forward P/E and the FactSet 493 not read; N2 tone and N7 narratives ledger not computed; P3, P7 not gathered; options chains stale at Nov 19 (no implied move for ORCL Dec 14 from the session before - the Nov 19 surface's event-only decomposition gives E|move| ~12.9%, indicative); N1 term-premium series 0 complete days and AI-bubble 2 of 7 (gap days; flagged); US IG new-issue tally absent (seventeenth gather run); the Dec 11 FRED prints (DGS/DFII/OAS) not yet in the file (tape: 10y 4.883%, HY 3.76 is the Dec 10 observation); P10 net liquidity Δ4 approximated from the weekly H.4.1 rows; no page fetched by this stage (the standoff stage's six fetches reused through its export)",
+ "inputs_commit": "79351f2 (after stage 1)",
+ "kind": "dials",
+ "mode": "full",
+ "repo_commit": "7046d318c5b0226dde170098ea4a675938db023b",
+ "run_at": "2026-12-12T06:11:00-07:00",
+ "run_id": "2026-12-12T0610-dials",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 2,
+  "task": "dials-weekly"
+ },
+ "skill_version": "macro-dials SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2026-12-12",
+ "standoff_stage": {
+  "carried": "this run's export used, labeled partial (FEED §4): H2 R+5/R-5/F15/E75 unchanged, floor 85-100 with a one-print <85 provisional transition pending the Dec 14 settle, supply, fuse strained (priced); the fuse was scored here Nov 21 and is not re-applied",
+  "run_id": "2026-12-12T0610-standoff",
+  "status": "partial"
+ },
+ "state_prev": {
+  "H2": [
+   90.5,
+   8.9,
+   0.6
+  ],
+  "H3": [
+   83.3,
+   16.0,
+   0.6
+  ],
+  "label": "A",
+  "run_id": "2026-12-05T0611-dials",
+  "s2": 0.0,
+  "s3": 0.0
+ },
+ "status": "partial",
+ "test_note": "dials/tools/test_materialize.py: state/ rebuilt byte-for-byte and no logged-vs-recomputed Brier mismatch (FEED §8 invariants pass); its hard-coded migration assertion 'dials Brier 0.121, n=12' fails by construction since n=24+ - pre-existing on main, a test bug not a folder fault; tools are not edited by a scheduled run"
+}
