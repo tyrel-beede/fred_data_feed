@@ -1,0 +1,242 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-12T05:10:54-07:00",
+ "run_weekday": "Sat",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "Fri 11 Dec: no deal priced in gate (no registered-ticker or AI-infra bond/equity deal surfaced; TeraWulf USD 5.25bn still unpriced per all 10-11 Dec pages); US IG tally absent (SEVENTEENTH run). Session: S&P +0.28% to 7,066.17 (week -3.16%), Nasdaq +1.09%, SOX +4.15%, VIX 23.62, 10y 4.883%, HY OAS 3.76% (10 Dec print, +11 bp w/w); Brent -6% to 84.77, WTI 77.20. FOMC result recorded LATE: 9 Dec hike 25 bp to 4.00-4.25%, 12-0 (relay; the 12-10/12-11 files did not carry it). Renaissance weekly recap: zero pricings week of 7 Dec, Barrick/Core Specialty holding off, IPO index -4.6% YTD; YTD totals still not printed. ORCL Mon 14 Dec verified (carried, 2 days out). MU Thu 17 Dec 16:30 ET VERIFIED from investors.micron.com (new this run; was missing from the six-week lists). Treasury tentative schedule read from the agency PDF: 20y 22 Dec, FRN + 5y TIPS 23 Dec, 2y/5y 28 Dec, 7y 29 Dec, 3y/10y/30y 11-13 Jan (verified). BoJ 18 Dec and G20 14-15 Dec unverified.",
+ "gate": {
+  "since": "2026-12-11T05:10:00-07:00",
+  "last_as_of": "2026-12-10",
+  "tolerance_days": 2,
+  "note": "New = Fri 11 Dec ~12:20Z through Sat 12 Dec ~12:15Z (one US session, Fri 11 Dec: oil -6%, chips +4%, VIX 23.6; Friday Flow Show/Lipper/H.8/CFTC go to the flows file). Late window back to 9 Dec: the FOMC hike (9 Dec) is kept once with late: true because the 12-10 and 12-11 calendar files did not record the result."
+ },
+ "discarded": [
+  "Yahoo/Sozzi ticker widgets (NVDA +0.68%, CRWV +2.23%, ANT +1.53%) - untimed, contradict the Fed Up closes",
+  "Tickmill 'Dec 15 Fund Manager Survey' - kept only as an unverified date inside the six-week list",
+  "Fed Up Report 'CL crude roll 12/14' - contract mechanics, not a calendar event",
+  "nasdaq.com Micron press-release page - RATE_LIMIT_EXCEEDED twice; the IR page served the same release"
+ ],
+ "sources": [
+  {
+   "query": "investment-grade bond offering priced December 11 2026 notes Meta OR Oracle OR Amazon OR Alphabet OR Microsoft OR Nebius OR CoreWeave OR TeraWulf data center (extended)",
+   "result": "no hit",
+   "note": "slicast brief 11 Dec FETCHED (APLD 8.5% repeat, IREN convert 54% discount, Nscale, Rowan, Bloomberg neocloud headline; no new pricing); headlinesbriefing Fri 11 Dec FETCHED (panda bonds, PE debt; no IG); michelmaalouf 'Backed by the Lease', fool Musk piece (prior), bisnow/pivotnews/startupfortune 'USD 6.7bn junk bonds' (launch coverage) not fetched."
+  },
+  {
+   "query": "TeraWulf $5.25 billion bond Hawesville Anthropic priced December 2026 yield (extended)",
+   "result": "no hit",
+   "note": "yahoo 'plans USD 5bn bond', dealroom, nameplate weekly pulse, fourweekmba/emergent/aileron/basisreport - all launch or plan coverage; no pricing page dated 10-12 Dec. Not fetched."
+  },
+  {
+   "query": "renaissancecapital.com IPO news December 11 2026 OR December 12 2026 US IPO weekly recap priced (extended)",
+   "result": "hit",
+   "note": "IPO-Center/News index FETCHED (four 11 Dec items); weekly recap 123093 FETCHED (zero pricings); Stats page, week-ahead 123087, Laris SPAC 123090, Starton 123083 not fetched; seekingalpha mirror old."
+  },
+  {
+   "query": "stocks Friday December 11 2026 market wrap S&P 500 Nasdaq VIX close Oracle earnings Monday week ahead (extended)",
+   "result": "hit",
+   "note": "Fed Up Report Friday closing recap FETCHED (closes, HY OAS, ORCL CDS, CRWV bonds, Fed quote, week-ahead text); zacks, schwab, investrade, edgeconsultancy, ceoeconomy (7,066.17 / -3.16% w/w agrees), thecompanychronicle, swingfolio, vistapglobal not fetched."
+  },
+  {
+   "query": "Treasury tentative auction schedule December 2026 20-year December 22 5-year TIPS 2-year 5-year 7-year December 28 29 treasurydirect (extended)",
+   "result": "hit",
+   "note": "home.treasury.gov Tentative-Auction-Schedule.pdf FETCHED (Nov 2026 - Apr 2027 rows); helious.io/auctions FETCHED (results 7-10 Dec, bill sizes 14-17 Dec); structurex, 500metrics, savingsbondcheck, us500, fedratecalc, crowdfundedwealth aggregators not used."
+  },
+  {
+   "query": "Micron fiscal Q1 2027 earnings date December 2026 investors.micron.com conference call (extended)",
+   "result": "hit",
+   "note": "nasdaq.com press-release page RATE_LIMIT_EXCEEDED (two tries); follow-up search 'globenewswire Micron Technology to Report Fiscal First Quarter Results on December 17, 2026' (standard) surfaced investors.micron.com - FETCHED (17 Dec 14:30 MT). earningswhispers, marketbeat ('Dec 23' - wrong), senntric, fintwit aggregators discarded."
+  },
+  {
+   "query": "FOMC December 9 2026 statement rate hike 25 basis points federalreserve.gov press release target range (extended)",
+   "result": "hit",
+   "note": "forexfactory statement relay FETCHED (4.00-4.25%, 12-0, IORB 4.15 / RRP 4.00); ey.com, advisorperspectives, yahoo live (Warsh/Trump email line), bondsavvy dot plot, bydfi, thedailyscout not fetched; federalreserve.gov press release itself not in the results."
+  }
+ ],
+ "items": [
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-09",
+   "name": "FOMC 8-9 Dec 2026 - DONE Wed 9 Dec 14:00 ET: target range raised 25 bp to 4.00-4.25%, vote 12-0 (no dissents); IORB 4.15%, RRP 4.00%; statement: 'productivity growth is strong, and capital investment is robust'; dots project two more hikes in 2027 (Reuters relay); Gov. Cook: two or three more hikes 'in order'; futures 73.5% for a January hike (Fed Up Report, Fri). Recorded from a statement relay (forexfactory), not federalreserve.gov - the 12-10/12-11 calendar files did not carry the result. Next FOMC 27-28 Jan 2027 (Fed calendar, carried)",
+   "source": "FOMC statement relay (forexfactory) + Reuters/Lipper piece + Fed Up Report",
+   "url": "https://www.forexfactory.com/news/1441531-federal-reserve-issues-fomc-statement",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": true,
+   "note": "late: 9 Dec is inside the late window (gate 10 Dec, tolerance 2); result not recorded by the 12-10/12-11 runs",
+   "ticker_or_release": "FOMC Dec 2026",
+   "datetime": "2026-12-09 14:00 ET (done)",
+   "verified": false
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-11",
+   "name": "Friday 11 Dec session (Fed Up Report 3:59 PM bars): S&P 500 7,066.17 (+0.28%; week -3.16%, second straight weekly loss), Nasdaq 23,587.96 (+1.09%; week >-2%), Dow 48,993.88 (-0.31%; week >-3%), Russell 2,646.16 (-0.26%), SOX 9,159.58 (+4.15%), VIX 23.62 (-9.95%, from 26.23); 10y 4.883% (-4.6 bp), 5y 4.734%, 30y 5.267%, 3m bill 4.245%; DXY 105.51; gold 3,742.9; BTC 46,501; WTI 77.20 (-5.8%), Brent 84.77 (-6%). Credit: ICE BofA HY OAS 3.76% for 10 Dec (+11 bp from 3.55% on 4 Dec). Oracle 5y CDS 406 bp on 9 Dec (118 a year ago); CoreWeave unsecured bonds ~17.5% yield (+557 bp over three months to 2 Dec); data-centre project bonds median +118 bp. CRWV -7.26%, NBIS -6.62%, META +5.88%",
+   "source": "Fed Up Report closing recap, Fri 11 Dec",
+   "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-friday",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "market.close_fri",
+   "value": {
+    "spx": 7066.17,
+    "ndx_comp": 23587.96,
+    "vix": 23.62,
+    "ust10y": 4.883,
+    "hy_oas_1210": 3.76
+   },
+   "unit": "mixed",
+   "period_end": "2026-12-11",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "P8_calendar"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-11",
+   "name": "US IG new-issue volume, Fri 11 Dec: no daily or weekly tally in any fetched page - SEVENTEENTH run; no registered-ticker or AI-infrastructure deal priced Thu 11 / Fri 11 Dec in gate surfaced (searches: IG offering priced 11 Dec; TeraWulf). Pipeline: TeraWulf USD 5.25bn Hawesville/Anthropic secured bonds (Google lease backstop) STILL NOT PRICED per every page dated 10-11 Dec (bisnow / startupfortune 'TeraWulf and Applied Digital bring USD 6.7bn of AI data-center junk bonds to market' = launch coverage; slicast 11 Dec shows WULF only as a ticker -7.7% to 10.33). Panda bonds: Brazil (first) and Fortescue priced sub-3% (headlinesbriefing 11 Dec, no sizes). IREN convertible quoted at a 54% discount to par (TokenPost 11 Dec, relay)",
+   "source": "headlinesbriefing + slicast + Fed Up Report",
+   "url": "https://headlinesbriefing.substack.com/p/public-and-private-markets-friday-2c9",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "ig.daily_volume",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-12-11",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "P8_calendar",
+   "other_urls": [
+    "https://slicast.com/brief/2026-12-11",
+    "https://startupfortune.com/terawulf-and-applied-digital-bring-67-billion-of-ai-data-center-junk-bonds-to-market/"
+   ]
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-11",
+   "name": "Renaissance US IPO Weekly Recap (11 Dec), week of 7 Dec: NO IPOs or SPACs priced; no IPO initial filings; one SPAC filing (Judys Acquisition, USD 105m, JUDYU); sizable eligible filers held off - American Barrick Gold (ABGC, est. USD 6bn, refreshed financials), Core Specialty Insurance (CORE); Tailored Brands (MW, est. USD 500m) refreshed; LibertyStream (LSTM) USD 20m uplisting set terms. Renaissance IPO Index -4.6% YTD vs S&P +3.9% (as of 10 Dec). Week Ahead (11 Dec): 'Quiet December IPO market continues'. SPAC Laris Growth cut deal size 25% and warrant price to USD 8 ahead of a USD 150m IPO (11 Dec). YTD count/proceeds still not printed",
+   "source": "Renaissance Capital (weekly recap + news index)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/123093/us-ipo-weekly-recap-no-pricings-as-sizable-filers-hold-off",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "size": null,
+   "priced": false,
+   "group": "P8_calendar",
+   "other_urls": [
+    "https://www.renaissancecapital.com/IPO-Center/News",
+    "https://www.renaissancecapital.com/IPO-Center/News/123087/us-ipo-week-ahead-quiet-december-ipo-market-continues"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-07",
+   "name": "ORCL FQ2 FY2027: Mon 14 Dec 2026 after market close, call 16:00 CT - verified 12-10 (PR Newswire release 7 Dec), carried; two days out",
+   "source": "Oracle via PR Newswire / Yahoo (carried)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "carried verification; not re-read this run",
+   "ticker_or_release": "ORCL FQ2 FY2027",
+   "datetime": "2026-12-14 after close; call 16:00 CT",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-11-19",
+   "name": "MU fiscal Q1 (FY2027) results: Thu 17 Dec 2026, 14:30 Mountain (16:30 ET) - read from investors.micron.com press release of 19 Nov (GlobeNewswire), webcast at investors.micron.com. VERIFIED from IR. Not carried in the 12-10/12-11 six-week lists - five days out",
+   "source": "Micron IR (primary)",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "MU FQ1 FY2027",
+   "datetime": "2026-12-17 14:30 MT / 16:30 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-12",
+   "name": "Treasury tentative auction schedule (home.treasury.gov PDF, read 12 Dec): bills Mon 14 Dec 13w USD 95bn / 26w USD 82bn, Tue 15 Dec 6w USD 90bn (helious sizes); 20y reopening Tue 22 Dec (settle 28 Dec); 2y FRN reopening Wed 23 Dec; 5y TIPS reopening Wed 23 Dec (settle 31 Dec); 2y + 5y notes Mon 28 Dec, 7y Tue 29 Dec (settle 31 Dec); 3y Mon 11 Jan, 10y reopening Tue 12 Jan, 30y reopening Wed 13 Jan 2027; 20y reopening Wed 20 Jan; 10y TIPS Thu 21 Jan; 2y Mon 25 Jan, 5y Tue 26 Jan, 2y FRN Wed 27 Jan, 7y Thu 28 Jan. VERIFIED from the agency PDF (no 'as of' date on the file). Coupon settlement Tue 15 Dec (USD 119bn, helious/Fed Up). Last week's results (helious): 3y stop-through 0.8 bp, 10y stop-through 0.9 bp, 30y tail 1.1 bp",
+   "source": "US Treasury tentative auction schedule PDF + helious",
+   "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "UST coupon auctions Dec 2026 - Jan 2027",
+   "datetime": "2026-12-22 20y; 2026-12-23 FRN+TIPS; 2026-12-28/29 2y/5y/7y; 2027-01-11..13 3y/10y/30y",
+   "verified": true,
+   "other_urls": [
+    "https://helious.io/auctions"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-11",
+   "name": "Scheduled releases inside six weeks (verified unless noted): ORCL Mon 14 Dec (verified, carried); BoJ Tankan Sun 13 Dec 18:50 ET (Fed Up relay, unverified); G20 Miami Sun-Mon 14-15 Dec, Trump-Xi, Saudi and Russian leaders absent (Au79 relay, unverified); TIC Oct Tue 15 Dec 16:00 ET (verified 12-11, carried); coupon settlement + corporate taxes Tue 15 Dec; BofA FMS ~Tue 15 Dec (Tickmill cites 'Dec 15 FMS'; unverified); MU Thu 17 Dec 16:30 ET (verified this run); H.4.1 Thu 17 Dec; MOF weekly Thu 17 Dec (verified, carried); BoJ Fri 18 Dec (Kyodo: hike to 1.50%, unverified); 20y Tue 22 Dec / FRN + 5y TIPS Wed 23 Dec / 2y-5y Mon 28 Dec / 7y Tue 29 Dec (verified this run, Treasury PDF); CPI Dec Wed 13 Jan 2027 08:30 ET (verified, BLS); 3y/10y/30y 11-13 Jan (verified); FOMC 27-28 Jan 2027 (Fed calendar, carried). No earnings for the other registered tickers inside six weeks surfaced (MSFT/GOOGL/META/AMZN/NVDA/AVGO/GEV/VRT/ANET/CRWV/NBIS report late Jan-Feb; not searched this run)",
+   "source": "Treasury + Micron IR + relays",
+   "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "six-week release list",
+   "datetime": "2026-12-13 .. 2027-01-28",
+   "verified": false
+  }
+ ]
+}

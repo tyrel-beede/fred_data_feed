@@ -1,0 +1,142 @@
+{
+ "group": "events",
+ "run_at": "2026-12-12T05:10:54-07:00",
+ "run_weekday": "Sat",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), one-session gate (Fri 11 Dec). HITS: (1) Nscale follow-on - 'could not secure funding', Nvidia bridge-loan talks unresolved (Q1-27 close expected), USD 1.65bn Anyscale deal dropped 9 Dec, board weighing a SALE of the West Virginia campus (WSJ/FT via headlinesbriefing 11 Dec); Anthropic ~USD 45bn/6yr commitment cancellable if late - recorded as an update to the 12-10 hit, not a new event; (2) Texas 'most proposed data centres have no customers' (FT survey, 11 Dec) + ERCOT/Rowan restatements - context; (3) credit read-through: HY OAS 3.76% (10 Dec, +11 bp w/w), ORCL 5y CDS 406 bp (9 Dec), CRWV unsecured ~17.5%, IREN convert at 54% of par - readings for the fuse. NO pulled or downsized bond deal, NO fund gate (Blackstone/MS North Haven redemption requests FELL - opposite sign), NO principal capex cut (Bloomberg Intelligence '40% cut to neocloud spending outlook' is a 7 Dec forecast, prior gate, not a company action), NO repriced lab round (Crusoe USD 3.9bn Series F is September), NO LTA renegotiation, NO auction tail (no coupon auction Fri; 30y 1.1 bp was Thu, recorded 12-11), NO sovereign stress item in gate (JGBs/ACGBs rallied; Brazil panda bond priced). TeraWulf USD 5.25bn still unpriced. Weekly IG/HY totals not in hand (seventeenth run). No hard-event hit by the dashboard's definitions.",
+ "gate": {
+  "since": "2026-12-11T05:10:00-07:00",
+  "last_as_of": "2026-12-10",
+  "tolerance_days": 2,
+  "note": "New = Fri 11 Dec ~12:20Z through Sat 12 Dec ~12:15Z. tolerance_days 2 -> late window back to 9 Dec; nothing late kept (the FOMC hike went to the calendar file)."
+ },
+ "discarded": [
+  "Bloomberg Intelligence 'Data Center Fears Spur 40% Cut to Neocloud Spending Outlook' (USD 754.8bn 2027-30, -USD 515bn) - dated 7 Dec (prior gate) and an analyst forecast, not a company capex cut; surfaced via the slicast 11 Dec brief",
+  "Crusoe USD 3.9bn Series F at USD 30.9bn (HPCwire via slicast 11 Dec) - a 17 Sep round re-surfacing; not a repriced or down round",
+  "Blackstone BCRED 'fewer withdrawal requests' (4-5 Dec) and Morgan Stanley North Haven 'redemption requests fell 20% in Q4' (10 Dec) - lower redemption pressure, not gates; prior gate",
+  "SEC 497 (fp0101864-5, CIK 1976517) - surfaced again for the gates query; not opened (the 12-11 run identified the Roundhill liquidation)",
+  "Microsoft 'cuts 2026 capex to USD 170bn' (28 Oct) - fifth day surfacing",
+  "UBS 'timing not demand' note, Goldman 'faster AI progress could slow capex', heynatively 'December debate' - strategist views, undated or prior",
+  "Kioxia 'LTA basically concluded', Samsung-Apple DRAM LTA (18 Nov), Samsung 'sold out to 2029' - no renegotiation; prior",
+  "Bloomberg 'Ukraine loan revives EU sovereign bond status debate' (11 Dec) - policy debate, not stress; BIS Quarterly Review Dec-2026 - a review, not an event",
+  "zerohedge 'half of US data centers scheduled for 2026 canceled or delayed' - undated survey piece (fourth surfacing)",
+  "Strategy USD 5.9bn 'debt cliff' / Riot USD 9.8bn AI deals (24/7 Wall St headline via slicast) - crypto-miner items outside the registered set, headline only"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "headlinesbriefing 'Public & Private Markets, Friday 11 Dec' FETCHED - no pulled/downsized deal (Brazil/Fortescue panda bonds priced, PE debt items, JGB/ACGB rally); bondbuyer NYC Mamdani, Pretium CMBS, SoftBank OpenAI bond, closinglook 4 Dec, Bloomberg Oct-2025 - prior gate or old."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "Blackstone BCRED fewer requests (wtaq 4 Dec / wisevoter 5 Dec), MS North Haven requests -20% (wisevoter 10 Dec) - opposite sign, prior gate; SEC 497 fp0101864-5 not opened; angelinvestors/whitesecurities/crowdfundedwealth explainers undated. Not fetched."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "UBS/investinglive (prior), letsdatascience Microsoft 170bn (28 Oct), futuresearch, useluminix, heynatively, particle/Goldman, davefriedman substack - undated or prior; MGM 10-Q irrelevant. The Nscale and credit hits came from the slicast/Yahoo/headlinesbriefing pages surfaced by the calendar searches."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "agenccy December tracker (USD 3.14bn / 101 rounds), doomers 4 Dec, thecodew 9 Dec, LiteLLM USD 24.7m, superpowerdaily, rclabs - no repriced or down round; Wikipedia lab pages irrelevant. Not fetched. Follow-up 'Crusoe USD 3.9bn Series F' (standard) dated it 17 Sep - discarded."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "techstock01 'answering questions on memory', edaily Aug, memorymarket Kioxia, TrendForce Samsung-Apple 18 Nov, vlsi.kr CXMT, explainx Samsung-to-2029 - no renegotiation in gate. Not fetched."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "hit",
+   "note": "Yahoo/Sozzi 'AI stocks hammered: data center delays and power grid fears' (11 Dec 02:21 PT) FETCHED - Nscale 8 GW / Rowan 300 MW / ERCOT 18 restated; aidatacenterinsights Changelog 21, bipartisanpolicy, zerohedge 'half delayed', useluminix, alicante PDF (4 Oct) not fetched. Follow-up search 'Nscale Monarch West Virginia pause funding Reuters December 11 2026' surfaced business-standard, Yahoo/Oamek (FETCHED - ramp-down, bridge loan, Anyscale, USD 45bn), cnbc 'Nscale signed USD 100bn in AI deals' (not fetched), cryptobriefing, marketbeat."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "helious.io/auctions FETCHED - no coupon auction Fri 11 Dec; 30y 1.1 bp tail (Thu 10 Dec) already recorded 12-11; bills in line/weak (8w 'weak', 2.53 cover). cryptobriefing 10y, roic 7y 25 Nov, tokenpost 30y - prior; schedule aggregators not used."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "BIS Quarterly Review PDF, BNP fixed-income focus, Robeco French stress (Nov), capitalregime substack, Globe and Mail 'bond storm passing', rickmcelderry, Bloomberg Ukraine/EU bond-status (11 Dec, policy), Au79 7 Dec, Yahoo French debt (8 Dec) - no in-gate stress event. headlinesbriefing: JGBs and ACGBs rallied Fri on the AI selloff; long UST yields two-week low. Not fetched beyond headlinesbriefing."
+  },
+  {
+   "query": "Bloomberg 'Data Center Fears Spur 40% Cut to Neocloud Spending Outlook' December 11 2026 (extended)",
+   "result": "no hit",
+   "note": "Bloomberg article dated 7 Dec (bloomberg.com/news/articles/2026-12-07/...) - prior gate; theinference (Bloom Energy -9%, BI cut to USD 754.8bn), longbridge (-USD 515bn), headstart, splitangle relays. Not fetched; discarded as a forecast."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-11",
+   "name": "Nscale: Reuters/CNBC/Yahoo/Sifted coverage dated 10-11 Dec adds to the Monarch (West Virginia, 8 GW planned; ~1/3 of the initial 1.38 GW to Anthropic) 'managed ramp-down' recorded 12-10: Nscale 'could not secure funding' for the Anthropic build (Techzine via slicast), is negotiating an Nvidia bridge loan backed by credit guarantees (Bloomberg, unresolved; financing expected to close Q1 2027), dropped the USD 1.65bn Anyscale acquisition on Wed 9 Dec, and its board is weighing a SALE of the flagship West Virginia campus to raise cash (WSJ/FT via headlinesbriefing, 11 Dec). Anthropic's commitment to the site ~USD 45bn over six years, cancellable if capacity is late; Nscale contracted revenue ~USD 103bn, USD 2.6bn active (S-1, Aug). Fed Up Report: pause 'triggered the AI selloff'; Oracle 5y CDS 406 bp (9 Dec); CRWV unsecured ~17.5% yield. Nebius -7% Thu, -34% on the month; CRWV -7.26% Fri, NBIS -6.62% Fri",
+   "source": "Yahoo Finance (Oamek, 10 Dec) + slicast 11 Dec + headlinesbriefing 11 Dec + Fed Up Report",
+   "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Nscale: Reuters/CNBC/Yahoo/Sifted coverage dated 10-11 Dec adds to the Monarch (West Virginia, 8 GW planned; ~1/3 of the initial 1.38 GW to Anthropic) 'managed ramp-down' recorded 12-10: Nscale 'could not secure funding' for the Anthropic build (Techzine via slicast), is negotiating an Nvidia bridge loan backed by credit guarantees (Bloomberg, unresolved; financing expected to close Q1 2027), dropped the USD 1.65bn Anyscale acquisition on Wed 9 Dec, and its board is weighing a SALE of the flagship West Virginia campus to raise cash (WSJ/FT via headlinesbriefing, 11 Dec). Anthropic's commitment to the site ~USD 45bn over six years, cancellable if capacity is late; Nscale contracted revenue ~USD 103bn, USD 2.6bn active (S-1, Aug). Fed Up Report: pause 'triggered the AI selloff'; Oracle 5y CDS 406 bp (9 Dec); CRWV unsecured ~17.5% yield. Nebius -7% Thu, -34% on the month; CRWV -7.26% Fri, NBIS -6.62% Fri",
+   "candidate_dial": "GW deferral (developer-side, financing-driven; the 12-10 hit updated with the funding-failure, bridge-loan and campus-sale details - the orchestrator decides whether a neocloud build pause with a named hyperscaler-scale tenant is an event)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "follow-on to the 12-10 Nscale hit; not a second event",
+   "other_urls": [
+    "https://slicast.com/brief/2026-12-11",
+    "https://headlinesbriefing.substack.com/p/public-and-private-markets-friday-2c9",
+    "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-friday"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-11",
+   "name": "Texas: FT survey (via headlinesbriefing, Fri 11 Dec) finds most proposed data centres in the state have no customers yet; Yahoo/Sozzi (11 Dec) restates ERCOT's disqualification of 18 projects (11,237 MW) with '234 proposed data centers deemed viable' (energynewsbeat/ERCOT letter said 344 projects / 180 GW - the 344 figure stands). Rowan 'Project Stampede' 300 MW pause restated. No new named GW deferral dated 11-12 Dec",
+   "source": "headlinesbriefing (FT relay) + Yahoo/Sozzi",
+   "url": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Texas: FT survey (via headlinesbriefing, Fri 11 Dec) finds most proposed data centres in the state have no customers yet; Yahoo/Sozzi (11 Dec) restates ERCOT's disqualification of 18 projects (11,237 MW) with '234 proposed data centers deemed viable' (energynewsbeat/ERCOT letter said 344 projects / 180 GW - the 344 figure stands). Rowan 'Project Stampede' 300 MW pause restated. No new named GW deferral dated 11-12 Dec",
+   "candidate_dial": "GW deferral (context for the 12-11 ERCOT/Rowan hits; the 'no customers' survey is a stage reading, not a dated deferral)",
+   "candidate_tell": null,
+   "late": false,
+   "note": "restatement; counts with the 12-11 hits, not as a new one",
+   "other_urls": [
+    "https://headlinesbriefing.substack.com/p/public-and-private-markets-friday-2c9"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-11",
+   "name": "Credit read-through, Fri 11 Dec (Fed Up Report): ICE BofA HY OAS 3.76% for the 10 Dec observation (+11 bp from 3.55% on 4 Dec; +28 bp from the 3 Dec 3.48% trough); Oracle 5y CDS 406 bp on 9 Dec vs 118 a year earlier; CoreWeave unsecured bonds ~17.5% yield after +557 bp in three months to 2 Dec; data-centre project bonds median +118 bp; IREN convertible at a 54% discount to par (TokenPost relay). Futures 73.5% for a January Fed hike after the 9 Dec 25 bp move; Cook: 'two or three more hikes'. Equities bounced (SOX +4.15%, S&P +0.28%) while oil fell 6%",
+   "source": "Fed Up Report Friday closing recap + slicast",
+   "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-friday",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Credit read-through, Fri 11 Dec (Fed Up Report): ICE BofA HY OAS 3.76% for the 10 Dec observation (+11 bp from 3.55% on 4 Dec; +28 bp from the 3 Dec 3.48% trough); Oracle 5y CDS 406 bp on 9 Dec vs 118 a year earlier; CoreWeave unsecured bonds ~17.5% yield after +557 bp in three months to 2 Dec; data-centre project bonds median +118 bp; IREN convertible at a 54% discount to par (TokenPost relay). Futures 73.5% for a January Fed hike after the 9 Dec 25 bp move; Cook: 'two or three more hikes'. Equities bounced (SOX +4.15%, S&P +0.28%) while oil fell 6%",
+   "candidate_dial": "capex-credit fuse (spread and CDS readings, not a sweep category by itself; the fuse test reads the HY widening and the ORCL CDS level)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://slicast.com/brief/2026-12-11"
+   ]
+  }
+ ]
+}
