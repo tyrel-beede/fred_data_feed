@@ -1,0 +1,282 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-14T05:10:51-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "Weekend + Monday-morning gate (Sat 12 - Mon 14 Dec 12:15Z): NO bond or equity deal priced by a registered ticker or AI-infrastructure issuer in gate (no Saturday/Sunday pricing; Monday launches come after this run); TeraWulf USD 5.25bn still unpriced (every page dated 10-13 Dec = launch/pitch coverage; the finviz 'USD 3.2bn pricing' is the Oct-2025 Lake Mariner deal); US IG weekly/daily tally absent (EIGHTEENTH run). Fortune 12 Dec: Amazon USD 13bn converts early Dec is the only hyperscaler bond deal in the past month (sizes for the Nov MSFT/ORCL/GOOGL/META deals not restated). Monday pre-open: ES +0.2%, NQ -0.1%, 10y 4.903%, DXY 105.74 (YTD high), USDJPY 161.90; Belgian OLOs -50 ticks after the De Wever resignation (Sat 12 Dec). Renaissance: no week-ahead piece for 14 Dec posted (only 13 Dec winners/losers pages); YTD totals still not printed. VERIFIED this run: BoJ MPM Thu-Fri 17-18 Dec and 21-22 Jan 2027 (boj.or.jp); Employment Situation (Dec data) Fri 8 Jan 2027 08:30 ET, CPI Dec Wed 13 Jan, PPI Thu 14 Jan, JOLTS Nov Tue 5 Jan (bls.gov Jan-2027 schedule). ORCL TODAY Mon 14 Dec after close (verified 12-10, carried; consensus rev 21.32bn / EPS 1.89 / OCI ~9.08bn / capex guide 90-95bn); MU Thu 17 Dec 16:30 ET (verified, carried). Nasdaq-100 reconstitution effective Mon 21 Dec: Anthropic (ANT) in, CoreWeave (CRWV, registered neocloud) OUT (Nasdaq release 11 Dec via relays; unverified). ECB + BoE Thu 17 Dec, FMS ~Tue 15 Dec, TIC Tue 15 Dec 16:00 ET, PPI Tue, retail sales Wed - aggregator dates, unverified except where noted.",
+ "gate": {
+  "since": "2026-12-12T05:10:00-07:00",
+  "last_as_of": "2026-12-11",
+  "tolerance_days": 2,
+  "note": "New = Sat 12 Dec ~12:15Z through Mon 14 Dec ~12:15Z: no US session (Fri 11 Dec closes recorded 12-12); weekend pieces (Fortune 12 Dec, Nasdaq-100 reshuffle, Belgium), Monday pre-open levels (newsquawk 10:30Z), the official BoJ and BLS schedule pages. Late window back to 9 Dec: nothing late kept (CoreWeave USD 3.0bn equity 7 Dec and APLD USD 1.49bn 8 Dec were recorded on 12-11)."
+ },
+ "discarded": [
+  "finviz 'TeraWulf announces pricing of USD 3.2bn senior secured notes' - dated 16 Oct 2025 (7.75% due 2030, Lake Mariner); not the Hawesville deal",
+  "theinference 10 Dec (TeraWulf talk 9.5-10%, MS Gapen three more hikes) - prior gate; talk range already recorded 12-10/12-11",
+  "Fortune 12 Dec 'AI debt bonanza drying up' - no pulled deal, no YTD total; Slok/Mikkelsen/Fitch quotes are strategist views (voices lane)",
+  "CoreWeave USD 3.0bn equity (7 Dec) re-surfaced via IR page and Yahoo - recorded LATE on 12-11; outside the late window now",
+  "tokenpost 'higher rates slow hyperscaler issuance', sellthenews 10 Dec, biggo Meta 145bn, bisnow junk-bond return (launch coverage), useluminix - no new pricing",
+  "renaissancecapital week-ahead search returned only older 2026 week-ahead pages (123011, 122887, Anthropic IPO weeks) - no 14 Dec piece",
+  "fxempire/cscottgarliss/Saxo week-ahead calendars - aggregator dates kept only inside the six-week list as unverified",
+  "kucoin Oracle preview 'CDS ~385 bp (Reuters 4 Dec)' - older print than the 406 bp (9 Dec) recorded 12-12",
+  "Microsoft Azure storage outage Mon 14 Dec (wisevoter related-story line) - operations, not a calendar or deal item"
+ ],
+ "sources": [
+  {
+   "query": "investment-grade bond offering priced December 14 2026 OR December 12 2026 notes Meta OR Oracle OR Amazon OR Alphabet OR Microsoft OR Nebius OR CoreWeave OR TeraWulf data center (extended)",
+   "result": "no hit",
+   "note": "Fortune 12 Dec FETCHED (Amazon USD 13bn converts early Dec, July 25bn 18-21 bp concession, ORCL CDS-implied 29% 5y default odds, CoreWeave USD 3bn equity, Slok/Mikkelsen Friday notes; no pulled deal, no YTD total); tokenpost, sellthenews, stockincubator, fool 10 Dec, useluminix, biggo, bisnow, marketscreener not fetched."
+  },
+  {
+   "query": "TeraWulf $5.25 billion senior secured notes priced Hawesville December 2026 yield (extended)",
+   "result": "no hit",
+   "note": "finviz FETCHED - Oct-2025 USD 3.2bn 7.75% release (discarded); theinference 10 Dec FETCHED (talk 9.5-10%, 460-510 bp over 10y; 'not yet priced'); nameplate weekly pulse 9 Dec FETCHED (5.25bn + ~1bn equity, Hawesville 401 MW/Anthropic 20y; APLD 8 Dec terms; CRWV 4.35bn loan; Oracle NM loan sell-down - all prior gate); fourweekmba, emergent, aileron, finexus, basisreport, pivotnews - launch coverage. No pricing."
+  },
+  {
+   "query": "renaissancecapital.com US IPO week ahead December 14 2026 (extended)",
+   "result": "no hit",
+   "note": "IPO-Center/News index FETCHED - only 13 Dec US and International Winners & Losers pages; no week-ahead for 14 Dec, no pricings, no filings, no YTD figures; search returned older week-ahead pages only."
+  },
+  {
+   "query": "week ahead December 14-18 2026 economic calendar retail sales Oracle Micron Fed speakers BofA fund manager survey (extended)",
+   "result": "hit",
+   "note": "cscottgarliss calendar FETCHED (full day-by-day list, bill auctions, Fed speakers, BoE/ECB Thu, BoJ Thu 22:00 ET); fxempire week-ahead 14 Dec FETCHED (consensus: ORCL EPS 1.89 / rev 21.3bn, MU EPS 38.28 / rev 61.9bn, PPI -0.2%, retail sales 0.0%, claims 195k; Lutnick Senate Banking testimony Thu; Cook inquiry Mon); Saxo Morning Brew, kellyabbott, bkobog, sensei, stocktitan, livetradingnews, newsbeep not fetched. No FMS date on either page."
+  },
+  {
+   "query": "Oracle Q2 fiscal 2027 earnings December 14 2026 preview capex RPO expectations (extended)",
+   "result": "hit",
+   "note": "kucoin flash 14 Dec FETCHED (after US close Mon; rev 21.32bn range 20.88-21.52, adj EPS 1.89 within 1.85-1.93 guide, GAAP 1.55, GM 59.3%, OCI ~9.08bn +122%, RPO 664bn ~half OpenAI, 13% converting in 12m, capex 90-95bn, FCF positive 2H FY28; Nov USD 20bn raise half equity/half bonds 7-8.65%; S&P one notch above junk); SEC 8-K ex99.1 pages (prior quarters), tradingview, alphastreet, yahoo 'down 60%', spaziocrypto not fetched."
+  },
+  {
+   "query": "BLS release schedule Employment Situation December 2026 report date January 2027 CPI release calendar (extended)",
+   "result": "hit",
+   "note": "bls.gov/schedule/2027/01_sched_list.htm FETCHED - Employment Situation Fri 8 Jan 08:30, CPI Wed 13 Jan 08:30, PPI Thu 14 Jan 08:30, JOLTS Tue 5 Jan 10:00 (all ET). VERIFIED from the agency. chartwatch, fedratecalc, financecalendar aggregators not used."
+  },
+  {
+   "query": "boj.or.jp Monetary Policy Meetings schedule 2026 December 17 18 statement release (standard)",
+   "result": "hit",
+   "note": "boj.or.jp/en/mopo/mpmsche_minu/index.htm FETCHED - Dec 17 (Thu), 18 (Fri) 2026; Jan 21 (Thu), 22 (Fri) 2027. VERIFIED from the agency. Decision-time not on the schedule page (aggregators: statement ~Fri 18 Dec midday JST = 22:00 ET Thu)."
+  },
+  {
+   "query": "Nasdaq-100 annual reconstitution December 2026 Anthropic added CoreWeave removed effective December 21 (extended)",
+   "result": "hit",
+   "note": "stocktitan FETCHED (Nasdaq release 11 Dec after close: adds ANT fast-entry, GM, HLT, KMB, MDLN; removes ALNY, CRWV, DXCM, MCHP, ODFL; effective before open Mon 21 Dec; stocktitan-hosted copy of the release, not nasdaq.com); mugglehead, ebc, startupfortune, thebostonreport, trendandticker, fxbrokertrust, gazewire, biggo not fetched."
+  },
+  {
+   "query": "headlinesbriefing Public & Private Markets Monday December 14 2026 (extended)",
+   "result": "hit",
+   "note": "newsquawk US Opening News 14 Dec 10:57Z FETCHED (futures, 10y 4.903%, DXY 105.74 YTD high, USDJPY 161.90, gold -1.2%, Belgium OLOs -50 ticks, French OATs on censure motions, ECB/BoE/BoJ hikes expected, Kashkari 'no bubble', Nasdaq-100 reshuffle, senators' Nvidia export-licence letter); Saxo Asia Quick Take 14 Dec FETCHED (Friday closes: S&P 7,066 / Nasdaq 23,588 / Nikkei 57,565 -3.8%; KOSPI +2.1% Mon; USDJPY 161.4; Tankan 27; ECB/BoE +25 Thu, BoJ Fri)."
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-14",
+   "name": "Monday 14 Dec pre-open (newsquawk 10:30Z / Saxo Asia): ES +0.2%, RTY +0.2%, YM +0.3%, NQ -0.1% (pared from ~+0.5%); 10y 4.903%, 2y 4.768%, 30y 5.286% (Saxo, day unlabelled); Bund 3.117%; DXY 105.74 probing a YTD high 105.78; USDJPY 161.90 multi-month high (intervention watch; Mimura 'excessive moves would naturally be corrected'); EUR 1.0758, GBP 1.2888 YTD low; spot gold -1.2% (3,688-3,748), silver 42.73, LME copper -1.2%; BTC -1.5% below 47k; Brent +1.6% 84.44-86.04, WTI 76.78-78.37; TTF two-month low. Asia: KOSPI +2.1% (5,169), Nikkei futures ~58,890 after Fri 57,565 (-3.8%), HSI/STI flat; JGBs fell on a strong Tankan (27 from 24). Friday closes stand (S&P 7,066.17, week -3.16%; Nasdaq 23,587.96; SOX +4.15%; VIX 23.62). Fed: Kashkari 'AI boosting productivity, no bubble'; Musalem speaks 13:30Z; another hike 'seen in January'",
+   "source": "newsquawk + Saxo",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "market.preopen_mon",
+   "value": {
+    "es_pct": 0.2,
+    "nq_pct": -0.1,
+    "ust10y": 4.903,
+    "dxy": 105.74,
+    "usdjpy": 161.9,
+    "brent_tick_range": "84.44-86.04"
+   },
+   "unit": "mixed",
+   "period_end": "2026-12-14",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "P8_calendar",
+   "other_urls": [
+    "https://www.home.saxo/en-gb/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-14",
+   "name": "US IG new-issue volume: no daily or weekly tally in any fetched page - EIGHTEENTH run. No registered-ticker or AI-infrastructure bond/equity deal priced Sat 12 - Mon 14 Dec 12:15Z (no weekend pricing; Monday launches post after this run). Pipeline: TeraWulf USD 5.25bn Hawesville/Anthropic secured notes (+ ~USD 1bn equity) STILL NOT PRICED - every page dated 10-13 Dec is launch/pitch coverage (talk 9.5-10%, 460-510 bp over the 10y; theinference 10 Dec). Fortune (12 Dec): Amazon's USD 13bn convertible in early December is the only hyperscaler bond deal of the past month; MSFT/ORCL/GOOGL/META issued early-mid November; Oracle 5y CDS implies ~29% default odds; data-centre ABS spreads wider (Apollo); SpaceX debt at junk-like yields; no deal reported pulled. Nameplate (9 Dec): HSBC sold ~USD 300m of the Oracle New Mexico (Project Jupiter) USD 18bn loan at mid-80s in November; CoreWeave USD 4.35bn GPU loan closed with >USD 8bn offered",
+   "source": "Fortune + theinference + nameplate",
+   "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "ig.daily_volume",
+   "value": null,
+   "unit": "USD bn",
+   "period_end": "2026-12-14",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "P8_calendar",
+   "other_urls": [
+    "https://theinference.org/article/morgan-stanley-sees-three-more-fed-hikes-to-5-as-terawulf-pitches-ai-bonds-at-up-to-10",
+    "https://nameplatereport.substack.com/p/nameplate-report-weekly-pulse-de8"
+   ]
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-13",
+   "name": "Renaissance Capital: no US IPO or SPAC pricing, filing or week-ahead item dated 12-14 Dec on the news index (only the 13 Dec 'Weekly Winners & Losers' pages); the 11 Dec week-ahead ('Quiet December IPO market continues') and weekly recap (zero pricings week of 7 Dec) stand. YTD count/proceeds still not printed on the index. Nasdaq-100: Anthropic (ANT, IPO'd late Nov) enters via fast entry on 21 Dec",
+   "source": "Renaissance Capital news index",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "size": null,
+   "priced": false,
+   "group": "P8_calendar"
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-07",
+   "name": "ORCL FQ2 FY2027: TODAY Mon 14 Dec 2026 after market close, call 16:00 CT - verified 12-10 (PR Newswire release 7 Dec), carried. Consensus (kucoin/fxempire): revenue USD 21.32bn (+33%, range 20.88-21.52), adj EPS 1.89 (guide 1.85-1.93), GAAP 1.55, GM 59.3%, OCI ~USD 9.08bn (+122%), RPO USD 664bn at Q1 (~half OpenAI, ~13% converting in 12m), FY capex guide USD 90-95bn, FCF positive 2H FY28. Context: Nov USD 20bn raise (half equity, half bonds 7-8.65%), 5y CDS 406 bp (9 Dec), S&P one notch above junk",
+   "source": "Oracle via PR Newswire (carried) + kucoin + fxempire",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "carried verification; not re-read this run",
+   "ticker_or_release": "ORCL FQ2 FY2027",
+   "datetime": "2026-12-14 after close; call 16:00 CT",
+   "verified": true,
+   "other_urls": [
+    "https://www.kucoin.com/news/flash/oracle-to-report-q2-fy2027-earnings-on-dec-14-with-focus-on-capex-and-cash-flow"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-11-19",
+   "name": "MU fiscal Q1 (FY2027) results: Thu 17 Dec 2026, 14:30 MT / 16:30 ET - verified 12-12 from investors.micron.com, carried; three days out. Consensus (fxempire): EPS USD 38.28, revenue USD 61.9bn",
+   "source": "Micron IR (carried)",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "carried verification",
+   "ticker_or_release": "MU FQ1 FY2027",
+   "datetime": "2026-12-17 14:30 MT / 16:30 ET",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-14",
+   "name": "Bank of Japan Monetary Policy Meeting: Thu-Fri 17-18 Dec 2026 - VERIFIED from boj.or.jp schedule page (read 14 Dec); next 21-22 Jan 2027 (verified). Decision expected Fri 18 Dec (aggregators: ~22:00 ET Thu / midday JST Fri; Saxo/newsquawk: +25 bp to 1.50% expected after the strong Tankan, Kyodo relay). Press conference Fri 01:30 ET (cscottgarliss)",
+   "source": "Bank of Japan schedule page (primary)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "BoJ MPM Dec 2026",
+   "datetime": "2026-12-17/18; decision Fri 18 Dec JST",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-14",
+   "name": "BLS January 2027 schedule - VERIFIED from bls.gov (read 14 Dec): Employment Situation (Dec 2026 data) Fri 8 Jan 2027 08:30 ET; CPI (Dec) Wed 13 Jan 08:30 ET (confirms the 12-11 record); PPI (Dec) Thu 14 Jan 08:30 ET; JOLTS (Nov) Tue 5 Jan 10:00 ET",
+   "source": "BLS release schedule (primary)",
+   "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "BLS Jan 2027: payrolls / CPI / PPI / JOLTS",
+   "datetime": "2027-01-08 08:30 ET payrolls; 2027-01-13 08:30 ET CPI; 2027-01-14 PPI; 2027-01-05 JOLTS",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-11",
+   "name": "Nasdaq-100 annual reconstitution (Nasdaq release Fri 11 Dec after close, via stocktitan-hosted copy): effective before the open Mon 21 Dec 2026 - ADDS Anthropic (ANT, fast entry; separately announced 3 Dec), General Motors, Hilton, Kimberly-Clark, Medline; REMOVES CoreWeave (CRWV - registered neocloud), Alnylam, DexCom, Microchip, Old Dominion. Index-fund flow event for CRWV (QQQ exit) a week before the 24 Dec half-day. Not read from nasdaq.com - unverified",
+   "source": "Nasdaq release via stocktitan + newsquawk",
+   "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "Nasdaq-100 reconstitution (CRWV out, ANT in)",
+   "datetime": "2026-12-21 before open",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-14",
+   "name": "Scheduled releases inside six weeks (verified unless noted): ORCL Mon 14 Dec after close (verified, carried); OPEC MOMR Mon 13:00Z; Musalem Mon 13:30Z; G20 Miami Mon-Tue 14-15 Dec, Trump-Xi dinner Tue (Al Jazeera/newsquawk, unverified); White House Cook inquiry Mon 13:00Z (fxempire, unverified); PPI Nov Tue 15 Dec 08:30 ET (BLS Dec schedule not re-read - unverified this run); Bowman x2 + Williams Tue; TIC Oct Tue 15 Dec 16:00 ET (verified 12-11, carried); coupon settlement Tue 15 Dec; BofA FMS ~Tue 15 Dec (unverified); retail sales Nov + IP Wed 16 Dec 08:30/09:15 ET (unverified); EIA Wed 10:30 ET; MU Thu 17 Dec 16:30 ET (verified, carried); BoE 07:00 ET + ECB 08:15 ET Thu 17 Dec, both +25 bp expected (unverified); Lutnick Senate Banking testimony on export controls Thu (fxempire, unverified); H.4.1 Thu 17 Dec; MOF weekly Thu 17 Dec (carried); ERCOT PUC Batch Zero discussion Thu 17 Dec (nameplate); BoJ Fri 18 Dec (VERIFIED this run); UMich final + CFTC Fri 18 Dec; Nasdaq-100 reshuffle Mon 21 Dec (unverified); 20y Tue 22 Dec / FRN + 5y TIPS Wed 23 Dec / 2y-5y Mon 28 Dec / 7y Tue 29 Dec (verified 12-12, Treasury PDF); JOLTS Tue 5 Jan, payrolls Fri 8 Jan, 3y/10y/30y 11-13 Jan, CPI Wed 13 Jan, PPI Thu 14 Jan 2027 (VERIFIED this run / 12-12); BoJ 21-22 Jan (verified); FOMC 27-28 Jan 2027 (Fed calendar, carried). Registered-ticker earnings: none inside six weeks beyond ORCL/MU (MSFT/GOOGL/META/AMZN/NVDA/AVGO/GEV/VRT/ANET/CRWV/NBIS late Jan-Feb; not searched this run)",
+   "source": "BLS + BoJ + Treasury + Micron IR + aggregators (cscottgarliss, fxempire, newsquawk)",
+   "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "ticker_or_release": "six-week release list",
+   "datetime": "2026-12-14 .. 2027-01-28",
+   "verified": false,
+   "other_urls": [
+    "https://cscottgarliss.substack.com/p/economic-calendar-for-the-week-of-f6b",
+    "https://fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+   ]
+  }
+ ]
+}

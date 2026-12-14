@@ -1,0 +1,89 @@
+{
+ "group": "flows",
+ "run_at": "2026-12-14T05:10:51-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "",
+ "gate": {
+  "since": "2026-12-07T05:10:49-07:00",
+  "last_as_of": "2026-10-31",
+  "tolerance_days": 35,
+  "note": "FINRA margin statistics are monthly; record only if the page shows a month newer than Oct-26. It DOES: Nov-26 row posted (page read 14 Dec 10:14Z). Run 2026-12-14 05:10 MST (Mon)."
+ },
+ "groups": [
+  "P6_margin"
+ ],
+ "notes": [
+  "Monday: only P6_margin is due among the P-groups. P8_calendar, events and standoff are written to their own folders."
+ ],
+ "sources": [
+  {
+   "query": "FINRA margin statistics November 2026 debit balances (extended)",
+   "result": "new month",
+   "note": "finra.org margin-statistics page FETCHED (14 Dec 10:14Z stored copy): newest row Nov-26 - debit 1,360,714 / cash free credit 214,410 / margin free credit 212,700 (USD m); Oct-26 1,448,360 / 210,290 / 212,890; Sep-26 1,480,054 / 215,328 / 218,581. ycharts, alphacast, thetrading.tools manual (Oct), coinotag (Oct), dukascopy, axisbalance not used."
+  }
+ ],
+ "discarded": [],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-11-30",
+   "name": "FINRA margin statistics, NEW MONTH Nov-26 (page read Mon 14 Dec): debit balances in customers' securities margin accounts 1,360,714 (USD m) - from 1,448,360 Oct-26 (-87,646, about -6.1% m/m; second straight monthly decline from the Sep-26 1,480,054 peak); free credit balances in cash accounts 214,410 (from 210,290); free credit balances in margin accounts 212,700 (from 212,890). Free credit total 427,110 vs 423,180. No percentiles or ratios computed here",
+   "source": "finra.org margin statistics",
+   "url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "finra.margin_debit",
+   "value": 1360714,
+   "unit": "USD m",
+   "period_end": "2026-11-30",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "P6_margin"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-11-30",
+   "name": "FINRA free credit balances in customers' cash accounts, Nov-26: 214,410 (USD m); Oct-26 210,290; Sep-26 215,328",
+   "source": "finra.org margin statistics",
+   "url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "finra.free_credit_cash",
+   "value": 214410,
+   "unit": "USD m",
+   "period_end": "2026-11-30",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "P6_margin"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-11-30",
+   "name": "FINRA free credit balances in customers' securities margin accounts, Nov-26: 212,700 (USD m); Oct-26 212,890; Sep-26 218,581",
+   "source": "finra.org margin statistics",
+   "url": "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "finra.free_credit_margin",
+   "value": 212700,
+   "unit": "USD m",
+   "period_end": "2026-11-30",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "P6_margin"
+  }
+ ]
+}

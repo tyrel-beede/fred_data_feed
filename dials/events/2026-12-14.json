@@ -1,0 +1,145 @@
+{
+ "group": "events",
+ "run_at": "2026-12-14T05:10:51-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), weekend gate (Sat 12 - Mon 14 Dec 12:15Z). HITS: (1) OpenAI missed most November revenue targets - enterprise sales 42% below plan, corporate +1% m/m, consumer +6% m/m, key customers (GitHub, Jane Street, OpenRouter) cut spending; ~USD 50bn annualized revenue (WSJ via TechCrunch, Sat 12 Dec 17:27Z) - a lab DEMAND shortfall, not a sweep category by name; recorded as a hit for the capex lane (ORCL RPO ~half OpenAI; TeraWulf/Nscale/Stargate off-take) - the orchestrator decides; (2) SOVEREIGN STRESS: Belgian government collapsed Sat 12 Dec (De Wever resignation accepted; EUR 10bn deficit-cut deadlock; debt ~110% GDP per the Commission; 40-day window, snap election more likely) - Belgian OLOs -50 ticks / underperforming Mon 14 Dec (newsquawk; Bloomberg 'Belgian bonds slump', robots-blocked); French OATs also underperforming on Lecornu censure motions (first failed); (3) context readings: Fortune 12 Dec - Slok 'wider spreads may soon force a slowdown in AI capex', TD's Mikkelsen 'funding bust, working assumption 2H27', Fitch contagion risk 'limited for now but rising' (strategist views, not events). NO pulled or downsized bond deal (TeraWulf still unpriced, not pulled), NO fund gate (admiralmarkets 9 Dec: BCRED 5% cap on ~9% requests, Cliffwater capped a fourth quarter - prior gate, caps not suspensions), NO principal capex cut, NO repriced lab round, NO LTA renegotiation, NO new GW deferral (Nscale denies considering a sale of Monarch per the Myrick 11 Dec watch; Dell -7% on Nscale lease exposure 11 Dec - prior gate), NO auction tail (no coupon auction Fri-Mon). No hard-event hit by the dashboard's definitions.",
+ "gate": {
+  "since": "2026-12-12T05:10:00-07:00",
+  "last_as_of": "2026-12-11",
+  "tolerance_days": 2,
+  "note": "New = Sat 12 Dec ~12:15Z through Mon 14 Dec ~12:15Z. tolerance_days 2 -> late window back to 9 Dec; nothing late kept."
+ },
+ "discarded": [
+  "Bloomberg Intelligence '40% cut to neocloud spending outlook' re-surfaced via sedaily 12 Dec 'hedge funds retreat' and a moomoo 'Market Take' (page unavailable) - the 7 Dec BI forecast, prior gate, not a company action",
+  "Microsoft 'cuts 2026 capex to USD 170bn' (28 Oct) - sixth surfacing",
+  "Nscale Monarch pause / Anyscale drop / bridge loan (456xresearch, Taipei Times 12 Dec, theworldofai) - weekend recaps of the 9-11 Dec hits already recorded; Myrick watch 11 Dec: Nscale DENIES weighing a sale of the W.Va. property (contradicts the WSJ/FT line kept 12-12 - noted, not a new item)",
+  "Dell -7% Fri 11 Dec on Nscale DFS exposure (~USD 2.54bn rental commitments; Reuters via Myrick) - prior gate, a read-through not an event",
+  "admiralmarkets 9 Dec private-credit piece (BCRED 5% cap, Cliffwater 15% requests capped) - prior gate; caps, not gates",
+  "SEC 497 fp0101864-5/-6 (CIK 1976517) - Roundhill liquidation supplements, identified 12-11; not opened",
+  "angelinvestors/whitesecurities/crowdfundedwealth BDC-gate explainers - undated",
+  "Crusoe USD 3.9bn Series F, agenccy December tracker (USD 3.14bn/101 rounds), doomers 4 Dec, thecodew 9 Dec - no repriced round",
+  "Kioxia LTA 'basically concluded', Samsung-Apple LTA, CXMT, MojoTrick X post on 30% prepayments (hypothetical) - no renegotiation",
+  "zerohedge/theaiconsultingnetwork 'half of 2026 US data centers canceled or delayed' and the SemiAnalysis rebuttal - undated survey debate (fifth surfacing)",
+  "tomshardware '400 MW Texas AI data center pauses construction (ERCOT reclassification)' - the Rowan 300-400 MW item recorded 12-11",
+  "helious/tokenpost/roic/globaleye24 auction pages - 30y 1.1 bp tail (10 Dec) and 7y (25 Nov) already recorded; no auction in gate",
+  "BIS Quarterly Review Dec-2026, BNP fixed-income focus, Robeco French stress (Nov), Globe and Mail, Au79 7 Dec, rickmcelderry, Bloomberg Ukraine/EU bond status (11 Dec), Yahoo French debt (8 Dec) - prior or not events",
+  "OpenAI 'GPT-6.2 reception / 6.3 Astra launch' product lines (TechCrunch) - product, not the revenue claim",
+  "specterworks Morning Brief 13 Dec - nothing in gate beyond the TechCrunch item; sophiccapital 12 Dec - ROBOTS_UNREACHABLE"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "headlinesbriefing 11 Dec (recorded 12-12), Bloomberg Oct-2025 shipping deal, bondbuyer NYC/Mamdani, costar Pretium CMBS, SoftBank OpenAI bond, closinglook 4 Dec, propfirmscan auction sizes, NYC TFA USD 2bn sale - prior gate or not pulls. Not fetched."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "admiralmarkets 9 Dec FETCHED (BCRED ~9% requests vs 5% cap, Cliffwater capped fourth quarter, Apollo/Ares/BlackRock/Blue Owl tenders expiring in December - no suspension); SEC 497 -5/-6 not opened; wisevoter BCRED 5 Dec, statista, GS VIT 497K (2023) irrelevant."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "moomoo 'fresh AI capex cuts 40% growth in 2027' - page unavailable (BI 7 Dec forecast by title); letsdatascience MSFT 170bn (Oct), futuresearch, cxotoday 'chip glut' research (undated), useluminix Q3 guide, heynatively, davefriedman, discoveryalert Reko Diq, MGM 10-Q - no company capex action in gate."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Wikipedia lab pages, superpowerdaily, agenccy December tracker, doomers 4 Dec, rclabs, techjack, thecodew 9 Dec - no repriced or down round. Not fetched."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "techstock01, edaily Aug, mts.now LTA wiki, memorymarket Kioxia, vlsi.kr CXMT, MojoTrick X (hypothetical downturn math), explainx Samsung-to-2029 - no renegotiation in gate. Not fetched."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "Myrick 'Global Data Center Watch 11 Dec' FETCHED (no in-window cancellation/deferral; Dell/Nscale read-through; Nscale denies Monarch sale, targets Q1-27 financing; ERCOT 18 excluded 10 Dec; Ofgem 75.8 GW queue 7 Dec); TheValueist X digest 10 Dec (SpaceX Cochise County SU approved 9 Dec), SemiAnalysis rebuttal, alicante PDF, tomshardware Texas 400 MW (Rowan, recorded), zerohedge, theaiconsultingnetwork - prior or undated."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "No coupon auction Fri 11 - Mon 14 Dec (bills Mon 11:30 ET post after this run); thestreet 10 Dec, tokenpost 30y pages, roic 7y 25 Nov, helious, insiderfinance, crowdfundedwealth, Treasury Q3 PDF - prior or schedule pages. Not fetched."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "hit",
+   "note": "Sweep itself returned prior/undated pages (BIS QR, BNP, Robeco, Globe and Mail, Au79 7 Dec, rickmcelderry, Bloomberg Ukraine/EU 11 Dec, Yahoo French debt 8 Dec, fxstreet 2025). The Belgian hit came from the Saxo Asia Quick Take ('De Wever resigned over the weekend') -> follow-up search 'Belgium De Wever resigns December 13 2026 Belgian bond spread government collapse' (extended): euronews 12 Dec FETCHED (resignation accepted, caretaker, EUR 10bn by 2029, debt 110% GDP); Bloomberg 14 Dec 'Belgian bonds slump' robots_disallowed; newsquawk 14 Dec FETCHED (OLOs -50 ticks, 40-day window, French OATs on censure motions); aljazeera, abc.net.au, nation.com.pk, anewz, Wikipedia not fetched. No bp spread figure in hand."
+  },
+  {
+   "query": "AI data center weekend news December 12 2026 OR December 13 2026 Nscale Anthropic Oracle OpenAI Stargate pause cancel financing (extended)",
+   "result": "hit",
+   "note": "specterworks Morning Brief 13 Dec FETCHED (one in-gate item: TechCrunch/WSJ OpenAI revenue miss 12 Dec); follow-up search 'TechCrunch OpenAI reportedly sees major revenue slowdown enterprise sales 42% below target WSJ December 12 2026' (extended) -> techcrunch FETCHED (first direct fetch raised PROVENANCE_REQUIRED; search-surfaced link fetched fine); thenextweb, thebostonreport, factioz, gazewire, technopolis, analyticsinsight, glonce relays not fetched; 456xresearch, taipeitimes, sedaily, killtheai, guruchahal, theworldofai - recaps."
+  },
+  {
+   "query": "headlinesbriefing Public & Private Markets Monday December 14 2026 (extended)",
+   "result": "partial",
+   "note": "newsquawk 14 Dec FETCHED (Belgium, France, central banks, senators' Nvidia export letter; no corporate-bond or data-center item); sophiccapital ROBOTS_UNREACHABLE; fnarena, talkmarkets, squawknews not fetched."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-12",
+   "name": "OpenAI missed most of its November revenue targets (WSJ, reported by TechCrunch Sat 12 Dec 17:27Z): enterprise-product sales 42% BELOW the internal target; corporate sales +~1% m/m, consumer +~6% m/m; consumer subscriptions also short of goals; spending by key customers GitHub, Jane Street and OpenRouter 'fell sharply'; annualized revenue ~USD 50bn at end-November (earlier WSJ). No OpenAI statement; Altman on the GPT-6.2 launch: 'clearly, there was stuff people didn't like about 6.2'; 6.3 'Astra' launched. Read-through named by the orchestrator's own material, not here: Oracle RPO USD 664bn ~half OpenAI (ORCL reports tonight); SoftBank USD 11.1bn OpenAI bond; Stargate/TeraWulf/Nscale off-take. The sentence that carries the claim: enterprise sales came in 42% under plan for November and growth slowed to ~1% m/m on the corporate side",
+   "source": "WSJ via TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "OpenAI missed most of its November revenue targets (WSJ, reported by TechCrunch Sat 12 Dec 17:27Z): enterprise-product sales 42% BELOW the internal target; corporate sales +~1% m/m, consumer +~6% m/m; consumer subscriptions also short of goals; spending by key customers GitHub, Jane Street and OpenRouter 'fell sharply'; annualized revenue ~USD 50bn at end-November (earlier WSJ). No OpenAI statement; Altman on the GPT-6.2 launch: 'clearly, there was stuff people didn't like about 6.2'; 6.3 'Astra' launched. Read-through named by the orchestrator's own material, not here: Oracle RPO USD 664bn ~half OpenAI (ORCL reports tonight); SoftBank USD 11.1bn OpenAI bond; Stargate/TeraWulf/Nscale off-take. The sentence that carries the claim: enterprise sales came in 42% under plan for November and growth slowed to ~1% m/m on the corporate side",
+   "candidate_dial": "capex digestion / AI demand (lab revenue shortfall at the largest off-taker; not a pulled deal, capex cut or repriced round by itself - the orchestrator decides whether a demand miss at the anchor tenant is an event for the capex-credit fuse)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-12",
+   "name": "Belgium: PM Bart De Wever resigned Sat 12 Dec after a year-long deadlock over cutting EUR 10bn from the deficit by 2029; King Philippe accepted and asked the government to stay on as caretaker (Palace statement); debt ~110% of GDP this year (Commission forecast), among the EU's most indebted with France and Italy; 40-day window for a new coalition or minority government, snap election 'more likely but not certain' (newsquawk). Market: Belgian OLOs down >50 ticks and underperforming Mon 14 Dec (newsquawk 10:30Z); Bloomberg 14 Dec 'Belgian Bonds Slump After Government Collapses Over Budget' (not readable); French OATs also underperforming on censure motions against Lecornu's budget (first failed, rest not expected to pass). Spread in bp not in hand; Bund 10y 3.117%",
+   "source": "euronews 12 Dec + newsquawk 14 Dec + Bloomberg (title only)",
+   "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Belgium: PM Bart De Wever resigned Sat 12 Dec after a year-long deadlock over cutting EUR 10bn from the deficit by 2029; King Philippe accepted and asked the government to stay on as caretaker (Palace statement); debt ~110% of GDP this year (Commission forecast), among the EU's most indebted with France and Italy; 40-day window for a new coalition or minority government, snap election 'more likely but not certain' (newsquawk). Market: Belgian OLOs down >50 ticks and underperforming Mon 14 Dec (newsquawk 10:30Z); Bloomberg 14 Dec 'Belgian Bonds Slump After Government Collapses Over Budget' (not readable); French OATs also underperforming on censure motions against Lecornu's budget (first failed, rest not expected to pass). Spread in bp not in hand; Bund 10y 3.117%",
+   "candidate_dial": "sovereign stress (euro-area periphery/core: a government collapse over the budget with the bonds selling off on the first session - a dated event; magnitude in bp unmeasured)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "other_urls": [
+    "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026",
+    "https://www.bloomberg.com/news/articles/2026-12-14/belgian-bonds-slump-after-government-collapses-over-budget"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-12",
+   "name": "Credit / capex read-through, Fri-Sat 12 Dec (Fortune 'AI debt bonanza drying up'): Apollo's Slok (Friday note) - 'pricier financing through wider credit spreads may soon force a slowdown in AI capex'; TD's Mikkelsen (Friday note) - predicts a funding bust, working assumption 2H27; Fitch (Wed 9 Dec) - contagion risk 'limited for now but rising'; Oracle 5y CDS implies ~29% default odds (from <10% a year ago); data-centre ABS spreads wider (Apollo); SpaceX debt sold off to junk-like yields; Amazon USD 13bn converts (early Dec) the only hyperscaler bond deal in a month; OpenAI and Nscale IPOs pushed to 2027. Readings/views only - no deal pulled, no capex action",
+   "source": "Fortune 12 Dec",
+   "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Credit / capex read-through, Fri-Sat 12 Dec (Fortune 'AI debt bonanza drying up'): Apollo's Slok (Friday note) - 'pricier financing through wider credit spreads may soon force a slowdown in AI capex'; TD's Mikkelsen (Friday note) - predicts a funding bust, working assumption 2H27; Fitch (Wed 9 Dec) - contagion risk 'limited for now but rising'; Oracle 5y CDS implies ~29% default odds (from <10% a year ago); data-centre ABS spreads wider (Apollo); SpaceX debt sold off to junk-like yields; Amazon USD 13bn converts (early Dec) the only hyperscaler bond deal in a month; OpenAI and Nscale IPOs pushed to 2027. Readings/views only - no deal pulled, no capex action",
+   "candidate_dial": "capex-credit fuse (strategist and rating-agency reads; the ORCL CDS level restated - not a sweep category by itself)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null
+  }
+ ]
+}
