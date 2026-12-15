@@ -1,0 +1,161 @@
+{
+ "group": "events",
+ "run_at": "2026-12-15T05:10:46-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), gate Mon 14 Dec 12:10Z - Tue 15 Dec 12:10Z. HITS: (1) ORACLE FQ2 (Mon 14 Dec after close): RPO fell to USD 638bn from 664bn in August (vs ~692bn expected) - CFO Maxson: 'certain contracts' REMOVED 'in accordance with new regulations' (the 16-19 Nov BIS rule restricting remote access to advanced AI chips by China-linked customers outside China; FT: Oracle cancelled an estimated USD 7bn / 100k-chip Tencent lease in SE Asia - not confirmed as the removed contract), most re-contracted in-quarter, the rest 'replaced in early December'; Q2 capex USD 30.8bn pulled forward from Q3, Q3/Q4 'lighter', FY capex 90-95bn REAFFIRMED (timing, not a cut); FCF -24.4bn; 'fully funded FY27-FY30' after the USD 20bn raise, USD 110bn of outlays deferred via prepayments 40 / customer hardware 45 / vendor financing 25 (incl. a USD 15.7bn 5.5% fixed facility); stock +6% then +1% after hours - recorded as a hit for the capex lane (contract removal at a principal; no capex cut); (2) NVIDIA halted China shipments of four export-compliant chips (L20, RTX Pro 5000, RTX Pro 6000D + one) and cancelled December RTX Pro 5500 trial deliveries and a 256-card rack (Reuters exclusive Tue 15 Dec, sources, no reason given; China+HK revenue USD 11.05bn in the Oct quarter; senators' letter to Lutnick to revoke China/SE Asia licences, WaPo Mon; Lutnick Senate Banking Thu 17 Dec) - supplier demand/regulatory, not a sweep category by name; (3) SOVEREIGN STRESS follow-through Mon 14 Dec: Belgian 10y crossed 4% (vs Bund ~3.12%) after the De Wever resignation; France 10y ~4.42% as Lecornu survived two more censure motions (two more Mon afternoon); EUR 1.0726 21-month low Tue - an update to the 12 Dec hit, kept once as a dated reading; (4) TeraWulf USD 5.25bn: LAUNCHED Mon 14 Dec (MS lead, 8-K filed), expected to price WEDNESDAY 16 Dec, 9fin sources see yield 'almost 11%' vs the 9.5-10% talk recorded 12-10 - a widening, not a pull; recorded in the calendar file, flagged here as context. NO pulled or downsized bond deal (Pretium CMBS result is April 2025), NO fund gate (admiralmarkets BCRED/Cliffwater caps prior), NO principal capex cut (MSFT USD 170bn is the 28 Oct call), NO repriced lab round, NO LTA renegotiation, NO new GW deferral (Nscale Monarch 9-10 Dec prior gate; Rowan Temple 300 MW 11 Dec prior), NO auction tail (no coupon auction Mon; 20y is Tue 22 Dec). No hard-event hit by the dashboard's definitions.",
+ "gate": {
+  "since": "2026-12-14T05:10:00-07:00",
+  "last_as_of": "2026-12-14",
+  "tolerance_days": 2,
+  "note": "New = Mon 14 Dec ~12:10Z through Tue 15 Dec ~12:10Z. tolerance_days 2 -> late window back to 12 Dec; nothing late kept (OpenAI revenue miss and Belgium collapse recorded 12-14)."
+ },
+ "discarded": [
+  "costar 'Pretium likely to pull USD 778.5m CMBS' - dated 18 Apr 2025",
+  "letsdatascience 'Microsoft cuts 2026 capex to USD 170bn' - the 28 Oct 2026 FQ1 call (175 -> 170 on 3P delays); recorded then; not in gate",
+  "moomoo 'fresh AI capex cuts' - page unavailable",
+  "Yahoo/Sozzi 'AI stocks hammered, data center delays' 11 Dec (Nscale Monarch pause, Rowan Temple 300 MW pause, ERCOT disqualified 18 projects) - prior gate, recorded 12-11/12-12",
+  "Forbes/Cohan 14 Dec 'AI debt USD 680bn' - a roundup (Fed FSR, BoE USD 254bn big-tech bonds, Nscale USD 5.5bn debt, ORCL CDS 384.87 on 4 Dec, CRWV >1,289 bp Nov, data-center project bond spreads +118 bp/3m per LSEG) - no new event; useful for the voices/context lane",
+  "Yahoo 10 Dec 'Nscale managed ramp-down' - prior gate",
+  "admiralmarkets 'Private credit redemptions and AI debt December 2026' - BCRED/Cliffwater caps, prior gate (12-09)",
+  "SoftBank USD 11.1bn bond / Paramount USD 30bn / NYC TFA - not AI-infrastructure or not in gate",
+  "tokenpost / globaleye '30-year auction tails' - the 10 Dec 30y (recorded 12-11)",
+  "funding-round trackers (agenccy, doomers, rclabs) - no repriced lab round named in gate",
+  "memory LTA pages (edaily Aug, memorymarket Kioxia, explainx Samsung Nov) - no renegotiation dated in gate"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "costar Pretium FETCHED - April 2025, discarded; headlinesbriefing 11 Dec, NYC TFA, SoftBank, Paramount not AI/in gate."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "admiralmarkets BCRED/Cliffwater caps (prior gate), Blackstone BCRED lower redemption requests 4-5 Dec (prior), SEC 497 filing unidentified - no new gate dated 14-15 Dec."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "letsdatascience FETCHED - Microsoft 28 Oct call (discarded); moomoo unavailable; Rosenberg 'capex being downgraded' (strategist view); futuresearch forecast page. Oracle reaffirmed 90-95bn (hit 1 below, from the ORCL queries)."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Only aggregate trackers (agenccy USD 3.14bn / 101 rounds Dec MTD; doomers 4 Dec; thecodew 9 Dec); no down-round or repricing of a lab named."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "techstock01 'answering questions on memory', MTS wiki, edaily Aug, Kioxia 2026 LTA concluded, CXMT 4F2 - none dated in gate."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "Myrick watch 11 Dec (prior), SemiAnalysis 'stop saying half of 2026 capacity is canceled', Yahoo 11 Dec FETCHED (Nscale Monarch 8 GW pause, Rowan Temple 300 MW pause, ERCOT 18 disqualified / 234 viable - all 9-11 Dec, prior gate)."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "No coupon auction Mon 14 Dec; tokenpost/globaleye 30y pieces are the 10 Dec auction; thevaultreport December results page surfaced, not fetched (nothing new to read)."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "hit",
+   "note": "euronews 14 Dec 12:20 CET FETCHED (Belgium 10y >4% Mon; France ~4.42%; Bund ~3.12%; Italy ~4.15%, Spain ~3.67%; EUR ~1.076; Lecornu survived two Monday-morning censure motions, two more due pm; 49.3 budget; RN abstaining for a pension tax exemption) - update to the 12 Dec Belgium hit; BIS QR Dec, BNP, ECB FSR surfaced not fetched."
+  },
+  {
+   "query": "Oracle Q2 fiscal 2027 results December 14 2026 RPO capex guidance cloud revenue shares after hours (extended)",
+   "result": "hit",
+   "note": "SEC 8-K ex99.1 FETCHED (rev 22.089bn +38%; cloud 14.328bn +80%; OCI 10.0bn +146%; RPO 638bn +115bn y/y; GAAP EPS 1.58 / non-GAAP 2.04; OCF 6.407bn; FCF -24.418bn; capex 30.825bn; FY capex 90-95bn reaffirmed, ~70bn net; 20bn raise 86.2m sh at 116 + 10bn notes; 'fully funded FY27-FY30'; 110bn deferred outlays; 2H FY27 FCF ~-5bn, positive 2H FY28, >30bn FY29; Q3 rev +36-40% USD, EPS 2.03-2.11; FY27 >90bn / >8.10); investing.com transcript FETCHED (Maxson: contracts removed per the Commerce remote-access rule, most re-contracted in-quarter, rest replaced early Dec, no further material RPO adjustments expected; Q2 capex pulled forward from Q3 for Abilene, Q3/Q4 lighter; vendor facility 15.7bn at 5.5% fixed; no leases/structured financing; no late-delivery penalties; Shackleford Vera Rubin Jan, Saline summer 2027, Wisconsin grid app complete 2 Dec, New Mexico 'trickier' FERC pipeline approval Dec); aroundprague 15 Dec 00:09 CET FETCHED (RPO vs ~692bn expected; 42bn new OCI contracts incl. Google and Meta; debt ~135bn per CNBC; +6% AH; -28% QTD); nacionale 14 Dec 17:29 ET FETCHED (BIS rule 16/19 Nov, licence by 17 Feb 2027; FT Tencent ~7bn/100k chips cancellation unconfirmed as the removed contract; AH +6% then +1% by 17:03 ET)."
+  },
+  {
+   "query": "Nvidia halts shipments export-compliant AI chips China December 14 2026 Lutnick senators export (extended)",
+   "result": "hit",
+   "note": "freemalaysiatoday (Reuters) 15 Dec 08:50Z FETCHED (four chips halted incl. L20, RTX Pro 5000, RTX Pro 6000D; Dec RTX Pro 5500 small-scale shipments and a 256-card rack cancelled - rack aggregate compute would exceed export limits per one source; no Nvidia comment; China+HK revenue 11.05bn Oct quarter from 2.97bn; ByteDance/Alibaba/Tencent >3m RTX Pro 5500 orders >35bn (Oct); Lutnick Senate Banking 17 Dec); CNBC client_error; exportcompliancedaily, benzinga not fetched; newsquawk 14 Dec 14:00Z (senators to urge Lutnick to revoke China/SE Asia licences, WaPo)."
+  },
+  {
+   "query": "AI data center news December 14 2026 Nscale Monarch Stargate OpenAI Anthropic Oracle financing pause cancel lease (extended)",
+   "result": "no hit",
+   "note": "Yahoo 10 Dec Nscale FETCHED (prior gate: managed ramp-down, Nvidia bridge-loan talks, financing close Q1 2027, Anthropic 45bn/6y cancellable, Anyscale 1.65bn deal dropped 9 Dec); Forbes/Cohan 14 Dec FETCHED (roundup, no new event; 'board considering a sale as last resort' per FT - already in the 12-11 Myrick record); Fortune 12 Dec, actuia, admiralmarkets, biggo, wisevoter 14 Dec (restates the pause) not fetched."
+  },
+  {
+   "query": "headlinesbriefing Public & Private Markets Monday December 14 2026 OR Tuesday December 15 2026 (extended)",
+   "result": "partial",
+   "note": "vistapglobal 14 Dec 21:30Z FETCHED (SPX 6,984.58 -1.15%, Nasdaq 23,308.75 -1.18%, DJI 48,499.55 -1.01%, RUT 2,624.57 -0.82%, VIX 24.50; 10y 4.859% from 4.899% am; JPM -3%, BAC/WFC -2% on financial-system cyberattack worries; Musalem 'multiple more' hikes, Jan hike ~85%; 2s10s narrowest in two years; ANT 123.21 +1.29% after Citi/MS/Barclays/TD Cowen/BofA initiations; GOOGL 265.59; SPCX 144.95 +1.51%); closinglook client_error; headlinesbriefing Mon/Tue not in results."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-14",
+   "name": "Oracle FQ2 FY27 (Mon 14 Dec after close): RPO USD 638bn, DOWN from 664bn at end-August (consensus ~692bn) despite USD 42bn of new OCI contracts in the quarter (incl. Google and Meta) - CFO Hilary Maxson: 'certain contracts' were removed from RPO 'in accordance with new regulations' - the Commerce/BIS rule (announced 16 Nov, effective 19 Nov) restricting remote access to advanced AI chips by China-linked customers at data centres outside China (licence required by 17 Feb 2027); most of the removed value was re-contracted within the quarter and 'the rest replaced in early December'; no further material RPO adjustments expected 'as currently understood'. FT (unconfirmed as the removed contract): Oracle cancelled an estimated USD 7bn, five-year lease of ~100,000 chips to Tencent in Southeast Asia. Capex: Q2 USD 30.8bn (1H 59.3bn) pulled forward from Q3 to match Abilene deliveries; Q3 and Q4 'lighter'; FY27 90-95bn REAFFIRMED (~70bn net cash) - timing, not a cut. FCF -24.4bn (1H -29.8bn; 2H ~-5bn; positive 2H FY28; >30bn FY29). Financing: USD 20bn raised (86.2m shares at 116 + 10bn notes), 'fully funded FY27-FY30 excluding refinancing'; ~110bn of outlays deferred (40bn prepayments / 45bn customer-provided hardware / 25bn vendor financing incl. a 15.7bn committed facility at 5.5% fixed, equipment-secured); no leases or structured financing; large contracts carry no late-delivery penalties. Results: rev 22.09bn +38%, OCI 10.0bn +146%, non-GAAP EPS 2.04 vs 1.89; Q3 rev +36-40% USD, EPS 2.03-2.11; FY27 >90bn / EPS >8.10. Stock +6% AH then ~+1%; -28% QTD. OpenAI: 'a big customer', 'very confident' on delivery, no figure",
+   "source": "Oracle 8-K ex99.1 (SEC) + investing.com transcript + nacionale + aroundprague",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": "2026-11-30",
+   "headline": "Oracle RPO falls USD 26bn q/q to 638bn on contracts removed under the BIS remote-access rule; FY capex 90-95bn reaffirmed with Q3/Q4 'lighter'; FCF -24.4bn; 'fully funded through FY30'",
+   "candidate_dial": "capex-credit fuse / principal backlog (a regulatory contract removal at the largest OpenAI host, re-contracted per the CFO; capex reaffirmed, not cut - the orchestrator decides whether a q/q RPO decline at a principal is an event)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "events",
+   "other_urls": [
+    "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5013015",
+    "https://www.nacionale.com/en/articles/why-did-oracle-backlog-fall-rpo-638-billion-china-chip-rule-removed-contracts",
+    "https://aroundprague.cz/en/news/economy/oracle-earnings-q2-beat-cloud-up-80-backlog-falls-to-638b"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-15",
+   "name": "Nvidia halted China shipments of four AI chips that comply with US export rules - L20, RTX Pro 5000, RTX Pro 6000D and one unnamed - and cancelled planned December small-scale deliveries of the RTX Pro 5500 and a rack system linking 256 of those cards (one source: the rack's aggregate compute would exceed export limits); no reason given by the sources, no Nvidia comment (Reuters exclusive, Tue 15 Dec ~08:50Z). Context: China+Hong Kong revenue USD 11.05bn in the quarter to 25 Oct (from 2.97bn); ByteDance/Alibaba/Tencent had ordered >3m RTX Pro 5500 cards (>USD 35bn) in October with commercial deliveries expected Q1 2027; a bipartisan Senate letter urges Lutnick to revoke China and Southeast Asia licences (WaPo, Mon 14 Dec); Lutnick testifies to Senate Banking Thu 17 Dec. A supplier-side demand/regulatory event, not a sweep category by name",
+   "source": "Reuters via Free Malaysia Today + newsquawk",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": "2026-12-15",
+   "headline": "Nvidia halts China shipments of export-compliant AI chips and cancels December RTX Pro 5500 trial deliveries (Reuters)",
+   "candidate_dial": "supplier demand / export regime (NVDA registered supplier; pairs with the Oracle BIS-rule contract removal - two China-linked demand withdrawals in one gate; the orchestrator decides the dial)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "events",
+   "other_urls": [
+    "https://www.newsquawk.com/headlines/newsquawk-daily-us-equity-opening-news---anthropic-falls-ahead-of-post-ipo-lockup-expiry-senators-to-urge-lutnick-to-launch-nvda-chip-export-crackdown"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-14",
+   "name": "Sovereign stress follow-through, Mon 14 Dec (euronews 12:20 CET): Belgian 10y crossed 4% on the first session after the De Wever resignation (Bund ~3.12% -> spread roughly 88 bp+, euronews gives no bp move); France 10y ~4.42% (~130 bp) as Lecornu's minority government survived two more censure motions Monday morning (two more due in the afternoon; 2027 budget via 49.3; RN abstaining for a pension tax exemption); Italy ~4.15%, Spain ~3.67%; EUR ~1.076 Mon, 1.0726 Tue (21-month low, newsquawk); Commission: Belgian debt 110% of GDP, France ~120%. ECB hike Thursday fully priced. A dated update to the 12 Dec Belgium hit, kept once",
+   "source": "euronews + newsquawk",
+   "url": "https://www.euronews.com/2026/12/14/euro-falls-against-major-currencies-as-debt-troubles-spread-across-the-eu",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": "2026-12-14",
+   "headline": "Belgian 10y crosses 4% on first session after the government collapse; French 10y ~4.42% as Lecornu survives censure motions; euro at a 21-month low",
+   "candidate_dial": "sovereign stress (euro-area core/semi-core; first-session magnitude now dated - Belgium >4%; the orchestrator decides whether this is the same event as the 12 Dec hit or a second)",
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "events",
+   "other_urls": [
+    "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---15th-december-2026"
+   ]
+  }
+ ]
+}
