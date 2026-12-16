@@ -1,0 +1,172 @@
+{
+ "group": "events",
+ "run_at": "2026-12-16T05:10:43-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), gate Tue 15 Dec 12:10Z - Wed 16 Dec 12:10Z, late window to 13 Dec. HITS: (1) META GW shortfall (Wired via Crypto Briefing 16 Dec 11:53Z / TokenPost): internal Sept target of 2.1 GW of new capacity by year-end 2026; a mid-October review flagged an 847 MW (~40%) shortfall, 659 MW behind a 'significant blocker'; infrastructure chief Janardhan leaving - execution slippage, not a voluntary deferral; no capex guidance change; no Meta statement; primary Wired piece not surfaced, confirmed via two relays; (2) LATE 14 Dec: Evercore ISI (Lipacis) cut forecast neocloud-sourced NVIDIA 2028 revenue from USD 177bn to 64bn, probability-weighting announced neocloud capacity to ~2.1 GW vs 5.3 GW (Nscale Monarch halt, Firmus failed IPO, Lambda/Anthropic tranche terminable), PT 184->151; BofA PT 280->180 same day - sell-side forecast, not a principal action (candidate supplier-demand); (3) LATE 14 Dec: South East Water (UK regulated utility) pulled its GBP 250m 5y secured note a second time since September at ~11% yield (9fin; NatWest told investors) - deal-pulled, not AI/hyperscaler. CHECKS: TeraWulf 5.25bn still 'proposed' as of 16 Dec AM - not priced, pulled or downsized; Coinotag 15 Dec: Anthropic reportedly covers interest above ~8.6%; 14 Dec talk ~10.25% / 97.5 OID / ~9.5% coupon in one relay - no confirmed widening beyond the ~11% already recorded (sources only). Lutnick/BIS Tue: only an X post defending BIS enforcement (Megaspeed probe); hearing Thu 17 Dec; Warren letter 14 Dec is a demand; BIS quantum rule not AI chips. NO hyperscaler capex guidance change Tue (CODEW 15 Dec: combined 2026 guidance unchanged). NO new fund gate (Cliffwater/BCRED caps prior; Apollo/Ares/BlackRock/Blue Owl December tenders no reported caps yet). NO repriced lab round, NO LTA renegotiation (Nov Samsung/Apple signing only). NO auction tail: only the 6-week bill Tue 15 Dec (4.135%, BTC 2.88 vs 2.79 avg, 'in line'); no coupon auction. SOVEREIGN: France OAT 4.41% and gilts ~5.08% at three-month lows (easing); JGBs recovering on record foreign buying ahead of the expected BoJ hike 17-18 Dec; Belgium items are the recorded 14-15 Dec event. No hard-event hit by the dashboard's definitions.",
+ "gate": {
+  "since": "2026-12-15T05:10:46-07:00",
+  "last_as_of": "2026-12-15",
+  "tolerance_days": 2,
+  "note": "New = Tue 15 Dec ~12:10Z through Wed 16 Dec ~12:10Z. tolerance_days 2 -> late window back to 13 Dec; two 14 Dec items (Evercore NVDA neocloud cut, South East Water pull) not in the 12-14/12-15 files kept once with late:true."
+ },
+ "discarded": [
+  "Chicago STSC $454m deal falls flat (Bond Buyer, 21 Nov 2025) - out of window",
+  "NYC $2.6bn->$2.3bn downsized (Bond Buyer, 30 Mar 2026) - out of window",
+  "Microsoft $175bn->$170bn CY26 capex (28 Oct 2026) - already recorded",
+  "Cliffwater 3 Dec / BCRED 4 Dec redemption caps - already recorded",
+  "Nscale Monarch West Virginia pause (9-11 Dec) - already recorded",
+  "Belgium 10y >4% after De Wever resignation (14-15 Dec) - already recorded",
+  "30-year auction tail (10 Dec) - pre-window",
+  "Lambda/Anthropic $34.9bn tranche terminable (10 Nov, S-1 26 Oct) - pre-13 Dec",
+  "Samsung/Apple DRAM LTA (17-18 Nov) - pre-window, and a signing not a renegotiation",
+  "BofA FMS 56% expect capex cut - survey, not principal action",
+  "Senators' letter to Lutnick (14 Dec) and Lutnick X defense (15 Dec) - no policy action",
+  "BIS quantum export rule (FR 15 Dec) - not AI chips",
+  "6-week bill auction 15 Dec 4.135%, BTC 2.88 - in line, no tail"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "Fetched bondbuyer Chicago STSC (21 Nov 2025) and NYC downsize (30 Mar 2026): out of window, discarded. Other results were 2025 Bloomberg, SoftBank/OpenAI bond commentary, Treasury schedule pages; nothing in gate."
+  },
+  {
+   "query": "1b. bond deal pulled December 15 2026 (extended)",
+   "result": "hit",
+   "note": "9fin: South East Water GBP250m 5y secured note pulled again, dated 14 Dec 2026 (late window, kept with late:true). Ethiopia bond-swap, DT Midstream/CVR 8-Ks, E.SUN TWD issue are not pulled/downsized deals; discarded."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "Fetched Admiral Markets explainer (9 Dec): only repeats Cliffwater (3 Dec) and BCRED (4 Dec) caps already recorded by earlier runs; Apollo/Ares/BlackRock/Blue Owl tenders 'expire in December' with no dates or caps. SEC 497 filings, law-firm and crowdfundedwealth explainer pages undated/generic; discarded."
+  },
+  {
+   "query": "2b. private credit fund limits redemptions December 15 2026 (extended)",
+   "result": "no hit",
+   "note": "All results are the Cliffwater (3 Dec) and BCRED (4 Dec) caps already recorded, plus generic commentary (RBC, CRS, Eccleston). No new gate dated 15-16 Dec."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "Fetched letsdatascience 'Microsoft cuts 2026 capex to $170bn': dated 28 Oct 2026 (Hood on FQ1 call) = already-recorded MSFT 28 Oct item, discarded. BofA FMS '56% expect capex cut' is survey sentiment, not a principal action; FutureSearch/heynatively are undated opinion pages; discarded."
+  },
+  {
+   "query": "3b. hyperscaler capex guidance December 15 2026 (extended)",
+   "result": "no hit",
+   "note": "Fetched The CODEW AI Infrastructure Watch 15 Dec: combined 2026 big-4 guidance ~$720-740bn unchanged; Nscale West Virginia pause already recorded (9-11 Dec). No hyperscaler earnings/capex guidance change on Tue 15 Dec."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results were Wikipedia pages and generic funding trackers (agenccy, doomers.ai 4 Dec, CODEW 9 Dec roundup); no repriced/down-round AI lab or neocloud raise dated in gate."
+  },
+  {
+   "query": "4b. neocloud OR AI startup down round OR valuation cut December 15 2026 (extended)",
+   "result": "hit",
+   "note": "Fetched Invezz 14 Dec and Oninvest 15 Dec: Evercore ISI (Lipacis) cut Nvidia 2028 neocloud revenue forecast $177bn -> $64bn on neocloud financing failures (Nscale Monarch halt, Firmus failed IPO, Lambda/Anthropic tranche terminable); PT $184 -> $151; BofA PT $280 -> $180. Kept as late:true supplier-demand hit dated 14 Dec. 'Neocloud stocks slide on OpenAI miss' is the already-recorded OpenAI item; discarded. Lambda/Anthropic $34.9bn terminable-tranche story is from 10 Nov (S-1 of 26 Oct); discarded as pre-13 Dec."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results were Nov 2026 Samsung/Apple DRAM LTA signing stories (17-18 Nov), Edaily Aug 2026, and Substack explainers; no memory LTA renegotiation dated 13-16 Dec."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "hit",
+   "note": "TokenPost (16 Dec 07:00 EST) and Crypto Briefing (16 Dec 11:53Z) relaying Wired: Meta at risk of missing internal 2.1 GW year-end 2026 capacity target by 847 MW (~40%), 659 MW flagged with a significant blocker. Kept, in gate. Substack data-center digests (10-11 Dec), SemiAnalysis, aixenergy are generic; discarded."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "thevaultreport Dec 2026 page lists 3y (7 Dec, 4.819%), 10y (8 Dec, 4.977%), 30y (10 Dec, 5.300%) only; 30y tail story (TokenPost) refers to 10 Dec, pre-window, discarded. No coupon auction Tue 15 Dec."
+  },
+  {
+   "query": "7b. Treasury bill auction tails December 15 2026 (extended)",
+   "result": "no hit",
+   "note": "Helious: 6-week bill auction 15 Dec 2026, high rate 4.135%, bid-to-cover 2.88 vs 2.79 avg, described as 'in line'; no tail. No auction tail >= 2bp found on 15 Dec."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "Fetched Clock of the Continents 15 Dec: cites France OAT 10y 4.41% and gilt ~5.08% at three-month lows (Trading Economics 14 Dec) = easing, not stress; Japan 'JGB yields rising' with no figures. BIS QR, ECB FSR, BNP outlook are periodic publications; discarded."
+  },
+  {
+   "query": "8b. Japan JGB yields Belgium France bond selloff December 16 2026 (extended)",
+   "result": "no hit",
+   "note": "Reuters analysis 15 Dec: foreigners buying JGBs at record pace, 10y eased below 2.6% from 3.115% Sept high; BOJ 17-18 Dec hike to 1.5% expected; no selloff. KBC Sunset commentary 14 Dec: Belgium +4-6.5bp, 10y off 4%, swap spread +6bp after De Wever resignation = already-recorded Belgium item. antigua.news 15 Dec Belgium >4% = same recorded event; discarded."
+  },
+  {
+   "query": "TeraWulf notes priced December 16 2026 (extended)",
+   "result": "partial",
+   "note": "Defense World 16 Dec: Raylan Finance (TeraWulf) notes still 'proposed', to be sold 'if market conditions allow'; not priced, not pulled, not downsized as of 16 Dec AM. Crypto Briefing 14 Dec: market talk ~10.25% yield, OID 97.5, ~9.5% cash coupon vs 8.5625% in investor materials (~$370m extra interest); Coinotag 15 Dec: Anthropic reportedly agreed to cover interest above ~8.6%. No further widening beyond the already-recorded ~11% talk confirmed; no pricing. Not recorded as item."
+  },
+  {
+   "query": "Lutnick Commerce BIS AI chip export December 15 2026 (extended)",
+   "result": "no hit",
+   "note": "Investing.com/Yahoo 16 Dec: Lutnick on Tue 15 Dec defended BIS enforcement on X (Megaspeed probe, staff +50%), no new rule/halt/license action; Senate Banking hearing is Thu 17 Dec. Warren-led 14 Dec letter demands revocation of Nvidia China licenses (demand, not action). BIS quantum interim final rule (filed 11 Dec, FR 15 Dec) is not AI-chip related. Discarded."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-14",
+   "name": "South East Water, a UK regulated water utility, pulled its GBP250m five-year secured benchmark note for a second time, sole lead NatWest telling investors in a statement that the deal was withdrawn; the note had been marketed the prior week at a reported yield of around 11% (Bloomberg, confirmed to 9fin by sources). No reason was given for this pull. It follows a GBP200m bond dropped in September after a failed roadshow, which the company blamed on a documentation issue while UK Water Report said the board chose not to proceed after weak investor response amid a volatile political and regulatory backdrop; shareholders injected an extra GBP50m of equity in October (GBP250m total support). Paraphrased claim: a sub-investment-grade UK utility could not clear the primary market even at ~11%. Source: 9fin, 14 Dec 2026.",
+   "source": "9fin",
+   "url": "https://www.9fin.com/insights/south-east-water-bond-deal-pulled",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "South East Water GBP250m bond pulled again at ~11% yield",
+   "candidate_dial": "deal-pulled",
+   "candidate_tell": null,
+   "late": true,
+   "note": "Late window (14 Dec). Not a hyperscaler/AI deal; UK utility credit. Second pulled attempt since September.",
+   "group": "events"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-14",
+   "name": "Evercore ISI analyst Mark Lipacis cut his forecast of neocloud-sourced Nvidia revenue for 2028 from $177bn to $64bn (-$113bn, neocloud share of NVDA revenue 19% -> 8%), cut the 2028 revenue estimate 12% to $815bn and EPS 15% to $19, and lowered his price target from $184 to $151 (In Line), citing neoclouds' inability to secure financing: Nscale began a 'managed ramp-down' / halted construction at Monarch (West Virginia) and postponed its equity raise (Monarch alone accounts for $52.6bn of the cut), Firmus failed/cancelled its October IPO, and the ~$35bn 350 MW Lambda-Anthropic tranche is deemed contractually terminable. Evercore now probability-weights 70% of remaining announced capacity and expects ~2.1 GW of neocloud capacity online in 2028 versus 5.3 GW announced; 2027 forecast left unchanged on the assumption that hyperscalers and model labs absorb the shortfall. Same day BofA's Vivek Arya cut his NVDA PT from $280 to $180 (Buy), citing management scrutiny and custom-silicon share risk and noting neocloud funding difficulties 'could slow growth'. Paraphrased claim: the sell side is now writing down roughly 3 GW of neocloud GPU demand because the financing is not there. Sources: Invezz 14 Dec 2026; Oninvest 15 Dec 2026.",
+   "source": "Invezz (Evercore ISI / BofA notes)",
+   "url": "https://invezz.com/news/2026/12/14/nvidia-stock-evercore-bofa-cut-pts-as-neocloud-funding-risks-threaten-growth/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Evercore cuts Nvidia 2028 neocloud revenue forecast $177bn to $64bn on financing failures",
+   "candidate_dial": "supplier-demand",
+   "candidate_tell": null,
+   "late": true,
+   "note": "Late window (14 Dec). Sell-side forecast, not a principal action; aggregates already-recorded Nscale/Monarch deferral plus Firmus and Lambda. Secondary confirmation: https://en.oninvest.com/article/risks-for-nvidia-have-increased-due-to-neocloud-s-financing-difficulties-evercore",
+   "group": "events"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-16",
+   "name": "Wired, citing internal documents and interviews with current and former Meta employees, reported that Meta is at risk of missing an internal goal set in September to bring 2.1 GW of new data-center compute capacity online by end-2026: a mid-October weekly review flagged a potential shortfall of 847 MW (~40% of target), and an internal presentation listed 659 MW as held up by a 'significant blocker', with most of the gap attributed to specific obstacles delaying specific projects. The report also describes leadership churn in Meta's infrastructure division: global infrastructure chief Santosh Janardhan announced in November he will step down in early 2027, to be replaced by ex-AWS executive Dave Brown. Meta has not publicly disclosed the year-end target and provided no statement; the shortfall figures could not be independently confirmed. Paraphrased claim: a principal's 2026 GW buildout is slipping by roughly 0.85 GW because of execution blockers, not by choice. Sources: Crypto Briefing (16 Dec 2026, 11:53Z) and TokenPost (16 Dec 2026, 07:00 EST), both relaying Wired.",
+   "source": "Crypto Briefing / TokenPost relaying Wired",
+   "url": "https://cryptobriefing.com/meta-expected-miss-data-center-capacity-target/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Meta at risk of missing 2.1 GW 2026 capacity target by 847 MW, Wired reports",
+   "candidate_dial": "gw-deferral",
+   "candidate_tell": null,
+   "late": false,
+   "note": "Execution slippage / delay at a principal, not a voluntary deferral or cancellation; no capex guidance change. Primary Wired article not fetched directly (not surfaced by search); secondary: https://www.tokenpost.com/news/technology/76605",
+   "group": "events"
+  }
+ ]
+}

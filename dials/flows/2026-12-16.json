@@ -1,0 +1,403 @@
+{
+ "group": "flows",
+ "run_at": "2026-12-16T05:10:43-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "December 2026 BofA Global FMS published Tue 15 Dec 2026 (Reuters via Kitco, investingLive 11:07 GMT, MACE News, Longbridge/Zhitong, vltcapital, cryptobriefing, XTB, finanznachrichten, Bloomberg via Yahoo); fielded 4-10 Dec; 161 participants / USD 464bn on global questions (189 / 547bn total panel); title 'In Stocks We Trust'. Cash 3.5% (from 3.6%), 'uber-low', below the 4% cash-rule line - sell signal stays on; cash net 13% UW. Equities net 51% OW (from 41%), ~1 SD above norm; bonds net 22% UW (from 23%); tech net 15% OW (from 12%; single-sourced, vltcapital); healthcare most OW net 42%; US net 18% OW, EM net 19% OW. Most crowded: long US dollar 25% (first since Jan-2023; replaces long semis 39%), long semis 24%, long defensives 21%, Mag 7 11%. Top tail risk: AI bubble 35% (from 34%), AI hyperscaler credit event 34% (from 31%), disorderly sovereign-yield rise 11%. 56% expect a hyperscaler capex cut within six months (from 52%); only 14% want corporate cash used for capex (lowest since Apr-2020); 'overinvesting' net share not reported by any relay (value null). Growth: net 25% weaker (from 14%); inflation net 47% lower (from 32%, lowest since Sep-2024); stagflation 49% / boom 39% / Goldilocks 6%; soft landing 59% (from 50%), no landing 34% (from 42%), hard landing 4%; 59% expect the Fed hiking cycle to end Q1-2027 (38% at 17 Mar), 85% before July; 5.7% 10y needed to rotate into bonds; record net 33% say gold undervalued. Bull & Bear 6.0 (neutral; relays 'down from 6.1' / 'down slightly') - DISAGREES with the 7.4 recorded for November (vltcapital only then); a separate sentiment composite rose 6.3->6.8 (fxbrokertrust mislabels it). MACE 'one-in-six expect hikes to end in Q1' contradicts 59% elsewhere (likely typo). Hartnett: 'so we stay risk-off' (Reuters); sentiment 'nowhere near bear levels that normally signal risk asset correction over' (Bloomberg); L/S hedge-fund net exposure lowest since Feb-2009, 'a capitulation level', while long-only and asset allocators 'much more constructive'. Fetch refused: investingLive hedge-fund piece (server error; recovered via fxbrokertrust); Seeking Alpha paywalled.",
+ "gate": {
+  "since": "2026-12-09T05:10:00-07:00",
+  "last_as_of": "2026-11-17",
+  "tolerance_days": 35,
+  "note": "P12_fms monthly: last recorded survey November (published 17 Nov). December survey published Tue 15 Dec 2026 ~11:00Z, inside the Tue 15 Dec 12:10Z - Wed 16 Dec 12:10Z daily gate; not in any earlier file. Recorded as new (late:false). as_of = publication date 2026-12-15; period_end = last field date 2026-12-10."
+ },
+ "search_mode": "WebSearch extended -> WebFetch of returned links",
+ "queries_run": 9,
+ "groups": [
+  "P12_fms"
+ ],
+ "notes": "December 2026 BofA Global FMS published Tue 15 Dec 2026 (Reuters via Kitco, investingLive 11:07 GMT, MACE News, Longbridge/Zhitong, vltcapital, cryptobriefing, XTB, finanznachrichten, Bloomberg via Yahoo); fielded 4-10 Dec; 161 participants / USD 464bn on global questions (189 / 547bn total panel); title 'In Stocks We Trust'. Cash 3.5% (from 3.6%), 'uber-low', below the 4% cash-rule line - sell signal stays on; cash net 13% UW. Equities net 51% OW (from 41%), ~1 SD above norm; bonds net 22% UW (from 23%); tech net 15% OW (from 12%; single-sourced, vltcapital); healthcare most OW net 42%; US net 18% OW, EM net 19% OW. Most crowded: long US dollar 25% (first since Jan-2023; replaces long semis 39%), long semis 24%, long defensives 21%, Mag 7 11%. Top tail risk: AI bubble 35% (from 34%), AI hyperscaler credit event 34% (from 31%), disorderly sovereign-yield rise 11%. 56% expect a hyperscaler capex cut within six months (from 52%); only 14% want corporate cash used for capex (lowest since Apr-2020); 'overinvesting' net share not reported by any relay (value null). Growth: net 25% weaker (from 14%); inflation net 47% lower (from 32%, lowest since Sep-2024); stagflation 49% / boom 39% / Goldilocks 6%; soft landing 59% (from 50%), no landing 34% (from 42%), hard landing 4%; 59% expect the Fed hiking cycle to end Q1-2027 (38% at 17 Mar), 85% before July; 5.7% 10y needed to rotate into bonds; record net 33% say gold undervalued. Bull & Bear 6.0 (neutral; relays 'down from 6.1' / 'down slightly') - DISAGREES with the 7.4 recorded for November (vltcapital only then); a separate sentiment composite rose 6.3->6.8 (fxbrokertrust mislabels it). MACE 'one-in-six expect hikes to end in Q1' contradicts 59% elsewhere (likely typo). Hartnett: 'so we stay risk-off' (Reuters); sentiment 'nowhere near bear levels that normally signal risk asset correction over' (Bloomberg); L/S hedge-fund net exposure lowest since Feb-2009, 'a capitulation level', while long-only and asset allocators 'much more constructive'. Fetch refused: investingLive hedge-fund piece (server error; recovered via fxbrokertrust); Seeking Alpha paywalled.",
+ "sources": [
+  {
+   "query": "BofA global fund manager survey December 2026 Hartnett cash level (extended)",
+   "result": "hit",
+   "note": "Reuters via Kitco/Yahoo (15 Dec 2026), Bloomberg via Yahoo/FA-mag, investingLive, BigGo"
+  },
+  {
+   "query": "Bank of America fund manager survey December 15 2026 most crowded trade tail risk (extended)",
+   "result": "hit",
+   "note": "investingLive (15 Dec 11:07 GMT), XTB, Longbridge/Zhitong x2, particle.news, fxbrokertrust"
+  },
+  {
+   "query": "investinglive BofA FMS December 2026 (extended)",
+   "result": "hit",
+   "note": "investingLive, XTB, X post (marketsday), vltcapital French substack"
+  },
+  {
+   "query": "fund manager survey December 2026 AI bubble hyperscaler credit event tech overweight (extended)",
+   "result": "hit",
+   "note": "investingLive hedge-fund piece (fetch failed: SERVER_ERROR), Seeking Alpha (paywalled body), MACE News, cryptobriefing, beincrypto"
+  },
+  {
+   "query": "Hartnett FMS December 2026 Bull Bear indicator (extended)",
+   "result": "no hit",
+   "note": "Returned older Hartnett pieces (2025 sell-signal articles); no Dec-2026 B&B relay"
+  },
+  {
+   "query": "cryptobriefing fund manager survey December 2026 (extended)",
+   "result": "hit",
+   "note": "cryptobriefing 56% capex-cut piece (15 Dec 2026 08:05 EST), kucoin flash"
+  },
+  {
+   "query": "FMS Dezember 2026 BofA Fondsmanager Umfrage (extended)",
+   "result": "hit",
+   "note": "finanznachrichten.de/Bernecker (15 Dec 2026 14:03), vltcapital, Longbridge 308890419 (16 Dec)"
+  },
+  {
+   "query": "BofA FMS December 2026 Reuters cash 3.6% technology overweight overinvesting (extended)",
+   "result": "no hit",
+   "note": "Returned the November-2026 'tech cut most since 2006' write-ups and a Dec-2025 Business Standard page - discarded"
+  },
+  {
+   "query": "\"Bull & Bear\" indicator December 2026 Hartnett 6.0 OR 6.8 fund manager survey (extended)",
+   "result": "hit",
+   "note": "Longbridge 308794206 again (B&B 6.0); rest were 2025 pieces"
+  }
+ ],
+ "discarded": [
+  "https://www.benzinga.com/markets/economic-data/25/12/49423802/... - December 2025 FMS write-up (URL path /25/12/), not fetched",
+  "https://dc.fortune.com/2025/12/19/... - Dec-2025 sell-signal piece",
+  "https://www.investing.com/news/stock-market-news/bofas-hartnett-sees-markets-at-extreme-optimism-issues-sell-signal-4475325 - 2025 article",
+  "https://finance.yahoo.com/technology/ai/articles/bofa-says-ai-euphoria-over-133404062.html and mlq.ai/biggo/htx 'tech cut most since 2006' - November 2026 FMS relays, not December",
+  "https://www.business-standard.com/.../banks-overtake-tech-stocks-as-top-overweight-sector-baml-poll - 2017 Reuters piece",
+  "https://investinglive.com/stocks/bofa-fund-manager-survey-hedge-funds-have-capitulated-but-everyone-else-is-all-in/ - fetch refused (SERVER_ERROR); content recovered via fxbrokertrust relay",
+  "https://seekingalpha.com/news/4682615-... - body truncated after first sentence (paywall); only 35%/34% tail-risk line usable",
+  "https://x.com/marketsday/status/2132764687020539930 - not fetched (X post); snippet consistent with 3.5% cash, long USD most crowded, record 33% gold undervalued"
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "BofA Dec-2026 Global FMS fielded 4-10 Dec, published Tue 15 Dec 2026: 161 participants / $464bn AUM on global questions (189 panelists / $547bn total; 98 / $285bn regional) per Reuters, investingLive, MACE News, Longbridge/Zhitong",
+   "source": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.participants",
+   "value": 161,
+   "unit": "participants",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Report title 'In Stocks We Trust' (vltcapital). 189/$547bn headcount from MACE and Longbridge; 161/$464bn in Reuters/Bloomberg/investingLive.",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/",
+    "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS cash level 3.5% in Dec-2026, down from 3.6% in Nov (3.9% Oct); 'uber-low', below the 4% cash-rule threshold so BofA cash rule stays on SELL signal; cash allocation net 13% UW (Nov net 9% UW); vltcapital says lowest since Aug-2026, Longbridge says level seen five times since 1998. Reuters/investingLive/MACE/Longbridge/vltcapital all agree on 3.5%",
+   "source": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.cash_pct",
+   "value": 3.5,
+   "unit": "% of AUM",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Cash rule: sell <4%, buy >5%. Signal: sell (per Longbridge and vltcapital).",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/",
+    "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+    "https://cryptobriefing.com/bofa-survey-fund-managers-ai-capex-cuts/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS global equity allocation net 51% OW in Dec-2026, up from net 41% in Nov (44% Oct); ~1 standard deviation above historical norm (Reuters). US equities net 18% OW; EM net 19% OW (from 28%); eurozone net 9% UW; UK net 19% UW. Per MACE News, Longbridge/Zhitong, vltcapital, fxbrokertrust",
+   "source": "MACE News",
+   "url": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.equity_net_ow",
+   "value": 51,
+   "unit": "net % OW",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Long-short hedge fund net equity exposure fell to lowest since Feb-2009 (14 of 161 respondents) - BofA calls it 'a capitulation level that has signalled prior equity lows' while 'long-only investors and asset allocators are much more constructive of equities' (Bloomberg/Yahoo).",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+    "https://www.fxbrokertrust.com/insights/bofa-fund-manager-survey-hedge-funds-capitulate-others-buy",
+    "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+    "https://finance.yahoo.com/markets/stocks/articles/bofa-survey-shows-sentiment-nowhere-114016268.html"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS bond allocation net 22% UW in Dec-2026 vs net 23% UW in Nov (37% UW Oct); least negative since Nov-2025 per vltcapital; MACE News and Longbridge agree on 22% UW",
+   "source": "MACE News",
+   "url": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.bond_net_ow",
+   "value": -22,
+   "unit": "net % OW",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "10y UST yield needed to rotate stocks->bonds: 5.7% weighted; 40% say 6%+; 20% say current levels suffice (Longbridge).",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS tech net OW 15% in Dec-2026, up from 12% in Nov (Nov had been cut from 37%) - single relay (vltcapital, French); Reuters/XTB note Dec rotation into healthcare, telecom and tech, out of energy, banks, utilities; healthcare most OW sector at net 42% (highest since Dec-2022)",
+   "source": "vltcapital substack (French relay)",
+   "url": "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.tech_net_ow",
+   "value": 15,
+   "unit": "net % OW",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Only one relay gives the tech number; treat as single-sourced. Healthcare net 42% OW per Longbridge and fxbrokertrust.",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+    "https://longbridge.com/en/news/308794206",
+    "https://www.fxbrokertrust.com/insights/bofa-fund-manager-survey-hedge-funds-capitulate-others-buy",
+    "https://www.xtb.com/en/market-analysis/funds-invest-in-stocks-but-fear-an-ai-bubble-bofa-fms"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS most crowded trade Dec-2026: 'long US dollar' 25% - first time on top since Jan-2023 (Nov: long semis 39%); runners-up long global semiconductors 24%, long defensives 21%, long Magnificent 7 11%, short China equities 9%, short Treasuries 4%. Per MACE News, Longbridge, vltcapital; Reuters/investingLive name the order without percentages",
+   "source": "MACE News",
+   "url": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.most_crowded",
+   "value": 25,
+   "unit": "% of respondents",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Net 48% say USD overvalued (Longbridge). Dollar top for the first time since Jan-2023.",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+    "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/",
+    "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS top tail risk Dec-2026: 'AI bubble forms' 35% (Nov 34%), runner-up 'AI hyperscaler credit event' 34% (Nov 31%), then 'disorderly rise in sovereign yields' 11%, geopolitics 6%, sharp US unemployment rise 6%, China recession 2%. Per Reuters, investingLive, MACE, Longbridge, vltcapital, Seeking Alpha",
+   "source": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.top_tail_risk",
+   "value": 35,
+   "unit": "% of respondents",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Systemic credit-risk source: AI bonds 42%, private credit 35% (Longbridge).",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/",
+    "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+    "https://seekingalpha.com/news/4682615-ai-dominates-fund-managers-top-tail-risks-bofa"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS Dec-2026: 56% expect an AI hyperscaler to announce a capex cut within six months (fxbrokertrust: up from ~30% in Oct; cryptobriefing's Nov relay had 52%). Per cryptobriefing, Bloomberg/Yahoo, Longbridge, finanznachrichten, vltcapital",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/bofa-survey-fund-managers-ai-capex-cuts/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.capex_cut_expected_pct",
+   "value": 56,
+   "unit": "% of respondents",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Corporate cash-use preference: balance sheets 43%, shareholder returns 35%, capex 14% - lowest since Apr-2020 (Reuters).",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://finance.yahoo.com/markets/stocks/articles/bofa-survey-shows-sentiment-nowhere-114016268.html",
+    "https://longbridge.com/en/news/308794206",
+    "https://www.finanznachrichten.de/nachrichten-2026-12/70391771-das-sagt-der-bofa-fondsmanager-survey-im-dezember-118.htm",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+    "https://www.fxbrokertrust.com/insights/bofa-fund-manager-survey-hedge-funds-capitulate-others-buy"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS Dec-2026 'companies overinvesting' net share: NOT reported by any relay found (vltcapital explicitly notes it is absent); closest proxy is 14% wanting cash flow used for capex, lowest since Apr-2020",
+   "source": "vltcapital substack (French relay)",
+   "url": "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.overinvesting_net",
+   "value": null,
+   "unit": "net %",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Value null - figure not surfaced in any Dec-2026 relay; do not carry November forward.",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+    "https://longbridge.com/en/news/308794206"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS Dec-2026 global growth expectations: net 25% expect weaker growth over 12 months (Nov net 14%, Oct net 4%), most pessimistic since Apr-2026; regime: stagflation 49%, boom 39%, Goldilocks 6%, stagnation 4%. Per MACE News, Longbridge, vltcapital",
+   "source": "MACE News",
+   "url": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.growth_expectations_net",
+   "value": -25,
+   "unit": "net % expecting stronger growth",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Sign convention: negative = net expecting weaker growth.",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS Dec-2026 inflation expectations: net 47% expect lower global CPI (Nov net 32%, Oct net 5%), lowest inflation expectations since Sep-2024. Per MACE News, Longbridge, Reuters (direction only)",
+   "source": "MACE News",
+   "url": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.inflation_expectations_net",
+   "value": -47,
+   "unit": "net % expecting higher inflation",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Sign convention: negative = net expecting lower inflation. Brent expected ~$81/bbl end-2027 (Longbridge).",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://longbridge.com/en/news/308794206",
+    "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "FMS Dec-2026 landing split: soft landing 59% (Nov 50%), no landing 34% (Nov 42%), hard landing 4%. Fed: 59% expect hiking cycle to end in Q1-2027 (38% at 17-Mar FOMC, 21% 27-Jan, 14% 28-Apr), 85% expect it over before July 2027. Per Reuters, Longbridge, vltcapital, MACE",
+   "source": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.landing_split",
+   "value": 59,
+   "unit": "% soft landing",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "MACE's text says 'one-in-six expect hikes to end in Q1' - contradicts Reuters/Longbridge/vlt (59%); treat MACE wording as a typo.",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://longbridge.com/en/news/308794206",
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+    "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+    "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "BofA Bull & Bear Indicator 6.0 in Dec-2026 (neutral; vltcapital: down from 6.1; Longbridge: 'down slightly') - note caller's November record of 7.4 does not match the 6.1 prior these relays cite; separate sentiment composite rose 6.3 -> 6.8 (vltcapital, fxbrokertrust) and Hartnett says sentiment is 'nowhere near bear levels that normally signal risk asset correction over' (Bloomberg/Yahoo)",
+   "source": "Longbridge / Zhitong",
+   "url": "https://longbridge.com/en/news/308794206",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "fms.bull_bear",
+   "value": 6.0,
+   "unit": "index (0-10)",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Source disagreement: fxbrokertrust labels 6.8 as 'Hartnett's sentiment indicator'; vltcapital distinguishes B&B 6.0 from a sentiment composite 6.8. Hartnett framing: 'So we stay risk-off' (Reuters); report titled 'In Stocks We Trust'; hedge fund L/S exposure 'a capitulation level that has signalled prior equity lows'.",
+   "group": "P12_fms",
+   "other_urls": [
+    "https://vltcapital.substack.com/p/enquete-bofa-de-decembre-2026-loptimisme",
+    "https://www.fxbrokertrust.com/insights/bofa-fund-manager-survey-hedge-funds-capitulate-others-buy",
+    "https://finance.yahoo.com/markets/stocks/articles/bofa-survey-shows-sentiment-nowhere-114016268.html",
+    "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey"
+   ]
+  }
+ ]
+}
