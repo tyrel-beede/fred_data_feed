@@ -1,8 +1,8 @@
 {
  "group": "P1_ici",
- "last_run_at": "2026-12-10T05:10:44-07:00",
- "last_as_of": "2026-12-02",
- "last_file": "dials/flows/2026-12-10.json",
+ "last_run_at": "2026-12-17T05:10:00-07:00",
+ "last_as_of": "2026-12-09",
+ "last_file": "dials/flows/2026-12-17.json",
  "status": "ok",
- "error": "P1_ici OK: combined MF+ETF (9 Dec release, weeks 12-02..11-04), MF-only (9 Dec release), ETF net issuance (8 Dec release) and MMF (3 Dec release, week ending Wed 2 Dec, eight-day period) all read in full from ici.org via search-surfaced links. The combined 11-24 week that was missing on 12-03 is now in (-20,515 total; -3,080 commodity). Latest week 12-02: combined total -4,015, equity +9,604 (domestic +7,001, world +2,604), bond -10,230 (taxable -7,233, muni -2,996); MF -41,433 / ETF +37,418. MMF total 8,075.61bn (+96.74 on the week, a record; government institutional +91.93). Sanity bound: ici_combined.municipal_bond 2026-12-02 = -2996 vs 5x trailing MA4 (abs) 2570 - flagged rows are recorded with flag 'sanity_bound', not dropped. The 10 Dec MMF release (week ending 9 Dec) is not out at 05:10 MST and is recorded as missing."
+ "error": "P1_ici OK: combined MF+ETF (16 Dec release, weeks 12-09..11-11), MF-only (16 Dec release), ETF net issuance (15 Dec release) and MMF (10 Dec release, week ending Wed 9 Dec) all read in full from ici.org via search-surfaced links. Latest week 12-09: combined total -11,153, equity -3,033 (domestic +1,792, world -4,825), hybrid -4,106, bond -4,641 (taxable -2,723, muni -1,918), commodity +627; MF -68,777 (equity -51,161, bond -13,440) / ETF +57,624 (equity +48,129, bond +8,799); cross-check MF+ETF = combined exact. Prior-week revisions: combined 12-02 total -3,965 (from -4,015), equity +9,644 (from +9,604); 11-24 -20,513 (from -20,515); MF 12-02 -41,422 (from -41,433); ETF 12-02 37,457 (from 37,418), 11-24 19,558 (from 19,556). MMF total 8,090.79bn (+15.18 on the week, new record; government +19.03 [retail +9.44 / inst +9.60], prime -3.34 [inst -5.70], tax-exempt -0.51; retail +11.84, institutional +3.34). Sanity bound: no series breaches 5x trailing MA4 (abs) this week (closest: ici_mf.equity_total -51,161 vs 83,442; ici_mf.domestic_equity -39,152 vs 61,644; ici_mf.municipal_bond -3,295 vs 5,604; ici_mf.world_equity -12,009 vs 21,799); no rows flagged. The 17 Dec MMF release (week ending 16 Dec) is not out at 05:10 MST (mmf page served the 10 Dec release; WebFetch stored copy 2026-12-16 19:25 UTC) and is recorded as a status 'quiet' / flag 'missing' item, not carried."
 }

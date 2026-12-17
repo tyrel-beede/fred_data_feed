@@ -1,0 +1,149 @@
+{
+ "group": "events",
+ "run_at": "2026-12-17T05:10:00-07:00",
+ "run_weekday": "Thu",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), gate Wed 16 Dec 12:10Z - Thu 17 Dec 12:10Z, late window to 14 Dec. HITS: none in gate. No new 14-15 Dec item surfaced that is not already filed (12-15/12-16 files carry Oracle RPO, Nvidia China halt, Belgium >4%, South East Water pull, Evercore NVDA cut, Meta 847 MW). CHECKS: TeraWulf (Raylan Finance) USD 5.25bn senior secured notes due 2031 PRICED Tue 16 Dec (8-K 16 Dec; GlobeNewswire 17 Dec): full size, 10.250% coupon at 97.500 OID, closing 28 Dec; letter agreement splits interest 8.5625% TeraWulf / 1.6875% Anthropic - priced, not pulled or downsized (sources only; the ~1.7pt widening vs 8.5625% in investor materials is absorbed by the tenant). Lutnick Senate Banking hearing is 09:00 ET Thu 17 Dec (14:00Z), after this run; Al Jazeera 17 Dec: no license revocation, rule or export halt beyond the 23 Nov Megaspeed Entity List add - no in-gate item. NO hyperscaler capex guidance change 16 Dec; the only capex-cut items are forecasts/surveys (Bloomberg Intelligence 2027-30 neocloud capex USD 1.27tn -> 754.8bn dated 7 Dec, pre-window; BofA FMS 56% expect a cut; Baird downgrade of Nebius 16 Dec Outperform->Neutral PT 200->110 citing Vineland NJ delays and 2027 funding of USD 40-45bn - analyst action, Vineland slippage was disclosed 12 Nov). NO new fund gate: Q4 tender round so far (HLEND 9.4% requested, 5% repurchased, ~53% fill; BCRED ~9%; North Haven 9.1%) are pre-window and already-recorded style caps; Apollo Debt Solutions tender expired 14 Dec with no result filed yet; Ares 18 Dec, Goldman 22 Dec, KKR 30 Dec, Blue Owl OCIC/OTIC 31 Dec pending. Fed Up Report 16 Dec: 'private credit (no new gates)'. NO pulled/downsized deal in gate (CoStar Pretium CMBS pull is Apr 2025; Indian withdrawals Aug 2026; Octus AI-infra stalls Oct 2026; White Cap Sept 2026). NO repriced lab round, NO memory LTA renegotiation (Nov Samsung/Apple signing only). NO auction tail: 17-week bill Wed 16 Dec 4.365%, BTC 3.14 on USD 75bn, graded 'strong' (Helious); bills carry no tail; no coupon auction; next coupon 20y Tue 22 Dec. SOVEREIGN: easing, not stress - 16 Dec levels (FXStreet): Bund 3.09%, OAT 4.40%, gilt 4.93%, JGB 10y 2.54%, UST 10y 4.84%; US 30y +5.5bp to 5.298% on 16 Dec (Fed Up Report) - a move, below the 5.30% auction level, not a tail or a stress event; BoJ decides Fri 18 Dec with a hike expected; JGB 20y weak auction stories are 18 Nov; Belgium/France 1 Dec surge is pre-window. No hard-event hit by the dashboard's definitions.",
+ "gate": {
+  "since": "2026-12-16T05:10:43-07:00",
+  "last_as_of": "2026-12-16",
+  "tolerance_days": 2,
+  "note": "New = Wed 16 Dec ~12:10Z through Thu 17 Dec ~12:10Z. tolerance_days 2 -> late window back to 14 Dec; no unfiled 14-15 Dec item surfaced. Zero in-gate hits; items is empty by design (no placeholders)."
+ },
+ "discarded": [
+  "Pretium/Progress Residential $778.5m CMBS likely pulled (CoStar, 18 Apr 2025) - out of window",
+  "Indian issuers withdraw INR 94,500 crore of bond issues (NEX News, 27 Aug 2026) - out of window",
+  "Octus LevFin weekly: Applied Digital $3.5bn / Novva $800m HY premarketing paused, AVI-SPL $690m pulled, LaserAway $675m shelved (23 Oct 2026) - out of window",
+  "White Cap $4.13bn loan reset paused (30 Sep 2026) - out of window",
+  "South East Water GBP250m pull (14 Dec) - already recorded in 12-16 file",
+  "TeraWulf/Raylan $5.25bn notes priced 16 Dec at 10.25% / 97.5 - a pricing, not a pull or downsize; sources only",
+  "Bloomberg Intelligence neocloud 2027-30 capex forecast $1.27tn -> $754.8bn (7 Dec) - pre-window and a forecast, not a principal action",
+  "Baird Nebius downgrade Neutral, PT $200 -> $110 (16 Dec) - sell-side action; Vineland delay disclosed 12 Nov",
+  "BofA FMS 56% expect capex cut (16-17 Dec relays) - survey, not principal action",
+  "Microsoft $175bn -> $170bn CY26 capex (28 Oct) - already recorded",
+  "Nscale Monarch pause / Evercore NVDA cut / Meta 847 MW gap - already recorded (12-16 file and earlier)",
+  "Cliffwater 3 Dec / BCRED 4 Dec caps; HLEND, North Haven Q4 proration (pre-11 Dec) - already recorded or pre-window",
+  "Roundhill UNH WeeklyPay ETF liquidation (trading halt 16 Dec, 497 filed 27 Nov) - a fund liquidation, not a gate",
+  "Samsung/Apple DRAM LTA (17-18 Nov) - pre-window, a signing not a renegotiation",
+  "30y auction 1.1bp tail (10 Dec) - pre-window",
+  "Japan 20y auction weak demand (18 Nov) - pre-window",
+  "French/Belgian 10y +10bp surge (1 Dec, Brussels Signal) - pre-window",
+  "Lutnick hearing 17 Dec 14:00Z - after run; no policy action dated in gate (Megaspeed Entity List add was 23 Nov)"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results: 9fin South East Water (14 Dec, already filed), CoStar Pretium CMBS (Apr 2025), Bond Buyer NYC (Mar 2026), Bloomberg 17 Dec newsletter (robots-blocked), Fed Up Report 16 Dec closing recap (fetched: no pulled/downsized deals, no new gates). Nothing in gate."
+  },
+  {
+   "query": "1b. bond offering pulled OR postponed OR withdrawn 'December 16' OR 'December 17' 2026 (extended)",
+   "result": "no hit",
+   "note": "SEC SC TO-I tender filings (not deals), NEX News Indian withdrawals (27 Aug 2026), crypto TGE postponement. Discarded."
+  },
+  {
+   "query": "1c. high-yield OR leveraged loan deal pulled OR shelved OR postponed market conditions December 16 2026 (extended)",
+   "result": "no hit",
+   "note": "Octus weekly fetched is 23 Oct 2026 (Applied Digital/Novva HY premarketing paused, AVI-SPL pulled, LaserAway shelved); White Cap pause is 30 Sep; Dedalus Feb 2026. All out of window."
+  },
+  {
+   "query": "TeraWulf $5.25 billion notes priced OR pulled OR downsized December 17 2026 (extended)",
+   "result": "priced - not a hit",
+   "note": "Kalkine (8-K 16 Dec) and Coinotag 17 Dec 09:01Z: Raylan Finance LLC $5.25bn 10.250% senior secured notes due 2031 priced at 97.500, closing 28 Dec 'subject to market and other conditions'; letter agreement: TeraWulf bears 8.5625%, Anthropic 1.6875% of the 10.25% interest. Full size; no downsizing. GlobeNewswire/Manila Times relay rate-limited at fetch."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "SEC 497 fetched = Roundhill UNH WeeklyPay ETF liquidation (not a gate). tradingmarketsignals monitor last updated 24 Sep. crowdfundedwealth Q4 calendar (updated 8 Dec): Apollo Debt Solutions tender expired 14 Dec (~5%), Ares 18 Dec, Goldman 22 Dec, KKR 30 Dec, OCIC/OTIC 31 Dec - no December results posted."
+  },
+  {
+   "query": "2b. Apollo OR Ares OR Blue Owl OR BlackRock BDC tender oversubscribed prorated December 2026 (extended)",
+   "result": "no hit",
+   "note": "Only Q3 results pages and the 4 Dec BCRED story. Apollo Debt Solutions search returned only SC TO-I filings, no result 8-K dated 15-17 Dec."
+  },
+  {
+   "query": "2c. private credit fund limits OR caps OR suspends redemptions December 16 2026 (extended)",
+   "result": "no hit",
+   "note": "Benzinga 11 Dec: North Haven Q4 requests 9.1% vs 11.4% (5% cap); Lookonchain (Reuters relay): HLEND 9.4% requested, 5% repurchased (~$590m), ~53% acceptance, two-thirds resubmissions; BCRED ~9%. All pre-window and cap-style, already-known. No new gate dated 16-17 Dec."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "Results are the MSFT 28 Oct item, BofA FMS 56% survey relays (16-17 Dec), FutureSearch/heynatively opinion pages. No principal capex guidance change."
+  },
+  {
+   "query": "3b. hyperscaler OR neocloud capex guidance cut OR delay OR pause data center December 16 2026 (extended)",
+   "result": "no hit",
+   "note": "Yahoo/TIKR 16 Dec: Bloomberg Intelligence neocloud 2027-30 forecast $1.27tn -> $754.8bn (BI dated 7 Dec per vlsi.kr) - pre-window forecast; same piece notes CoreWeave closed a $4.3bn IG loan Mon 14 Dec at SOFR+300 (financing done, not slipped). Morningstar page blocked."
+  },
+  {
+   "query": "3c. Nscale OR Firmus OR Lambda OR CoreWeave OR Nebius financing delay OR capacity slip December 2026 (extended)",
+   "result": "no hit",
+   "note": "All Nscale Monarch (9-11 Dec), Evercore (14 Dec), Forbes 10 Dec - already recorded or pre-window. CNBC 17 Dec 'Wall Street wary of AI debt' not fetchable (client error)."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Wikipedia pages, funding trackers (agenccy, doomers.ai, rclabs), Fireworks AI ~$32bn up-round (not a repricing). No down round/repricing in gate."
+  },
+  {
+   "query": "4b. neocloud OR AI startup down round OR valuation cut OR repriced December 16 2026 (extended)",
+   "result": "no hit",
+   "note": "24/7 Wall St 16 Dec: Baird cut Nebius to Neutral, PT $200 -> $110 on Vineland NJ delays and 2027 capex $40-45bn (75-85% prepay/contract-financed, $14.2bn debt, $7.4bn cash); stock +9% on AI rally. Sell-side, not a round repricing; discarded."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "Samsung/Apple DRAM LTA (TrendForce 18 Nov), Edaily Aug, CXMT negotiation explainer, Substack opinion. Nothing in gate."
+  },
+  {
+   "query": "5b. DRAM OR HBM long-term agreement renegotiate OR revise Micron OR SK hynix OR Samsung December 16 2026 (extended)",
+   "result": "no hit",
+   "note": "SK hynix F-1/6-K listing filings and a DRAM antitrust ruling; no LTA renegotiation."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "TokenPost Meta 847 MW item (already recorded 16 Dec), Substack data-center digests (11 Dec), aixenergy load-count page, Oct research PDF. No new GW deferral/halt in gate."
+  },
+  {
+   "query": "6b. data center project paused OR halted OR delayed gigawatt Meta OR Microsoft OR Oracle OR OpenAI December 16 2026 (extended)",
+   "result": "no hit",
+   "note": "Meta 847 MW relays (aiweekly, mlq, Longbridge) = recorded item; tech-insider 7 GW delay roundup and savrn watchlist undated aggregators; Microsoft Ohio pause is 2025. Discarded."
+  },
+  {
+   "query": "6c. Meta data center delay OR Nscale OR Firmus OR Lambda capacity financing news December 17 2026 (extended)",
+   "result": "no hit",
+   "note": "Motley Fool 17 Dec and MyAllies on Nscale pause = recorded 9-11 Dec event; Seeking Alpha Musk comment; sedaily 12 Dec hedge-fund retreat. No new slippage."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "thevaultreport Dec page: 3y 7 Dec 4.819% BTC 2.74; 10y 8 Dec 4.977% BTC 2.64; 30y 10 Dec 5.300% BTC 2.57 (TokenPost: 1.1bp tail vs 5.289% WI, pre-window). No coupon auction 16 Dec; 20y is Tue 22 Dec."
+  },
+  {
+   "query": "7b. bill auctions (Helious results page, Fed Up Report 16 Dec)",
+   "result": "no hit",
+   "note": "Helious: 17-week bill Wed 16 Dec 4.365%, BTC 3.14 on $75bn, graded STRONG; 6-week 15 Dec 4.135% BTC 2.88 IN LINE; 13-week/26-week 14 Dec 4.280%/4.435% IN LINE; bills carry no tail. No tail >= 2bp."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "Clock of the Continents 15 Dec (prior run), BNP Fixed Income Focus, ECB FSR Nov, Globe and Mail 'bond storm may be passing' (robots-blocked). Periodic/opinion; nothing in gate."
+  },
+  {
+   "query": "8b. JGB yields BoJ decision France OAT gilts Belgium bond selloff December 17 2026 (extended)",
+   "result": "no hit",
+   "note": "FXStreet 16 Dec: Bund 3.09%, OAT 4.40%, gilt 4.93%, UST 10y 4.84%, JGB 10y 2.54% ('German yields eased', foreign buying took JGB long rates back toward pre-July levels); BoJ decides Fri 18 Dec, hike expected. Brussels Signal French/Belgian surge is 1 Dec (OAT 4.74%, Belgium 4.34%) - pre-window. Squawknews JGB 20y auction page errored; Bloomberg shows the weak 20y was 18 Nov. Fed Up Report: US 30y +5.5bp to 5.298% on 16 Dec - a move, not a stress event."
+  },
+  {
+   "query": "Lutnick Senate Banking hearing chip export controls December 17 2026 (extended)",
+   "result": "no hit",
+   "note": "Al Jazeera 17 Dec: hearing 09:00 ET (14:00Z) Thu 17 Dec, after this run; no license revocation, new rule or export halt - only the 23 Nov Megaspeed Entity List add and lawmakers' letters. CNBC/NPR pages blocked. Any hearing outcome falls in the next gate."
+  }
+ ],
+ "items": []
+}
