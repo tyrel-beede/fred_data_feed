@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-17T02:47:28Z",
+ "run_utc": "2026-12-17T18:19:04Z",
  "ok": [
   "fred:DGS2",
   "fred:DGS5",
@@ -134,7 +134,8 @@
   "prices:AMAT",
   "prices:000660.KS",
   "prices:005930.KS",
-  "breadth"
+  "breadth",
+  "eia"
  ],
  "failed": {
   "options:SPY": "HTTPError: HTTP Error 403: Forbidden",
@@ -153,7 +154,9 @@
   "options:AMZN": "HTTPError: HTTP Error 403: Forbidden",
   "options:AVGO": "HTTPError: HTTP Error 403: Forbidden",
   "options:CRWV": "HTTPError: HTTP Error 403: Forbidden",
-  "options:ORCL": "HTTPError: HTTP Error 403: Forbidden",
-  "eia": "TimeoutError: The read operation timed out"
- }
+  "options:ORCL": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "prices_stale": [
+  "^SKEW:2026-12-16"
+ ]
 }
