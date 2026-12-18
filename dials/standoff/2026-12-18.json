@@ -1,0 +1,755 @@
+{
+ "group": "standoff",
+ "run_at": "2026-12-18T05:10:00-07:00",
+ "run_weekday": "Fri",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Gate Thu 17 Dec 12:10Z - Fri 18 Dec 12:10Z. SETTLES Thu 17 Dec: Brent Feb (M1) 89.66 (+3.48, +4.04%, high 89.74), WTI Jan (M1) 81.51 (+3.17, +4.05%, high 82.05) - DTN 21:01Z; Brent Mar (M2) 87.71 (commoditypriceapi) so Feb-Mar settle spread +1.95 backwardation (from +1.58); second day +4%, two-day +7.8%; 14/15 Dec M2 settles STILL not found (commoditypriceapi prints only latest; commodity-board 16 Dec table conflicts with DTN on Feb Brent and is not used). Fri 18 Dec intraday: Brent 89.54 / WTI 81.37 at 08:03 GST, 88.88 at 08:49Z, Mar27 87.09 (intraday only); Murban +4.2% to 85.37. No Dated Brent / OSP print (eleventh run). hormuz.now (22:35-23:08Z 17 Dec): Thu 17 Dec 11 (7 in/4 out, 'so far'); Wed 16 Dec REVISED UP to 10 (5/5) from 6; 7-day 66-67 = 9.4-9.6/day (~11% of 84.8), from 8.3; tankers 24/7d (from 19); FAQ now prints stationary commercial ships 409 Gulf of Oman side + 151 Gulf side = 560. straits.live SEARCH-SURFACED and fetched this run: brief 17 Dec vessels holding 70 (20:30Z 17 Dec), home 42 (09:00Z 18 Dec), Brent 89.34 20:49Z; brief 18 Dec refused; war-risk page still '32x pre-crisis as of 7 Oct' (stale) - war_risk null; TD3C null. MARITIME IN GATE - record day: Reuters/gCaptain 'at least eight tankers hit in 24 hours', most since the war began (prior IMO high six on 11 Oct); UKMTO 253-26 (~08:44Z 17 Dec, Navig8 Prestige JKB, Singapore, engine-room fire in the strait, 15 Indian crew safe - number inferred), 254-26 (0911Z 17 Dec, tanker struck starboard side by unknown projectile in the strait, fire in accommodation block = Diamond Shine, Liberia, continuing voyage), UKMTO 250-26 Update 001 (04:33Z 17 Dec, Lilac still burning, four missing; Djibouti says 7 of 26 unaccounted; Ambrey: had not foundered; Bakri Group operator); Mulberry (HK VLCC, 2 mb Iraqi crude) = the 248-26 Ras Al Khafji hit, now three crew missing (WSJ/Vanguard); 2 missiles reportedly launched from Larak toward tankers 1307Z 17 Dec (OSINT); Iraq seizes 181 drones. Iran claims: IRGC Navy 17 Dec evening FOUR tankers exploded on mines in one day near Khasab on 'fake and unauthorised routes' (plus the two STS tankers claimed 17 Dec morning); IRGC 'Persian Gulf Strait Authority' BLACKLISTS entire Sinokor fleet; first state-TV footage of IRGC speedboats laying mines, commander: mines 'comparable to the number of fish in the strait', speedboat targeted by US drone; IRGC traffic official: transits 'fallen from 130-140 a day to two or three', 1,000+ vessels and ~3,000 sailors stranded; Araghchi state TV 17 Dec: messages exchanged but 'no serious negotiation process', 'confusion in the White House', 'if the situation becomes more intense, our conditions for negotiations will change', strait reopens only after seven conditions met; Rezaei: US must accept seven conditions in writing. US: CENTCOM Capt. Hawkins (TWZ 16 Dec 20:11Z) 'The threats to break the blockade are hollow and not new', 170 vessels redirected as of 11 Dec, seven disabled since July; Adm. Cooper IN JERUSALEM 17 Dec - first working meeting with DefMin Liberman and meeting with PM Eisenkot ('close cooperation between US and Israeli forces'); USS George HW Bush deployment extended a third time (letter 17 Dec); Bessent on X 'Iran depends on access to global markets far more than global markets depend on Iranian oil'; Ratcliffe: Iran oil revenue dries up by year-end; no Trump remark dated 17 Dec on Iran found (only the 15 Dec G20 lines); Axios 16 Dec: administration used businessman Gaurav Srivastava as unofficial conduit to Iranian officials. T-PANEL: Qatar PM Fri 18 Dec (QNA) mediation 'continuing... to reach a comprehensive agreement and prevent another wave of escalation', deal must ensure 'freedom of maritime navigation' - first mediator statement in three runs; NDAA: Thune 'no good landing spot' on Iran war powers, Murray supplemental talks over, Kaine Iran limits unlikely without appropriations deal, House on 72-hour recall notice before 3 Jan; Katz/Smotrich vs Yashar row over Eisenkot 'blocking' a joint Iran strike (Channel 12: Netanyahu accused security chiefs of excuses; Zamir alone opposed); Liberman-Hegseth call (already recorded). OFAC: no Iran round 15-18 Dec (16 Dec counter-narcotics only). IAEA: nothing in gate. Houthis: two ballistic missiles at Saudi intercepted 17 Dec (al-Maliki), Jazan plant 16 Dec; no claim on Lilac. Blockade: sanctioned tanker Elmo exited Hormuz 16 Dec AIS-on (Bloomberg/Kpler); UANI 17 Dec IMO incidents 169 / 27 dead, facilitated-transit figures unchanged. Lutnick hearing: Nvidia/chips only, no Iran/Gulf passage found (NPR refused). Fetch failures: straits.live brief 18 Dec, UKMTO X posts (robots), ukmto.org warnings page (0 alerts), Mehr 250180/250193 (robots), manilatimes (rate-limited x3), iranwarlive, The Hill, Riviera, NPR, businessmirror, CTP 17 Dec (X only).",
+ "gate": {
+  "since": "2026-12-17T05:10:00-07:00",
+  "last_as_of": "2026-12-16",
+  "tolerance_days": 2,
+  "note": "New = Thu 17 Dec ~12:10Z through Fri 18 Dec ~12:10Z: the Thursday oil session (second +4% day, Brent M2 settle 87.71 captured), hormuz.now 17 Dec 'so far' row with the 16 Dec upward revision (6 -> 10), straits.live holding counts read for the first time since 15 Dec (70 at 20:30Z 17 Dec, 42 at 09:00Z 18 Dec), the Reuters 'eight tankers in 24 hours' record, UKMTO 253-26/254-26 and the Lilac update, the IRGC four-mines/Sinokor-blacklist/mine-footage sequence, Araghchi 'no serious negotiation', Cooper in Jerusalem with Liberman and Eisenkot, Qatar PM 18 Dec mediation statement, NDAA Senate dead-end. Late window back to 15 Dec: Hawkins 'hollow' quote (TWZ 20:11Z 16 Dec), Axios Srivastava back-channel (16 Dec), Mulberry three-missing and Katz/Smotrich-Yashar row (16 Dec) kept once with late:true where not in the 12-17 file. hormuz.now 17 Dec count is the 22:35Z 'so far' row - 85 minutes short of the UTC day end; a 18 Dec re-read may revise it (16 Dec revised from 6 to 10 overnight)."
+ },
+ "feeds": [
+  "standoff-watch T/M/O panels",
+  "macro-dials B1-oil, Hormuz fork"
+ ],
+ "discarded": [
+  "Iranian army MQM-170 drone downing south of Qeshm (Tribune 6-7 Dec; surfaced on straits.live 18 Dec as 'Shafaq: Iran downs US drone') - older than 15 Dec",
+  "IRGC 'five tankers mined' / Energy News Beat Eisenkot first test (13 Dec) - older than 15 Dec",
+  "IntelliNews 'Iran says three tankers hit mines' (14 Dec) - older than 15 Dec, already in series",
+  "Houthi Saree six-operations claim incl. Riyadh refinery (15 Dec, New Arab) - already recorded by previous runs",
+  "Insurance Business 'Hormuz sinking hands underwriters another total loss' - dated 14 Oct 2026 (GFS Pride), not the Lilac; war-risk 6-10% of hull is an October print",
+  "Goldman/Reuters Gulf exports 88% of 2025 and Windward 5 in/13 out (8-9 Dec) - older than 15 Dec",
+  "thehormuzstrait.com SITREP 16 Dec Windward 15 transits for 15 Dec - 15 Dec window, already recorded by previous run; Lloyd's List '32x normal' war-risk dated 9 Nov",
+  "straits.live war-risk '32.0x pre-crisis as of 7 Oct' and 'VLCC premium up to $10.0M per voyage (27 Jul)' - stale page fields, not a 17-18 Dec print",
+  "commodity-board 16 Dec settlement table (Brent Feb 86.48 / Mar 84.82, WTI Feb 77.94) - conflicts with DTN/goodman-macro 86.18 on Feb Brent; not used for the 14/15 Dec M2 gap",
+  "Trump 'balls of their ass' Iran line (Acyn post 15 Dec, G20 presser) - 15 Dec, same presser already recorded as late item in 12-17 file",
+  "Pure Point Basra drone hit (15 Dec), Mooni/Ocean Loyalty/Plata Singapore Fujairah (16 Dec), Basra two SOMO tankers (16 Dec), 252-26 outbound tanker (16 Dec) - already recorded by previous run; re-cited only as context for the 'eight in 24 hours' tally",
+  "Liberman-Hegseth call (evening 16 Dec) - already recorded by previous run",
+  "Khatami prosecution calls in Majlis (16 Dec session) - domestic Iranian politics, not a standoff tell",
+  "UAE FM-Lapid meeting Abu Dhabi (Gaza-focused) - not an Iran item",
+  "straits.live home 'Transits 1 on 13 Dec (IMF PortWatch)' - stale IMF field, not a 17-18 Dec count",
+  "Al Jazeera 18 Dec 'Trump: blockade most effective in history, no longer seeking a deal' - undated recollection of earlier remarks",
+  "Magnier 'at least 15 vessels struck 13-17 Dec' (Al Jazeera 18 Dec) - analyst aggregate, not a UKMTO count"
+ ],
+ "sources": [
+  {
+   "query": "oil futures settle Thursday December 17 2026 Brent WTI dtnpf (extended)",
+   "result": "hit",
+   "note": "DTN/PF 17 Dec 21:01Z settlements page fetched: Jan WTI 81.51 (+3.17), Feb Brent 89.66 (+3.48), ULSD 3.3443, RBOB 2.4621; no March Brent, no Feb WTI. DTN 15:00Z intraday page also fetched (WTI 81.23 / Brent 88.84 at 14:45Z)."
+  },
+  {
+   "query": "Brent March 2027 futures settlement price December 17 2026 ICE settle commoditypriceapi (extended)",
+   "result": "hit",
+   "note": "commoditypriceapi Mar27: latest settlement 87.71 dated 17 Dec; delayed last 87.09 at 12:22 18 Dec. No historical table - 14/15 Dec M2 still not found. ICE product page not fetched (renders no settlements)."
+  },
+  {
+   "query": "goodman-macro commodities December 18 2026 Brent WTI spread (extended)",
+   "result": "partial",
+   "note": "No 18 Dec goodman-macro article surfaced; 17 Dec article re-read (16 Dec settles, Feb/Mar +1.49 intraday). commodity-board 17 Dec page fetched - its 16 Dec settle table conflicts with DTN (discarded)."
+  },
+  {
+   "query": "WTI February 2027 crude settle Thursday December 17 2026 January expiry spread Brent March settle (extended)",
+   "result": "no hit",
+   "note": "No Feb WTI settle for 17 Dec printed; Jan WTI (expiry ~21 Dec) remains the DTN M1."
+  },
+  {
+   "query": "hormuz.now traffic daily crossings 17 December 2026 (extended)",
+   "result": "hit",
+   "note": "/traffic (22:35Z 17 Dec): 17 Dec 11 (7/4) so far, 16 Dec 10 (5/5) revised, 7d 67 = 9.6/day, 11%, 24 tankers / 43 cargo / 0 LNG / 1 LPG. /faq (23:08Z): last 24h 11, 7d 66 = 9.4/day, 24 tankers, stationary 409 + 151. /traffic/2026-12 blocked PROVENANCE_REQUIRED (not search-returned this session)."
+  },
+  {
+   "query": "straits.live Strait of Hormuz daily brief 17 December 2026 vessels holding (extended)",
+   "result": "partial",
+   "note": "Search surfaced briefs 16/17/18 Dec and home. brief 2026-12-17 fetched (70 holding 20:30Z, Brent 89.34, Qatari/Omani mediator line); home fetched (18 Dec 09:08Z: 42 holding, Brent 88.88, indices 88/55, headline list); brief 2026-12-18 refused (client_error); /briefs index stale (last 27 Oct)."
+  },
+  {
+   "query": "UKMTO warning 253-26 OR 254-26 OR 255-26 December 17 2026 tanker Hormuz (extended)",
+   "result": "partial",
+   "note": "sh1n mirror: 253-26 posted 08:44Z, 254-26 11:14Z, Larak missiles 1307Z 17 Dec. Arab Times: 254-26 = 0911Z tanker struck starboard side. UKMTO X post for 254-26 robots-blocked; ukmto.org/ukmto-products/warnings renders 0 alerts; no PDF URL surfaced by search."
+  },
+  {
+   "query": "Navig8 Prestige JKB Diamond Shine tanker Hormuz struck December 17 2026 UKMTO (extended)",
+   "result": "hit",
+   "note": "Seatrade 17 Dec and Splash 18 Dec fetched: Navig8 Prestige JKB (SG, IMO 9831309) engine-room fire, UKMTO 17 Dec all crew safe; Diamond Shine (LR, IMO 9384239) starboard projectile, accommodation fire, continuing voyage; Mulberry three missing; Sinokor blacklisted; prior IMO daily high six on 11 Oct. Gulf News: 15 Indian crew safe on Navig8 Prestige JKB."
+  },
+  {
+   "query": "eight tankers struck December 17 2026 Hormuz UKMTO gCaptain Al Jazeera highest since February (extended)",
+   "result": "hit",
+   "note": "gCaptain/Reuters 16:37Z 17 Dec: at least eight tankers hit in 24 hours, six carrying crude; Lilac 19 rescued/7 missing per Djibouti. Antiwar.com and Iran International relays fetched. Al Jazeera 18 Dec analysis fetched (UKMTO 10 attacks since 13 Dec, GHW Bush extension)."
+  },
+  {
+   "query": "tanker sunk off Djibouti follow-up Lilac December 17 2026 (via Houthi and ABC searches)",
+   "result": "hit",
+   "note": "Daily Sabah 17 Dec: Djibouti 19 of 26 rescued, 7 unaccounted, Bakri Group operator (Lloyd's List), cargo discharged, bound Fujairah; UKMTO Update 001 04:33Z still burning, four missing (Gulf News). ABC 16:27Z: four missing incl. two Indians, Red Sea Marine Services. Riviera refused."
+  },
+  {
+   "query": "CENTCOM \"hollow\" Iran threats break blockade December 17 2026 statement (extended)",
+   "result": "hit",
+   "note": "TWZ via Yahoo (20:11Z 16 Dec): Hawkins 'threats to break the blockade are hollow and not new'; 170 redirected as of 11 Dec; seven disabled since July; Mulberry = Ras Al Khafji hit. Euronews 18 Dec confirms. No CENTCOM release dated 17 Dec found."
+  },
+  {
+   "query": "Iran US Qatar Oman mediators terms exchange talks December 17 2026 Araghchi Witkoff Vance (extended)",
+   "result": "hit",
+   "note": "The National 18 Dec 11:42: Qatar PM to QNA Friday - mediation continuing with regional/international partners, 'comprehensive agreement', 'utmost restraint', freedom of navigation; Araghchi Thursday 'no serious negotiation process'. gsmglobalnews relay fetched."
+  },
+  {
+   "query": "Iran International December 17 2026 Araghchi state TV no serious negotiation conditions will change (extended)",
+   "result": "hit",
+   "note": "Arab News/Reuters 20:25Z 17 Dec: Araghchi quotes ('confusion in the White House', 'conditions... will change'); seven June conditions. Iran International 17 Dec tanker piece and Elmo/Bloomberg piece fetched."
+  },
+  {
+   "query": "Trump Iran remarks Thursday December 17 2026 tankers Hormuz deal strike (extended)",
+   "result": "no hit",
+   "note": "MS NOW/Yahoo 23:27Z 17 Dec column carries only 15 Dec G20 quotes; The Poke 'balls of their ass' is the 15 Dec presser; iranwarlive day-293 recap refused. No Trump Iran remark dated 17 Dec found."
+  },
+  {
+   "query": "Hegseth OR Rubio OR Bessent Iran statement December 17 2026 tankers blockade Hormuz (extended)",
+   "result": "partial",
+   "note": "Iran International: Bessent X 'Iran depends on access to global markets far more...', Ratcliffe year-end revenue line, Bovard 'we have oil, we sell it' (undated within 17 Dec page). AVDD sitrep 16 Dec fetched (chronology only). Energy News Beat link is 13 Dec (discarded)."
+  },
+  {
+   "query": "Israel Cooper Liberman Eisenkot meeting Iran December 17 2026 (via Houthi/MEMO searches)",
+   "result": "hit",
+   "note": "AP via ClickOnDetroit 17 Dec: Eisenkot's office - discussed 'close cooperation between U.S. and Israeli forces' with Adm. Cooper in Jerusalem; Liberman-Cooper first working meeting Thursday on Iran, Lebanon, Gaza (MEMO 17 Dec relay)."
+  },
+  {
+   "query": "Times of Israel Iran December 17 2026 Netanyahu Katz Eisenkot strike Iran Hormuz (extended)",
+   "result": "hit",
+   "note": "ToI 16 Dec 17:35 local: Yashar rejects Katz/Smotrich 'lies' that Eisenkot blocked a joint strike; Channel 12: Netanyahu accused security chiefs of excuses, Zamir alone opposed; Trump: no strike until new government. ToI 17 Dec liveblog: no Iran entries beyond Jazan plant."
+  },
+  {
+   "query": "Senate NDAA Iran war powers December 17 2026 vote Johnson Thune (extended)",
+   "result": "hit",
+   "note": "Roll Call 17 Dec 00:44Z: 205-216 (R 200-15, D 4-210); Thune 'significant changes', Murray supplemental talks over, Kaine, Reed 'failing to pass the NDAA will not end the war', 72-hour recall notice. Reuters via newsminimalist 16 Dec 20:01Z: Thune no 'good landing spot'. The Hill refused."
+  },
+  {
+   "query": "ofac.treasury.gov recent actions December 2026 (extended)",
+   "result": "no hit",
+   "note": "OFAC recent-actions page (19:18Z 17 Dec snapshot): 15 Dec cyber, 16 Dec counter-narcotics/DPRK removals; nothing 17-18 Dec; last Iran round 8 Dec."
+  },
+  {
+   "query": "IAEA Grossi Iran December 17 2026 (extended)",
+   "result": "no hit",
+   "note": "Returns are 10-12 Dec (Grossi 'piece of paper', 'largely intact', Tasnim backlash) - outside window."
+  },
+  {
+   "query": "Houthi attack Saudi Arabia Red Sea December 17 2026 Saree claim Lilac missile (extended)",
+   "result": "hit",
+   "note": "AP 17 Dec: al-Maliki two ballistic missiles intercepted Thursday; Jazan plant Wednesday; Al-Masirah reports Saudi strikes (Ras Issa, Hodeidah, Sanaa market). No Houthi claim on Lilac. New Arab Saree item is 15 Dec (discarded)."
+  },
+  {
+   "query": "Mehr OR Tasnim OR IRNA December 18 2026 three more vessels mines Hormuz IRGC Navy statement four tankers (extended)",
+   "result": "partial",
+   "note": "Euronews Persian 18 Dec 09:36Z fetched (IRGC four tankers 'fake and unauthorised routes', traffic-control commander 'Americans censor', Sinokor punitive measures, Iraq 181 drones context). Mehr 250193 robots-unreachable; Manila Times/AFP rate-limited three times; Tasnim 'three more vessels' (straits.live 06:38Z) not fetched."
+  },
+  {
+   "query": "Iran says daily shipping through Strait of Hormuz falls from 140 vessels to 3 Middle East Monitor (extended)",
+   "result": "hit",
+   "note": "MEMO via Hatha Alyoum 18 Dec 07:59Z: IRGC maritime-traffic official on state TV, '130 and 140 a day before the war to just two or three', 1,000+ vessels / ~3,000 sailors stranded."
+  },
+  {
+   "query": "Gulf News live Iran war December 17 2026 mines footage Trump Hegseth tankers (extended)",
+   "result": "hit",
+   "note": "Gulf News mine-footage piece (07:14 18 Dec): IRIB footage of IRGC speedboats laying mines, 'number of fish in the strait', speedboat targeted by US drone; Gulf News 18 Dec live log (Qatar 10:19, IRGC Khasab 09:20, Brent 89.54 08:03, UKMTO Update 001 03:27); UAE-residents page (Murban 85.37). ABC live: UKMTO 12:52Z tanker hit, Lilac 16:27Z."
+  },
+  {
+   "query": "Critical Threats Iran Update December 17 2026 (extended)",
+   "result": "partial",
+   "note": "CTP 17 Dec update exists only as an X post (robots). Just Security Early Edition 17 Dec fetched: WSJ Mulberry three missing, Axios Srivastava back channel (16 Dec), NYT NDAA. NCRI brief 17 Dec fetched: Iraq 181 drones, Rezaei seven conditions in writing, Clearstream $1.98bn ruling."
+  },
+  {
+   "query": "war risk premium Hormuz tanker insurance underwriters December 17 2026 Lilac sinking rates (extended)",
+   "result": "no hit",
+   "note": "Insurance Business piece is 14 Oct (GFS Pride); other returns are SEO/explainer pages. No underwriter quote dated 17-18 Dec."
+  },
+  {
+   "query": "Kpler OR Windward OR Vortexa Hormuz tanker transits week December 17 2026 crossings count (extended)",
+   "result": "no hit",
+   "note": "Business Mirror/Bloomberg 'oil flows holding strong' 17 Dec robots-blocked; Goldman/Reuters piece is 8 Dec; thehormuzstrait SITREP is 16 Dec (Windward 15 on 15 Dec, already recorded). No new Kpler/Windward daily count in gate."
+  },
+  {
+   "query": "Lutnick export controls hearing December 17 2026 Iran Gulf chips (extended)",
+   "result": "no hit",
+   "note": "All coverage is Nvidia/chip-export oversight; NPR takeaways refused (robots); no Iran/Gulf passage surfaced in titles or snippets."
+  },
+  {
+   "query": "UKMTO 253-26 text search (\"253-26\" UKMTO warning tanker December 17 2026) (extended)",
+   "result": "no hit",
+   "note": "Returns are sh1n mirrors and OSINT613 Basra post; 253-26 content still not read directly - inferred from Seatrade ('UKMTO warning on 17 Dec' for Navig8 Prestige JKB) and the 08:44Z posting time preceding 254-26."
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "ICE Brent February 2027 (M1), Thu 17 Dec SETTLE 89.66 (+3.48, +4.04%), intraday peak 89.74 - DTN/PF settlements 3:01 PM CST (21:01Z). Second consecutive ~4% day (16 Dec +3.6%); two-day gain +6.49 (+7.8%) from the 83.17 four-month low settle of 15 Dec. Drivers per DTN: UKMTO two tankers targeted Thursday bringing recorded attacks to 22 since early December; Reuters 'at least eight tankers in 24 hours'; IRGC 'new phase'; CENTCOM 'hollow' dismissal; EIA -2.074 mb draw; DXY -0.55% to 105.725 (BoE hold 4.00%, ECB hike). Caps: IEA/EIA 2027 surplus, 'resilient bypass exports from the Gulf'.",
+   "source": "DTN Progressive Farmer",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "brent.m1_settle",
+   "value": 89.66,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Fri 18 Dec intraday (NOT settle): Brent 89.54 (-0.13%) at 08:03 GST / 04:03Z per Gulf News; 89.40 at 12:44 Beijing; straits.live 88.88 at 08:49Z. Thu 17 Dec 14:45Z intraday was 88.84 (DTN morning page); straits.live 89.34 at 20:49Z.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/wti-tops-81-bbl-amid-wave-persian",
+    "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
+    "https://straits.live/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "ICE Brent March 2027 (M2), Thu 17 Dec SETTLE 87.71 - commoditypriceapi Mar27 page ('Latest settlement 87.71 USD per Bbl - 17 Dec 2026'). Implied Feb-Mar settle spread = 89.66 - 87.71 = +1.95 backwardation, WIDENING from +1.58 on 16 Dec and the 'narrowest since August' print Bloomberg flagged on 15 Dec (computed from the two printed settles). RETRY of the missing Mon 14 Dec and Tue 15 Dec M2 settles: STILL NOT FOUND - commoditypriceapi prints only the latest settle; commodity-board's 16 Dec table (Mar 84.82) conflicts with DTN on the Feb leg (86.48 vs 86.18) and is not trusted for a back-fill.",
+   "source": "commoditypriceapi",
+   "url": "https://commoditypriceapi.com/tools/brentoil-fut-mar27/prices",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "brent.m2_settle",
+   "value": 87.71,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Fri 18 Dec intraday (NOT settle): Mar27 delayed last 87.09 at 12:22 local 18 Dec per commoditypriceapi. No goodman-macro 18 Dec article surfaced for an intraday spread. 14/15 Dec M2 remain unmeasured (third retry).",
+   "group": "standoff",
+   "other_urls": [
+    "https://commodity-board.com/crude-oil-prices-rebound-as-futures-curve-signals-long-term-surplus",
+    "https://www.goodman-macro.com/en/articles/20261217-commodities/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "NYMEX WTI January 2027 (M1), Thu 17 Dec SETTLE 81.51 (+3.17, +4.05%), intraday high 82.05 - DTN/PF settlements 21:01Z. Jan contract remains M1 (expiry ~21 Dec; no Feb settle printed by DTN - commodity-board's 16 Dec Feb 77.94 implies Jan/Feb ~+0.40, intraday-grade only). Jan ULSD 3.3443 (+3.16%), Jan RBOB 2.4621 (+2.30%). Brent-WTI (Feb-Jan) settle gap 8.15 (from 7.84); Goldman 18 Dec note sees Brent-WTI averaging ~$7 in 2027 (headline only, not fetched).",
+   "source": "DTN Progressive Farmer",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "wti.m1_settle",
+   "value": 81.51,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Fri 18 Dec intraday (NOT settle): WTI 81.37 (-0.12%) at 04:03Z per Gulf News; 81.23 at 12:44 Beijing. Thu 17 Dec 14:45Z intraday 81.23 (DTN morning page). Next run should record which WTI contract DTN quotes after the Jan expiry (~21 Dec).",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/wti-tops-81-bbl-amid-wave-persian",
+    "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "Dated Brent / physical premium / OSP: no Dated Brent, North Sea differential, Dubai or OSP number printed for 17 Dec in any fetched source (DTN x2, Gulf News, straits.live, Reuters relays, commodity-board). Only physical-adjacent print: Abu Dhabi Murban futures +4.22% to 85.37 at 12:44 Beijing 18 Dec (Gulf News) - a futures quote, not a Dated/OSP assessment; Murban trading ~4.3 BELOW Brent Feb 89.54 at the same time.",
+   "source": "none (searched)",
+   "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "brent.dated_cash",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Eleventh run without a physical print. Murban-below-Brent is consistent with Gulf crude discounted by transit/insurance risk, but one intraday futures quote is not a premium series.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "hormuz.now daily crossings (AIS-visible, UTC day), Thu 17 Dec: 11 total = 7 inbound / 4 outbound as of the 22:35Z 17 Dec /traffic snapshot (row marked 'so far'; FAQ 23:08Z gives last-24h 11 = 7 in / 4 out; treat as near-final, 85 minutes short of day end). REVISION: Wed 16 Dec now 10 (5 in / 5 out), UP from the 6 (4/2) recorded by the previous run at 23:10Z 16 Dec - a late-count revision of +4 on a 'near-final' row. Mon 14 Dec 13 (7/6), Tue 15 Dec 7 (3/4), Sun 13 Dec 10 (4/6) unchanged. IMF PortWatch column 'pending' 14-17 Dec, latest 13 Dec = 1.",
+   "source": "hormuz.now",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "hormuz.crossings_daily",
+   "value": 11,
+   "unit": "crossings/day",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "The 16 Dec +4 revision overnight means 'so far' rows at ~23Z can still move materially; scorers should treat the 17 Dec 11 as provisional. /traffic/2026-12 monthly page was provenance-blocked this session (not search-returned) so the month-to-date total and tanker column were not re-read. 'Daily archive' block still prints garbled inbound figures ('105 in - 5 out' for 16 Dec); table values used.",
+   "group": "standoff",
+   "other_urls": [
+    "https://hormuz.now/faq"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "hormuz.now 7-day crossings: 67 in 7 days = 9.6/day per /traffic snapshot 22:35Z 17 Dec; FAQ 23:08Z prints 66 = 9.4/day (the two pages differ by one crossing). Previous run 58 / 8.3 (23:05Z 16 Dec) - first UPTICK after three consecutive declines (14.6 -> 11.4 -> 8.3 -> 9.4/9.6), driven by the 16 Dec revision to 10 and the 17 Dec 11. Table 11-17 Dec sums to 61 with 17 Dec partial (~8.7/day computed on table rows).",
+   "source": "hormuz.now",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "hormuz.crossings_7d_avg",
+   "value": 9.6,
+   "unit": "crossings/day",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Value = /traffic page figure (9.6); FAQ 9.4 recorded in name. Window = 7 days to the 22:35Z 17 Dec snapshot. Counts rose on the same day Reuters counted eight tankers hit - AIS-visible crossings and attack tempo are not moving inversely this week.",
+   "group": "standoff",
+   "other_urls": [
+    "https://hormuz.now/faq"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "hormuz.now 7-day crossings as share of pre-war IMF PortWatch baseline 84.8/day: '11%' as printed on hormuz.now/traffic (22:35Z 17 Dec; 9.6/84.8 = 11.3% computed); FAQ says 'about 11%' in the baseline answer but 'about 10% of normal' in the status answer (page inconsistent). Previous run 10%. IRGC maritime-traffic official on state TV (MEMO 18 Dec) claims transits 'fallen from between 130 and 140 a day before the war to just two or three currently' - Iranian claim, not an AIS count.",
+   "source": "hormuz.now",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "hormuz.crossings_pct_baseline",
+   "value": 11,
+   "unit": "% of 84.8/day",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Al Jazeera 18 Dec (Hood): ~10 mb/d of oil still leaving via the strait plus pipelines; Gulf exports ~80% of pre-war; Iran seaborne exports ~300 kb/d vs 1.8 mb/d pre-war (undated analyst figures).",
+   "group": "standoff",
+   "other_urls": [
+    "https://hormuz.now/faq",
+    "https://en.hathalyoum.net/articles/312100",
+    "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "hormuz.now tanker crossings, 7 days to 17 Dec: 24 tankers per /traffic snapshot 22:35Z 17 Dec (24 tankers / 43 cargo / 0 LNG / 1 LPG); FAQ 23:08Z also 24. Previous run 19 (FAQ 23:05Z 16 Dec). First LPG carrier crossing in the 7-day window since the series began tracking the column.",
+   "source": "hormuz.now",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "hormuz.tanker_crossings_7d",
+   "value": 24,
+   "unit": "tankers/7d",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Monthly page (tanker column, Dec 1-17 totals) not re-read this run - provenance-blocked.",
+   "group": "standoff",
+   "other_urls": [
+    "https://hormuz.now/faq"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "straits.live vessels holding / at anchor - READ for the first time since 15 Dec (search surfaced the brief and home page this run): brief 2026-12-17: 70 AIS-visible vessels 'holding position away from berth' as of 20:30Z 17 Dec ('a floor' - excludes ships within 25 km of working ports and ships off Fujairah/Khor Fakkan); home page 18 Dec 09:08Z: 42 holding as of 09:00Z 18 Dec. Previous value 55 (20:00Z 15 Dec). Separate, much larger hormuz.now/faq figure (23:08Z 17 Dec): 'Stationary commercial ships: 409 on the Gulf of Oman side of the strait and 151 on the Gulf side' = 560 (different method - all stationary commercial ships incl. anchorages). IRGC official claims 1,000+ vessels stranded.",
+   "source": "straits.live; hormuz.now",
+   "url": "https://straits.live/briefs/2026-12-17",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "straits.vessels_holding",
+   "value": 70,
+   "unit": "vessels",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Value = 20:30Z 17 Dec brief figure (70) for comparability with the 15 Dec 55 (20:00Z). The 09:00Z 18 Dec home figure 42 is an intraday morning count. straits.live indices 18 Dec: Crisis Pressure 88 (+/-8, Extreme, 24h 0), Escalation Forecast 55 (+/-12, Elevated, +1). brief 2026-12-18 refused (client_error).",
+   "group": "standoff",
+   "other_urls": [
+    "https://straits.live/",
+    "https://hormuz.now/faq",
+    "https://straits.live/briefs/2026-12-18"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "UKMTO numbered warnings dated 17 Dec (in gate): TWO new numbers plus one update. 253-26 posted ~08:44Z 17 Dec (sh1n mirror) - content not read directly; Seatrade: 'UKMTO warning on 17 Dec' for Singapore-flag crude tanker Navig8 Prestige JKB (IMO 9831309), engine-room fire while crossing the strait, all crew safe (15 Indian seafarers per India's shipping minister), no environmental impact - number inferred from sequence. 254-26 (Arab Times/sh1n): 0911Z 17 Dec, tanker struck on starboard side by unknown projectile in the Strait of Hormuz, no environmental impact = Liberia-flag Diamond Shine (IMO 9384239), fire in accommodation block, no injuries, master continuing voyage (Vanguard). 250-26 UPDATE 001 (04:33Z 17 Dec per Gulf News): Lilac still burning, four crew missing. Also in window: ABC 12:52Z relay of a UKMTO 'unknown projectile' alert Thursday morning (= 254-26); OSINT (FromIran via sh1n 13:09Z): two missiles reportedly launched from Larak island toward oil tankers at 1307Z 17 Dec - no UKMTO number seen. DTN: UKMTO 'two tankers targeted Thursday', recorded attacks 22 since early December. Al Jazeera 18 Dec: UKMTO 10 attacks since Sun 13 Dec, eight on oil tankers. UANI 17 Dec: IMO-confirmed incidents 169 (from 167), 27 deaths; Seatrade: prior single-day IMO high was six on 11 Oct. ukmto.org warnings page renders 0 alerts; UKMTO X posts robots-blocked; no PDF URL surfaced.",
+   "source": "Arab Times; Seatrade Maritime; sh1n.org mirror; Gulf News; ABC; UANI",
+   "url": "https://www.arabtimesonline.com/news/iranian-regime-expands-attacks-targeting-everything-from-oil-tankers-to-livestock-ships/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "ukmto.warnings_in_gate",
+   "value": 2,
+   "unit": "warnings dated 17 Dec",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Count = new numbers dated 17 Dec (253, 254); 250-26 Update 001 not counted. Cumulative 16-17 Dec: 248-254 = seven numbers in ~28 hours. No 255-26 surfaced by 12:10Z 18 Dec. Lilac revisions: Djibouti minister says 19 of 26 aboard (23 crew + 3 security) rescued, SEVEN unaccounted (Vanguard/India: four, unclear if security counted); operator Dubai-based Bakri Group company (Lloyd's List); had discharged cargo at Djibouti, bound Fujairah; Ambrey said it had not foundered at time of report. Mulberry (HK VLCC, ~2 mb Iraqi crude) is the 248-26 Ras Al Khafji hit - WSJ/Vanguard now report THREE crew missing.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
+    "https://sh1n.org/tweets/2-missiles-launched-from-larak-toward-oil-tankers-16-37-local-1307z-hormozgan-province-2133550182885204089",
+    "https://gulfnews.com/world/asia/india/indian-crew-safe-after-singapore-tanker-attack-in-strait-of-hormuz-1.500788311",
+    "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
+    "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+    "https://www.dailysabah.com/world/mid-east/saudi-linked-tanker-sinks-off-djibouti-coalition-repels-houthi-strike",
+    "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-17-2026",
+    "https://www.ukmto.org/ukmto-products/warnings",
+    "https://x.com/UK_MTO/status/2133521272466252049"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-18",
+   "name": "Iranian claims/statements dated 17-18 Dec in gate (all operational claims unverified): (1) IRGC Navy Thu 17 Dec evening (IRNA/Mehr/Tasnim, Euronews 18 Dec): FOUR 'violating' tankers exploded after hitting mines in one day near Khasab, Oman, using 'fake and unauthorised routes' under US air escort; unauthorised STS crude transfers to face 'stricter intelligence monitoring'; IRGC: CENTCOM's 'hollow displays of power' rendered ineffective; (2) Persian Gulf Strait Authority / 'Persian Gulf Waterways Management' BLACKLISTS Sinokor's entire fleet with 'punitive measures' over Hormuz passage-rule violations (first fleet-wide blacklist); (3) state TV (IRIB) 17-18 Dec airs first footage of IRGC speedboats laying mines; blurred traffic-control commander: mines 'comparable to the number of fish in the strait', US 'spent months' clearing yet ships keep hitting them, the speedboat was targeted by a US drone after laying, crews described as 'martyrs' on a 'suicide mission'; 'Americans censor the number of violator ships that hit mines'; (4) IRGC maritime-traffic official on state TV (MEMO 18 Dec): daily transits 'fallen from between 130 and 140 a day before the war to just two or three', 1,000+ vessels and ~3,000 sailors stranded, US 'forcing vessels through' with threats and multi-million-dollar rewards; (5) FM Araghchi, state TV 17 Dec (Reuters 20:25Z): messages exchanged with the US through intermediaries but 'no serious negotiation process', 'Our conditions are clear to them... if the situation becomes more intense, our conditions for negotiations will change', US sanctions reliance 'will soon be disappointed', 'confusion in the White House', strait reopens only after the seven June conditions are met, Tehran 'in no hurry'; (6) Rezaei (NCRI relay 17 Dec): strategy is 'breaking' and 'neutralizing' the blockade, Washington must accept the seven conditions in writing; (7) Tasnim 18 Dec 06:38Z headline 'Three More Vessels Hit by Sea Mines' (straits.live list, not fetched); (8) FM spokesman Baqaei 18 Dec: US relocation of troops to hotels in Gulf states violates international law (IRNA headline); (9) Acting Oil Minister Bovard: 'We have oil, we sell it, and we have no problems'. Count = 9.",
+   "source": "Euronews Persian; Gulf News; MEMO via Hatha Alyoum; Arab News/Reuters; The National; NCRI; straits.live headline list; Iran International",
+   "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "iran.claims_in_gate",
+   "value": 9,
+   "unit": "claims",
+   "period_end": "2026-12-18",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Mehr 250193 and Manila Times/AFP relay not fetched (robots / rate-limit); IRGC four-tanker wording taken from Euronews Persian and Gulf News. Whether the 'four' overlaps the two STS tankers claimed 17 Dec morning (recorded last run) is not clear from the texts; Iranian running claim since 13 Dec is now >=14 vessels mined.",
+   "group": "standoff",
+   "other_urls": [
+    "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053",
+    "https://en.hathalyoum.net/articles/312100",
+    "https://www.arabnews.com/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3016906",
+    "https://gsmglobalnews.com/article/d20261217-araghchihormuz2.html",
+    "https://www.ncr-iran.org/en/news/iran-news-in-brief-december-17-2026/",
+    "https://straits.live/",
+    "https://www.iranintl.com/en/202612177177",
+    "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "CENTCOM / US military actions and statements dated 16-18 Dec: (1) CENTCOM spokesman Capt. Tim Hawkins to The War Zone (published 20:11Z 16 Dec, late): 'The threats to break the blockade are hollow and not new'; CENTCOM has redirected 170 commercial vessels as of 11 Dec and disabled seven ships since July that refused to comply; a US official: Mulberry strike 'likely carried out by a drone'; (2) Adm. Brad Cooper (CENTCOM) in JERUSALEM Thu 17 Dec: met PM Eisenkot (Eisenkot's office: discussed 'the close cooperation between U.S. and Israeli forces') and held a first working meeting with DefMin Liberman on Iran, Lebanon and the Gaza plan (AP; MEMO/Ynet: Liberman thanked Cooper for leadership in 'recent military confrontations with Iran'); (3) USS George H.W. Bush deployment extended a third time - CO Capt. Issler letter to families Thu 17 Dec, December Thailand port call cancelled, Rep. Sara Jacobs calls for return (Al Jazeera 18 Dec); (4) CENTCOM still cites Sunday 13 Dec 'main lanes cleared' and has not denied vessels were struck (Euronews); no CENTCOM release on the 17 Dec attacks, the IRGC mine footage or the Larak missile report; (5) NCRI/Fox: CENTCOM 'Iron Gate Task Force' tightening enforcement along Iran's land borders (17 Dec, headline-level). Count = 3 dated US-military items (Hawkins quote late, Cooper Jerusalem, GHWB extension).",
+   "source": "The War Zone via Yahoo; AP via ClickOnDetroit; MEMO relay; Al Jazeera; Euronews",
+   "url": "https://www.yahoo.com/news/world/articles/oil-tankers-face-threat-northern-201144556.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "centcom.actions_in_gate",
+   "value": 3,
+   "unit": "statements/actions",
+   "period_end": "2026-12-17",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "First on-record CENTCOM reaction to the Rezaei/Pourdastan blockade-breaking threats ('hollow'). Cooper's presence in Jerusalem the day after the Liberman-Hegseth call is the M/T-panel item of the day on the Israel track. No Pentagon readout of either meeting found.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.clickondetroit.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/",
+    "https://onaquietday.org/2026/12/18/israeli-defense-minister-us-centcom-chief-discuss-iran-gaza-peace-plan/",
+    "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+    "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+    "https://www.ncr-iran.org/en/news/iran-news-in-brief-december-17-2026/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "Blockade tallies: CENTCOM via TWZ - 170 commercial vessels redirected as of 11 Dec (from 163 on 3 Dec), seven ships disabled since July (first dated redirect count in the series since 3 Dec). UANI Iran Shipping Update 17 Dec: facilitated-transit figures UNCHANGED (95 over 10-12 Dec = 31.7/day; 467 over 29 Nov-12 Dec = 33.4/day; 4,448 cumulative / 176 days); ~11 small LPG/fuel-oil tankers through the line, no laden crude tanker since 12 Jul; >=53 laden tankers idle on Iran's coast; Ghost Armada 24 at Malaysian EOPL (6 Iran-flag dark), 18 north of EOPL AIS-on, 20 empty off Sri Lanka, DIONA off Duqm; ~50 Iran-flag cargo ships (18 at EOPL, 6 at Lamu); IMO incidents 169 / 27 deaths; no successful Red Sea/Bab el-Mandeb attack since 24 Aug (page does not attribute Lilac). Bloomberg/Kpler 17 Dec: US-sanctioned MR tanker Elmo (ex-Rio Napo, false Nicaraguan flag, Vision Ship Management) EXITED Hormuz Wed 16 Dec with AIS on after calling Bandar Mahshahr (fuel-oil port), waiting off Shinas, Oman - 'unusual' for an Iran-linked vessel under the blockade; Bessent on X: 'Iran depends on access to global markets far more than global markets depend on Iranian oil'; CIA's Ratcliffe: Iran oil revenue to dry up by year-end.",
+   "source": "The War Zone via Yahoo; United Against Nuclear Iran; Bloomberg via Iran International",
+   "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-17-2026",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": "blockade.vessels_redirected",
+   "value": 170,
+   "unit": "vessels",
+   "period_end": "2026-12-11",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "170 is a CENTCOM cumulative as of 11 Dec, surfaced 16 Dec; period_end set to the count date. Elmo exit is a fuel-oil MR, consistent with UANI's 'small tankers get through' pattern, not a crude breakout.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.yahoo.com/news/world/articles/oil-tankers-face-threat-northern-201144556.html",
+    "https://www.iranintl.com/en/202612174919",
+    "https://www.iranintl.com/en/202612177177"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "War-risk premium: no underwriter quote dated 17-18 Dec with a point value. straits.live war-risk field still reads '32.0x pre-crisis, as of 7 Oct (estimate)' and 'VLCC transit premium up to $10.0M per voyage (27 Jul quote)' - stale. Search returned only the 14 Oct Insurance Business piece (brokers to FT: 6-10% of hull; LMA Roberts 'available for a price') and SEO explainer pages. No Aon/Marsh/Lloyd's JWC repricing after the Lilac loss and the eight-tanker day has printed in fetched sources; Seatrade and Splash carry no insurer comment.",
+   "source": "none dated (straits.live stale field; Insurance Business Oct)",
+   "url": "https://straits.live/",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "war_risk.pct_hull",
+   "value": null,
+   "unit": "% hull per transit",
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Previous run's Aon 7.5-12.5% range (CTOL 16 Dec, undated) remains the latest indication. A JWC listed-area or Lloyd's List rate story after a record attack day is the expected next print.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.insurancebusinessmag.com/us/news/marine/hormuz-sinking-hands-marine-war-underwriters-another-total-loss-as-attacks-surge-593549.aspx"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-17",
+   "name": "Baltic TD3C (MEG-China VLCC): no fixing dated 17-18 Dec printed in any fetched source (Seatrade, Splash, straits.live, DTN, Gulf News). Last seen level remains the Baltic week-50 report (11 Dec) WS975 / $1,035,219 per day, outside the window.",
+   "source": "none (searched)",
+   "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "td3c",
+   "value": null,
+   "unit": "WS",
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Baltic week-51 report due Fri 18 Dec after the gate; next run should search for it.",
+   "group": "standoff",
+   "other_urls": []
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-18",
+   "name": "OFAC Iran-related designations dated 17-18 Dec: none. OFAC recent-actions page (snapshot 19:18Z 17 Dec) lists 15 Dec 'Cyber-related Designations' and 16 Dec 'Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals' - neither Iran-related; nothing dated 17 or 18 Dec; last Iran rounds 8 Dec, 2 Dec, 23 Nov. Related, not OFAC: a US court ordered Clearstream to transfer ~$1.98bn in Iranian central-bank-linked assets (stayed pending appeal, NCRI 17 Dec).",
+   "source": "OFAC recent actions; NCRI",
+   "url": "https://ofac.treasury.gov/recent-actions",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "ofac.iran_designations_in_gate",
+   "value": 0,
+   "unit": "designations",
+   "period_end": "2026-12-18",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Snapshot predates close of US business 17 Dec; a late-17-Dec posting cannot be excluded.",
+   "group": "standoff",
+   "other_urls": [
+    "https://ofac.treasury.gov/recent-actions/20261216",
+    "https://www.ncr-iran.org/en/news/iran-news-in-brief-december-17-2026/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-18",
+   "name": "IAEA items dated 17-18 Dec: none found. Search returned Grossi's 10-12 Dec items (The National 'piece of paper' without IAEA checks; Iran International 'programme came through the war largely intact'; Tasnim backlash over 'military success' remark) - all outside the window. No Board, inspection, Grossi or Iranian AEOI item in gate.",
+   "source": "search (The National; Iran International; Tasnim)",
+   "url": "https://www.thenationalnews.com/news/us/2026/12/10/grossi-iran-nuclear/",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "iaea.items_in_gate",
+   "value": 0,
+   "unit": "items",
+   "period_end": "2026-12-18",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": null,
+   "group": "standoff",
+   "other_urls": []
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-18",
+   "name": "Mediator track, Thu 17 - Fri 18 Dec: Qatar PM/FM Sheikh Mohammed bin Abdulrahman to Qatar News Agency on FRIDAY 18 Dec (The National 11:42): Doha is continuing mediation between the US and Iran, with regional and international partners, 'to reach a comprehensive agreement and prevent another wave of escalation'; urges 'the utmost restraint'; 'Dialogue is the only means of reaching sustainable solutions'; an agreement should ensure 'freedom of maritime navigation' and energy-supply security - the first dated mediator statement in three runs, issued the morning after the record attack day. Pakistan named as co-mediator (no statement); Oman not mentioned by The National, but straits.live 17 Dec brief: 'Washington and Tehran are trading terms through Qatari and Omani mediators. Nothing has been signed.' Tehran's side the same evening: Araghchi (state TV 17 Dec) - messages exchanged via intermediaries but 'no serious negotiation process', Iran 'in no hurry', conditions 'will change' if escalation intensifies; Rezaei: seven conditions must be accepted in writing. Washington: Axios 16 Dec (via Just Security) - the administration used US-based businessman Gaurav Srivastava, 'accused of being a conman', as an 'unofficial conduit to Iranian officials'; no Witkoff/Kushner/Vance item dated 17-18 Dec; Vance letter (October, Qatari-delivered) still the last formal US approach.",
+   "source": "The National; Arab News/Reuters; straits.live; Just Security (Axios); NCRI",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/18/qatari-pm-says-mediation-efforts-between-us-and-iran-continuing/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Qatar PM: mediation 'continuing' toward a 'comprehensive agreement', deal must guarantee freedom of navigation; Araghchi: 'no serious negotiation process', conditions will harden if escalation intensifies",
+   "candidate_dial": null,
+   "candidate_tell": "T3 mediator channel (Qatar re-engages publicly after the escalation; terms 'being traded' per straits.live, unconfirmed); T4 Iran posture (conditions-first, 'no hurry', threat to raise terms); T1 US decision posture (informal back channel disclosed, no principal-level item)",
+   "late": false,
+   "note": "Axios Srivastava item is dated 16 Dec and may predate the prior gate close; kept here (not duplicated) as it was absent from the 12-17 file. The Qatar statement is restraint-seeking after the record attack day - a cooling signal in the T-panel against hardening in the M-panel.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.arabnews.com/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3016906",
+    "https://gsmglobalnews.com/article/d20261217-araghchihormuz2.html",
+    "https://straits.live/briefs/2026-12-17",
+    "https://www.justsecurity.org/179308/early-edition-december-17-2026/",
+    "https://www.ncr-iran.org/en/news/iran-news-in-brief-december-17-2026/",
+    "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-18",
+   "name": "Iran track, Thu 17 - Fri 18 Dec: the IRGC Navy escalated its 'new phase' from claims to institutions - evening 17 Dec it claimed FOUR tankers exploded on mines in a single day near Khasab on 'fake and unauthorised routes' under US air escort (on top of the two STS tankers claimed that morning), warned that unauthorised STS crude transfers face 'stricter intelligence monitoring', and the 'Persian Gulf Strait Authority' BLACKLISTED Sinokor's entire fleet with 'punitive measures' - the first fleet-wide sanction by the self-declared authority (Sinokor VLCCs Ocean Loyalty and Plata Singapore were the Fujairah victims 16 Dec; Sinokor ships hit 12 times since July). State TV aired the first footage of IRGC speedboats laying mines, a blurred traffic-control commander saying the number of mines is 'comparable to the number of fish in the strait' and that a US drone targeted the boat after it laid the mine; another IRGC traffic official claimed transits are down from '130-140 a day' to 'two or three', with 1,000+ vessels and ~3,000 sailors stranded, and accused the US of 'censoring' the number of mined ships. Diplomacy: Araghchi (state TV 17 Dec) - 'no serious negotiation process', 'confusion in the White House', 'if the situation becomes more intense, our conditions for negotiations will change', reopening only after the seven June conditions; Rezaei - conditions must be accepted in writing, strategy is 'breaking' and 'neutralizing' the blockade. Baqaei 18 Dec: US troop relocation to Gulf hotels violates international law. Bovard: 'We have oil, we sell it'. Tasnim 18 Dec 06:38Z headline: 'Three More Vessels Hit by Sea Mines' (unread). Iraq: 181 Iranian-designed drones seized (17 Dec) after Basra attacks; PM al-Zaidi's KH-brigade dissolution deadline running.",
+   "source": "Euronews Persian; Gulf News; MEMO via Hatha Alyoum; Arab News/Reuters; Seatrade; Splash; NCRI; straits.live headline list",
+   "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "IRGC claims four tankers mined in a day, blacklists Sinokor's whole fleet and airs mine-laying footage ('as many mines as fish'); Araghchi: no serious talks, terms will harden",
+   "candidate_dial": null,
+   "candidate_tell": "M2 closure regime (authority now issuing fleet-wide blacklists, mining publicised as doctrine, 'stricter monitoring' of STS hubs); M4 attack tempo (Iranian claim count >=14 mined since 13 Dec); T4 Iran posture (conditions-first, explicit threat to raise terms under pressure)",
+   "late": false,
+   "note": "Mehr/Tasnim originals not fetched (robots); wording via Euronews Persian, Gulf News and MEMO relays. Mine footage is the first visual acknowledgement by Iran of active mine-laying - a step up from deniable 'violator ships hit mines' claims.",
+   "group": "standoff",
+   "other_urls": [
+    "https://gulfnews.com/world/americas/iran-releases-first-footage-of-naval-mines-in-strait-of-hormuz-warns-shipping-1.500788053",
+    "https://en.hathalyoum.net/articles/312100",
+    "https://www.arabnews.com/middle-east/iran-says-no-serious-negotiation-process-with-us-underway-3016906",
+    "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
+    "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/",
+    "https://www.ncr-iran.org/en/news/iran-news-in-brief-december-17-2026/",
+    "https://straits.live/",
+    "https://www.iranintl.com/en/202612177177"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-17",
+   "name": "US / Israel track, Thu 17 - Fri 18 Dec: CENTCOM commander Adm. Brad Cooper was in JERUSALEM Thursday - met PM Eisenkot (readout: 'the close cooperation between U.S. and Israeli forces') and held a first working meeting with DefMin Liberman on 'the threat from Iran', Lebanon and the Gaza plan (AP; Ynet/MEMO: Liberman thanked Cooper for leadership in 'recent military confrontations with Iran') - the day after the Liberman-Hegseth call and amid the Israeli row over whether Eisenkot 'blocked' a joint strike (Katz Tue night: IDF was ready under 'direct guidance'; Smotrich Wed: 'tremendous opportunity' missed; Yashar: 'campaign of lies', Eisenkot told Netanyahu and Trump he would back joint US-Israeli action 'in line with the security agencies' position'; Channel 12: Netanyahu accused Zamir and Tischler of 'excuses', Zamir the only chief opposed; Trump: no attacks during the handover). CENTCOM spokesman Hawkins (TWZ, late 16 Dec): 'The threats to break the blockade are hollow and not new'; 170 vessels redirected as of 11 Dec, seven disabled. USS George H.W. Bush extended a third time (17 Dec letter; Rep. Jacobs objects). Treasury: Bessent on X 'Iran depends on access to global markets far more than global markets depend on Iranian oil'; Ratcliffe: revenue dry by year-end; no OFAC Iran round. Congress: NDAA dead for the year - Thune 'no good landing spot' on Iran war powers, 'significant changes to the underlying bill' and White House sign-off needed; Murray: supplemental talks over; Kaine: Iran limits unlikely without an appropriations deal; Reed: 'Failing to pass the NDAA will not end the war'; Rogers: 'unpatriotic and unprecedented'; House members on 72-hour recall notice before 3 Jan. No Trump remark on Iran dated 17 Dec found (latest remain 15 Dec G20 lines); no Rubio/Vance/Witkoff item; Lutnick Senate Banking hearing 17 Dec was Nvidia/chip-export oversight only - no Iran/Gulf passage surfaced.",
+   "source": "AP via ClickOnDetroit; MEMO relay; Times of Israel; The War Zone via Yahoo; Roll Call; Reuters via newsminimalist; Al Jazeera; Iran International",
+   "url": "https://www.clickondetroit.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "CENTCOM's Cooper meets Eisenkot and Liberman in Jerusalem as Israel feuds over the un-launched strike; Hawkins: blockade-breaking threats 'hollow'; NDAA Iran war-powers push collapses in the Senate",
+   "candidate_dial": null,
+   "candidate_tell": "T2 Israel strike posture (CENTCOM commander in Jerusalem 24h after Liberman-Hegseth call; Katz/Smotrich pressure vs Eisenkot 'no immediate need'); T1 US decision posture (dismissive of Iranian threats, no principal statement after record attack day, carrier extended); T5 domestic constraint (war-powers limits dead until January, 72-hour recall notice)",
+   "late": false,
+   "note": "Katz/Smotrich/Yashar exchanges are dated 15-16 Dec (within tolerance, not in the 12-17 file). No Pentagon readout of Cooper's meetings; NPR Lutnick takeaways refused (robots) so the no-Iran-mention finding rests on headlines and snippets only.",
+   "group": "standoff",
+   "other_urls": [
+    "https://onaquietday.org/2026/12/18/israeli-defense-minister-us-centcom-chief-discuss-iran-gaza-peace-plan/",
+    "https://www.timesofisrael.com/yashar-rejects-ex-ministers-lies-after-they-claim-eisenkot-blocked-iran-strike/",
+    "https://www.yahoo.com/news/world/articles/oil-tankers-face-threat-northern-201144556.html",
+    "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+    "https://www.newsminimalist.com/articles/senate-majority-leader-sees-no-deal-on-iran-war-powers-in-defense-bill-70a7fc35",
+    "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+    "https://www.iranintl.com/en/202612177177",
+    "https://www.timesofisrael.com/liveblog-december-17-2026/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-17",
+   "name": "Maritime regime, Thu 17 Dec - record day confirmed by wires: Reuters maritime sources (gCaptain 16:37Z) count 'at least eight oil tankers' hit in 24 hours, six carrying crude - the most in a single day since the war began (prior IMO daily high: six on 11 Oct) - spanning Basra (two SOMO tankers + Mulberry offshore), Fujairah STS area (Ocean Loyalty, Plata Singapore, Mooni), the strait itself (Navig8 Prestige JKB engine-room fire, UKMTO 253-26 inferred; Diamond Shine starboard projectile 0911Z, UKMTO 254-26) and the Gulf of Aden (Lilac). Lilac update: Djibouti says 19 of 26 rescued, SEVEN unaccounted (Vanguard/India four); Bakri Group-controlled operator; cargo already discharged; UKMTO Update 001 04:33Z 'still burning'; Houthis, Yemen government and Saudi partners silent. Mulberry (HK VLCC, 2 mb Iraqi crude, the 248-26 hit 96 nm E of Ras Al Khafji) now THREE crew missing; US official: 'likely a drone'. OSINT 1307Z: two missiles reportedly launched from Larak toward tankers. Iran: IRGC claims four tankers mined in a day near Khasab, Sinokor fleet blacklisted, mine-laying footage aired. CENTCOM: 'hollow' (Hawkins), no new mine-clearance statement; Cooper in Jerusalem. Houthis: two ballistic missiles at Saudi Arabia intercepted Thu 17 Dec (al-Maliki), Jazan power plant hit Wed; coalition strikes on Ras Issa, Hodeidah, Sanaa reported by Al-Masirah. Traffic: hormuz.now 17 Dec 11 crossings (16 Dec revised to 10), 7-day 9.6/day (11%), 24 tankers/7d; straits.live 70 holding (20:30Z 17 Dec) / 42 (09:00Z 18 Dec); hormuz.now stationary 409 + 151. Sanctioned MR Elmo exited AIS-on 16 Dec. UANI: IMO incidents 169, 27 dead. No war-risk or TD3C print.",
+   "source": "gCaptain/Reuters; Seatrade; Splash; Arab Times; Daily Sabah; AP; The War Zone; hormuz.now; straits.live; UANI",
+   "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "headline": "Reuters: at least eight tankers hit in 24 hours, most since the war began; two more struck in the strait Thursday (UKMTO 253/254-26); Lilac seven unaccounted, Mulberry three missing; AIS crossings tick up to 9.6/day",
+   "period_end": null,
+   "candidate_dial": null,
+   "candidate_tell": "M4 attack tempo (record day, casualties mounting: 7 + 3 missing, attacks at every node - Basra, Fujairah, strait, Gulf of Aden); M2 closure regime (fleet blacklist, mine doctrine on TV); M1 transits per day (9.6/day, 11% - a small rise despite the tempo; holding count 70)",
+   "late": false,
+   "note": "Reuters' eight and Seatrade's 'up to eight on 16 Dec subject to confirmation' plus one on 17 Dec overlap; DTN's '22 attacks since early December' and Al Jazeera's 'UKMTO 10 since 13 Dec' are different bases. Lilac missing count varies 4-7 by source (security personnel). Riviera, Manila Times/AFP, Mehr not fetched.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
+    "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/",
+    "https://www.arabtimesonline.com/news/iranian-regime-expands-attacks-targeting-everything-from-oil-tankers-to-livestock-ships/",
+    "https://www.dailysabah.com/world/mid-east/saudi-linked-tanker-sinks-off-djibouti-coalition-repels-houthi-strike",
+    "https://www.clickondetroit.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/",
+    "https://www.yahoo.com/news/world/articles/oil-tankers-face-threat-northern-201144556.html",
+    "https://www.justsecurity.org/179308/early-edition-december-17-2026/",
+    "https://hormuz.now/traffic",
+    "https://straits.live/briefs/2026-12-17",
+    "https://www.iranintl.com/en/202612174919",
+    "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-17-2026"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-17",
+   "name": "Oil structure, Thu 17 Dec: Brent Feb settled 89.66 (+3.48, +4.04%, peak 89.74) and WTI Jan 81.51 (+3.17, +4.05%, high 82.05) - a second consecutive ~4% session, two-day +7.8% from Tuesday's four-month low, on the Reuters eight-tanker count and the Lilac loss. Curve: Brent Mar settled 87.71, so the Feb-Mar settle spread WIDENED to +1.95 from +1.58 (16 Dec) - the prompt spread is re-steepening with the attack tempo after Bloomberg's 15 Dec 'narrowest since August'. Brent-WTI 8.15. Fri 18 Dec Asia: Brent 89.54 / WTI 81.37 at 04:03Z (-0.1%), 89.40 / 81.23 at 04:44Z, Brent 88.88 at 08:49Z; Mar27 87.09 at 12:22 local - giving back ~1% into the European morning despite the IRGC four-mines claim and the Qatar statement. Murban +4.2% to 85.37. DTN caps: IEA/EIA 2027 surplus, 'resilient bypass exports'; Al Jazeera: Gulf exports ~80% of pre-war, ~10 mb/d still via the strait. DXY -0.55% (BoE hold, ECB hike).",
+   "source": "DTN Progressive Farmer; commoditypriceapi; Gulf News; straits.live",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Oil +4% again: Brent Feb 89.66, WTI Jan 81.51; Feb-Mar spread widens to +1.95; Friday morning fades ~1% to ~88.9 despite new IRGC mine claims",
+   "candidate_dial": null,
+   "candidate_tell": "O1 flat price (two-day +7.8%, back to pre-selloff ~90 zone); O3 curve (prompt backwardation re-steepening +1.58 -> +1.95); O2 physical premium (no print; Murban ~4 below Brent intraday)",
+   "late": false,
+   "note": "14/15 Dec M2 settles still missing, so the spread series has a two-day hole before 16 Dec. No goodman-macro 18 Dec piece surfaced.",
+   "group": "standoff",
+   "other_urls": [
+    "https://commoditypriceapi.com/tools/brentoil-fut-mar27/prices",
+    "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071",
+    "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105",
+    "https://straits.live/",
+    "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-16",
+   "name": "Late-window items dated 15-16 Dec not recorded by the previous run: (1) CENTCOM spokesman Capt. Tim Hawkins to The War Zone (published 20:11Z 16 Dec): 'The threats to break the blockade are hollow and not new'; 170 commercial vessels redirected as of 11 Dec; seven ships disabled since July; a US official says the Mulberry strike was 'likely carried out by a drone, but only the ship knows for sure' - first Iranian strike that far north since 1 Nov; Chevron CEO Wirth: attacks and 'contorted supply chains' are not 'sustainable'. (2) WSJ 16 Dec: Mulberry (HK flag, 2 mb Iraqi crude per Kpler) engine-room fire, three crew missing. (3) Axios 16 Dec: administration used businessman Gaurav Srivastava as an unofficial conduit to Iranian officials. (4) Israel 15-16 Dec: Katz claims Eisenkot blocked a planned joint US-Israeli attack on Iran; Smotrich 'tremendous opportunity' missed; Yashar rejects 'lies', says Eisenkot backed joint action to Netanyahu and Trump; Channel 12: Netanyahu accused Zamir/Tischler of 'excuses' two days before handover, Zamir alone opposed a strike. (5) Reuters 16 Dec 20:01Z: Thune - no 'good landing spot' for Iran war-powers limits in the NDAA.",
+   "source": "The War Zone via Yahoo; Just Security (WSJ, Axios); Times of Israel; Reuters via newsminimalist",
+   "url": "https://www.yahoo.com/news/world/articles/oil-tankers-face-threat-northern-201144556.html",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "CENTCOM: blockade-breaking threats 'hollow and not new', 170 vessels redirected; Mulberry three missing; Katz-Yashar row over the un-launched Iran strike; Thune: no war-powers landing spot",
+   "candidate_dial": null,
+   "candidate_tell": "T1 US decision posture (dismissal, enforcement tally); T2 Israel strike posture (strike was prepared, blocked at handover - pressure on Eisenkot); M3 blockade enforcement (170 redirected, 7 disabled); T3 mediator channel (informal conduit)",
+   "late": true,
+   "note": "Dated 15-16 Dec, within tolerance_days 2; none of these appear in the 12-16 or 12-17 files.",
+   "group": "standoff",
+   "other_urls": [
+    "https://www.justsecurity.org/179308/early-edition-december-17-2026/",
+    "https://www.timesofisrael.com/yashar-rejects-ex-ministers-lies-after-they-claim-eisenkot-blocked-iran-strike/",
+    "https://www.newsminimalist.com/articles/senate-majority-leader-sees-no-deal-on-iran-war-powers-in-defense-bill-70a7fc35"
+   ]
+  }
+ ]
+}
