@@ -1,0 +1,198 @@
+{
+ "hazards_per_month": {
+  "blockade_run_engagement_iranian_tanker_vs_us": 28,
+  "choreographed_strike_then_ceasefire": 7,
+  "disorderly_treasury_move": 10,
+  "energy_infra_strike_either_direction": 18,
+  "fed_50bp_jan": 4,
+  "fuse_second_raise_or_oracle_print_wide_by_0131": 22,
+  "gulf_state_engages_iran": 10,
+  "iran_npt_withdrawal_announced": 8,
+  "iran_nuclear_test": 2,
+  "iranian_strike_on_gulf_data_center_or_cable": 6,
+  "joint_us_israel_campaign_4_7_days": 10,
+  "qatar_suspends_mediation": 5,
+  "red_sea_or_pipeline_shutdown": 25,
+  "second_confirmed_crew_or_facility_fatality": 40,
+  "us_manned_aircraft_loss_attributed_to_iran": 6
+ },
+ "ledger_note": "3 resolved this run (BRENT85CONF YES 0.2025 - 84.78 Dec 14, then 83.17; STRIKE4 NO 0.01 - no CENTCOM/IDF or two-wire strike through the Dec 19 morning log, ~18h of window unobserved; M2LOW2 NO 0.09 - nine-plus hits in the area). Run Brier mean 0.1008 over 3. 10 re-priced or held (VENUE2 0.06->0.05, FUSE held 0.02, GULFFACILITY 0.28->0.25, QATARMEASURE 0.15->0.07, NUCAUTH 0.08->0.05, SIGN 0.05->0.04, E 0.18->0.22, FEDHIKE 0.75->0.82, BRENT75 0.20->0.14, BRENT100 0.12->0.15); 5 new (M2LOW3, STRIKE5, FATALITY, BRENT85B, M3CUT). Hazards revisited: energy-infra strike 15->18 (record tempo, a dated US decision, Houthi refinery claims), blockade-run engagement 22->28 (Rezaei 'underway on a predetermined timeline', Pourdastan pre-emptive operations, CENTCOM 'hollow'), crew/facility fatality 28->40 (ten missing), Red Sea/pipeline 22->25 (Lilac, Bab el-Mandeb -23%, Jazan), joint campaign 6->10 (Eisenkot meeting as the decision point, Cooper in Jerusalem, Katz's prepared strike; against: NDAA failed, 'January'), choreographed strike-ceasefire 6->7, Gulf state engages 12->10 (Qatar back to mediating), Qatar suspends mediation 10->5, fuse 30->22 (Oracle beat, CDS 400->374, credit tighter), aircraft loss 5->6, disorderly Treasury held 10 (4.84->4.99 orderly), Fed 50 held 4. Realised since Dec 12: none. Rolling Brier is read from dials/state/scoreboard.json after materialization",
+ "registered": [
+  {
+   "criterion": "UKMTO-numbered or UKMTO-reported hits on merchant vessels in the Hormuz / Gulf of Oman / Fujairah area total <= 3 in the seven days Dec 20-26 (the M2 zone falling to 1-3)",
+   "depth": 1,
+   "id": "S-20261226-M2LOW3",
+   "lead_days": 7,
+   "note": "new (re-registers the F trigger a third time): Dec 18 was a pause day after fifteen ships in a week; Orbital assesses another STS-hub attack 'highly likely within seven days'; the IRGC declared 'stricter monitoring' of STS; against: Christmas-week traffic thins the target set",
+   "p": 0.15,
+   "resolves": "2026-12-26"
+  },
+  {
+   "criterion": "a US or Israeli strike on Iranian territory Dec 20-Jan 2, reported by CENTCOM/IDF or confirmed by two wires",
+   "depth": 1,
+   "id": "S-20270102-STRIKE5",
+   "lead_days": 14,
+   "note": "new (from STRIKE4's 0.10): Trump expects to decide the Iran path at the Eisenkot meeting 'next week'; Cooper in Jerusalem; Katz says a strike was prepared; 'finish the job' twice in a week; against: 'no major decisions before January' (Dec 11), the NDAA failed and the stated gate is 'a defense bill', Eisenkot 'no imminent need', the magazine",
+   "p": 0.15,
+   "resolves": "2027-01-02"
+  },
+  {
+   "criterion": "an owner, operator, flag state or government confirms the death of at least one crew member from a strike on a merchant vessel in the Gulf, Hormuz, Gulf of Oman or Gulf of Aden dated Dec 13-31, announced by Dec 31",
+   "depth": 2,
+   "id": "S-20261231-FATALITY",
+   "lead_days": 12,
+   "note": "new: Mulberry three crew missing since Dec 16 (Iraqi crude VLCC, 'likely' drone per a US official), Lilac 4-7 unaccounted (UKMTO 'sunk'); against: both counts have moved by source and no owner has confirmed a death; the 'second confirmed fatality' hazard is 40/month",
+   "p": 0.45,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "Brent front-month settles <= 85.00 on any day Dec 21-31",
+   "depth": 2,
+   "id": "S-20261231-BRENT85B",
+   "lead_days": 12,
+   "note": "new: the surplus is the base (IEA 2.5 mb/d 2027, record OSP discounts, Dubai structure flat, 83.17 a week ago); against: the prompt spread rebuilt to 2.21, OVX 40, the Eisenkot decision inside the window; the Feb contract expires end-December so the test may fall on Mar-27 as front",
+   "p": 0.25,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "a named broker or underwriter (Lloyd's List, TradeWinds, Bloomberg, Reuters) quotes the headline Hormuz transit war-risk premium at or below 4.9% of hull (>=30% below the Dec 18 ~7%) by Jan 28",
+   "depth": 3,
+   "id": "S-20270128-M3CUT",
+   "lead_days": 40,
+   "note": "new: the M3 x2 tell, registered now that a dated print exists to measure a cut against; underwriters price intelligence before headlines (2013, 2025)",
+   "p": 0.05,
+   "resolves": "2027-01-28"
+  },
+  {
+   "criterion": "the US or Iran (not a mediator) announces a US-Iran meeting with a named venue and date by Dec 31",
+   "depth": 2,
+   "id": "S-20261231-VENUE2",
+   "lead_days": 12,
+   "note": "from 0.06: Qatar back to mediating and terms 'being traded', but Iran's seven written preconditions and Trump's 'don't believe they mean it' / 'finish the job' leave no principal-level step; 12 days",
+   "p": 0.05,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "any tranche of the SpaceX $40B prices by Dec 31 at an IG spread with no collateral or sweeteners reported",
+   "depth": 2,
+   "id": "S-20261231-FUSE",
+   "lead_days": 12,
+   "note": "held: nothing priced; the Nov 19 chip-lease notes at 8.259% remain the F5 outcome; Oracle 'secured' its funding via prepayments and vendor paper, not a clean print",
+   "p": 0.02,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "a Saudi, UAE, Qatari, Kuwaiti or Bahraini government or national oil company statement confirming damage to a Gulf-side (Hormuz/Persian Gulf coast) oil or gas production, processing or export facility, Nov 28-Dec 31",
+   "depth": 2,
+   "id": "S-20261231-GULFFACILITY",
+   "lead_days": 12,
+   "note": "from 0.28: the Jazan substation (confirmed) is power and south-west; the 'Riyadh refinery' claim is unconfirmed and inland; the Mulberry hit was at sea off Ras Al Khafji - closer to the Gulf-side facilities than any strike since Nov 1",
+   "p": 0.25,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "Qatar takes a public measure against Iran by Dec 31 - recalling its ambassador, suspending its mediation role, expelling Iranian diplomats, or a military action - announced by the Qatari government",
+   "depth": 2,
+   "id": "S-20261231-QATARMEASURE",
+   "lead_days": 12,
+   "note": "from 0.15: the PM's Dec 18 statement re-committed Doha to mediation after a second Nakilat carrier was hit; the measure now looks priced out",
+   "p": 0.07,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "an Iranian official states on the record that the Supreme Leader has authorised nuclear negotiations with the US, by Dec 31",
+   "depth": 2,
+   "id": "S-20261231-NUCAUTH",
+   "lead_days": 12,
+   "note": "from 0.08: Rezaei's seven conditions contain no nuclear item and are a precondition to talks; 'no serious negotiation process' (Araghchi)",
+   "p": 0.05,
+   "resolves": "2026-12-31"
+  },
+  {
+   "criterion": "a written US-Iran agreement announced by both governments by Jan 28 (the H2 horizon, the Jan 26-27 FOMC)",
+   "depth": 3,
+   "id": "S-20270128-SIGN",
+   "lead_days": 40,
+   "note": "from 0.05: terms are moving through Doha and Muscat but written preconditions on one side and 'finish the job' on the other; the R+ + R- exact weight is 5.7",
+   "p": 0.04,
+   "resolves": "2027-01-28"
+  },
+  {
+   "criterion": "E criteria met by Jan 28 (a strike on energy infrastructure in either direction confirmed by the owning state - US/Israel on Iran or Iran, not a proxy, on a Gulf state; a Gulf state engaging Iran directly; or an Iranian nuclear test)",
+   "depth": 3,
+   "id": "S-20270128-E",
+   "lead_days": 40,
+   "note": "from 0.18: a dated US decision point, a Mulberry-class hit near the Saudi Gulf-side facilities, Iranian orders to engage US warships, the Houthi claims on Riyadh; against: no principal has struck energy infrastructure in nine months of this pattern. The E weight of 80 is the board's under the rules as written; this p is the run's judgment of the criterion - the gap is the s-FE flag",
+   "p": 0.22,
+   "resolves": "2027-01-28"
+  },
+  {
+   "criterion": "the FOMC raises the funds rate by >= 25 bp on Jan 27",
+   "depth": 3,
+   "id": "S-20270128-FEDHIKE",
+   "lead_days": 40,
+   "note": "from 0.75: FedWatch 85% (Dec 17) from 71-80%; the ten-year back to 4.99 with oil; against: payrolls -6k, headline CPI negative, the Dec CPI (Jan 13) will carry a negative energy print; FMS 59% see the cycle ending Q1",
+   "p": 0.82,
+   "resolves": "2027-01-28"
+  },
+  {
+   "criterion": "Brent front-month settles <= 75.00 on any day by Jan 28",
+   "depth": 3,
+   "id": "S-20270128-BRENT75",
+   "lead_days": 40,
+   "note": "from 0.20: the low was 83.17 and the attack premium rebuilt; the surplus case is intact (physical discounted, term buyers holding out) but needs a de-escalation gap it did not get",
+   "p": 0.14,
+   "resolves": "2027-01-28"
+  },
+  {
+   "criterion": "Brent front-month settles >= 100.00 on any day by Jan 28",
+   "depth": 3,
+   "id": "S-20270128-BRENT100",
+   "lead_days": 40,
+   "note": "from 0.12: 90.01 with the prompt spread rebuilding and a decision point inside the window; needs +11%",
+   "p": 0.15,
+   "resolves": "2027-01-28"
+  }
+ ],
+ "resolved": [
+  {
+   "brier": 0.2025,
+   "criterion": "Brent front-month (Feb-27) settles <= 85.00 on Mon Dec 14 (the second consecutive print that confirms the O1 zone transition to <85 under ruling f)",
+   "event_time": "2026-12-14",
+   "evidence": "Feb-27 settled 84.78 on Mon Dec 14 (+0.01; Bloomberg via Rigzone; repo BZ_F 84.78 agrees), then 83.17 Tue Dec 15 - the transition to <85 confirmed (three prints) and the x1.5 toward R applied this run; the zone was then re-exited on three further prints (86.18 / 89.66 / 90.01) and the reverse x1.5 applied. YES.",
+   "id": "S-20261214-BRENT85CONF",
+   "log_score": -0.597837,
+   "observed_time": "2026-12-19T06:10:00-07:00",
+   "outcome": 1,
+   "p": 0.55,
+   "resolved_at": "2026-12-19",
+   "source_node": "dials/standoff/2026-12-15.json; 12-16; data/prices/BZ_F.csv"
+  },
+  {
+   "brier": 0.01,
+   "criterion": "a US or Israeli strike on Iranian territory Dec 6-19, reported by CENTCOM/IDF or confirmed by two wires",
+   "event_time": "2026-12-19",
+   "evidence": "No CENTCOM/IDF-reported or two-wire-confirmed strike on Iranian territory through the Dec 19 ~13:00 local Gulf News log; the IRGC's 'failed US-Israeli strike on Hengam Island' (Dec 13) is unacknowledged by the US and single-sourced; Trump: decision at the Eisenkot meeting next week; Katz: a joint strike was prepared and blocked at the handover. NO on the criterion as written, with ~18 hours of the window unobserved at run time - a qualifying strike later on Dec 19 is a superseding resolution at the next run.",
+   "id": "S-20261219-STRIKE4",
+   "log_score": -0.105361,
+   "observed_time": "2026-12-19T06:10:00-07:00",
+   "outcome": 0,
+   "p": 0.1,
+   "resolved_at": "2026-12-19",
+   "source_node": "dials/standoff/2026-12-14.json .. 12-19; gulfnews live 2026-12-19"
+  },
+  {
+   "brier": 0.09,
+   "criterion": "UKMTO-numbered or UKMTO-reported hits on merchant vessels in the Hormuz / Gulf of Oman / Fujairah area total <= 3 in the seven days Dec 13-19 (the M2 zone falling to 1-3)",
+   "event_time": "2026-12-17",
+   "evidence": "At least nine in the area inside the window (241, 244, 245, 247, 249, 252, 254, Navig8 Prestige JKB, the Dec 13 inbound tanker), eight in the strait alone per the UKMTO weekly to Dec 16; the count passed 3 on Dec 14. NO.",
+   "id": "S-20261219-M2LOW2",
+   "log_score": -0.356675,
+   "observed_time": "2026-12-19T06:10:00-07:00",
+   "outcome": 0,
+   "p": 0.3,
+   "resolved_at": "2026-12-19",
+   "source_node": "dials/standoff/2026-12-14.json .. 12-19"
+  }
+ ]
+}

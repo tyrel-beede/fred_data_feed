@@ -1,0 +1,36 @@
+{
+ "error": "gather group standoff status ok Dec 14-19 (partial Dec 12); unmeasured this run: Brent Mar-27 (M2) settles for Dec 14 and 15 never published (commoditypriceapi prints only the latest) - the M1-M2 series has a two-day hole; Dated Brent: no Platts/Argus assessment in twelve gather runs (FRED DCOILBRENTEU 83.33 Dec 15 is the EIA Europe spot series, below futures - the Dec 8 101.36 print is not confirmed by any later assessment; O3 carried as 'physical discounted' from secondary Dubai/OSP reads); M3 war-risk: one broker headline (McGill ~7% of hull, Dec 18) - a point, not a series; TD3C week-51 not surfaced; O7 CDS for sovereigns not read; M8 source split (IEA Nov 11.8 vs Kpler regional 9.5 vs JPMorgan 'Gulf exports ~110% of pre-war' via bypass) - zone 10-13 under IEA carried, s-M8 fifth request; UKMTO numbering for the Navig8 Prestige JKB / Diamond Shine hits unresolved (253-26 re-dated by the weekly to the Dec 15 Basra hit); Lilac casualty count 4-7 by source, 'sunk' per UKMTO 250-26 but 'had not foundered' per Ambrey; the Dec 13 'failed US strike on Hengam Island' is an IRGC claim with no US acknowledgement - S-20261219-STRIKE4 resolved NO on the criterion as written with ~18 hours of its window unobserved at run time (a CENTCOM/IDF-reported strike later on Dec 19 would be a superseding resolution at the next run); hormuz.now 'so far' rows revised upward on three consecutive days (16 Dec +4, 17 Dec +1); straits.live holding count AIS-degraded (70 -> 42 -> 34 with a coverage warning); Michigan 1-yr not read; FMS positioning fresh (Dec survey, fielded 4-10 Dec, in dials/flows/2026-12-16.json)",
+ "grade_the_gap": null,
+ "inputs_commit": "881bac80cf5141f9113e38a052f26d6990964625",
+ "kind": "standoff",
+ "mode": "full",
+ "preconditions": "checked before any skill ran: main (881bac8) has dials/tools/materialize.py, dials/tools/post_column.py, dials/state/latest.json, dials/rulings.md; all three SKILL.md texts are the repository-state versions (dials/runs/<RUN_ID>/ x2, dials/column/<RUN_ID>.md)",
+ "repo_commit": "881bac80cf5141f9113e38a052f26d6990964625",
+ "run_at": "2026-12-19T06:10:00-07:00",
+ "run_id": "2026-12-19T0610-standoff",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 1,
+  "task": "dials-weekly"
+ },
+ "skill_version": "standoff-watch SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2026-12-19",
+ "state_prev": {
+  "H2": {
+   "E": 75,
+   "F": 15,
+   "R+": 5,
+   "R-": 5
+  },
+  "H2_exact": {
+   "E": 77.24,
+   "F": 14.486,
+   "R+": 2.756,
+   "R-": 5.518
+  },
+  "run_id": "2026-12-12T0610-standoff"
+ },
+ "status": "partial",
+ "test_materialize": "run after writing; the test's hard-coded migration anchor (dials Brier 0.121, n=12) is outgrown since 2026-11-14 and fails on main independently of this folder (pre-existing; tools are not edited by a scorer run) - the byte-for-byte reproduction check is the one that matters and is reported in the commit message"
+}
