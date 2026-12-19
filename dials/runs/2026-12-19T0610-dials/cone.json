@@ -1,0 +1,143 @@
+{
+ "H2": [
+  98.4,
+  1.5,
+  0.1
+ ],
+ "H2_5_95_B": [
+  0,
+  5
+ ],
+ "H2_A_IQR": [
+  97,
+  99
+ ],
+ "H2_IQR_B": [
+  0.8,
+  2.5
+ ],
+ "H3": [
+  97.1,
+  2.7,
+  0.1
+ ],
+ "H3_5_95_B": [
+  1,
+  9
+ ],
+ "H3_A_IQR": [
+  95,
+  98
+ ],
+ "H3_IQR_B": [
+  1.6,
+  4.6
+ ],
+ "N": 40000,
+ "P_B_conf": 0.134,
+ "P_C_conf": 0.0,
+ "applied": [
+  {
+   "judgment": false,
+   "lr": 2.0,
+   "name": "F-20270128-IG100 FIRED: IG OAS 101 (Dec 14), 103 (Dec 15), 103 (Dec 16) - two consecutive prints >= 100 (ruling f); back to 99 on Dec 17. The C1 'IG crosses 100' event, moderate x2 B; the watch->stress band re-entry is the same member (larger LR once)",
+   "q": 1.0,
+   "target": "B",
+   "tier": "moderate"
+  },
+  {
+   "judgment": false,
+   "lr": 2.0,
+   "name": "F-20261214-ORCL-RPO FIRED: Oracle RPO $638bn from $664bn q/q (vs ~$692bn expected) - 'certain contracts' removed under the BIS remote-access rule, 'most re-contracted'; the C8 commitment-renegotiated reading is the same story; moderate x2 B",
+   "q": 1.0,
+   "target": "B",
+   "tier": "moderate"
+  },
+  {
+   "judgment": false,
+   "lr": 2.0,
+   "name": "F-20261231-TERAWULF FIRED: Raylan/TeraWulf $5.25bn priced Dec 16 at 10.250% / 97.50 OID = ~10.92% all-in (criterion: yield >= 10%); full size, not pulled; broke 97.625/98.375, 99.5 context Dec 17; moderate x2 B",
+   "q": 1.0,
+   "target": "B",
+   "tier": "moderate"
+  },
+  {
+   "judgment": true,
+   "lr": 1.5,
+   "name": "C5 -1: LTA renegotiation chatter - Alibaba, ByteDance and Tencent pushing Samsung and SK hynix to cut multi-year DRAM/NAND LTA volumes and prices (The Information, Dec 17; single source, no supplier confirmation; Micron: no SCAs with China customers, SCAs 19->29); default x1.5 B",
+   "q": 1.0,
+   "target": "B",
+   "tier": "default"
+  },
+  {
+   "judgment": false,
+   "lr": 1.5,
+   "name": "D3 +1: stock-bond correlation over Nov 18-Dec 17 - corr(dSPX, d10y) +0.54 (bonds rallied on equity down days: the hedge working; 10y 4.84 on the Dec 15 equity low); window eligible since ~Nov 13 under ruling a, unscored since; next eligible ~Jan 15; default x1.5 A",
+   "q": 1.0,
+   "target": "A",
+   "tier": "default"
+  }
+ ],
+ "capped": [],
+ "cone_validity": "H2 usable as the rule set's output, indicative as a read: B 1.5 (0.8-2.5) after the first week in which the B-forks fired (three of six resolved YES) - and the median moved less than a point, because the window's non-events (ORCL restraint, MU guide, C7 tracker) and the D3 +1 toward A took back most of the x12. The gap to the price channels is the same finding as last week, now with a dated event line crossed (IG 100 on Dec 15-16) and uncrossed (99 Dec 17). Rule set coherent (drift +2.2). H3 indicative (B 2.7, 1.6-4.6); beyond: scenarios only. The January table (ORCL done; MSFT/META/GOOGL language, the Jan 12-13 coupons, CPI Jan 13, FOMC Jan 27, the C7 tracker, OpenAI/Nscale/PCGATE by Dec 31) is where the width lives",
+ "confirmation": {
+  "B_elements": [
+   "IG115 (0.10)",
+   "hyperscaler deal pulled/<2x (0.08)",
+   "C7 -20% q/q by Jan 28 (0.20)",
+   "MSFT restraint (0.09)",
+   "META restraint (0.09)",
+   "GOOGL TPU cut (0.06)"
+  ],
+  "C_elements": [
+   "30y tail Jan 13 (consecutive with a Dec 22 20y tail is the pair)"
+  ],
+  "P_B_conf_by_2027-01-28": 0.134,
+  "P_C_conf_by_2027-01-28": 0.0,
+  "comonotone_B": 0.1,
+  "gap_note": "state-weight B 1.5 (0.8-2.5) vs P(B confirmed by Jan 28) 0.13: a 12-point gap, narrower than last week's 15 and of the same kind - the state weight carries the December non-event stack (sixteen forks resolving NO in two weeks) with this week's three fires netted against three more non-events; the confirmation set carries January's table, where the new C7 element at 0.20 is the largest single marginal (p|B 0.77). The hand ledger (0.18) sits above layer 2 because it weights the rental-rate trend and the IG print as evidence the forks' independent p's do not",
+  "independence_B": 0.12,
+  "ledger_hand": {
+   "B_confirmed": 0.18,
+   "C_confirmed": 0.04
+  }
+ },
+ "drift_B": 2.2,
+ "flip": false,
+ "flip_cause": null,
+ "flips_this_month": 1,
+ "leverage": {
+  "C5 LTA chatter (judgment)": "H2 B median 1.0 (off) -> 1.5 (on)"
+ },
+ "martingale": "mean end-horizon B 3.7 vs start 1.5 -> +2.2 (coherent)",
+ "nonevents": [
+  {
+   "lr": 4,
+   "name": "F-20261214-ORCL NO (no restraint language: FY27 capex 90-95bn reaffirmed, Q2 pulled forward, Q3/Q4 'lighter' = timing; 'fully funded FY27-30')",
+   "p": 0.09,
+   "target": "B",
+   "tier": "strong",
+   "w_at": 0.008
+  },
+  {
+   "lr": 2,
+   "name": "F-20261217-MU NO (FQ2 guide $68.0bn vs ~$67.4bn consensus - above; no SCA renegotiation; HBM sold out 2027)",
+   "p": 0.2,
+   "target": "B",
+   "tier": "moderate",
+   "w_at": 0.008
+  },
+  {
+   "lr": 4,
+   "name": "F-20261219-C7 NO (Ornn traded index to Dec 13: H100 -13.4% / B200 -12.2% / H200 -14.9% over 30 days - a measured decline short of the -20% q/q line; list trackers up)",
+   "p": 0.15,
+   "target": "B",
+   "tier": "strong",
+   "w_at": 0.008
+  }
+ ],
+ "run_id": "2026-12-19T0610-dials",
+ "s2": 0.0,
+ "s3": 0.0,
+ "state": "A"
+}

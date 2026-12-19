@@ -1,0 +1,553 @@
+{
+ "fetch_rule": "every page reached through a WebSearch result link (unattended session); 2 extended searches and 3 pages fetched by this stage, 0 unreachable; stage-1 pages reused through its export; no memory tool called",
+ "files": [
+  {
+   "as_of": "2026-11-06",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "spec",
+   "path": "dials/FEED.md"
+  },
+  {
+   "as_of": "2026-11-06b",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/config.json"
+  },
+  {
+   "as_of": "2026-11-06",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (rulings a-n read; no memory tool called)",
+   "path": "dials/rulings.md"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (after stage 1)",
+   "path": "dials/state/latest.json"
+  },
+  {
+   "as_of": "2026-12-12",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (prior = layer-1 medians; state.prev A)",
+   "path": "dials/runs/2026-12-12T0610-dials/cone.json"
+  },
+  {
+   "as_of": "2026-12-12",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (fork tiers)",
+   "path": "dials/runs/2026-12-12T0610-dials/spec.json"
+  },
+  {
+   "as_of": "2026-12-12",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/runs/2026-12-12T0610-dials/forecasts.json"
+  },
+  {
+   "as_of": "2026-12-12",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (schema, carried values, prior zones)",
+   "path": "dials/runs/2026-12-12T0610-dials/readings.json"
+  },
+  {
+   "as_of": "2026-12-12",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (base closes)",
+   "path": "dials/runs/2026-12-12T0610-dials/lens.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (stage 1, status partial)",
+   "path": "dials/runs/2026-12-19T0610-standoff/export.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (30 open F- forecasts before this run)",
+   "path": "dials/state/ledger.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (dials Brier 0.097 n=42 before this run)",
+   "path": "dials/state/scoreboard.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/state/register.json"
+  },
+  {
+   "as_of": "2026-12-19T01:40Z",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (all sources ok)",
+   "path": "data/_status_main.json"
+  },
+  {
+   "as_of": "2026-12-09",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (weekly; release Dec 16; tolerance 8)",
+   "path": "dials/_status_P1_ici.json"
+  },
+  {
+   "as_of": "2026-12-09",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (P1: ICI combined/MF/ETF/MMF)",
+   "path": "dials/flows/2026-12-17.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/_status_P2_epfr.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (P2 Flow Show, P4 CFTC Dec 16, P11 TOTCI Dec 9)",
+   "path": "dials/flows/2026-12-19.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/_status_P4_cftc.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (percentiles computed)",
+   "path": "data/cftc/tff_es.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/cftc/tff_ty.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/cftc/tff_nq.json"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (status partial: put/call Dec 11-15 missing)",
+   "path": "dials/_status_P5_sentiment.json"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (P5 AAII/CBOE/VIX; P9 custody, MOF, TIC)",
+   "path": "dials/flows/2026-12-18.json"
+  },
+  {
+   "as_of": "2026-11-30",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (monthly; November published Dec 14)",
+   "path": "dials/_status_P6_margin.json"
+  },
+  {
+   "as_of": "2026-11-30",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (P6)",
+   "path": "dials/flows/2026-12-14.json"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (status partial)",
+   "path": "dials/_status_P8_calendar.json"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/calendar/2026-12-19.json"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (verified calendar)",
+   "path": "dials/calendar/2026-12-18.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/_status_P9_custody.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/WMTSECL1.csv"
+  },
+  {
+   "as_of": "2026-12-09",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (H.8 Dec 18 vintage via TOTCI)",
+   "path": "dials/_status_P11_h8.json"
+  },
+  {
+   "as_of": "2026-12-09",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/TOTCI.csv"
+  },
+  {
+   "as_of": "2026-10-01",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "carried (SLOOS; next January)",
+   "path": "data/fred/DRTSCILM.csv"
+  },
+  {
+   "as_of": "2026-12-15",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (December survey)",
+   "path": "dials/_status_P12_fms.json"
+  },
+  {
+   "as_of": "2026-12-15",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (P12)",
+   "path": "dials/flows/2026-12-16.json"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (Monday group, tolerance 8; status partial - stale copies for AMZN/SPCX/VRT/NBIS/GEV/ANET)",
+   "path": "dials/_status_consensus.json"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/consensus/2026-12-14.json"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (Thursday sweep)",
+   "path": "dials/_status_voices.json"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (N5, N6)",
+   "path": "dials/voices/2026-12-17.json"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/_status_events.json"
+  },
+  {
+   "as_of": "2026-12-13",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/events/2026-12-14.json"
+  },
+  {
+   "as_of": "2026-12-14",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/events/2026-12-15.json"
+  },
+  {
+   "as_of": "2026-12-15",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/events/2026-12-16.json"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/events/2026-12-17.json"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/events/2026-12-18.json"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "dials/events/2026-12-19.json"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (read by stage 1)",
+   "path": "dials/_status_standoff.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (N1; 3 of 7 complete days nonzero)",
+   "path": "data/gdelt/ai_bubble_timelinevol.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (N1; 2 of 7 nonzero)",
+   "path": "data/gdelt/dc_capex_timelinevol.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (N1; 1 of 7 nonzero - flagged)",
+   "path": "data/gdelt/term_premium_timelinevol.json"
+  },
+  {
+   "as_of": "2026-12-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (N1 rotating query)",
+   "path": "data/gdelt/hormuz_timelinevol.json"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/DFII10.csv"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/T5YIFR.csv"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/T5YIE.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/BAMLC0A0CM.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/BAMLH0A0HYM2.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/BAMLH0A2HYB.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/BAMLH0A3HYC.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/DGS10.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/DGS30.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/DGS2.csv"
+  },
+  {
+   "as_of": "2026-12-15",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/DCOILWTICO.csv"
+  },
+  {
+   "as_of": "2026-12-15",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/DCOILBRENTEU.csv"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/DTWEXBGS.csv"
+  },
+  {
+   "as_of": "2026-12-12",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/ICSA.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/SP500.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/VIXCLS.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/OVXCLS.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/BAMLH0A1HYBB.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/BAMLC0A4CBBB.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/MORTGAGE30US.csv"
+  },
+  {
+   "as_of": "2026-12-11",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/NFCI.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/GVZCLS.csv"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/WALCL.csv"
+  },
+  {
+   "as_of": "2026-12-16",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/WTREGEN.csv"
+  },
+  {
+   "as_of": "2026-12-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/RRPONTSYD.csv"
+  },
+  {
+   "as_of": "2026-12-17",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/SOFR.csv"
+  },
+  {
+   "as_of": "2026-12-21",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh",
+   "path": "data/fred/IORB.csv"
+  },
+  {
+   "as_of": "2026-12-17 (IDX_GSPC 2026-12-18)",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "fresh (lens, baskets, divergence, correlations computed)",
+   "path": "data/prices/*.csv (38 files)"
+  },
+  {
+   "as_of": "2026-11-18",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "stale (implied move indicative only)",
+   "path": "data/options/MU_surface.csv"
+  },
+  {
+   "as_of": "2026-11-19",
+   "commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+   "gate": "stale",
+   "path": "data/options/ORCL_surface.csv"
+  }
+ ],
+ "gate": {
+  "carried": [
+   "consensus copies AMZN/SPCX/VRT (Dec 4), NBIS (Nov 23), GEV (Oct 30), ANET (Oct 26)",
+   "SLOOS (Oct)",
+   "D2 term premium (unmeasured)",
+   "options surfaces (Nov 18-19)"
+  ],
+  "fresh": [
+   "P1_ici (Dec 9; release Dec 16)",
+   "P2_epfr (Dec 16)",
+   "P4_cftc (Dec 16)",
+   "P5_sentiment (Dec 17; partial)",
+   "P6_margin (Nov; monthly, published Dec 14)",
+   "P8_calendar (Dec 18; partial)",
+   "P9_custody (Dec 16)",
+   "P11_h8 (Dec 9)",
+   "P12_fms (Dec 15)",
+   "consensus (Dec 11; partial)",
+   "voices (Dec 17)",
+   "events (Dec 18)",
+   "standoff (Dec 18, via stage 1)"
+  ],
+  "missing": [
+   "P3 ETF creations",
+   "P7 retail metrics",
+   "N2 tone",
+   "N7 narratives ledger",
+   "B5 breadth (FactSet)"
+  ]
+ },
+ "pages": [
+  {
+   "as_of": "2026-12-18",
+   "gate": "fetched (MU FQ2 guide ~$68bn, -7.15% after hours; Wells Fargo to Equal Weight; 80% of FY27 shipments locked, 29 SCAs)",
+   "how": "WebSearch extended -> result link",
+   "url": "https://456xresearch.substack.com/p/micron-buys-back-19b-fq1-revenue"
+  },
+  {
+   "as_of": "2026-12-18",
+   "gate": "fetched (MU FQ2 guide $68bn vs $67.4bn consensus; EPS 43.50 vs 42.21; -9% midday Dec 18; $36bn buyback add)",
+   "how": "WebSearch extended -> result link",
+   "url": "https://www.aol.com/articles/needed-much-bigger-number-much-165603000.html"
+  },
+  {
+   "as_of": "2026-12-14",
+   "gate": "fetched (C7: Ornn traded index to Dec 13 - H100 $2.85 -13.4% 30d, B200 $8.53 -12.2%, H200 $5.73 -14.9%, A100 -11.5%, B300 +1.8%; Silicon Data list B200 $7.55 +9.9% since Nov 15; FastGPU cheapest B200 +33% since Sep 27; multi-year leases -30-40% per The Information, unverified; Polymarket B200 forward $7.68 Dec 2027)",
+   "how": "WebSearch extended -> result link",
+   "url": "https://www.beri.net/article/gpu-rental-prices-december-2026-ornn-b200-h100-down-12-percent-silicon-data-list-prices-up-neocloud-reservation-repricing-checklist"
+  },
+  {
+   "as_of": "2026-12-19",
+   "gate": "FedWatch Dec 17 (85% Jan hike), Oracle FQ2/CDS note, SpaceX notes piece, Kalshi relay, Qatar LNG satellite report, Gulf News live Dec 19",
+   "how": "see dials/runs/2026-12-19T0610-standoff/inputs.json",
+   "url": "(stage 1 pages reused via the standoff export)"
+  }
+ ]
+}

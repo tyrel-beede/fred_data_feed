@@ -1,0 +1,40 @@
+{
+ "error": "carried or unmeasured this run: D2 term premium unmeasured; D1 no coupon auction in the window (20y Dec 22 next; data/treasury/auctions_results.csv ends 2025-11-25); P9 dealer inventories unmeasured (data/nyfed/pd_positions.csv ends 2013); B5 forward P/E and the FactSet 493 not read; N2 tone and N7 narratives ledger not computed; P3, P7 not gathered; options chains stale at Nov 19 (no fresh implied move for ORCL Dec 14 or MU Dec 17 - the Nov 2 / Nov 19 event-only decompositions are indicative only: ORCL E|move| ~12.9%, MU ~4.5%); N1 term-premium series 1 nonzero day of 7, AI-bubble 3 of 7 (gap days; z on sparse data flagged); US IG new-issue daily tally absent (twenty-third gather run; weekly $7bn from CAM/Shelton); H.8 Table 2 aggregates for Dec 18 not read (TOTCI via FRED is the series); P5 CBOE put/call for Dec 11-15 unreachable (Dec 16 1.04 total / 0.69 equity read); ICI MMF week to Dec 16 not out at gather time; FRED Dec 18 prints (DGS/DFII/OAS) not yet in the file (tape: 10y 4.98, 2y 4.81 per the Friday close); the equity price files end Dec 17 except the S&P (7,301.33 Dec 18) - lens spreads are as of Dec 17; margin debt Aug level not in hand (the -5% 3m member unverified); consensus copies stale for AMZN/SPCX (Dec 4), VRT (Dec 4), NBIS (Nov 23), GEV (Oct 30), ANET (Oct 26); P6 margin fresh (Nov); P12 FMS fresh (Dec); one page-fetch set reused from stage 1 plus three pages fetched here (Micron consensus x2, the Ornn/Silicon Data C7 tracker relay)",
+ "inputs_commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2 (after stage 1: 349f77e)",
+ "kind": "dials",
+ "mode": "full",
+ "repo_commit": "349f77e5cbaa372c64cc95034b5e6d19f81bd7d2",
+ "run_at": "2026-12-19T06:10:00-07:00",
+ "run_id": "2026-12-19T0610-dials",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 2,
+  "task": "dials-weekly"
+ },
+ "skill_version": "macro-dials SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2026-12-19",
+ "standoff_stage": {
+  "carried": "this run's export used, labeled partial (FEED 4): H2 R+0/R-5/F15/E80 (exact 1.9/3.8/14.9/79.4) after an M9 x1.5; floor 85-100 after a confirmed round trip through <85 (both O1 transitions applied, net zero); supply; fuse strained (priced; Oracle beat, CDS 400->374) - the fuse was scored here Nov 21 and is not re-applied",
+  "run_id": "2026-12-19T0610-standoff",
+  "status": "partial"
+ },
+ "state_prev": {
+  "H2": [
+   99.0,
+   0.8,
+   0.2
+  ],
+  "H3": [
+   98.2,
+   1.5,
+   0.2
+  ],
+  "label": "A",
+  "run_id": "2026-12-12T0610-dials",
+  "s2": 0.0,
+  "s3": 0.0
+ },
+ "status": "partial",
+ "test_note": "dials/tools/test_materialize.py: state/ rebuilt byte-for-byte and no logged-vs-recomputed Brier mismatch (FEED 8 invariants pass); its hard-coded migration assertion 'dials Brier 0.121, n=12' fails by construction since n=24+ - pre-existing on main, a test bug not a folder fault; tools are not edited by a scheduled run"
+}

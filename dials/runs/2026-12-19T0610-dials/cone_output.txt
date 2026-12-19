@@ -1,0 +1,52 @@
+cone.py — 2026-12-19T06:10:00-07:00  (N=40000, rho=0.5)
+
+Layer 1 — weights under LR-tier noise: median (IQR) [5–95]
+H2                            A  98 (97–99) [95–100]  B   1 (1–3) [0–5]  C   0 (0–0) [0–0]  
+H3                            A  97 (95–98) [90–99]  B   3 (2–5) [1–9]  C   0 (0–0) [0–0]  
+  leverage of 'C5 -1: LTA renegotiation chatter - Alibaba, ByteDance and Tencent pushing Samsung and SK hynix to cut multi-year DRAM/NAND LTA volumes and prices (The Information, Dec 17; single source, no supplier confirmation; Micron: no SCAs with China customers, SCAs 19->29); default x1.5 B' on H2 B median: 1.0 (off) → 1.5 (on)
+  non-event 'F-20261214-ORCL NO (no restraint language: FY27 capex 90-95bn reaffirmed, Q2 pulled forward, Q3/Q4 'lighter' = timing; 'fully funded FY27-30')': computed LR on B odds = 0.71
+  non-event 'F-20261217-MU NO (FQ2 guide $68.0bn vs ~$67.4bn consensus - above; no SCA renegotiation; HBM sold out 2027)': computed LR on B odds = 0.75
+  non-event 'F-20261219-C7 NO (Ornn traded index to Dec 13: H100 -13.4% / B200 -12.2% / H200 -14.9% over 30 days - a measured decline short of the -20% q/q line; list trackers up)': computed LR on B odds = 0.49
+
+State (numeric): P(B_H2 >= 20) = 0.00  P(B_H3 >= 30) = 0.00  → A  (A below 0.25 on both; B-LEANING at 0.75 on H2; else TRANSITION)
+
+Layer 2 — forward simulation of the fork table and hazards from the H2 median (coherent updates)
+end of horizon                A 100 (99–100) [78–100]  B   0 (0–0) [0–22]  C   0 (0–0) [0–1]  
+martingale check: mean end-horizon B 3.7 vs start 1.5 → drift +2.2 pts (coherent)
+P(B confirmed by horizon) = 0.13  [independence 0.12 · comonotone 0.10; 6 elements]  ledger 0.18  state-weight B 1
+P(C confirmed by horizon) = 0.00  [independence 0.00 · comonotone 0.00; 1 elements]  ledger 0.04
+  given branch A (98% of paths): end median A 100 / B 0 / C 0
+  given branch B (1% of paths): end median A 68 / B 32 / C 0
+  given branch C (0% of paths): end median A 99 / B 0 / C 0
+
+Per-item conditional probabilities and non-firing LRs (for the next run's non-event updates):
+  F-20261222-20YR                                p 0.30  LR 2.00→C  p|C 0.60  p|rest 0.30  non-fire 0.57
+  F-20261231-OPENAI                              p 0.40  LR 2.00→B  p|B 0.79  p|rest 0.39  non-fire 0.35
+  F-20261231-PCGATE                              p 0.10  LR 4.00→B  p|B 0.38  p|rest 0.10  non-fire 0.68
+  F-20261231-LTA                                 p 0.25  LR 2.00→B  p|B 0.49  p|rest 0.25  non-fire 0.67
+  F-20270128-NSCALE                              p 0.30  LR 2.00→B  p|B 0.59  p|rest 0.30  non-fire 0.58
+  F-20270112-10YR                                p 0.25  LR 2.00→C  p|C 0.50  p|rest 0.25  non-fire 0.67
+  F-20270113-30YR                                p 0.30  LR 2.00→C  p|C 0.60  p|rest 0.30  non-fire 0.57
+  F-20270113-CPI                                 p 0.10  LR 1.50→B  p|B 0.15  p|rest 0.10  non-fire 0.94
+  F-20270128-FOMC                                p 0.05  LR 2.00→B  p|B 0.10  p|rest 0.05  non-fire 0.95
+  F-20270128-IG115                               p 0.10  LR 2.00→B  p|B 0.20  p|rest 0.10  non-fire 0.89
+  F-20270128-REAL3                               p 0.10  LR 4.00→B  p|B 0.38  p|rest 0.10  non-fire 0.68
+  F-20270128-HORMUZ                              p 0.04  LR 2.00→A  p|A 0.04  p|rest 0.02  non-fire 0.98
+  F-20270128-OILE                                p 0.18  LR 2.00→B  p|B 0.35  p|rest 0.18  non-fire 0.78
+  F-20270128-HYPDEAL                             p 0.08  LR 4.00→B  p|B 0.31  p|rest 0.08  non-fire 0.75
+  F-20270128-CRWV                                p 0.08  LR 4.00→B  p|B 0.31  p|rest 0.08  non-fire 0.75
+  F-20270128-C7                                  p 0.20  LR 4.00→B  p|B 0.77  p|rest 0.19  non-fire 0.29
+  F-20270128-MSFT                                p 0.09  LR 4.00→B  p|B 0.34  p|rest 0.09  non-fire 0.72
+  F-20270128-META                                p 0.09  LR 4.00→B  p|B 0.34  p|rest 0.09  non-fire 0.72
+  F-20270128-GOOGL-TPU                           p 0.06  LR 4.00→B  p|B 0.23  p|rest 0.06  non-fire 0.82
+  neocloud / AI-credit event other than CoreWeav p 0.08  LR 4.00→B  p|B 0.31  p|rest 0.08  non-fire 0.75
+  frontier-lab round down-priced or delayed furt p 0.08  LR 2.00→B  p|B 0.16  p|rest 0.08  non-fire 0.91
+  Nvidia: SEC/DOJ enforcement action, restatemen p 0.10  LR 2.00→B  p|B 0.20  p|rest 0.10  non-fire 0.89
+  hyperscaler SPV / lease-accounting / AI-financ p 0.15  LR 1.50→B  p|B 0.22  p|rest 0.15  non-fire 0.91
+  sovereign stress (Belgium >4%, JGB 30y 3.95 af p 0.15  LR 1.50→C  p|C 0.22  p|rest 0.15  non-fire 0.91
+  basis-trade unwind (TY leveraged-fund net shor p 0.05  LR 2.00→C  p|C 0.10  p|rest 0.05  non-fire 0.95
+  Fed-independence shock                         p 0.06  LR 2.00→C  p|C 0.12  p|rest 0.06  non-fire 0.94
+  oil +20% in a month (standoff E at 80; the Eis p 0.08  LR 2.00→B  p|B 0.16  p|rest 0.08  non-fire 0.91
+  oil -20% in a month (settlement or the surplus p 0.06  LR 2.00→A  p|A 0.06  p|rest 0.03  non-fire 0.97
+
+Log line: {"H2": [98.4, 1.5, 0.1], "H2_IQR_B": [0.8, 2.5], "H3": [97.1, 2.7, 0.1], "H3_IQR_B": [1.6, 4.6], "P_B_conf": 0.134, "P_C_conf": 0.0, "drift_B": 2.2, "state": "A", "s2": 0.0, "s3": 0.0}
