@@ -1,0 +1,148 @@
+{
+ "group": "events",
+ "run_at": "2026-12-21T05:10:00-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended), gate Sat 19 Dec 12:10Z - Mon 21 Dec 12:10Z, late window to 17 Dec. A weekend: no primary market, no Treasury coupon auction, no hyperscaler disclosure. IN-GATE HITS: none. LATE-WINDOW HIT (1, late:true, low confidence): 17-18 Dec - SharonAI Holdings (SHAZ, Australian neocloud) 8-K 18 Dec (agreement 17 Dec): up to $400m three-year senior secured GPU-backed facility from Brookfield at 12.67% fixed (Facility A $150m / B $250m, 2.46% undrawn fee) to fund an 8,000-GPU B300 cluster in Sydney - 272bp above its October $356m Goldman-led GPU facility at 9.95%; filed as candidate_dial repriced-round because it is a neocloud compute financing repriced sharply higher within ~2 months, but it is DEBT not an equity round, a micro-cap outside the principal neocloud list, and no source calls it a trend (Converge Digest 18 Dec; Debtserious Weekender 20 Dec relays it as 'the closest item to AI-related repricing'). NO HARD EVENT: no pulled hyperscaler deal (weekend; ZeroHedge/BofA AI-debt tracker 20 Dec: $658bn AI debt YTD, no IG AI bond since Meta 3 Nov, TeraWulf $5.25bn at 10.25%/+619bp priced 16 Dec - nothing pulled; Edward Lane 20 Dec and PWA weekend roundup 20 Dec list no pulled deal; 9fin/creditflow/Octus returned only year-end wraps and the recorded 16 Dec HY close), no principal capex cut (no MSFT/GOOGL/META/AMZN/ORCL guidance change 19-21 Dec; weekend wraps carry only the recorded Nscale Monarch pause and 'more than $30bn' financing need), no auction tail (no Treasury auction Sat/Sun; Mon 21 Dec is 13w/26w bills only; 20y reopening Tue 22 Dec, 52w/6w bills Tue, 2y FRN and 5y TIPS reopenings Wed 23 Dec per crowdfundedwealth schedule). CHECKS: Ares Strategic Income Fund Q4 tender (SC TO-I filed 19 Nov, 5.0% cap ~18.67m shares, expired 18 Dec 16:00 ET) - still no result amendment or press by gate close (only the Q2 exhibit showing 34.7% accepted at 31 May valuation date and the Q3 AltsWire/SQX items surfaced); Goldman Private Credit Q4 expires 22 Dec, Blue Owl OCIC 31 Dec - pending. Debtserious Weekender (20 Dec) relays Reuters 16 Dec: BlackRock HLEND Q4 redemption requests 9.4% vs 11.4% prior quarter, still above the 5% cap - a proration, but dated 16 Dec (outside the 17 Dec late window) and the prior file's 16-18 Dec checks already covered BCRED ~9%/~55% filled - discarded as pre-window, flagged for the orchestrator. No repriced lab round: OpenAI $20bn-at-$1.25tn struggle is FT 1 Dec (round cut from $30bn/$1.4tn on 30 Oct) - recorded/pre-window; Nscale Monarch relays (mgrid 20 Dec, Latitude Media) add nothing dated 19-20 Dec beyond 'financing to complete Q1 2027'. Memory LTA: vlsi.kr Daily Silicon 19 Dec (data to 18 Dec close) - The Information 17 Dec Alibaba/ByteDance/Tencent volume-and-price cut request unconfirmed by Samsung/SK hynix; SK hynix CEO Kwak 17 Dec 'contract prices holding'; Micron FQ1 $63.6bn, FQ2 guide $68bn +/-1.5bn, 2027 HBM sold out with price and volume fixed, MU -6.2% to $806.37 on 18 Dec - no new renegotiation 19-21 Dec. GW deferrals: no new principal campus deferral; Green Chile/Project Jupiter slip (18 Dec) already filed; mgrid 20 Dec Monarch piece is a relay. SOVEREIGN: Monday 21 Dec Asia open orderly - 10y JGB 2.705% +1.5bp (SquawkNews 06:03Z), USD/JPY 161.65 early Asia after ~161.8 (Tradingpedia 21 Dec; Rabobank: MoF intervention 'may have little lasting impact', nervousness in thin holiday conditions), 'Fed rate-rise bets keep yen weak' (DJ Market Talk 08:42Z), CME FedWatch ~85% for a January hike; no intervention, no disorderly move - not a stress hit. Europe: no Monday-open print surfaced (MarketScreener links resolved to 30 Nov and 20 Oct articles); Debtserious 19 Dec Bloomberg item: BoJ 1.50% 31-year high, BoE held 4.00% with February hike expected - no gilt/OAT stress described; no weekend France/UK/Japan budget headline surfaced. US week of 14-18 Dec per weekend wraps: 10y 4.98% (+10bp w/w, near highest since 2007), 2y 4.82%, 30y 5.37%; BBB spreads one-year high 16 Dec then eased; CCC-BBB gap 12.29pt 17 Dec; mortgage 7.15%. Credit-stress context (Debtserious, all pre-window Bloomberg items): LMM defaults 6.6% Nov from 5.8%; ~$100bn HY trading distressed; US LBO pipeline -30% since Sep, Europe -50%. Unreachable: Au79 19 Dec 'Traditional Markets' substack (client_error), SquawkNews 21 Dec LiveCast brief (client_error), investingLive Asia-Pacific wrap (server error).",
+ "gate": {
+  "since": "2026-12-19T05:10:00-07:00",
+  "last_as_of": "2026-12-18",
+  "tolerance_days": 2,
+  "note": "New = Sat 19 Dec ~12:10Z through Mon 21 Dec ~12:10Z (weekend). No in-gate hit. tolerance_days 2 -> late window back to 17 Dec: one unfiled 17-18 Dec item kept once with late:true (SharonAI/Brookfield $400m GPU loan at 12.67% vs 9.95% in October, 8-K 18 Dec) at low confidence. BlackRock HLEND 9.4% Q4 requests (Reuters 16 Dec) is one day outside the late window - discarded and flagged. Monday 21 Dec Asia open for JGB/yen recorded in sources (orderly, not a hit). No placeholders."
+ },
+ "discarded": [
+  "BlackRock HLEND Q4 redemption requests 9.4% (vs 11.4% prior quarter), above the 5% quarterly cap; Blackstone and Morgan Stanley BDC requests also slowed - Reuters 16 Dec via Debtserious Weekender 20 Dec - dated 16 Dec, one day outside the 17 Dec late window; a proration under a disclosed cap, not a new gate; flagged for the orchestrator",
+  "mgrid.org 20 Dec 'Nscale pauses work on Monarch (2 GW on-site gas and batteries)' - relay of the 9-16 Dec pause coverage; only new-sounding fact is 'financing to complete in Q1 2027' which is already recorded; FT sale report/LinkedIn denial and Reuters Ionic Digital talks undated 'this month'",
+  "Latitude Media 'Nscale is pausing its neocloud bid', Yahoo 'Nscale pauses Anthropic data center build', Kalkine, TIKR 'No more Jensen put', TechCrunch 10 Dec, Fool 10 Dec, cryptobriefing, emergent.sh - all 10-16 Dec Monarch coverage, recorded",
+  "OpenAI $20bn round at $1.25tn 'struggles to close' (FT 1 Dec; cut from $30bn/$1.4tn on 30 Oct; first close ~$11bn early Nov; IPO to 1H27) via TFN 1 Dec, tech-insider 31 Oct, pollar, aiweekly, goremy, explainx - pre-window and recorded",
+  "ZeroHedge/BofA AI debt tracker 20 Dec (repost via ifttt.itbehere; BofA data as of 17 Dec): $658bn AI debt, Oracle 10y spread 145bp (Feb) -> 310bp (Nov), Meta 90 -> 160bp, TeraWulf 10.25%/+619bp, no IG AI bond since Meta 3 Nov; 'pulled, pushed, repriced or puked' timeline is an unreadable image - secondary summary, no new pulled deal",
+  "Edward Lane 'Stock Market Report for December 20, 2026' - week 14-18 Dec recap (10y 4.98% +10bp, 2y 4.82%, BBB one-year wide 16 Dec, CCC-BBB 12.29pt 17 Dec, Micron -6%); no pulled deal, gate, capex cut or tail",
+  "PWA 'Weekend Roundup' Sun 20 Dec - week recap (10y 4.98%, 30y 5.37%, 2y 4.82%, mortgage 7.15%); the paused campus 'needs more than $30bn, financing early 2027' is Nscale Monarch, recorded",
+  "Debtserious Weekender 19 Dec (published 20 Dec) other items: LMM defaults 6.6% Nov (Bloomberg 14 Dec), ~$100bn HY distressed / 2027 default forecasts 3.5% HY, 6% loans (Bloomberg 15 Dec), BSL pricing/docs tightening (16 Dec), US LBO pipeline -30% since Sep, Europe -50% (17 Dec), BoJ 1.50% / BoE held 4.00% (19 Dec), Japanese banks cautious on data center loans - context, no event",
+  "vlsi.kr Daily Silicon 19 Dec (data to 18 Dec): China big-tech LTA cut request (The Information 17 Dec, filed 18 Dec), SK hynix 'contract prices holding' (Kwak 17 Dec), Micron FQ1/FQ2 numbers - no new renegotiation; Tom's Hardware, mezha, The Inference, rivistaai relays of the same 17 Dec report",
+  "Ares Strategic Income Fund SC TO-I/A exhibit tm2615016d4 (34.7% accepted, valuation date 31 May 2026 - Q2) and SC TO-I/A tm2625856 (Q3), AltsWire Q3 $515m / Q2 cap, SQX Alts Q3 38% filled - old quarters; Q4 result not yet filed",
+  "Blue Owl OCIC Q2 18.8% requested / 26.6% filled and OTIC 38.1% / 13.1% (universalassetowners 20 Aug), OCIC Q3 29.8% paid (crowdfundedwealth), sekond.co liquidity roundup, AltsWire JPMorgan Q3 note, TradingView OCIC tender announcement - pre-window",
+  "9fin South East Water pulled (14 Dec, filed), 9fin Xmas Spread, Octus 2026 year-end wrap and LevFin weeklies (Oct-Nov), creditflow HY CLOSE posts (older weeks), Bloomberg 17 Dec 'long winter may be ending' newsletter (refused host), Bloomberg Oct 2025 shipping pull, CoStar Pretium (Apr 2025), menafn 'Government bond auction cancelled' (undated, non-G7), NABARD withdrawal (2023), Gulf News 2022 - not in gate",
+  "Capex: FutureSearch, letsdatascience MSFT $170bn (28 Oct, recorded), BofA FMS 56% relays (cryptobriefing, chipdispatch, mlq, Yahoo), cxotoday 'chip shortage to glut' research, Luminix Q3, heynatively, Dave Friedman, dev.to, greyswansignals, yieldtheory, valueaddvc, Morningstar 2027 slowdown, deepedgeresearch 'data-centre pauses' - trackers, surveys, opinion; no principal guidance change",
+  "GW: michaelmyrick substack 11 Dec, avanzaenergy '80 GW' Congress piece, nowbuildsnext, Yahoo 'AI stocks hammered' (undated), TokenPost Meta 2.1 GW (recorded 16 Dec), alicantetechvibes Oct PDF, aixenergy 537/120 GW, datacenterindex 48 projects/11.3 GW paused, fourweekmba/theneuralfeed 62% local fights, SemiAnalysis, programs.com tracker, dcmap policy tracker, Auburndale FL one-year moratorium consideration (local, no MW), DCF Signal 7-11 Dec press release - periodic/aggregate, nothing new 19-21 Dec",
+  "AI funding trackers (agenccy $3.14bn/101 rounds, everyneo, rclabs, doomers 4 Dec, superpowerdaily, thecodew 9 Dec), Wikipedia pages - no down round or repricing in gate",
+  "Treasury: thestreet 10 Dec, helious, saferate, thevaultreport, finansignal, insiderfinance, TokenPost/globaleye 30y tail (10 Dec, pre-window), Treasury tentative schedule PDFs (refused host) - no auction in gate",
+  "Sovereign: Clock of the Continents 15 Dec, BNP Fixed Income Focus Dec, capitalregime substack, Globe and Mail, sovereignglobal.in, rickmcelderry, FXStreet 2025 videos / 14 Dec central-bank preview, ECB FSR 2024, Admiral Markets bond vigilantes, Yahoo 'UK gilts set for boost as supply falls' (undated), whistlebuzz/CNBC France budget 9 Dec, MarketScreener 30 Nov (S&P France outlook negative) and 20 Oct (OAT-Bund 144bp) articles, ideal-investisseur 129.6bp as of 15 Dec, finscans 17-18 Dec USD/JPY pieces, iux24 18 Dec, investing.com 17 Dec BoJ hike - pre-window or periodic"
+ ],
+ "sources": [
+  {
+   "query": "1. bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "9fin South East Water (14 Dec, filed), Bloomberg 17 Dec newsletter 'bond market's long winter may be ending' (refused host, pre-window), Bloomberg Oct 2025 shipping pull, CoStar Pretium (Apr 2025), SoftBank/OpenAI bond blog, 9fin Xmas Spread, YouTube, Edward Jones recap, crowdfundedwealth auction schedule. Nothing pulled in gate (weekend)."
+  },
+  {
+   "query": "1b. bond offering pulled OR postponed OR withdrawn 'December 19' OR 'December 20' OR 'December 21' 2026 market conditions (extended) + 9fin OR creditflow OR Octus high yield leveraged loan market week December 21 2026 pulled OR postponed OR year-end (extended) + Reuters weekend December 20 2026 bonds OR private credit OR data center OR AI financing (extended)",
+   "result": "no hit",
+   "note": "Edward Lane 20 Dec (fetched: week 14-18 Dec recap, no pulled deal; 10y 4.98% +10bp, 2y 4.82%, BBB one-year wide 16 Dec eased, CCC-BBB 12.29pt 17 Dec; week ahead PCE 23 Dec, early close 24 Dec, ~85% Jan hike odds). Au79 19 Dec Traditional Markets (client_error) and Au79 weekly (not fetched). SquawkNews 21 Dec LiveCast (client_error). Debtserious Weekender 19 Dec, published 20 Dec (fetched: no pulled/postponed deal; HLEND 9.4% Reuters 16 Dec; Sharon AI 12.67% vs 9.95%; LMM defaults 6.6%; $100bn HY distressed; LBO pipeline US -30%/Europe -50%; BoJ 1.50%, BoE 4.00%). PWA weekend roundup 20 Dec (fetched: no pulled deal; 10y 4.98%, 30y 5.37%, 2y 4.82%, mortgage 7.15%). ZeroHedge/BofA AI debt tracker 20 Dec repost (fetched: $658bn, no IG AI bond since Meta 3 Nov, TeraWulf 10.25%/+619bp; casualty timeline is an image). Octus year-end wrap and weeklies (Oct-Nov), creditflow HY CLOSE older posts, menafn cancelled auction (undated, non-G7), NABARD 2023, marketscreener issuers-delay piece (undated) - not in gate."
+  },
+  {
+   "query": "2. fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "Botminds/Aspen/fundraisingdatarooms/clarkst explainers, SEC 497 (prior run), Admiral Markets 9 Dec (recorded), crowdfundedwealth Q4 calendar, wisevoter BCRED 5 Dec, Statista. No new gate dated 19-21 Dec."
+  },
+  {
+   "query": "2b. Ares Strategic Income Fund tender offer results December 2026 repurchase requests prorated (extended) + 'Ares Strategic Income Fund' SC TO-I/A December 2026 tender expired December 18 shares tendered accepted (extended) + Goldman Sachs Private Credit Corp OR 'Blue Owl Credit Income' tender offer December 2026 repurchase requests exceed cap (extended)",
+   "result": "no hit (Ares Q4 result still not filed; Goldman 22 Dec, Blue Owl 31 Dec pending)",
+   "note": "Ares SC TO-I tm2630003 (fetched: filed 19 Nov, expires 18 Dec 16:00 ET, cap 5.0% ~18,674,986 shares, no result, final-amendment box unchecked). Ares SC TO-I/A exhibit tm2615016d4 (fetched: 34.7% of tendered shares accepted, valuation date 31 May 2026 - the Q2 result, old). Other Ares results are Q1-Q3 filings and AltsWire/SQX/TalkMarkets Q2-Q3 items. Blue Owl: universalassetowners 20 Aug (fetched: OCIC Q2 18.8% requested / 26.6% filled, OTIC 38.1% / 13.1%, both 5% caps; Treasury buyback cap doubled to $4bn 9 Sep - 4 Nov), crowdfundedwealth OCIC Q3 29.8%, TradingView OCIC tender announcement, sekond.co roundup, AltsWire JPMorgan Q3 note, OCIC SC TO exhibits - pre-window. Debtserious relays Reuters 16 Dec HLEND 9.4% requests vs 11.4% (above 5% cap) - outside late window, discarded and flagged."
+  },
+  {
+   "query": "3. capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "FutureSearch, letsdatascience MSFT $170bn (28 Oct, recorded), BofA FMS 56% relays (cryptobriefing, chipdispatch, mlq), MGM 10-Q exhibit (irrelevant), cxotoday research-cuts piece, Luminix Q3, heynatively, Dave Friedman substack. No principal capex guidance change in gate."
+  },
+  {
+   "query": "3b. hyperscaler capex guidance cut OR pause OR delay Microsoft OR Meta OR Amazon OR Google OR Oracle weekend December 20 2026 (extended)",
+   "result": "no hit",
+   "note": "dev.to comparison, Yahoo FMS relay, Morningstar 2027 slowdown, greyswansignals/yieldtheory/valueaddvc capex trackers ($720-740bn 2026 guidance; MSFT trimmed to $170bn - recorded), Luminix, deepedgeresearch 'data-centre pauses' substack. No hyperscaler changed guidance 19-21 Dec (weekend); weekend wraps (Edward Lane, PWA, Debtserious) carry no capex cut."
+  },
+  {
+   "query": "4. funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Wikipedia pages (AMI Labs, Physical Intelligence, Isomorphic), funding trackers (agenccy $3.14bn/101 rounds Dec, everyneo, rclabs, doomers 4 Dec, superpowerdaily, thecodew 9 Dec). No down round or repricing in gate."
+  },
+  {
+   "query": "4b. neocloud OR AI startup down round OR valuation cut OR repriced round December 19 2026 OR December 20 2026 xAI OpenAI Anthropic CoreWeave Nebius Lambda Crusoe Nscale (extended) + OpenAI OR xAI OR Anthropic funding round valuation report December 20 2026 OR December 19 2026 (extended) + Sharon AI Brookfield GPU-backed loan 12.67% December 2026 (extended) + Nscale pausing neocloud bid Latitude Media December 2026 (extended)",
+   "result": "HIT - late window, filed as item (low confidence)",
+   "note": "Converge Digest 18 Dec 15:02Z (fetched): SharonAI (SHAZ) 8-K 18 Dec, agreement executed 17 Dec - up to $400m three-year senior secured GPU-backed facility from Brookfield at 12.67% fixed (Facility A $150m / B $250m, 2.46% undrawn commitment fee), funding an 8,000-GPU B300 cluster in Sydney; October 2026 facility was $356m at 9.95% with Goldman Sachs and others - 272bp higher; article says two deals do not establish a trend. Also TNW, Kalkine, nodiligence 'Day 92', SEC 8-K ex99-1 (not fetched). OpenAI round: TFN 1 Dec (fetched: FT - target cut from $30bn/>=$1.4tn in Sep to up to $20bn at $1.25tn, ~$15bn reported by CNBC 12 Nov, 'lots of arm-twisting', IPO to 1H27); tech-insider 31 Oct (fetched: FT 30 Oct cut, Bloomberg 6 Nov $11bn first close); pollar timeline (fetched: all source pieces dated 1 Dec) - pre-window, recorded. Nscale: Latitude Media 'pausing its neocloud bid', Yahoo, Kalkine, TIKR, mgrid 20 Dec (fetched: nothing dated 19-20 Dec; financing to complete Q1 2027; FT sale report denied on LinkedIn; Reuters Ionic Digital talks, undated 'this month') - relays. TMT Analyst 'buying the neocloud dip', TIKR/Yahoo Noble $1.2tn->$700bn forecast (7 Dec), Wikipedia - not hits."
+  },
+  {
+   "query": "5. LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "AppleInsider/TrendForce/SammyFans Samsung-Apple LTA (17-18 Nov), Edaily Aug issue focus, vlsi.kr CXMT explainer and China big-tech LTA cut (17 Dec, filed 18 Dec), explainx Samsung sold out to 2029 (Nov), Wikipedia LTA/LFA noise. No new renegotiation 19-21 Dec."
+  },
+  {
+   "query": "5b. Samsung OR 'SK hynix' OR Micron memory contract renegotiation OR long-term agreement hyperscaler OR Alibaba OR ByteDance December 19 2026 OR December 20 2026 (extended)",
+   "result": "no hit (no Samsung/SK hynix response; 17 Dec item already filed)",
+   "note": "vlsi.kr Daily Silicon 19 Dec 20:50 KST (fetched; data through 18 Dec US close): The Information 17 Dec - Alibaba/Tencent targeting SK hynix contracts, ByteDance its Samsung contract, volumes and some prices, no figures, unconfirmed by either supplier; SK hynix Oct: LTAs with 14 customers covering >50% of 2027-28 capacity with deposits; CEO Kwak 17 Dec 'contract prices holding, unlike spot'; Micron FQ1 revenue $63.6bn (+366% y/y), adj EPS $39.93, GM 87%, FQ2 guide $68bn +/-$1.5bn (~6.9% q/q vs 17.3%), 2027 HBM sold out with prices and volumes fixed, Mehrotra cites export-control licensing, data-center regulation/financing and consumer weakness (more NAND than DRAM), MU -6.2% to $806.37 on 18 Dec after +7.24% to $859.81. Tom's Hardware, mezha, The Inference, rivistaai - relays of the 17 Dec report. SK hynix F-1/A, 6-K, DRS/A filings - not fetched (listing documents, not a renegotiation)."
+  },
+  {
+   "query": "6. gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "Substack digests (michaelmyrick 11 Dec, avanzaenergy 80 GW Congress piece, nowbuildsnext), Yahoo 'AI stocks hammered' (undated), TokenPost Meta 2.1 GW (recorded 16 Dec), alicantetechvibes Oct PDF, aixenergy 537/120 GW count, Hyperion wiki, theaiconsultingnetwork 'half delayed'. Nothing new in gate."
+  },
+  {
+   "query": "6b. data center project paused OR cancelled OR delayed gigawatt Meta Hyperion OR Project Jupiter OR Nscale Monarch OR Amazon Hermiston December 19 OR December 20 2026 (extended) + DCF Signal data center weekend December 19 2026 OR December 20 2026 delay OR pause OR cancelled (extended) + Data Center Dynamics news December 20 2026 campus delayed OR paused OR scrapped gigawatt (extended)",
+   "result": "no hit",
+   "note": "All Nscale Monarch results are 10-16 Dec coverage (Fool 10 Dec, TechCrunch 10 Dec, cryptobriefing, emergent.sh, thebayareabrief) plus mgrid 20 Dec (fetched: relay, nothing dated 19-20 Dec; '2 GW on-site gas and batteries'; financing Q1 2027). Nscale S-1/DRS filings (Sep). DCF Signal 7-11 Dec press release (prior week; the 14-18 Dec edition was fetched last run), DCF home, dcmap policy tracker, SemiAnalysis, programs.com tracker, Yahoo Auburndale FL commission considering a one-year pause on new data centers (local moratorium, no MW, undated), datacenterindex 48 projects / 11.3 GW paused-or-cancelled aggregate, fourweekmba/theneuralfeed '62% local fights', Slicast 11 Dec, Axios Future of Energy (not fetched). No principal campus deferral 19-21 Dec; no new Green Chile/Project Jupiter, Hyperion or Hermiston item. DCD weekend page did not surface."
+  },
+  {
+   "query": "7. Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "thestreet 10 Dec, helious, saferate, thevaultreport, finansignal, insiderfinance, TokenPost/globaleye 30y tail (10 Dec, pre-window), crowdfundedwealth schedule. No Treasury auction Sat 19 / Sun 20 Dec."
+  },
+  {
+   "query": "7b. Treasury auction schedule week of December 21 2026 20-year 2-year 5-year 7-year dates results (extended)",
+   "result": "no hit (schedule confirmed; no coupon auction in gate)",
+   "note": "crowdfundedwealth schedule page dated 4 Dec (fetched; tentative per 4 Nov refunding): Mon 21 Dec 13w and 26w bills; Tue 22 Dec 52w bill, 6w bill, 20y bond reopening (settles 28 Dec); Wed 23 Dec 17w bill, 2y FRN reopening, 5y TIPS reopening (settles 31 Dec); Thu 24 Dec 4w and 8w bills. No results for any auction after 3 Dec on the page. Treasury tentative schedule PDFs are a refused host; structurex, us500, retailinterest, 500metrics, savingsbondcheck not fetched. Next tail-eligible coupon auction: 20y R Tue 22 Dec."
+  },
+  {
+   "query": "8. sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "Clock of the Continents 15 Dec, BNP Fixed Income Focus Dec, capitalregime substack, Globe and Mail, sovereignglobal.in, rickmcelderry, Au79 19 Dec holdings substack (not fetched), FXStreet 2025 videos, ECB FSR 2024. Periodic/opinion; nothing in gate."
+  },
+  {
+   "query": "8b. JGB 10-year yield yen Monday December 21 2026 Asia open after BoJ hike USD/JPY (extended)",
+   "result": "no hit (Monday Asia open orderly; levels recorded here, not as a stress item)",
+   "note": "SquawkNews 21 Dec 06:03Z (fetched): 'Yield on 10-year JGB rises 1.5 basis points to 2.705%'; adjacent DJ Market Talk 08:42Z 'Fed rate-rise bets keep yen weak' (no figures); Korean ELB offerings, Deutsche notes - noise. Tradingpedia 21 Dec (fetched): USD/JPY near 161.8, 'trades near 161.65' early Monday Asia as yen firmed after the 25bp hike to 1.50% (Asada and Sato dissented); Rabobank: dollar strength means further MoF intervention 'may have little lasting impact', investors nervous about action in thin holiday conditions; CME FedWatch ~85% January US hike; resistance 162.75, support 160.80 / 158.90 / 158.55. investingLive Asia-Pacific wrap (server error). finscans 17 Dec (USD/JPY 161.55, 10y +12bp) and 18 Dec (near-term top 162.25), iux24 18 Dec, investing.com 17 Dec, tradingeconomics/investing.com quote pages - prior-window or not fetched. No intervention, no disorderly JGB move (10y 2.705% vs 2.72% post-hike high, 2.69% Fri)."
+  },
+  {
+   "query": "8c. France budget weekend OR Japan budget OR UK gilts news December 19 2026 OR December 20 2026 sovereign bonds (extended) + Bund OAT gilt yields Monday December 21 2026 European bonds open France budget vote (extended)",
+   "result": "no hit (no Monday-open Europe print surfaced; no weekend budget headline)",
+   "note": "Au79 weekly 19 Dec (not fetched), FXStreet 14 Dec central-bank preview, Admiral Markets bond vigilantes, Yahoo 'UK gilts set for boost as supply falls most in four years' (undated), Bloquons tout wiki, BlackRock weekly, whistlebuzz/CNBC/wol France budget fight 9 Dec. MarketScreener 'Treasury, Eurozone bond yields trade mixed' resolved to 30 Nov (fetched: UST 2y 4.715%, 10y 4.931%, Bund 3.278%, OAT 4.665%, Spain 3.821%; S&P France outlook to negative, A+ affirmed, 'weak political consensus' - stale); MarketScreener 'French bonds recover' resolved to 20 Oct (fetched: OAT-Bund 144bp from 147bp widest since 2012; budget revenue vote; Citi Searle on weekend unrest - stale). ideal-investisseur OAT-Bund 129.6bp as of 15 Dec, calquify, techtimes 30 Sep. Debtserious 19 Dec Bloomberg item: BoJ 1.50% 31-year high, BoE held 4.00% with February hike expected - no gilt/OAT stress. No France/UK/Japan weekend budget development surfaced."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-18",
+   "name": "SharonAI Holdings (NASDAQ: SHAZ, an Australian neocloud serving Australia and New Zealand) disclosed in an 8-K dated 18 Dec 2026 (agreement executed 17 Dec) that its subsidiary SAI AU No. 2 Pty Ltd entered a three-year senior secured GPU-backed financing of up to US$400m from Brookfield - Facility A US$150m and Facility B US$250m - at 12.67% fixed, interest payable monthly, with a 2.46% annual commitment fee on undrawn amounts, to fund an 8,000-GPU NVIDIA B300 cluster in Sydney. In October 2026 the same borrower announced a US$356m GPU-backed facility at 9.95% fixed (ex fees) with Goldman Sachs and other investors, so the new money is 272bp dearer roughly two months later (Converge Digest estimates ~$10.88m more annual interest on a constant $400m balance, and cautions that two deals alone do not establish a broader trend). Debtserious's Weekender (19 Dec, published 20 Dec) singles it out as 'the closest item to AI-related repricing' in its week of credit items. Paraphrased claim: a small listed neocloud's cost of GPU-collateralised compute financing stepped up from ~10% to ~12.7% between October and mid-December, i.e. a repricing of neocloud capital rather than a repriced equity round. Not previously recorded; dated 17-18 Dec, inside the late window.",
+   "source": "SharonAI 8-K (18 Dec) via Converge Digest 18 Dec; Debtserious Weekender 20 Dec",
+   "url": "https://convergedigest.com/sharon-ai-brookfield-400m-gpu-financing-12-67-percent/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "SharonAI (SHAZ) borrows up to $400m from Brookfield against GPUs at 12.67% fixed - 272bp above its October $356m Goldman-led facility at 9.95% (8-K 18 Dec)",
+   "candidate_dial": "repriced-round",
+   "candidate_tell": null,
+   "late": true,
+   "note": "LOW CONFIDENCE as a repriced-round hit: this is secured DEBT, not an equity round; the borrower is a micro-cap outside the principal neocloud list (Nscale, CoreWeave, Nebius, Lambda, Crusoe); different lender (Brookfield vs Goldman), different collateral (B300 vs earlier GPUs) and different structure (undrawn fee), so not a like-for-like reprice; the source itself says no trend is established. Filed because it is the only unfiled 17-18 Dec item in the sweep and the orchestrator asked for neocloud repricing. Supporting: https://debtserious.substack.com/p/weekender-19-december-2026 ; https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67 ; https://www.sec.gov/Archives/edgar/data/0002068385/000149315226052409/ex99-1.htm (8-K exhibit, not fetched)",
+   "group": "events",
+   "other_urls": [
+    "https://debtserious.substack.com/p/weekender-19-december-2026",
+    "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
+    "https://www.sec.gov/Archives/edgar/data/0002068385/000149315226052409/ex99-1.htm"
+   ]
+  }
+ ]
+}
