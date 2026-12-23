@@ -1,0 +1,52 @@
+{
+ "group": "flows",
+ "run_at": "2026-12-23T05:10:00-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Monthly Wednesday check of P12_fms only: no BofA FMS newer than the 15 Dec 2026 edition; January 2027 survey expected second/third Tuesday of January. Values carried, last_as_of unchanged at 2026-12-15.",
+ "gate": {
+  "since": "2026-12-16T05:10:43-07:00",
+  "last_as_of": "2026-12-15",
+  "tolerance_days": 35,
+  "note": "Monthly check: no January 2027 FMS yet (expected ~12-19 Jan). No change."
+ },
+ "search_mode": "standard",
+ "queries_run": 1,
+ "groups": [
+  "P12_fms"
+ ],
+ "notes": "Wednesday is P12_fms's weekday slot; the group is monthly (tolerance 35 days) and nothing new has published since the 12-16 file.",
+ "sources": [
+  {
+   "query": "BofA Global Fund Manager Survey Hartnett latest December 2026 cash level most crowded trade (standard)",
+   "result": "quiet",
+   "note": "Only 15 Dec 2026 relays and Dec-2025 pieces; no newer survey."
+  }
+ ],
+ "discarded": [],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-15",
+   "name": "BofA Global Fund Manager Survey: NO newer survey than the December 2026 edition (published Tue 15 Dec, fielded 4-10 Dec, recorded in dials/flows/2026-12-16.json: cash 3.5%, most crowded long USD 25%, top tail risk AI bubble 35% / hyperscaler credit event 34%, tech net 15% OW, 56% expect a hyperscaler capex cut within six months, Bull & Bear 6.0). Standard-mode search this run returned only 15 Dec relays (roic.ai, hedgeweek, newsquawk, journalarta, investinglive, fa-mag, ii.co.uk, beincrypto) and December-2025 pieces. Next edition: January 2027 (second/third Tuesday, ~12-19 Jan). Nothing to record; last_as_of unchanged.",
+   "source": "search (no newer survey)",
+   "url": "https://www.roic.ai/news/bofa-survey-investors-bullish-on-soft-landing-but-ai-bubble-fears-linger-12-15-2026",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "fms.cash_level",
+   "value": 3.5,
+   "unit": "% (Dec 2026 survey, carried)",
+   "period_end": "2026-12-10",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Monthly group checked on its Wednesday slot; no new release. Values carried from the 12-16 file, not re-read.",
+   "group": "P12_fms",
+   "other_urls": []
+  }
+ ]
+}
