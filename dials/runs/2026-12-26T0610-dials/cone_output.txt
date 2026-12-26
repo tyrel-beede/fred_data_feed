@@ -1,0 +1,50 @@
+cone.py — 2026-12-26T06:10:00-07:00  (N=40000, rho=0.5)
+
+Layer 1 — weights under LR-tier noise: median (IQR) [5–95]
+H2                            A  99 (99–99) [98–99]  B   1 (1–1) [1–2]  C   0 (0–0) [0–0]  
+H3                            A  98 (98–98) [97–99]  B   2 (2–2) [1–3]  C   0 (0–0) [0–0]  
+  non-event 'F-20261222-20YR NO (20y $13bn reopening Dec 22: high 5.440%, tail +0.1 bp vs WI per Helious/Fed Up (WI not printed), b/c 2.80 highest since Jan, indirect 61.6%, dealer 6.3%)': computed LR on C odds = 0.57
+
+State (numeric): P(B_H2 >= 20) = 0.00  P(B_H3 >= 30) = 0.00  → A  (A below 0.25 on both; B-LEANING at 0.75 on H2; else TRANSITION)
+
+Layer 2 — forward simulation of the fork table and hazards from the H2 median (coherent updates)
+end of horizon                A 100 (100–100) [92–100]  B   0 (0–0) [0–8]  C   0 (0–0) [0–0]  
+martingale check: mean end-horizon B 2.3 vs start 1.0 → drift +1.3 pts (coherent)
+P(B confirmed by horizon) = 0.13  [independence 0.11 · comonotone 0.09; 6 elements]  ledger 0.16  state-weight B 1
+P(C confirmed by horizon) = 0.00  [independence 0.00 · comonotone 0.00; 1 elements]  ledger 0.03
+  given branch A (99% of paths): end median A 100 / B 0 / C 0
+  given branch B (1% of paths): end median A 76 / B 24 / C 0
+  given branch C (0% of paths): end median A 100 / B 0 / C 0
+
+Per-item conditional probabilities and non-firing LRs (for the next run's non-event updates):
+  F-20261231-OPENAI                              p 0.35  LR 2.00→B  p|B 0.69  p|rest 0.35  non-fire 0.47
+  F-20261231-PCGATE                              p 0.08  LR 4.00→B  p|B 0.31  p|rest 0.08  non-fire 0.75
+  F-20261231-LTA                                 p 0.15  LR 2.00→B  p|B 0.30  p|rest 0.15  non-fire 0.83
+  F-20270128-NSCALE                              p 0.30  LR 2.00→B  p|B 0.59  p|rest 0.30  non-fire 0.58
+  F-20270128-STARGATE                            p 0.15  LR 2.00→B  p|B 0.30  p|rest 0.15  non-fire 0.83
+  F-20270112-10YR                                p 0.25  LR 2.00→C  p|C 0.50  p|rest 0.25  non-fire 0.67
+  F-20270113-30YR                                p 0.30  LR 2.00→C  p|C 0.60  p|rest 0.30  non-fire 0.57
+  F-20270113-CPI                                 p 0.10  LR 1.50→B  p|B 0.15  p|rest 0.10  non-fire 0.94
+  F-20270128-FOMC                                p 0.03  LR 2.00→B  p|B 0.06  p|rest 0.03  non-fire 0.97
+  F-20270128-IG115                               p 0.07  LR 2.00→B  p|B 0.14  p|rest 0.07  non-fire 0.93
+  F-20270128-REAL3                               p 0.10  LR 4.00→B  p|B 0.39  p|rest 0.10  non-fire 0.68
+  F-20270128-HORMUZ                              p 0.03  LR 2.00→A  p|A 0.03  p|rest 0.02  non-fire 0.98
+  F-20270128-OILE                                p 0.20  LR 2.00→B  p|B 0.40  p|rest 0.20  non-fire 0.75
+  F-20270128-HYPDEAL                             p 0.08  LR 4.00→B  p|B 0.31  p|rest 0.08  non-fire 0.75
+  F-20270128-CRWV                                p 0.07  LR 4.00→B  p|B 0.27  p|rest 0.07  non-fire 0.78
+  F-20270128-C7                                  p 0.20  LR 4.00→B  p|B 0.78  p|rest 0.19  non-fire 0.28
+  F-20270128-MSFT                                p 0.09  LR 4.00→B  p|B 0.35  p|rest 0.09  non-fire 0.71
+  F-20270128-META                                p 0.09  LR 4.00→B  p|B 0.35  p|rest 0.09  non-fire 0.71
+  F-20270128-GOOGL-TPU                           p 0.06  LR 4.00→B  p|B 0.23  p|rest 0.06  non-fire 0.81
+  neocloud / AI-credit event other than CoreWeav p 0.08  LR 4.00→B  p|B 0.31  p|rest 0.08  non-fire 0.75
+  frontier-lab round down-priced or delayed furt p 0.08  LR 2.00→B  p|B 0.16  p|rest 0.08  non-fire 0.91
+  Nvidia: SEC/DOJ enforcement action, restatemen p 0.10  LR 2.00→B  p|B 0.20  p|rest 0.10  non-fire 0.89
+  chip-tool export package (S.6088, passed both  p 0.12  LR 2.00→B  p|B 0.24  p|rest 0.12  non-fire 0.87
+  hyperscaler SPV / lease-accounting / AI-financ p 0.15  LR 1.50→B  p|B 0.22  p|rest 0.15  non-fire 0.91
+  sovereign stress (JGB after the BoJ hike, Belg p 0.15  LR 1.50→C  p|C 0.22  p|rest 0.15  non-fire 0.91
+  basis-trade unwind (TY leveraged-fund net shor p 0.05  LR 2.00→C  p|C 0.10  p|rest 0.05  non-fire 0.95
+  Fed-independence shock (Trump: 'the biggest pr p 0.08  LR 2.00→C  p|C 0.16  p|rest 0.08  non-fire 0.91
+  oil +20% in a month (standoff E 90 on the boar p 0.08  LR 2.00→B  p|B 0.16  p|rest 0.08  non-fire 0.91
+  oil -20% in a month (settlement or the surplus p 0.05  LR 2.00→A  p|A 0.05  p|rest 0.03  non-fire 0.97
+
+Log line: {"H2": [99.0, 1.0, 0.0], "H2_IQR_B": [0.9, 1.2], "H3": [98.1, 1.8, 0.0], "H3_IQR_B": [1.5, 2.1], "P_B_conf": 0.126, "P_C_conf": 0.0, "drift_B": 1.3, "state": "A", "s2": 0.0, "s3": 0.0}

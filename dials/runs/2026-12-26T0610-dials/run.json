@@ -1,0 +1,37 @@
+{
+ "error": "stage-1 standoff status partial (holiday; its export carried and labeled); unmeasured or carried this run: P2 EPFR quiet (week to Dec 23 not published; Dec 16 carried), P1 combined MF+ETF week of Dec 16 unreadable (MF and ETF read separately; MMF Dec 23 not out), P9 H.4.1 week of Dec 23 not published (custody null; MOF fresh), P11 H.8 not released (Dec 9 carried; Dec 28), P5 Dec 24 put/call not printed, P6 November carried, P12 December carried, consensus Dec 21 partial (stale copies META/ORCL/SPCX/AVGO/CRWV/VRT/NBIS/GEV/ANET), N1 GDELT sparse (zero days Dec 23-25; term-premium and private-credit queries one printed day), N2/N7/P3/P7/B5 not gathered, D2 term premium unmeasured, SLOOS Oct carried, options surfaces not refreshed (no prints in the window), equity price files end Dec 24, FRED DGS/DFII end Dec 22, 20y WI not printed (tail from two relays); erratum carried from stage 1: the standoff export's equity_note calls 7,430.93 a record - it is ~5% below the 52-week high (a note field; the run folder is not edited)",
+ "inputs_commit": "6b97044",
+ "kind": "dials",
+ "mode": "full",
+ "preconditions": "checked before any skill ran (see the stage-1 run.json)",
+ "repo_commit": "6b97044",
+ "run_at": "2026-12-26T06:10:00-07:00",
+ "run_id": "2026-12-26T0610-dials",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 2,
+  "stage1": {
+   "carried": "export used and labeled (FEED 4)",
+   "run_id": "2026-12-26T0610-standoff",
+   "status": "partial"
+  },
+  "task": "dials-weekly"
+ },
+ "skill_version": "macro-dials SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2026-12-26",
+ "state_prev": {
+  "H2": [
+   98.4,
+   1.5,
+   0.1
+  ],
+  "label": "A",
+  "run_id": "2026-12-19T0610-dials",
+  "s2": 0.0,
+  "s3": 0.0,
+  "stage": 6
+ },
+ "status": "partial",
+ "test_materialize": "run after writing; result in the commit message"
+}

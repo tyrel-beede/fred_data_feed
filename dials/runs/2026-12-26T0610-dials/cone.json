@@ -1,0 +1,94 @@
+{
+ "H2": [
+  99.0,
+  1.0,
+  0.0
+ ],
+ "H2_5_95_B": [
+  1,
+  2
+ ],
+ "H2_A_IQR": [
+  99,
+  99
+ ],
+ "H2_IQR_B": [
+  0.9,
+  1.2
+ ],
+ "H3": [
+  98.1,
+  1.8,
+  0.0
+ ],
+ "H3_5_95_B": [
+  1,
+  3
+ ],
+ "H3_A_IQR": [
+  98,
+  98
+ ],
+ "H3_IQR_B": [
+  1.5,
+  2.1
+ ],
+ "N": 40000,
+ "P_B_conf": 0.126,
+ "P_C_conf": 0.0,
+ "applied": [
+  {
+   "judgment": false,
+   "lr": 1.5,
+   "name": "C1 zone transition: single-B OAS acute -> stress confirmed (4.13 on Nov 25 above the 95th-percentile line 4.05 vs 3.99 / 3.99 / 3.96 on Dec 21-23, three prints below it; ruling f) - a tightening transition in the C1 transmission tier; default x1.5 A",
+   "q": 1.0,
+   "target": "A",
+   "tier": "default"
+  }
+ ],
+ "capped": [],
+ "cone_validity": "H2 usable as the rule set's output, indicative as a read: B 1.0 (0.9-1.2) after a week with one applied LR (single-B's confirmed tightening transition, x1.5 A) and one non-event (the 20y, 0.57 on C). The band is at its narrowest since the window opened because nothing with a strong tier moved; the read is wider than the band - the funding tier produced a deferral (SB Energy) the dials carry only as a registered fork. Rule set coherent (drift +1.3). H3 indicative (B 1.8, 1.5-2.1); beyond: scenarios only. The January table is where the width lives",
+ "confirmation": {
+  "B_elements": [
+   "IG115 (0.07)",
+   "hyperscaler deal pulled/<2x (0.08)",
+   "C7 -20% q/q by Jan 28 (0.20)",
+   "MSFT restraint (0.09)",
+   "META restraint (0.09)",
+   "GOOGL TPU cut (0.06)"
+  ],
+  "C_elements": [
+   "30y tail Jan 13 (the Dec 22 20y did not tail, so the pair now needs Jan 12 + Jan 13)"
+  ],
+  "P_B_conf_by_2027-01-28": 0.126,
+  "P_C_conf_by_2027-01-28": 0.0,
+  "comonotone_B": 0.09,
+  "gap_note": "state-weight B 1.0 (0.9-1.2) vs P(B confirmed by Jan 28) 0.13: a 12-point gap, unchanged in size from last week and of the same kind - the state weight carries the December non-event stack and this week's single-B tightening; the confirmation set carries January's table, where the C7 element (0.20, p|B 0.78) and the three principal-language forks (rho 0.5) are the marginals. The hand ledger (0.16) sits above layer 2 because it weights the rental-rate trend, the SB Energy pause and the IG excursion as evidence the forks' p's do not",
+  "independence_B": 0.11,
+  "ledger_hand": {
+   "B_confirmed": 0.16,
+   "C_confirmed": 0.03
+  }
+ },
+ "drift_B": 1.3,
+ "flip": false,
+ "flip_cause": null,
+ "flips_this_month": 1,
+ "leverage": {},
+ "martingale": "mean end-horizon B 2.3 vs start 1.0 -> +1.3 (coherent)",
+ "nonevents": [
+  {
+   "lr": 2,
+   "name": "F-20261222-20YR NO (20y $13bn reopening Dec 22: high 5.440%, tail +0.1 bp vs WI per Helious/Fed Up (WI not printed), b/c 2.80 highest since Jan, indirect 61.6%, dealer 6.3%)",
+   "p": 0.3,
+   "target": "C",
+   "tier": "moderate",
+   "w_at": 0.001
+  }
+ ],
+ "run_id": "2026-12-26T0610-dials",
+ "s2": 0.0,
+ "s3": 0.0,
+ "state": "A",
+ "state_label": "A (s2 0.00 / s3 0.00); regime pair A / 6"
+}
