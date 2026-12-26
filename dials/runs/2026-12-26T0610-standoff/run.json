@@ -1,0 +1,36 @@
+{
+ "error": "gather group standoff status ok Dec 21-24, partial Dec 25-26 (Christmas: no settles, briefs unreadable); unmeasured this run: ICE closed Fri Dec 25 (no settle; Feb-27 expires Wed Dec 30, next run quotes Mar/Apr); Brent Apr-27 (M3) not printed Dec 22-25 - the Mar-Apr spread series has a four-day hole; Dated Brent / Dubai: no assessment in nineteen gather runs (O3 carried as 'physical discounted'); M3 war-risk: no new dated quote since McGill ~7% Dec 18 (Argus 6-10% context); TD3C week 52 not surfaced (week 51 WS ~686 / $717k carried); UKMTO VRA Weekly Overview No. 21 not surfaced - M7 carried at 174/7d to Dec 16; a single relay (intelligenceoriginal Dec 26) gives '13 incidents' for the UKMTO week ending Dec 25 with no transit count; UKMTO numbers 259-262 and 264-266 partly inferred by sequence (gather); Al Tarf: 2 missing / 3 injured, vessel-to-advisory mapping unresolved, no death confirmed; Jurf al-Sakhar (Dec 24, 5 killed) perpetrator unresolved (US denies); the IRGC's Ali Al Salem missile claims (Dec 22) and GARC-USV claim unconfirmed by the US; Kuwait Dec 24 drones attributed by Kuwait to Iraqi militias, claimed by KH; Iranian mine claims (11 -> 14 in two days) unconfirmed by any maritime authority; hormuz.now rows revised upward on consecutive days (Dec 22: 3 -> 8; Dec 23: 8 -> 9; Dec 24: 4 -> 6); straits.live holding count AIS-degraded (29-45 range); O7 sovereign CDS not read; Michigan 1-yr not read; FRED DGS/DFII series end Dec 22 (Dec 23-24 not yet pulled), breakevens Dec 24; S-20261226-M2LOW3 resolved with ~6 hours of its window unobserved",
+ "grade_the_gap": null,
+ "inputs_commit": "854ddc41baa7533563379183b6e4f9b443d14c00",
+ "kind": "standoff",
+ "mode": "full",
+ "preconditions": "checked before any skill ran: main (854ddc4) has dials/tools/materialize.py, dials/tools/post_column.py, dials/state/latest.json, dials/rulings.md; all three SKILL.md texts are the repository-state versions (dials/runs/<RUN_ID>/ x2, dials/column/<RUN_ID>.md)",
+ "repo_commit": "854ddc41baa7533563379183b6e4f9b443d14c00",
+ "run_at": "2026-12-26T06:10:00-07:00",
+ "run_id": "2026-12-26T0610-standoff",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 1,
+  "task": "dials-weekly"
+ },
+ "skill_version": "standoff-watch SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2026-12-26",
+ "state_prev": {
+  "H2": {
+   "E": 80,
+   "F": 15,
+   "R+": 0,
+   "R-": 5
+  },
+  "H2_exact": {
+   "E": 79.431,
+   "F": 14.897,
+   "R+": 1.889,
+   "R-": 3.783
+  },
+  "run_id": "2026-12-19T0610-standoff"
+ },
+ "status": "partial",
+ "test_materialize": "run after writing; result recorded in the commit message"
+}
