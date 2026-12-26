@@ -1,0 +1,128 @@
+{
+ "group": "events",
+ "run_at": "2026-12-26T05:10:00-07:00",
+ "run_weekday": "Sat",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended) plus 'December 25 2026' / 'December 26 2026' dated variants, gate Fri 25 Dec 12:10Z - Sat 26 Dec 12:10Z (Christmas Day: US/UK/EU markets closed Fri 25 Dec; Tokyo open; Sat 26 Dec no sessions), late window 23-24 Dec for items the 12-24 and 12-25 files did not record. IN-GATE HITS: 0 - a quiet, complete sweep. NO HARD EVENT: no US Treasury auction 24-26 Dec (newsquawk 23 Dec 16:22Z: USD 69bn 2y + USD 70bn 5y Mon 28 Dec, USD 44bn 7y Tue 29 Dec, all settle 31 Dec; 13w/26w bills USD 95bn/82bn 28 Dec, 6w USD 90bn 29 Dec) - no tail possible; no pulled or downsized hyperscaler bond/loan (search surfaced only the already-known 9fin South East Water, bondbuyer NYC Mar 2026, costar Pretium Apr 2025, advisorperspectives EM-issuance 22 Dec volume piece, Bloomberg 17 Dec newsletter; the 25/26 Dec dated variant surfaced only Indian NCD/FII roundups); no principal capex cut (456xresearch 25 Dec M7/CSP weekly paywalled teaser: four clouds USD 615bn trailing capex = 91% of OCF vs 47% two years ago, Oracle FCF 'deeply negative' with wider spreads - restates 24 Dec; capex-cut query returns the Oct Microsoft USD 170bn trim, BofA FMS 56%, trackers); supplier-side: JPM cut TSMC CoWoS demand -4%/-5%/-6% 2026-28 (Nvidia -5/-4/-11%, Rubin ramp slower, Trainium 3 slower, TPU substrate-constrained, 'has not seen TSMC cancel any capacity') - chipdispatch dated 18 Dec, outside the late window, listed in discarded; TrendForce 2027 AI-server +28-29% is the 4-5 Dec cut; no lab/neocloud round repricing (query returns trackers, wikis, 1-2 Dec OpenAI pieces; aistockwire 'OpenAI run rate stalls at USD 50bn / WSJ' client_error, undated by search; no xAI/CoreWeave/Nebius item 25-26 Dec); no fund gate in gate (Goldman Sachs Private Credit Corp Q4 tender expired 22 Dec - RESULT STILL UNFILED on EDGAR as of this run, latest 8-K remains 18 Dec NAV 24.43; crowdfundedwealth projects a preliminary result 29 Dec-1 Jan; prior Q3 tender: 7,605,111 sh = 40.7% of the offer, 100% accepted at 24.51; Ares ASIF latest SC TO-I/A is the 24 Sep Q3 result (13.1% tendered vs 5% cap, 38.2% fill) - no Q4 filing surfaced; Blue Owl OCIC Q4 not surfaced; A&Q Multi-Strategy USD 58m tender runs to 14 Jan - routine); no memory LTA renegotiation (456x 25 Dec Memory Weekly teaser: DRAM spot 'retreated', NAND wafer falling, conventional DRAM contract gains 'narrowed markedly', 5y->7y LTA extension restated, Micron 2027 HBM sold out, no numbers, no renegotiation; TrendForce 25 Dec China-footprint deep dive is a risk map; The Inference China volume-cut piece is 17 Dec, recorded); no GW deferral beyond the recorded SB Energy IPO pause (25/26 Dec relays - kucoin, aiweekly, newsbytes, stockcircle, chaincatcher, opentools, i10x, lapaasvoice, aichatdaily, 456x 'USD 87bn of USD 439bn in 8Y' - all restate the 25 Dec Bloomberg item already in the 12-25 file; no new MW/GW figure, no Nebius Vineland / IREN / Crusoe item dated 25-26 Dec; distilled.earth Stargate cost/timeline piece undated by search); no sovereign stress (Fri 25 Dec Tokyo: Tokyo core CPI Dec 3.1% y/y vs 2.9% prior and 3.2% f'cast, ex-fresh-food-and-energy 2.6% vs 2.5%; cabinet approved a record JPY 151.7tn FY2027 budget, +24% per the fxleaders relay of Bloomberg, new JGB issuance capped at JPY 39.5tn; USDJPY ~161.80 capped at 161.98; BoJ Summary of Opinions due 28 Dec; no JGB yield level or auction read for 25 Dec - MUFG weekly is 21 Dec; gilts/Bunds/OATs closed 25 Dec; sovereign-stress query returns outlook pieces only). POLICY CHECK (open item from the 12-24/12-25 status): Export Controls Modernization Act (S.6088) NOT SIGNED as of the latest pages read - archyde 25 Dec 09:55Z ('said on Thursday he will sign', refers to a 1 Jan 2027 signature deadline), chipdispatch 25 Dec 00:39Z (headline says 'Signs', body says commitment only: 'you know I'll sign it'), asumetech 26 Dec 04:11 +05:00 ('He gave no date for the signing', 'only takes effect once he signs'); no hit recorded. UNREACHABLE: squawknews 26 Dec LiveCast brief (client_error), aistockwire OpenAI run-rate piece (client_error), 456x 25 Dec weeklies paywalled beyond the teaser; Bloomberg/CNBC/WSJ not attempted (refused hosts).",
+ "gate": {
+  "since": "2026-12-25T05:10:00-07:00",
+  "last_as_of": "2026-12-25",
+  "tolerance_days": 2,
+  "from": "2026-12-25T12:10:00Z",
+  "to": "2026-12-26T12:10:00Z",
+  "note": "Christmas Day / Boxing Day (Saturday). US, UK and euro-area markets closed Fri 25 Dec; Tokyo open (Tokyo CPI, record FY2027 budget). No in-gate sweep hit; the SB Energy IPO pause (25 Dec, recorded in the 12-25 file) continued to be relayed. Chip export bill still unsigned as of 26 Dec ~04:00Z pages. GS PCC Q4 tender result still unfiled. Next hard-event windows: 2y/5y auctions Mon 28 Dec, 7y Tue 29 Dec."
+ },
+ "sources": [
+  {
+   "query": "bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "Same old set as prior runs: 9fin South East Water (recorded), Bloomberg 17 Dec newsletter, bondbuyer NYC (Mar 2026), costar Pretium (Apr 2025), advisorperspectives EM issuance 22 Dec (volume piece), actsofevolution SoftBank USD 11.1bn bond (priced, old), crowdfundedwealth auction schedule"
+  },
+  {
+   "query": "\"December 25\" OR \"December 26\" 2026 bond OR loan OR IPO pulled OR postponed OR shelved OR withdrawn (extended)",
+   "result": "no hit",
+   "note": "marketcalls India weekly (FII outflow Rs 13,804 cr), NYSE IPO filings page, ipowatch India NCDs, squawknews 26 Dec brief (client_error), old Business Standard IPO withdrawals"
+  },
+  {
+   "query": "fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "SS&C 2.73% Dec notices (recorded), admiralmarkets 9 Dec roundup (recorded), hedgeco retirement-channel essay, A&Q Multi-Strategy USD 58m tender to 14 Jan 2027 (routine), explainers"
+  },
+  {
+   "query": "Goldman Sachs Private Credit Corp tender offer results 8-K December 2026 repurchase shares tendered (extended) + GS PCC 8-K December 23 OR 24 2026 (standard)",
+   "result": "no hit",
+   "note": "No Q4 results filing on EDGAR surfaced; crowdfundedwealth (updated 20 Dec) confirms offer up to 19,259,528 sh = 5.0% of 385,190,570, NAV 24.43 at 30 Nov (8-K 18 Dec), prior Q3 tender 7,605,111 sh = 40.7% of offer, 100% accepted at 24.51; it projects a preliminary result 29 Dec-1 Jan"
+  },
+  {
+   "query": "Blue Owl OCIC OR \"Ares Strategic Income Fund\" tender offer results December 2026 repurchase requests (extended)",
+   "result": "no hit",
+   "note": "Ares ASIF SC TO-I/A fetched is the 24 Sep 2026 Q3 amendment (50,400,325 sh = 13.1% tendered vs 5% cap, 38.2% fill, prorated) - no Q4 filing surfaced; Blue Owl OCIC repurchase page undated by search, not fetched"
+  },
+  {
+   "query": "capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "FutureSearch forecast page, letsdatascience Oct Microsoft USD 170bn trim, BofA FMS 56% relays, useluminix 2027 committed-capex tracker, heynatively 'December debate', davefriedman substack - no new principal cut"
+  },
+  {
+   "query": "456xresearch substack December 25 2026 (extended) -> M7&CSP weekly, Memory weekly, AI Supply Chain weekly fetched",
+   "result": "partial",
+   "note": "All three dated 25 Dec, paywalled beyond teasers. M7/CSP: USD 615bn = 91% OCF (restates 24 Dec), Oracle FCF deeply negative, no cut/pull/gate. Memory: spot retreated, contract gains narrowed, 7y LTAs, no renegotiation. Supply chain: TrendForce 2027 servers +28-29% / 2028 ~+8%, JPM CoWoS -4/-5/-6% (18 Dec note), 'Demand has not broken'. Two SB Energy posts restate the recorded 25 Dec item"
+  },
+  {
+   "query": "JPMorgan cuts TSMC CoWoS forecast 4% 5% 6% first reduction since 2025 December 2026 (extended)",
+   "result": "no hit",
+   "note": "chipdispatch dated 18 Dec: JPM 'TSMC: CoWoS and Advanced Packaging Updates' - overall -4%/-5%/-6% 2026-28, Nvidia -5/-4/-11% (Rubin ramp slower), AWS Trainium 3 slower, TPU substrate/EMIB-T constrained, capacity still ~195k wpm end-2027 / ~220k end-2028, 'has not seen TSMC cancel any capacity' - outside the late window, supplier estimate not a principal cut"
+  },
+  {
+   "query": "funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "Wiki pages, trackers (everyneo, doomers 23 Dec, rclabs, superpowerdaily), Current Research Labs USD 200m at 2.5bn talks (small, not a repricing)"
+  },
+  {
+   "query": "OpenAI OR Anthropic OR xAI OR CoreWeave OR Nebius funding valuation December 25 2026 (extended)",
+   "result": "no hit",
+   "note": "Valuation trackers only; aistockwire 'OpenAI run rate stalls at USD 50bn (WSJ); CoreWeave, Nebius fall' client_error and undated by search - orchestrator may want this checked next run"
+  },
+  {
+   "query": "LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "7-year LTA pieces (kucoin, vlsi.kr, 456x, longbridge, sedaily 23 Dec - recorded), The Information China volume-cut rumor (17 Dec, recorded)"
+  },
+  {
+   "query": "Micron OR \"SK hynix\" OR Samsung memory contract price renegotiate OR cut December 25 2026 (extended)",
+   "result": "no hit",
+   "note": "The Inference China cut piece (17 Dec), TrendForce 25 Dec China-footprint deep dive (risk map), SK hynix DRS/A filings, vlsi.kr 19 Dec daily and peak-debate essay"
+  },
+  {
+   "query": "gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "Trackers and essays (michaelmyrick 11 Dec watch, aixenergy 537 GW, DCF Signal 14-18 Dec, useluminix GW status, theaiconsultingnetwork half-delayed guide, PG&E pipeline, NY moratorium letter) - no dated deferral"
+  },
+  {
+   "query": "data center project paused OR delayed OR cancelled Stargate OR Nebius OR IREN OR Crusoe December 25 2026 (extended)",
+   "result": "no hit",
+   "note": "Old Abilene/Oracle expansion-drop and Nscale pieces, Stacker half-delayed story (Oct), distilled.earth Stargate cost piece (undated); nothing new 25-26 Dec"
+  },
+  {
+   "query": "SB Energy IPO Ohio Stargate follow-up Nvidia backstop OpenAI SoftBank December 26 2026 (extended)",
+   "result": "no hit",
+   "note": "Ten relays (kucoin, aiweekly, newsbytes, stockcircle, chaincatcher, opentools, geekiki, i10x, lapaasvoice, aichatdaily) all restate the 25 Dec Bloomberg item recorded in the 12-25 file; no new development (no withdrawal filing, no GW figure, no SoftBank statement) surfaced"
+  },
+  {
+   "query": "Treasury auction tail December 2026 (extended) + Treasury auction schedule December 28 2026 (standard) -> newsquawk 23 Dec fetched",
+   "result": "no hit",
+   "note": "No auction 24-26 Dec (holiday); newsquawk 23 Dec 16:22Z: USD 69bn 2y + USD 70bn 5y Mon 28 Dec, USD 44bn 7y Tue 29 Dec, settle 31 Dec; 13w/26w USD 95bn/82bn 28 Dec, 6w USD 90bn 29 Dec. Other results are aggregators (thevaultreport, helious, thetrading.tools) and the recorded 30y tail / 10y 4.977% pieces. bondbuyer 'holiday week closing schedule' is a 2018 article"
+  },
+  {
+   "query": "sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "Outlook pieces only (BNP Fixed Income Focus, AllianzGI 'Year of the creditor', capitalregime weekly, sovereignglobal.in India outlook, stocktwits weekly spread, Au79 19 Dec); no dated stress event"
+  },
+  {
+   "query": "JGB OR gilt OR Bund yields December 25 2026 Christmas bond market Asia (extended) + JGB yields Tokyo CPI December 25 2026 (extended) -> fxleaders 25 Dec fetched",
+   "result": "no hit",
+   "note": "fxleaders 25 Dec 13:06Z: Tokyo core CPI 3.1% (prior 2.9%, f'cast 3.2%), core-core 2.6% (2.5%); cabinet approved record JPY 151.7tn FY2027 budget (+24% per relay of Bloomberg), new JGB issuance capped at JPY 39.5tn; USDJPY 161.80 capped at 161.98; March hike 'alive'; BoJ Summary of Opinions 28 Dec. No JGB yield level/move for 25 Dec read; MUFG weekly is 21 Dec; gilts/Bunds closed"
+  },
+  {
+   "query": "Trump signs Export Controls Modernization Act chip bill December 25 2026 (extended) -> archyde, chipdispatch, asumetech fetched",
+   "result": "no hit",
+   "note": "NOT SIGNED per every page read: archyde 25 Dec 09:55Z ('said on Thursday he will sign'; 1 Jan 2027 signature deadline cited), chipdispatch 25 Dec 00:39Z (headline 'Signs' contradicted by body - commitment only, 'you know I'll sign it'), asumetech 26 Dec 04:11+05:00 ('gave no date for the signing', 'only takes effect once he signs'; China FM 'resolute countermeasures' if it becomes law; EU/Japan/Netherlands objections undated). ABC/GMA/Yahoo, amgreatness 25 Dec, ritzherald are 'says he will sign' relays. Policy check stays OPEN"
+  }
+ ],
+ "discarded": [
+  "SB Energy IPO pause relays dated 25-26 Dec (kucoin, aiweekly, newsbytes, stockcircle, chaincatcher, opentools, i10x, lapaasvoice, aichatdaily, 456x 'USD 87bn of USD 439bn in 8Y') - restate the Bloomberg 25 Dec item already recorded in dials/events/2026-12-25.json; no new fact",
+  "Export Controls Modernization Act 'Trump Signs' headlines (archyde, chipdispatch 25 Dec) - body text confirms commitment only, not a signature; asumetech 26 Dec 04:11+05:00: no signing date; policy check remains open, no hit",
+  "JPMorgan TSMC CoWoS demand cut -4%/-5%/-6% 2026-28 (chipdispatch 18 Dec; Nvidia -5/-4/-11%, Rubin ramp slower, Trainium 3 slower) - dated 18 Dec, outside the 23-24 Dec late window; supplier demand estimate, not a principal capex cut; TSMC capacity plan unchanged",
+  "Ares Strategic Income Fund SC TO-I/A 24 Sep 2026 (Q3: 13.1% tendered vs 5% cap, 38.2% fill, prorated) - old quarter, Q4 result not yet filed",
+  "A&Q Multi-Strategy Fund (UBS) USD 58m tender, deadline 14 Jan 2027 - routine periodic tender, not a gate",
+  "Japan cabinet record JPY 151.7tn FY2027 budget / JGB issuance cap JPY 39.5tn and Tokyo core CPI 3.1% (25 Dec, fxleaders relay) - fiscal/data event, no JGB yield move or auction stress read; context only for the sovereign-stress category",
+  "456xresearch 25 Dec M7/CSP weekly: four clouds USD 615bn capex = 91% of OCF, Oracle FCF deeply negative - restates the 24 Dec evening post already noted in the 12-25 status",
+  "456xresearch 25 Dec Memory weekly: DRAM spot retreated, contract gains narrowed, 5y->7y LTAs, Micron 2027 HBM sold out - qualitative, no renegotiation, no numbers",
+  "Current Research Labs in talks for USD 200m at USD 2.5bn (letsdatascience, undated) - small round, not a repricing of a lab/neocloud",
+  "aistockwire 'OpenAI run rate stalls at USD 50bn (WSJ); CoreWeave, Nebius fall' - client_error, undated by search; not a repricing/pull on its face; flagged for next run"
+ ],
+ "items": []
+}
