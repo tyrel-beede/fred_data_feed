@@ -1,0 +1,738 @@
+{
+ "group": "consensus",
+ "run_at": "2026-12-28T04:48:44-07:00",
+ "skill": "dials-voices",
+ "config_version": "2026-11-06b",
+ "status": "partial",
+ "error": "Pages read for all 14 tickers (every /forecast/ link search-surfaced; no provenance errors). FRESH copies (newer than the Dec 21 run): AMZN (last updated Dec 21; price 274.32 Dec 24 intraday vs 250.87; avg PT 327.20 unch; split 46/14/3 unch; BofA Dec 21 $317), NVDA (Dec 21; 141.83 Dec 24 half-day close; avg PT 231.21->233.39, high 350->360; split 40/11/12/0/2 unch), VRT (Dec 15, breaks the 3-run Dec 4 copy; 185.55; avg PT 323.12->306.89, median 330->325, low 200->190 after mid-Dec cuts by Goldman/Wells/Citi; split 23/4/5 unch), ANET (Dec 18, breaks the 6-run Oct 26 copy; 234.54; avg PT 243.59->249.65; split 24/7/1 of 32 -> 21/9/0 of 30; FY26E rev 12.68->13.38B / EPS 4.12->4.38, next-year 16.36->18.74B / 5.22->6.07; avg PT only ~6% above price), AVGO (Dec 23; 398.38; avg PT 502.07, median 500->490; split 39/9/3 of 51). Stale stored copies served again: MSFT (Dec 18 copy, same as Dec 21 run; press spot ~$464), GOOGL (Dec 16, same; ~$292), META (Dec 11, third run; ~$730+), ORCL (Dec 10 pre-earnings, third run, Dec 14 FQ2 print still not reflected; ~$118-119), SPCX (Dec 4, fourth run; ~$153-155), MU (Dec 18/19 copy, second run; figures FY2026 'actual' 133.19B / EPS 75.52 / PT ~1299 remain flagged implausible and recorded verbatim; press spot ~$735-770 vs page 806), CRWV (Dec 11, third run), NBIS (Nov 23, fifth run), GEV (Oct 30, seventh run). Dec 24 prices on fresh pages are half-day closes. 2027 capex consensus in the Dec 22-28 window (three capex_consensus items, no named-compiler per-principal dollar table): Morgan Stanley (Serena Tang) ~$1.7T 2027 US hyperscaler capex incl. leases, relayed Yahoo/TIKR Dec 26 (same piece: AMZN 2027 'consensus' capex ~$302bn, compiler unnamed; MSFT $116bn capex + $329.1bn uncommenced leases); Goldman '>$1.4T, +58%' 2027 via JKN Dec 27 (attribution loose) and BigGo Dec 22 'Wall Street consensus $1.4T across six companies' (Barclays survey write-up, compiler unnamed); State Street's Arone 'six hyperscalers ~$1.3T' (Yahoo/TIKR Dec 22, from Dec 17 CNBC). Benzinga Dec 28 cites a FactSet consensus ranking (Alphabet, Amazon, SpaceX top 2027 spenders) without dollar figures.",
+ "items": [
+  {
+   "kind": "consensus",
+   "name": "MSFT",
+   "tier": "principals",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-18",
+   "url": "https://stockanalysis.com/stocks/msft/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 452.15,
+   "pt_average": 634.14,
+   "pt_median": 630,
+   "pt_high": 870,
+   "pt_low": 440,
+   "analyst_count": 58,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 41,
+    "buy": 14,
+    "hold": 3,
+    "sell": 0,
+    "strong_sell": 0,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026",
+     "period_end": "2026-06-30",
+     "revenue": 331.84,
+     "revenue_unit": "USD bn",
+     "eps": 17.28
+    },
+    {
+     "fiscal_year": "FY2027E",
+     "period_end": "2027-06-30",
+     "revenue": 396.09,
+     "revenue_unit": "USD bn",
+     "eps": 20.08
+    },
+    {
+     "fiscal_year": "FY2028E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2028-06-30",
+     "revenue": 478.37,
+     "revenue_unit": "USD bn",
+     "eps": 24.28
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (same vintage as the Dec 21 run): WebFetch served the copy retrieved 2026-12-19 22:15 UTC (price at close Dec 18, 2026 +2.95%, after-hours 454.42; last updated / last checked Dec 18) -- identical to the Dec 21 run on every field: price 452.15, avg PT 634.14, median 630 / high 870 / low 440, split 41/14/3/0/0 (58), FY2027E revenue 396.09B / EPS 20.08, Next Year 478.37B / 24.28. No deltas. FY2027E ranges: revenue 385.1-403.8B, EPS 19.55-21.90, 51 analysts in table. Latest actions on the copy: Citi Dec 18 $680->$650, Morgan Stanley Dec 17 $650, KeyBanc/JPM Dec 15. Press in the Dec 22-28 window (Blockchain.News Dec 26 'Citi trims target to $650 as MSFT holds $464 support') shows spot ~$464, so the live page has moved. pt_low 440 below price. EPS non-GAAP. FY2028E/FY2029E table cells locked. Search: 'stockanalysis.com stocks msft forecast analyst price targets Microsoft December 2026' surfaced /forecast/ first try."
+  },
+  {
+   "kind": "consensus",
+   "name": "GOOGL",
+   "tier": "principals",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-16",
+   "url": "https://stockanalysis.com/stocks/googl/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 282.49,
+   "pt_average": 391.43,
+   "pt_median": 387,
+   "pt_high": 500,
+   "pt_low": 300,
+   "analyst_count": 61,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 43,
+    "buy": 11,
+    "hold": 7,
+    "sell": 0,
+    "strong_sell": 0,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 499.62,
+     "revenue_unit": "USD bn",
+     "eps": 12.87
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 638.31,
+     "revenue_unit": "USD bn",
+     "eps": 15.41
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (same vintage as the Dec 21 run): WebFetch served the copy retrieved 2026-12-20 16:44 UTC (price at close Dec 18, 2026 +0.92%, after-hours 284.31; last updated / last checked Dec 16) -- identical to the Dec 21 run on every field: price 282.49, avg PT 391.43, median 387 / high 500 / low 300, split 43/11/7/0/0 (61), FY2026E revenue 499.62B / EPS 12.87, Next Year 638.31B / 15.41. No deltas. FY2026E ranges: revenue 496.0-505.3B, EPS 11.26-19.35, 51 analysts in table. Latest actions on the copy Dec 14-16 (BofA $380, Stifel Hold $300, JPM $375, Jefferies $400, Wells $375). Press in the window (Blockchain.News Dec 21/23) shows spot ~$292-293, so the live page has moved. EPS non-GAAP. FY2027E/FY2028E table cells locked. Search: 'stockanalysis.com stocks googl forecast analyst price targets Alphabet December 2026' surfaced /forecast/ first try."
+  },
+  {
+   "kind": "consensus",
+   "name": "META",
+   "tier": "principals",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-11",
+   "url": "https://stockanalysis.com/stocks/meta/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 687.34,
+   "pt_average": 842.92,
+   "pt_median": 850,
+   "pt_high": 1050,
+   "pt_low": 685,
+   "analyst_count": 63,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 46,
+    "buy": 11,
+    "hold": 5,
+    "sell": 0,
+    "strong_sell": 1,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 256.91,
+     "revenue_unit": "USD bn",
+     "eps": 29.36
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 313.32,
+     "revenue_unit": "USD bn",
+     "eps": 35.56
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (third run in a row on this vintage: Dec 14, Dec 21, Dec 28): WebFetch served the copy retrieved 2026-12-12 09:28 UTC (price at close Dec 11, 2026 +5.85%; last updated / last checked Dec 11) -- identical to the Dec 21 run on every field: price 687.34, avg PT 842.92, median 850 / high 1050 / low 685, split 46/11/5/0/1 (63), FY2026E revenue 256.91B / EPS 29.36, Next Year 313.32B / 35.56. No deltas. FY2026E ranges: revenue 255.6-259.8B, EPS 26.50-30.58, 58 analysts in table. Press in the window (Blockchain.News Dec 26 'shares hold above $730') shows spot ~$730+, far above this copy's price and above pt_low 685. EPS non-GAAP. FY2027E/FY2028E table cells locked. Search: 'stockanalysis.com stocks meta forecast analyst price targets Meta Platforms December 2026' surfaced /forecast/ first try; the fetch returned the stored copy regardless."
+  },
+  {
+   "kind": "consensus",
+   "name": "AMZN",
+   "tier": "principals",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-21",
+   "url": "https://stockanalysis.com/stocks/amzn/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 274.32,
+   "pt_average": 327.2,
+   "pt_median": 330,
+   "pt_high": 405,
+   "pt_low": 230,
+   "analyst_count": 63,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 46,
+    "buy": 14,
+    "hold": 3,
+    "sell": 0,
+    "strong_sell": 0,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 829.25,
+     "revenue_unit": "USD bn",
+     "eps": 9.6
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 960.94,
+     "revenue_unit": "USD bn",
+     "eps": 10.93
+    }
+   ],
+   "error": "",
+   "notes": "FRESH (newer than the Dec 21 run's Dec 14 copy): copy retrieved 2026-12-24 14:42 UTC; price 274.32 is an intraday 'Market open' quote Dec 24, 2026 9:40 AM EST (+0.40%), not a close; page 'Last updated: Dec 21, 2026', 'Last checked: Dec 18, 2026' (as_of taken from last updated). vs Dec 21 run (Dec 14 copy): price 250.87->274.32, avg PT 327.20 unchanged, median 330 / high 405 / low 230 unchanged, split unchanged 46/14/3/0/0 (63), FY2026E revenue 829.22->829.25B / EPS 9.60 unchanged, Next Year revenue 960.60->960.94B / EPS 10.93 unchanged. Latest action: BofA Dec 21 Buy $317 (new since Dec 21 run). FY2026E ranges: revenue 824.3-837.4B, EPS 7.95-14.18, 58 analysts in table. EPS non-GAAP. FY2027E/FY2028E table cells locked. Search: 'stockanalysis.com stocks amzn forecast analyst price targets Amazon December 2026' surfaced /forecast/ first try."
+  },
+  {
+   "kind": "consensus",
+   "name": "ORCL",
+   "tier": "principals",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-10",
+   "url": "https://stockanalysis.com/stocks/orcl/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 99.35,
+   "pt_average": 227.5,
+   "pt_median": 225,
+   "pt_high": 400,
+   "pt_low": 100,
+   "analyst_count": 43,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 30,
+    "buy": 7,
+    "hold": 5,
+    "sell": 0,
+    "strong_sell": 1,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2027E",
+     "period_end": "2027-05-31",
+     "revenue": 90.47,
+     "revenue_unit": "USD bn",
+     "eps": 8.15
+    },
+    {
+     "fiscal_year": "FY2028E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2028-05-31",
+     "revenue": 131.55,
+     "revenue_unit": "USD bn",
+     "eps": 11.05
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (third run in a row on this vintage: Dec 14, Dec 21, Dec 28) AND STILL PRE-EARNINGS: WebFetch served the copy retrieved 2026-12-10 11:37 UTC (price at close Dec 9, pre-market Dec 10 99.10; last updated / last checked Dec 10) -- identical to the Dec 21 run on every field: price 99.35, avg PT 227.50, median 225 / high 400 / low 100, split 30/7/5/0/1 (43), FY2027E revenue 90.47B / EPS 8.15, Next Year 131.55B / 11.05. No deltas. Oracle reported FQ2 FY2027 Dec 14 after close; this copy reflects neither the print nor post-print target resets. Press in the window (Blockchain.News Dec 23 $118.54, Dec 25 $118.92 'after a record Q2') shows spot ~$118-119. FY2027E ranges: revenue 89.1-91.7B, EPS 8.00-8.60, 38 analysts in table. EPS non-GAAP. FY2028E/FY2029E table cells locked. Search: 'stockanalysis.com stocks orcl forecast analyst price targets Oracle December 2026' surfaced /forecast/ first try; fetch returned the stored copy."
+  },
+  {
+   "kind": "consensus",
+   "name": "SPCX",
+   "tier": "principals",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-04",
+   "url": "https://stockanalysis.com/stocks/spcx/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 132.01,
+   "pt_average": 255.19,
+   "pt_median": 247.5,
+   "pt_high": 800,
+   "pt_low": 70,
+   "analyst_count": 41,
+   "consensus_rating": "Buy",
+   "ratings": {
+    "strong_buy": 25,
+    "buy": 8,
+    "hold": 6,
+    "sell": 0,
+    "strong_sell": 2,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 49.05,
+     "revenue_unit": "USD bn",
+     "eps": 0.28
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 181.72,
+     "revenue_unit": "USD bn",
+     "eps": 3.13
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (fourth run in a row on this vintage: Dec 7, Dec 14, Dec 21, Dec 28): WebFetch served the copy retrieved 2026-12-05 21:32 UTC (price at close Dec 4, -4.85%; last updated / last checked Dec 4) -- identical to the Dec 21 run on every field: price 132.01, avg PT 255.19, median 247.5 / high 800 / low 70, split 25/8/6/0/2 (41), FY2026E revenue 49.05B / EPS 0.28, Next Year 181.72B / 3.13. No deltas. Press in the window: financefeeds (Dec 27/28) spot $155 'up 12% in December'; Blockchain.News Dec 25 $154, Dec 27 $155, Dec 28 $152.98 'analysts cluster around $210-$254', Morgan Stanley $300 target -- live page has clearly moved. FY2026E ranges: revenue 40.8-53.1B, EPS -0.62 to 1.07, 38 analysts in table. 'Next Year' revenue 3.7x this year as shown (recorded verbatim). PT range 70-800 very wide. FY2027E/FY2028E table cells locked. Search: 'stockanalysis.com stocks spcx forecast analyst price targets SpaceX December 2026' surfaced /forecast/ first try; fetch returned the stored copy."
+  },
+  {
+   "kind": "capex_consensus",
+   "name": "US hyperscaler total 2027, cash and leases (Morgan Stanley house forecast)",
+   "as_of": "2026-12-26",
+   "source": "Morgan Stanley (Serena Tang, quoted) via Yahoo Finance opinion piece (Rexielyn Diaz, TIKR republish)",
+   "url": "https://finance.yahoo.com/technology/articles/opinion-us-hyperscalers-spend-around-145030908.html",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "value": 1700,
+   "unit": "USD bn",
+   "period": "CY2027",
+   "compiler": "single broker: Morgan Stanley (Serena Tang)",
+   "numbers": [
+    {
+     "label": "US hyperscaler capex 2027, cash and leases, Morgan Stanley",
+     "value": 1700,
+     "unit": "USD bn"
+    },
+    {
+     "label": "Amazon 2027 capex, 'consensus' (compiler not named in piece)",
+     "value": 302,
+     "unit": "USD bn"
+    },
+    {
+     "label": "Microsoft FY2026 (June) cash capex, actual",
+     "value": 116,
+     "unit": "USD bn"
+    },
+    {
+     "label": "Microsoft leases not yet commenced as of June 30, 2026, annual report",
+     "value": 329.1,
+     "unit": "USD bn"
+    }
+   ],
+   "notes": "IN WINDOW: published Sat Dec 26, 2026 6:50 AM PST. Tang quote: 'kept our 2027 US hyperscaler capex forecast at around $1.7 trillion in cash and leases' -- a maintained house forecast (same $1.7T as the MS figure Morningstar restated in the Dec 21 run's notes), not a compiled consensus. The AMZN ~$302bn 2027 figure is attributed only to 'consensus' here and to 'analysts' in the Dec 22 TIKR/Yahoo bond piece (Roxanna Maglangit, finance.yahoo.com/markets/stocks/articles/goldman-sees-5-tech-giants-135144303.html) -- compiler unnamed in both; new per-principal level not in the Dec 21 file. No GOOGL/META/MSFT 2027 dollar figures in the piece."
+  },
+  {
+   "kind": "capex_consensus",
+   "name": "hyperscaler total 2027 (Goldman Sachs projection, +58% y/y)",
+   "as_of": "2026-12-27",
+   "source": "Goldman Sachs (as attributed) via JKN (Korea, English edition; reporter Yoon Geun-il)",
+   "url": "https://news.jkn.co.kr/editions/english/post/1201217",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "value": 1400,
+   "unit": "USD bn",
+   "period": "CY2027",
+   "compiler": "single broker: Goldman Sachs (analyst not named in piece)",
+   "numbers": [
+    {
+     "label": "hyperscaler capex 2027, Goldman Sachs, 'exceeding $1.4 trillion'",
+     "value": 1400,
+     "unit": "USD bn"
+    },
+    {
+     "label": "hyperscaler capex 2027 growth y/y, Goldman Sachs",
+     "value": 58,
+     "unit": "percent"
+    }
+   ],
+   "notes": "IN WINDOW: dated Dec 27, 2026 (14:20 UTC metadata). Secondary, non-US outlet; no per-company figures; names Amazon, Alphabet, Microsoft, SpaceX as 2027 drivers. The +58% growth rate matches JPMorgan's Nov 29 five-hyperscaler figure (+58% to $1.27T) noted in the Dec 21 file, so attribution to Goldman may be loose -- flag. Related: BigGo Finance Dec 22 (finance.biggo.com/news/f68ddc97-...) reports 'Wall Street consensus currently assumes $1.4 trillion in combined 2027 capital spending across six companies' (SpaceX, Alphabet, Amazon, Microsoft, Meta, Oracle), compiler not named, in its write-up of the Barclays investor survey (288 investors: ~3/4 expect AI infra spend to peak by 2028, >1/3 by end-2027, 57% see returns above cost of capital; Quartz Dec 22 same survey, no capex dollar figure)."
+  },
+  {
+   "kind": "capex_consensus",
+   "name": "six hyperscalers total 2027 (State Street strategist, 'expected to spend')",
+   "as_of": "2026-12-22",
+   "source": "State Street Investment Management (Michael Arone, chief investment strategist, on CNBC Power Lunch Dec 17) via Yahoo Finance / TIKR (Cate Ciplak)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/six-hyperscalers-expected-spend-1-135647492.html",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "value": 1300,
+   "unit": "USD bn",
+   "period": "CY2027",
+   "compiler": "unnamed ('are expected to spend'), relayed by State Street's Arone; TIKR/Yahoo author reads it as ex-leases",
+   "numbers": [
+    {
+     "label": "six hyperscalers capex 2027, as relayed by Arone",
+     "value": 1300,
+     "unit": "USD bn"
+    },
+    {
+     "label": "Meta 2026 capex guidance range low",
+     "value": 135,
+     "unit": "USD bn"
+    },
+    {
+     "label": "Meta 2026 capex guidance range high",
+     "value": 145,
+     "unit": "USD bn"
+    },
+    {
+     "label": "Meta Q3 2026 capex incl. finance-lease principal, actual",
+     "value": 34.91,
+     "unit": "USD bn"
+    }
+   ],
+   "notes": "Article dated Tue Dec 22, 2026 5:56 AM PST (in window); the underlying statement was on CNBC Dec 17 (before the window). Arone quote: 'The six hyperscalers are expected to spend $1.3 trillion.' Compiler of the $1.3T not named. No Amazon 2027 capex figure in this piece (Amazon guides with Q4 results in early Feb). Also in window: Benzinga Dec 28 (Rishabh Mishra) on Morgan Stanley Counterpoint Global (Mauboussin/Callahan) note citing FactSet consensus forecasts that 'Alphabet, Amazon, and SpaceX will be the leaders in 2027' corporate capex, displacing Microsoft from the US top three -- a named-compiler (FactSet) consensus ranking but NO dollar figures; Russell 3000 2026 capex ~$2.2T (+44%). Searches run: '2027 capex consensus hyperscalers December 2026'; 'Visible Alpha 2027 capex Microsoft Alphabet Amazon Meta consensus' (only July-Nov items); 'FactSet consensus capex Microsoft Alphabet Amazon Meta 2027 December 2026'; 'hyperscaler capital spending 2027 estimate analysts \"December 26\" OR ... 2026'; 'Alphabet Amazon Meta Microsoft 2027 capex Wall Street expects ... December 2026 week'. No named-compiler (FactSet/Visible Alpha/Bloomberg) per-principal 2027 dollar consensus surfaced in Dec 22-28 press."
+  },
+  {
+   "kind": "consensus",
+   "name": "NVDA",
+   "tier": "suppliers",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-21",
+   "url": "https://stockanalysis.com/stocks/nvda/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 141.83,
+   "pt_average": 233.39,
+   "pt_median": 230,
+   "pt_high": 360,
+   "pt_low": 135,
+   "analyst_count": 65,
+   "consensus_rating": "Buy",
+   "ratings": {
+    "strong_buy": 40,
+    "buy": 11,
+    "hold": 12,
+    "sell": 0,
+    "strong_sell": 2,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026",
+     "period_end": "2026-01-25",
+     "revenue": 215.94,
+     "revenue_unit": "USD bn",
+     "eps": 4.77
+    },
+    {
+     "fiscal_year": "FY2027E",
+     "period_end": "2027-01-31",
+     "revenue": 423.22,
+     "revenue_unit": "USD bn",
+     "eps": 9.65
+    },
+    {
+     "fiscal_year": "FY2028E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2028-01-31",
+     "revenue": 726.86,
+     "revenue_unit": "USD bn",
+     "eps": 16.62
+    }
+   ],
+   "error": "",
+   "notes": "FRESH (newer than the Dec 21 run's Dec 17 copy): copy retrieved 2026-12-28 04:52 UTC; price at close Dec 24, 2026 1:00 PM EST half-day (+0.72%), after-hours 140.86; last updated Dec 21, last checked Dec 23. vs Dec 21 run: price 141.22->141.83, avg PT 231.21->233.39, median 230 unchanged, high 350->360, low 135 unchanged, analysts 65 unchanged, ratings split unchanged 40/11/12/0/2, FY2027E revenue 423.22B / EPS 9.65 unchanged, Next Year revenue 725.82->726.86B / EPS 16.62 unchanged. Dated actions: Dec 21 UBS Buy $170, Barclays Buy $210; Dec 17 Wells Fargo $250->$200; Dec 15 Melius $220->$210, BofA $280->$180. FY2027E ranges: revenue 400.6-431.7B, EPS 9.31-10.10, 56 analysts in table. pt_low 135 below price. EPS non-GAAP. FY2028E/FY2029E table cells locked. Search: 'stockanalysis.com stocks nvda forecast analyst price targets NVIDIA December 2026' surfaced /forecast/ on the first try."
+  },
+  {
+   "kind": "consensus",
+   "name": "MU",
+   "tier": "suppliers",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-18",
+   "url": "https://stockanalysis.com/stocks/mu/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 806.37,
+   "pt_average": 1299,
+   "pt_median": 1200,
+   "pt_high": 3000,
+   "pt_low": 361,
+   "analyst_count": 48,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 33,
+    "buy": 9,
+    "hold": 5,
+    "sell": 1,
+    "strong_sell": 0,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026",
+     "period_end": "2026-09-03",
+     "revenue": 133.19,
+     "revenue_unit": "USD bn",
+     "eps": 75.52
+    },
+    {
+     "fiscal_year": "FY2027E",
+     "period_end": "2027-08-31",
+     "revenue": 277.64,
+     "revenue_unit": "USD bn",
+     "eps": 180.45
+    },
+    {
+     "fiscal_year": "FY2028E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2028-08-31",
+     "revenue": 313.81,
+     "revenue_unit": "USD bn",
+     "eps": 206.04
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (same vintage as the Dec 21 run; second run in a row): WebFetch served the copy retrieved 2026-12-19 20:26 UTC (price at close Dec 18, -6.22%; last updated / last checked Dec 18) -- identical figures to the Dec 21 run, no deltas (price 806.37, avg PT 1299, median 1200, high 3000, low 361, 48 analysts, 33/9/5/1/0, FY2027E 277.64B / 180.45, Next Year 313.81B / 206.04). Second phrasing ('Micron MU analyst ratings revenue EPS forecast FY2027 stockanalysis Dec 2026') surfaced only a stockanalysis.com/news/ piece (Micron Q1 FY2027 revenue $63.6B, guide $68B), not /forecast/, so no second fetch. FLAG: figures recorded verbatim but remain implausible -- FY2026 'actual' revenue 133.19B / EPS 75.52 and the ~$800 price / $1,299 avg PT scale do not match other sources; the search-surfaced stockanalysis news item itself puts a single quarter at $63.6B, which would make 133.19B for FY2026 inconsistent. Verify before use (flagged in prior runs). Search-surfaced press in window: Blockchain.News Dec 24 (MU ~$769.78, targets lifted to $1,100+) and Dec 28 (~$735.46), both below this page's price. FY2027E ranges: revenue 206.4-294.1B, EPS 162.50-192.85, 33 analysts in table. EPS non-GAAP. FY2028E/FY2029E table cells locked."
+  },
+  {
+   "kind": "consensus",
+   "name": "GEV",
+   "tier": "suppliers",
+   "source": "stockanalysis.com",
+   "as_of": "2026-10-30",
+   "url": "https://stockanalysis.com/stocks/gev/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 857.87,
+   "pt_average": 1191,
+   "pt_median": 1200,
+   "pt_high": 1450,
+   "pt_low": 940,
+   "analyst_count": 38,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 26,
+    "buy": 6,
+    "hold": 6,
+    "sell": 0,
+    "strong_sell": 0,
+    "as_of_month": "Oct '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 46.93,
+     "revenue_unit": "USD bn",
+     "eps": 15.62
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 53.47,
+     "revenue_unit": "USD bn",
+     "eps": 25.79
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (seventh run in a row): WebFetch served the copy retrieved 2026-11-01 09:37 UTC (price at close Oct 30, -3.38%; last updated / last checked Oct 30) -- same vintage as the Nov 9/23/30, Dec 7, Dec 14 and Dec 21 runs; identical figures, no deltas. Two phrasings tried ('stockanalysis.com stocks gev forecast analyst price targets GE Vernova December 2026' and 'GE Vernova GEV analyst ratings revenue EPS forecast 2027 stockanalysis'), both surfaced /forecast/; second WebFetch returned the same Nov 1 stored copy. Ratings, PT, price and estimates are pre-November (pre-Q3-earnings). Dated actions on page: Oct 30 Morgan Stanley $1,350, GLJ Sell $540, Mizuho Hold $959, HSBC upgrade $1,100; Oct 29 Bernstein $1,298. FY2026E ranges: revenue 45.9-47.9B, EPS 13.23-18.29, 32 analysts in table. EPS non-GAAP. FY2027E/FY2028E table cells locked."
+  },
+  {
+   "kind": "consensus",
+   "name": "VRT",
+   "tier": "suppliers",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-15",
+   "url": "https://stockanalysis.com/stocks/vrt/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 185.55,
+   "pt_average": 306.89,
+   "pt_median": 325,
+   "pt_high": 416,
+   "pt_low": 190,
+   "analyst_count": 32,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 23,
+    "buy": 4,
+    "hold": 5,
+    "sell": 0,
+    "strong_sell": 0,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 14.72,
+     "revenue_unit": "USD bn",
+     "eps": 7.19
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 19.6,
+     "revenue_unit": "USD bn",
+     "eps": 9.93
+    }
+   ],
+   "error": "",
+   "notes": "FRESH (breaks the three-run Dec 4 stale copy served Dec 7/14/21): copy retrieved 2026-12-28 00:30 UTC; price at close Dec 24, 2026 1:00 PM EST half-day (-0.76%), after-hours 184.30; last updated / last checked Dec 15. vs Dec 21 run: price 191.86 (Dec 4 intraday) -> 185.55, avg PT 323.12->306.89, median 330->325, high 416 unchanged, low 200->190, analysts 32 unchanged, ratings split unchanged 23/4/5/0/0, FY2026E revenue 14.72B / EPS 7.19 unchanged, Next Year revenue 19.59->19.60B / EPS 9.91->9.93. Dated actions: Dec 15 Goldman $313->$236, Wells Fargo $345->$249; Dec 14 Citi $362->$275; Dec 9 UBS $370; Dec 7 JPM Hold $240->$233 -- a cluster of mid-December PT cuts. FY2026E ranges: revenue 14.5-15.0B, EPS 7.13-7.32, 31 analysts in table. pt_low 190 now above price. EPS non-GAAP. FY2027E/FY2028E table cells locked. Search: first phrasing surfaced /forecast/; no second phrasing needed."
+  },
+  {
+   "kind": "consensus",
+   "name": "ANET",
+   "tier": "suppliers",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-18",
+   "url": "https://stockanalysis.com/stocks/anet/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 234.54,
+   "pt_average": 249.65,
+   "pt_median": 245,
+   "pt_high": 305,
+   "pt_low": 201.73,
+   "analyst_count": 30,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 21,
+    "buy": 9,
+    "hold": 0,
+    "sell": 0,
+    "strong_sell": 0,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 13.38,
+     "revenue_unit": "USD bn",
+     "eps": 4.38
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 18.74,
+     "revenue_unit": "USD bn",
+     "eps": 6.07
+    }
+   ],
+   "error": "",
+   "notes": "FRESH (breaks the six-run Oct 26 stale copy served Nov 9/23/30, Dec 7/14/21): copy retrieved 2026-12-28 00:30 UTC; price at close Dec 24, 2026 1:00 PM EST half-day (+1.17%), after-hours 235.16; last updated / last checked Dec 18. Large deltas vs the Dec 21 run's Oct 26 copy (post-Q3, post-2027-guide): price 172.37->234.54, avg PT 243.59->249.65, median 248->245, high 290->305, low 190->201.73, analysts 32->30, ratings split 24/7/1/0/0 -> 21/9/0/0/0 (no Holds), FY2026E revenue 12.68->13.38B / EPS 4.12->4.38, Next Year revenue 16.36->18.74B / EPS 5.22->6.07 (Next Year box now slightly above the $18.5B 2027 guide noted in the Dec 21 run). Avg PT only +6.4% above price; pt_low below price. Dated actions: Dec 18 TD Cowen $225; Dec 17 William Blair reiterate; Dec 14 JPM $270; Dec 11 Barclays $236; Dec 4 KeyBanc $250. FY2026E ranges: revenue 13.3-13.5B, EPS 4.34-4.45, 28 analysts in table. EPS non-GAAP. FY2027E/FY2028E table cells locked. Search: first phrasing surfaced /forecast/; no second phrasing needed."
+  },
+  {
+   "kind": "consensus",
+   "name": "AVGO",
+   "tier": "suppliers",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-23",
+   "url": "https://stockanalysis.com/stocks/avgo/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 398.38,
+   "pt_average": 502.07,
+   "pt_median": 490,
+   "pt_high": 690,
+   "pt_low": 350,
+   "analyst_count": 51,
+   "consensus_rating": "Strong Buy",
+   "ratings": {
+    "strong_buy": 39,
+    "buy": 9,
+    "hold": 3,
+    "sell": 0,
+    "strong_sell": 0,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026",
+     "period_end": "2026-11-01",
+     "revenue": 106.53,
+     "revenue_unit": "USD bn",
+     "eps": 11.72
+    },
+    {
+     "fiscal_year": "FY2027E",
+     "period_end": "2027-10-31",
+     "revenue": 179.12,
+     "revenue_unit": "USD bn",
+     "eps": 19.75
+    },
+    {
+     "fiscal_year": "FY2028E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2028-10-31",
+     "revenue": 280.28,
+     "revenue_unit": "USD bn",
+     "eps": 30.81
+    }
+   ],
+   "error": "",
+   "notes": "FRESH (newer than the Dec 10 copy served Dec 14 and Dec 21): copy retrieved 2026-12-26 05:11 UTC; price at close Dec 24, 2026 1:00 PM EST half-day (-0.32%), after-hours 396.79; last updated / last checked Dec 23. vs Dec 21 run: price 350.80->398.38, avg PT 503.98->502.07, median 500->490, high 690 / low 350 unchanged, analysts 50->51, ratings split 39/8/3/0/0 -> 39/9/3/0/0, FY2027E revenue 179.15->179.12B / EPS 19.76->19.75, Next Year revenue 280.09->280.28B / EPS 30.69->30.81. Dated actions: Dec 23 Erste Group upgrade to Buy (no PT); Dec 15 JPM $600; Dec 14 BofA $425; Dec 11 DBS $390->$470; Dec 10 Freedom $510->$465. Avg PT now +26% above price (was +44%); pt_low 350 below price. FY2027E ranges: revenue 171.3-197.2B, EPS 18.08-21.69, 38 analysts in table. EPS non-GAAP. FY2028E/FY2029E table cells locked. Search: first phrasing surfaced /forecast/; no second phrasing needed."
+  },
+  {
+   "kind": "consensus",
+   "name": "CRWV",
+   "tier": "neoclouds",
+   "source": "stockanalysis.com",
+   "as_of": "2026-12-11",
+   "url": "https://stockanalysis.com/stocks/crwv/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 40.75,
+   "pt_average": 108.1,
+   "pt_median": 105,
+   "pt_high": 268,
+   "pt_low": 39,
+   "analyst_count": 44,
+   "consensus_rating": "Buy",
+   "ratings": {
+    "strong_buy": 24,
+    "buy": 9,
+    "hold": 8,
+    "sell": 1,
+    "strong_sell": 2,
+    "as_of_month": "Dec '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 13.11,
+     "revenue_unit": "USD bn",
+     "eps": -3.75
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 27.24,
+     "revenue_unit": "USD bn",
+     "eps": -1.61
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (third run in a row: Dec 14, Dec 21, Dec 28): WebFetch served the copy retrieved 2026-12-12 23:29 UTC (price at close Dec 11, -7.24%; last updated / last checked Dec 11) -- identical figures to the Dec 21 run, no deltas (price 40.75, avg PT 108.1, median 105, high 268, low 39, 44 analysts, 24/9/8/1/2, FY2026E 13.11B / -3.75, Next Year 27.24B / -1.61). Second phrasing ('CoreWeave CRWV analyst ratings revenue EPS forecast 2027 stockanalysis Dec 2026') surfaced no stockanalysis link (Yahoo analysis page, 24/7 Wall St Dec 9/15, wallstreetzen 1Y PT $109.85, gngresearch), so no second fetch. Dated actions on page: Dec 11 Northland $200->$179; Dec 10 Evercore $80; Dec 9 Canaccord initiates $80; Dec 8 Rosenblatt $160->$130, BofA $140. FY2026E ranges: revenue 12.4-13.3B, EPS -4.70 to -2.24, 44 analysts in table. Avg PT 2.7x price; pt_low 39 below price. FY2027E/FY2028E table cells locked."
+  },
+  {
+   "kind": "consensus",
+   "name": "NBIS",
+   "tier": "neoclouds",
+   "source": "stockanalysis.com",
+   "as_of": "2026-11-23",
+   "url": "https://stockanalysis.com/stocks/nbis/forecast/",
+   "status": "ok",
+   "fetched_how": "WebFetch",
+   "price": 89.46,
+   "pt_average": 231.6,
+   "pt_median": 234,
+   "pt_high": 380,
+   "pt_low": 84,
+   "analyst_count": 22,
+   "consensus_rating": "Buy",
+   "ratings": {
+    "strong_buy": 13,
+    "buy": 3,
+    "hold": 5,
+    "sell": 0,
+    "strong_sell": 1,
+    "as_of_month": "Nov '26"
+   },
+   "estimates": [
+    {
+     "fiscal_year": "FY2026E",
+     "period_end": "2026-12-31",
+     "revenue": 3.16,
+     "revenue_unit": "USD bn",
+     "eps": -1.12
+    },
+    {
+     "fiscal_year": "FY2027E (inferred from unlabeled 'Next Year' box)",
+     "period_end": "2027-12-31",
+     "revenue": 12.33,
+     "revenue_unit": "USD bn",
+     "eps": -3.04
+    }
+   ],
+   "error": "",
+   "notes": "STALE STORED COPY (fifth run in a row: Nov 30, Dec 7, Dec 14, Dec 21, Dec 28): WebFetch served the copy retrieved 2026-11-28 16:00 UTC (price at close Nov 27, +5.26%; last updated Nov 23, last checked Nov 24) -- identical to the Dec 21 run, not refreshed to a December vintage, no deltas. Three phrasings tried: first ('stockanalysis.com stocks nbis forecast analyst price targets Nebius December 2026') surfaced /forecast/ -> Nov 28 stored copy; second ('Nebius Group NBIS analyst ratings revenue EPS forecast 2027 stockanalysis') surfaced only the /stocks/nbis/ overview, no /forecast/; third (quoted path + 'Nebius price target December 2026') surfaced /forecast/ -> same Nov 28 stored copy. Page shows a Black Friday countdown promo, confirming late-November vintage. Dated actions on page: Nov 23 Freedom $314; Nov 16 Citi $265->$215; Nov 13 Northland $410->$380, Truist $355->$245, D.A. Davidson Hold $250->$125. Search-surfaced secondary: wallstreetzen 1Y PT $270. FY2026E ranges: revenue 3.0-3.4B, EPS -1.96 to -0.20, 21 analysts in table. FY2027E/FY2028E table cells locked."
+  }
+ ]
+}
