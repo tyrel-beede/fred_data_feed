@@ -1,0 +1,99 @@
+{
+ "group": "events",
+ "run_at": "2026-12-28T05:10:00-07:00",
+ "run_weekday": "Mon",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "error": "Sweep queries run with 'December 2026' (extended) plus a '\"December 27\" OR \"December 28\" 2026 ... pulled OR postponed OR shelved OR withdrawn' dated variant, gate Sat 26 Dec 12:10Z - Mon 28 Dec 12:10Z (weekend; US reopens Mon), late window 24 Dec 12:10Z - 26 Dec 12:10Z for items the 12-25 and 12-26 files did not record. IN-GATE HITS: 1 - PRM Technology (Zhuhai test-equipment maker) PULLED its up-to-HK$420m (~USD 54m) Hong Kong IPO Mon 28 Dec, two days before debut, citing 'current market conditions' (AASTOCKS via startupfortune 11:05) - a pulled deal by definition but small, non-US, non-AI (HK AI-chip/memory IPOs XTX, CVA, Alkaidsemi still debut 29-30 Dec). NO HARD EVENT: no US Treasury auction inside the gate (2y/5y Mon 28 Dec and 7y Tue 29 Dec land after it; the 10 Dec 30y 1.1bp tail surfaced by the auction-tail query is old and below the 2bp rule); no pulled or downsized hyperscaler / AI-infrastructure bond or loan (query returns the known 9fin South East Water, bondbuyer NYC, costar Pretium, SoftBank 11.1bn, Ethiopia Eurobond restructuring agreement-in-principle - sovereign restructuring, undated by search, not a new stress print); no principal capex cut (query returns the Oct Microsoft USD 170bn trim, BofA FMS 56%, futuresearch/heynatively/useluminix trackers; no 26-28 Dec guidance change by MSFT/GOOGL/META/AMZN/ORCL); no lab/neocloud round repricing (presspool/doomers/everyneo trackers, Current Research Labs USD 200m at 2.5bn talks - up-round talk, not a repricing); no memory LTA renegotiation (query returns the 7-year LTA extension pieces and the 17 Dec Information/vlsi.kr China-big-tech volume-cut rumour, already recorded); no GW deferral (query returns the 11 Dec Global Data Center Watch, DCF Signal 14-18 Dec, aixenergy 537GW/120GW explainer - no new MW/GW deferral dated 26-28 Dec; SB Energy IPO pause remains the 25 Dec item); no fund gate in gate (SS&C GlobeOp December forward redemption indicator 2.73% = 2026 high, up from 2.31% Nov - published 23 Dec 06:53, BEFORE the late window -> discarded; Goldman Sachs Private Credit Corp Q4 tender (expired 22 Dec) result STILL UNFILED - altswire Q3 piece and crowdfundedwealth pages only; Blue Owl/Ares Q4 not surfaced; admiralmarkets 'private credit redemptions and AI debt December 2026' server_error); no sovereign stress (query returns ECB FSR Nov, BNP outlook, China 10y record-low 1.49% piece undated by search; Japan: BoJ Summary of Opinions leaned to further hikes with the weak yen central, USDJPY 162.45-162.77 = highest since 30 Jul, no JGB yield or auction read - recorded in dials/calendar). POLICY (not a sweep category, recorded in dials/calendar as hits): Trump will NOT sign the Export Controls Modernization Act but lets it become law 1 Jan (Sun 27 Dec, reversal; chips -2.5% to -3.8%); US precision strike on Havana announced ~02:00 ET Mon 28 Dec. UNREACHABLE: admiralmarkets private-credit piece (server_error); Bloomberg/CNBC/WSJ not attempted (refused hosts).",
+ "gate": {
+  "since": "2026-12-26T05:10:00-07:00",
+  "last_as_of": "2026-12-26",
+  "tolerance_days": 2,
+  "from": "2026-12-26T12:10:00Z",
+  "to": "2026-12-28T12:10:00Z",
+  "note": "Weekend gate into the first US session after Christmas. One in-gate hit (PRM Technology HK IPO pulled 28 Dec). Policy shocks (chip bill becomes law without signature; Havana strike) recorded in dials/calendar. GS PCC Q4 tender result still unfiled. Next hard-event windows: 2y (11:30/13:00 ET) and 5y (13:00 ET) auctions Mon 28 Dec, 7y Tue 29 Dec - results in Tue's file."
+ },
+ "sources": [
+  {
+   "query": "bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "known set: 9fin South East Water (recorded), bondbuyer NYC, costar Pretium, SoftBank 11.1bn, NYC TFA USD 2bn successful sale, Ethiopia USD 1bn Eurobond agreement-in-principle (restructuring, undated by search), tiltmacro 26 Dec brief."
+  },
+  {
+   "query": "\"December 27\" OR \"December 28\" 2026 bond OR loan OR IPO pulled OR postponed OR shelved OR withdrawn (extended)",
+   "result": "hit",
+   "note": "startupfortune PRM Technology HK IPO pulled 28 Dec (recorded); India bank bond pieces, Philippine bond-loss relief, NYSE IPO filings page, old Business Standard items."
+  },
+  {
+   "query": "fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "hedgeco/alternativefundinsight SS&C 2.73% (23 Dec, pre-late-window, discarded); admiralmarkets server_error; explainers (botminds, clarkst, fundraisingdatarooms); old SEC 497s."
+  },
+  {
+   "query": "Goldman Sachs Private Credit Corp tender offer results December 2026 shares tendered proration (extended)",
+   "result": "no hit",
+   "note": "altswire 12 Nov Q3 result (7.6m sh, ~2%, 100% fill at 24.51), crowdfundedwealth tender pages, sekond liquidity roundup listing (Nov headlines) - no Q4 result filed."
+  },
+  {
+   "query": "capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "Microsoft USD 170bn trim (Oct), BofA FMS 56%, futuresearch/heynatively/useluminix trackers, Apple local-AI piece; nothing dated 26-28 Dec."
+  },
+  {
+   "query": "funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "trackers (presspool, doomers 23 Dec, everyneo, rclabs), Current Research Labs USD 200m at 2.5bn (talks), Ramp USD 3bn at 78bn, SK hynix USD 10bn AI fund (dev.to relay) - no repricing."
+  },
+  {
+   "query": "LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "7-year LTA extension pieces (vlsi.kr, 456x, longbridge), vlsi.kr 17 Dec Information rumour (Alibaba/ByteDance/Tencent seek to cut Samsung/SK hynix volumes - recorded 17 Dec)."
+  },
+  {
+   "query": "gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "michaelmyrick 11 Dec watch, DCF Signal 14-18 Dec, aixenergy explainers, Oct ALICANTE brief, PG&E Sep pipeline - nothing dated 26-28 Dec."
+  },
+  {
+   "query": "Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "no auction in gate; tokenpost 10 Dec 30y 1.1bp tail (old, < 2bp); result trackers (thetrading.tools, helious, thevaultreport, kcex 10y 4.977%)."
+  },
+  {
+   "query": "sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "ECB FSR Nov 2026, BNP Dec fixed-income focus, substack outlooks, China 1.49% record-low piece (undated by search), old fxstreet videos."
+  }
+ ],
+ "discarded": [
+  "SS&C GlobeOp Forward Redemption Indicator December 2026 = 2.73% (2026 high; Nov 2.31%, Dec-25 2.35%, Apr low 1.26%) - hedgeco 23 Dec 06:53, published BEFORE the 24-26 Dec late window; a redemption-notice indicator, not a gate; listed here so the orchestrator sees it once",
+  "tokenpost 10 Dec: USD 22bn 30y auction 5.300% vs 5.289% WI = 1.1bp tail, third consecutive tail, b/c 2.572 - old and below the 2bp rule",
+  "Ethiopia USD 1bn Eurobond restructuring agreement-in-principle (ethiopiatoday) - undated by search, long-running restructuring, not a new stress event",
+  "vlsi.kr 17 Dec (The Information): Alibaba/ByteDance/Tencent seek to cut Samsung/SK hynix contract volumes - recorded in the 12-17/12-18 files",
+  "Current Research Labs in talks to raise USD 200m at USD 2.5bn (letsdatascience) - an up-round, undated by search, not a repricing",
+  "Trump chip-bill reversal and the Havana strike - policy/geopolitical, recorded as hits in dials/calendar/2026-12-28.json"
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-28",
+   "name": "PRM TECHNOLOGY (Zhuhai, Guangdong test-equipment maker) PULLED its Hong Kong IPO on Mon 28 Dec, two days before shares were due to start trading, after seeking up to HK$420m (~USD 54m); the company cited several factors including 'current market conditions' (AASTOCKS via startupfortune 28 Dec 11:05); public-offer applicants refunded without interest. Context on the same page: Hong Kong's AI-chip and memory listings still proceed - Alkaidsemi (power/audio chips) and Kunlun New Energy Materials debut Tue 29 Dec; XTX Technology (Shenzhen memory chipmaker, up to HK$708m), Hefei Youibot Robotics (~HK$562m) and CVA Innovation (edge-AI chip designer) debut Wed 30 Dec; Moonshot AI reportedly targets a Q1 2027 listing of up to USD 5bn. A small, non-US, non-AI pull - a 'pulled deal' by the sweep's definition, recorded as a hit for the orchestrator's count; no US or AI-infrastructure deal was pulled or downsized in gate.",
+   "source": "startupfortune 28 Dec 11:05 (citing AASTOCKS)",
+   "url": "https://startupfortune.com/prm-technology-pulls-its-ipo-as-hong-kongs-ai-chip-deals-near-debut/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "PRM Technology pulls HK$420m Hong Kong IPO two days before debut, citing market conditions (28 Dec)",
+   "candidate_dial": "D-issuance / pulled deals (equity; non-US; small) - suggestion only",
+   "candidate_tell": null,
+   "late": false,
+   "note": "HK AI-chip and memory IPOs (XTX, CVA, Alkaidsemi) still debut 29-30 Dec; not a sector-wide pull.",
+   "other_urls": []
+  }
+ ]
+}
