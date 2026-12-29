@@ -1,0 +1,215 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-29T05:10:00-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-28T05:10:00-07:00",
+  "last_as_of": "2026-12-28",
+  "tolerance_days": 2,
+  "from": "2026-12-28T12:10:00Z",
+  "to": "2026-12-29T12:10:00Z",
+  "note": "New = Mon 28 Dec 12:10Z through Tue 29 Dec 12:10Z: TeraWulf/Raylan USD 5.25bn 10.25% 2031 CLOSED (8-K 28 Dec); 2y USD 69bn 4.864% b/c 2.47 (stop-through 0.4bp, highest stop since May 2024) and 5y USD 70bn 4.888% b/c 2.26 (0.8bp, tail vs through disputed; lowest cover since Sep) - no 2bp tail; US close S&P -0.16%, Nasdaq -0.38%, NVDA flat, MU -1.8%, 10y 5.04% unch; Asia Tue rebound Nikkei +1.35% >60,000, Kospi +1.93%, SK hynix +2%; USDJPY 162.91; Renaissance as-of 12/29 unchanged 125 / USD 230.3bn; Alkaidsemi HK debut +98.5% (3,300x); no new deal, no earnings-date notice; 7y today after the gate, FOMC minutes Wed. No unverified registered-ticker fork inside ten days."
+ },
+ "discarded": [
+  "Saxo '7-year USD 70bn' - misprint; 44bn per que/financialmarkets/jorgai and the tentative schedule.",
+  "Fortune/CNBC/ABC/stocktwits chip-bill pieces 27-28 Dec - the reversal, recorded 12-28.",
+  "NVDA q4fy26pr 8-K exhibit (Feb 2026), Micron FQ4 transcript pages - old, not date notices.",
+  "amcompute 'AI bond issuance by month', everydatacenter debt tracker, force10 restructuring briefing book - trackers, not deals.",
+  "Sable Offshore USD 101.9m PIPE, Kyobo won-denominated issues, globenewswire prepayment notice - not registered/AI-infrastructure issuers."
+ ],
+ "sources": [
+  {
+   "query": "TeraWulf Raylan notes closing 8-K December 28 2026 OR December 29 2026 senior secured notes closed (extended)",
+   "result": "hit",
+   "note": "sec.gov wulf-20261228 8-K fetched (primary); kalkine/sotkn relays."
+  },
+  {
+   "query": "bond offering priced OR announced December 28 2026 OR December 29 2026 notes data center OR AI OR Oracle OR CoreWeave OR Nebius OR xAI OR OpenAI OR Anthropic OR Crusoe OR Meta (extended)",
+   "result": "no hit",
+   "note": "trackers only (amcompute, everydatacenter, force10, techbuzz, cnbc 17 Dec, 2025 businesswire)."
+  },
+  {
+   "query": "renaissancecapital.com IPO Center Stats 2026 IPOs priced proceeds week of December 28 (extended)",
+   "result": "hit",
+   "note": "Stats page (as of 12/29) fetched; calendar page not fetched."
+  },
+  {
+   "query": "Hong Kong IPO debut December 29 2026 XTX Technology CVA Innovation Alkaidsemi first day trading (extended)",
+   "result": "hit",
+   "note": "Bamboo Works Alkaidsemi debut read; heygotrade/emergent/archynewsy rush pieces surfaced (not fetched)."
+  },
+  {
+   "query": "Treasury 2-year note auction results December 28 2026 high yield bid-to-cover tail 5-year (extended)",
+   "result": "hit",
+   "note": "stockanalysis and que.com read; helious/thevaultreport/tokenpost/goldsilver surfaced; no treasurydirect PDF surfaced."
+  },
+  {
+   "query": "stock market close Monday December 28 2026 S&P 500 Nasdaq Nvidia 10-year yield chip bill (extended)",
+   "result": "hit",
+   "note": "closinglook read; cnbc/nasdaq/yahoo/marketalleys surfaced."
+  },
+  {
+   "query": "Asian markets Tuesday December 29 2026 Nikkei Kospi SK hynix Samsung close yen 162 (extended)",
+   "result": "hit",
+   "note": "hkmoneyclub (closes) and tradingkey (intraday) read; Saxo quick take read; AP/local10 client_error."
+  },
+  {
+   "query": "Microsoft OR Meta OR Alphabet OR Amazon OR Nvidia OR Micron announces date fourth quarter 2026 earnings conference call January 2027 (extended)",
+   "result": "no hit",
+   "note": "old transcripts/8-K exhibits and aggregators only."
+  },
+  {
+   "query": "Export Controls Modernization Act December 29 2026 chip bill law without signature Nvidia China reaction rare earth (extended)",
+   "result": "no hit",
+   "note": "27-28 Dec pieces (Fortune, CNBC, ABC, stocktwits) already recorded; nothing new dated 29 Dec; no China rare-earth action surfaced."
+  }
+ ],
+ "error": "",
+ "items": [
+  {
+   "kind": "deal",
+   "as_of": "2026-12-28",
+   "name": "TERAWULF / RAYLAN FINANCE LLC - CLOSED Mon 28 Dec (8-K filed, date of report 28 Dec; EDGAR 0001628280-26-081321): USD 5.25bn 10.250% senior secured notes due 15 Dec 2031, issued at 97.500 (as priced 16 Dec), 144A/Reg S, Morgan Stanley representative, US Bank trustee/collateral agent; semiannual coupons from 15 Jun 2027; amortizing to a target project DSCR (no amortization on a building before completion); callable from 15 Dec 2028, make-whole before, 40% equity claw; NOT guaranteed by TeraWulf Inc. - TeraWulf gives a completion guarantee and a guarantee of certain Raylan Data LLC payments to the credit-support provider; proceeds fund the Justified Data Campus, Hawesville KY (three buildings, 20-year leases to one tenant); equity funded at closing from existing capital. Exhibits: 4.1 indenture (Raylan Finance, Raylan Data Holdings, Justified DataPower Holdings, guarantors, US Bank), 4.2 form of note. No book size, no spread-vs-IPT restated in the closing 8-K (pricing recorded 12-17). NO OTHER new bond or equity deal by a registered ticker or AI-infrastructure issuer 28-29 Dec (through 12:10Z): dated issuer search returned trackers only (amcompute bonds-by-month, everydatacenter debt, force10 briefing, techbuzz, cnbc 17 Dec). US IG tally: none (31st consecutive run; year-end).",
+   "source": "SEC 8-K wulf-20261228 (primary); kalkine 'closes' relay; sotkn",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026081321/wulf-20261228.htm",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Closing confirmed from EDGAR; TeraWulf is not a registered ticker (AI-infrastructure issuer class). Expected-today item from the 12-28 file resolved.",
+   "other_urls": [
+    "https://kalkine.com/news/announcements/terawulf-subsidiary-closes-525b-senior-secured-notes-at-10250",
+    "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm"
+   ],
+   "issuer": "Raylan Finance LLC (TeraWulf Inc. indirect subsidiary)",
+   "size": "USD 5.25bn",
+   "tranches": "one: 10.250% senior secured notes due 15 Dec 2031 at 97.500",
+   "spread_vs_ipt": null,
+   "book": null
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-29",
+   "name": "Renaissance Capital Stats page 'as of 12/29/2026' (stored copy 10:09Z): 125 IPOs priced YTD (-38.1% y/y), USD 230.3bn proceeds (+423.0% y/y), 230 filings (-12.9% y/y; was -12.2% on the 12/27 copy - comparison-base shift, not a new filing), SPACs 163 - UNCHANGED for the fifth as-of advance; nothing scheduled; 2026 US print final at 125 / USD 230.3bn (record proceeds). HONG KONG year-end rush: ALKAIDSEMI (9875.HK) debuted Tue 29 Dec - 18.94m sh at HK$26.40 (near the bottom of HK$25-32), net ~HK$458m (USD 58.7m), HK public tranche >3,300x, international 2.55x, OPENED +100%, morning close HK$52.40 (+98.5%) (Bamboo Works); XTX Technology (HK$708m) / CVA Innovation / Kunlun New Energy / Youibot debuts 29-30 Dec per the heygotrade/emergent 'USD 348m / HK$2.73bn rush' pieces (not individually fetched); PRM Technology pull (28 Dec) recorded yesterday.",
+   "source": "Renaissance Capital Stats (primary); Bamboo Works 29 Dec; heygotrade / emergent / archynewsy (HK rush, surfaced)",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Stats",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "ipo.ytd_count",
+   "value": 125,
+   "unit": "count",
+   "period_end": "2026-12-29",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "US year-end print final. HK AI-chip demand extreme at the small-cap end (3,300x retail book) alongside a pulled HK deal the same week.",
+   "other_urls": [
+    "https://thebambooworks.com/alkaidsemi-doubles-in-hong-kong-trading-debut/",
+    "https://www.heygotrade.com/en/news/hong-kong-ipo-rush-chip-firms/",
+    "https://www.renaissancecapital.com/IPO-Center/News/123183/renaissance-capitals-2026-us-ipo-market-review"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "US TREASURY AUCTIONS Mon 28 Dec (results, press): 2-YEAR USD 69bn (91282CSC6) high yield 4.864% (highest 2y auction stop since May 2024's 4.917%; +16.4bp vs Nov 4.700%), bids USD 170.7bn, bid-to-cover 2.47 (vs 2.64-2.65 average of the last six; Nov 2.65), STOPPED THROUGH by 0.4bp vs WI (que.com/Crypto Briefing), indirects 56.0% / directs 34.14% / dealers 9.86% (stockanalysis: 9.7%); 5-YEAR USD 70bn high yield 4.888% (+16.9bp vs Nov 4.719%), bids USD 158.2bn, bid-to-cover 2.26 (lowest since September; Nov 2.37), TAIL DISPUTED: closinglook 'tailing 0.8bp' vs Saxo '0.8bp through the when-issued' - sign unresolved, magnitude 0.8bp either way (below the dashboard's 2bp hard-event rule); no takedown split printed. Bills: 13w USD 95bn 4.365% (prior 4.345%), 26w USD 82bn 4.510% (prior 4.500%). Market: 2y 4.85% unch, 10y 5.04% unch (Saxo 5.02-5.03%, 5.5bp daily range among the year's smallest), 30y 5.44% +1bp at the close. 7-YEAR USD 44bn Tue 29 Dec 13:00 ET - after this gate (Saxo misprints 70bn).",
+   "source": "stockanalysis 28 Dec 16:20 ET; que.com (2y detail, attributed to Crypto Briefing/Treasury PDFs); closinglook 28 Dec; Saxo Asia quick take 29 Dec; helious/thevaultreport (surfaced)",
+   "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "ust.auction_tail_bp",
+   "value": 0.8,
+   "unit": "bp (5y, sign disputed: tail per closinglook, stop-through per Saxo); 2y -0.4 (stop-through)",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "No treasurydirect results PDF fetched (not surfaced); all figures press. Both auctions below the 2bp tail rule; cover ratios the weak element (2y lowest b/c in six, 5y lowest since Sep). Orchestrator to resolve the 5y sign from the TreasuryDirect PDF if it matters.",
+   "other_urls": [
+    "https://que.com/treasury-pays-up-to-sell-139-billion-of-two-and-five-year-notes-as-yields-jump-about-16-basis-points-from-the-last-sales-two-days-before-the-feds-hike-minutes/",
+    "https://closinglook.substack.com/p/cuba-strike-clips-stocks-dec-28",
+    "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026",
+    "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "US CLOSE Mon 28 Dec (first US cash session since Thu 24 Dec): S&P 500 7,418.97 -0.16%; Nasdaq Comp 25,090.63 -0.38% (-1.2% at the low); NDX 27,924.63 -0.28%; Dow 50,481.92 -0.11%; Russell 2000 2,692.19 -0.34%; RSP -0.06%; breadth 49% advancers, 4 of 11 sectors up; VIX 15.43 (+0.61, +4.1%); DXY 106.43 +0.35%; gold spot 3,593 -0.85% (low 3,581.74, -1.6%); 2y 4.85% unch / 10y 5.04% unch / 30y 5.44% +1bp. Registered tickers: NVDA +0.01% (recovered from -2.5% premarket), AMD +0.63%, MU -1.83%, AVGO +1.44%, CRWV +1.30%; GOOGL/META/ORCL down (no %); MSFT/AMZN/NBIS/VRT/GEV/ANET/SPCX not printed. Credit (closinglook citing ICE BofA as of 23 Dec): HY OAS 355bp, IG OAS 96bp, CCC yield 13.32%; FT: cost of insuring AI-company debt at records (recorded as a sweep hit in dials/events). ASIA Tue 29 Dec CLOSES (hkmoneyclub 06:50Z): Nikkei 60,755.81 +1.35% (back above 60,000), Kospi 5,238.44 +1.93%, Samsung 181,100 won +1.34%, SK hynix 1,157,000 won +2.03%, Kioxia 8,724 yen +1.92%, SoftBank 4,377 yen +0.97%; Taiex +2.4% (mlq, intraday); USDJPY as weak as 162.91 (-0.6%, weakest since July, Saxo); JGB 10y not printed. Rebound reasons cited: chip export controls 'already priced' for 1 Jan, dip-buying, year-end rebalancing.",
+   "source": "closinglook 28 Dec (primary US close); Saxo 29 Dec; hkmoneyclub 29 Dec 06:50Z (Asia closes); tradingkey 00:32 (intraday); mlq (Taiex, surfaced)",
+   "url": "https://closinglook.substack.com/p/cuba-strike-clips-stocks-dec-28",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "markets.us_close_mon",
+   "value": 7418.97,
+   "unit": "S&P 500 index points",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Monday's chip selloff largely reversed by the US close and fully reversed in Asia Tuesday.",
+   "other_urls": [
+    "https://www.hkmoneyclub.com/en/2026/12/29/kospi-jumps-nearly-2-nikkei-225-reclaims-60000-mark-sk-hynix-and-kioxia-rise-about-2/",
+    "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026",
+    "https://www.tradingkey.com/analysis/stocks/more/262363424-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-2027-tradingkey"
+   ]
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-29",
+   "name": "Carried verified dates (agency pages read 12-16..12-26; not re-read; nothing in this gate contradicts any): 7-YEAR USD 44bn TUE 29 DEC 13:00 ET (date from the tentative schedule, verified/carried; size press - que/financialmarkets/jorgai agree 44bn; settle 31 Dec); FOMC MINUTES (8-9 Dec hike meeting) WED 30 DEC 14:00 ET; EXPORT CONTROLS MODERNIZATION ACT becomes law without signature FRI 1 JAN 2027 (presentment 21 Dec, govinfo-verified 12-26; Trump 27 Dec 'will not sign'); ANT lock-up expiry TUE 5 JAN (SEC, verified); BLS JOLTS TUE 5 JAN; PAYROLLS FRI 8 JAN 08:30 ET; CPI WED 13 JAN 08:30 ET; FOMC 26-27 JAN (hike ~85% priced per the 12-28 file; not re-read); REFUNDING WED 3 FEB 2027. Iran protest anniversary 8-9 Jan (Israeli MFA reference; not a scheduled release).",
+   "source": "home.treasury.gov, federalreserve.gov, bls.gov, govinfo, sec.gov (carried); que.com / Saxo 29 Dec (corroboration)",
+   "url": "https://que.com/treasury-pays-up-to-sell-139-billion-of-two-and-five-year-notes-as-yields-jump-about-16-basis-points-from-the-last-sales-two-days-before-the-feds-hike-minutes/",
+   "fetched_how": "carried",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "verified on earlier agency reads; carried. 7y size is press.",
+   "other_urls": [],
+   "ticker_or_release": "UST 7y; FOMC minutes; chip bill law date; ANT unlock; JOLTS; payrolls; CPI; FOMC Jan; refunding",
+   "datetime": "2026-12-29T13:00 ET; 2026-12-30T14:00 ET; 2027-01-01; 2027-01-05; 2027-01-05; 2027-01-08T08:30 ET; 2027-01-13T08:30 ET; 2027-01-26/27; 2027-02-03",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-29",
+   "name": "Registered-ticker next earnings dates still NOT announced on IR/EDGAR as of Tue 29 Dec 12:10Z. The megacap 'announces date' search returned Micron's FQ4 (Sep) transcript pages, NVDA's q4fy26 press-release exhibit (Feb 2026, old), timefeed/guptadeepak/wallstreethorizon aggregators only. No registered-ticker earnings inside ten days (through 8 Jan 2027). MSFT IR notice typically ~7 Jan; MU FQ1-27 typically ~mid/late Dec - no MU date notice surfaced either (check investors.micron.com next run).",
+   "source": "searches (no IR/EDGAR notice); aggregators (not recorded as dates)",
+   "url": "https://timefeed.ai/en/calendars/cmqjg7b94002u4khmn2yjwtu4",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no verified date exists yet; aggregator windows not recorded as dates.",
+   "other_urls": [],
+   "ticker_or_release": "registered tickers Q4-2026 / FQ2 earnings dates",
+   "datetime": null,
+   "verified": false
+  }
+ ]
+}

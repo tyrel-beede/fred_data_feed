@@ -1,0 +1,137 @@
+{
+ "group": "events",
+ "run_at": "2026-12-29T05:10:00-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-28T05:10:00-07:00",
+  "last_as_of": "2026-12-28",
+  "tolerance_days": 2,
+  "from": "2026-12-28T12:10:00Z",
+  "to": "2026-12-29T12:10:00Z",
+  "note": "Gate Mon 28 Dec 12:10Z - Tue 29 Dec 12:10Z; late window 26 Dec 12:10Z - 28 Dec 12:10Z for items the 12-26/12-28 files did not record. IN-GATE HITS: 1 - Ares Strategic Income Fund Q4 tender gated at 5% vs 11.9% requested (fourth straight quarter; ~42% filled; peers BCRED ~9%, HPS 9.4%, Apollo 13.3%). LATE HIT: 1 - FT AI-debt CDS records (Oracle >420bp, SpaceX >3%, CoreWeave >14%, SoftBank ~6%), published Sun 27 Dec, kept once with late: true. NO HARD EVENT: 2y stopped through 0.4bp, 5y 0.8bp with the sign disputed (both < 2bp); no pulled/downsized hyperscaler deal (TeraWulf 5.25bn CLOSED); no principal capex cut; no lab repricing; no LTA renegotiation; no GW deferral (PJM monitor's halt call is a 22 Dec policy recommendation, discarded); no sovereign stress print (USDJPY 162.91 noted in calendar). GS PCC Q4 tender still unfiled; Blue Owl offers expire 31 Dec. 7y auction Tue 13:00 ET lands in Wed's file."
+ },
+ "discarded": [
+  "PJM market monitor (Bowring, Monitoring Analytics) call to halt new data-center interconnections / 16.3 GW shortfall for the 2029/30 delivery year - energyconnects byline 22 Dec (metadata 28 Dec); published before the late window; a regulator-adjacent recommendation, not a GW deferral by an operator.",
+  "SS&C GlobeOp December forward redemption indicator 2.73% (23 Dec) - pre-late-window, listed in the 12-28 file.",
+  "thecompanychronicle 'Goldman private credit fund 2.03% withdrawals' - the Q3 result (29 Sep), not Q4; GS PCC Q4 still unfiled.",
+  "Cliffwater Corporate Lending 5% cap 'earlier in December' (per stockanalysis) - undated by the page, pre-window; noted inside the Ares item.",
+  "hedgeco 'Private Markets Just Won the Retirement Channel' - opinion piece, undated by search.",
+  "Ethiopia Eurobond restructuring agreement-in-principle, Adani 2027 bond plans, Philippine bank bond-loss relief - not stress prints in gate.",
+  "Alkaidsemi +98.5% HK debut and the HK rush - recorded in dials/calendar (not a sweep category)."
+ ],
+ "sources": [
+  {
+   "query": "bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "known set (9fin South East Water, costar Pretium, SoftBank 11.1bn, NYC TFA, Ethiopia Eurobond), Adani 2027 plans, riotimes 29 Dec briefing - no pulled/downsized deal dated 28-29 Dec."
+  },
+  {
+   "query": "\"December 28\" OR \"December 29\" 2026 bond OR loan OR IPO pulled OR postponed OR shelved OR withdrawn (extended)",
+   "result": "no hit",
+   "note": "NYSE filings page, Philippine bond-loss relief, Kyobo, Sable PIPE (closed, not pulled), globenewswire prepayments, old Business Standard items."
+  },
+  {
+   "query": "fund gates redemptions December 2026 (extended)",
+   "result": "hit",
+   "note": "capwolf Ares gate (29 Dec) surfaced -> followed to the 28 Dec SC TO-I/A relays (stockanalysis, AltsWire); SS&C 2.73% (23 Dec, discarded earlier); admiralmarkets not re-attempted; explainers."
+  },
+  {
+   "query": "Goldman Sachs Private Credit Corp OR Blue Owl OR Ares tender offer results December 2026 redemptions proration private credit (extended)",
+   "result": "hit",
+   "note": "Ares Q4 via AltsWire; GS PCC Q4 (expired 22 Dec) STILL UNFILED - thecompanychronicle 2.03% piece is the Q3 result (29 Sep); Blue Owl offers expire 31 Dec."
+  },
+  {
+   "query": "Ares Strategic Income Fund OR Ares private credit fund redemption requests 11.9% December 2026 filing (extended)",
+   "result": "hit",
+   "note": "stockanalysis (SC TO-I/A detail) and AltsWire read; caproasia, gurufocus, seekingalpha, finimize, financialmarkets relays."
+  },
+  {
+   "query": "capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "Microsoft USD 170bn trim (Oct), BofA FMS 56%, HSBC note (kalkine), futuresearch/useluminix/heynatively trackers, davefriedman substack - no guidance change dated 28-29 Dec."
+  },
+  {
+   "query": "funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "trackers (presspool, doomers 23 Dec, everyneo, rclabs), Current Research Labs USD 200m at 2.5bn talks, Ramp, Physical Intelligence wiki - no repricing."
+  },
+  {
+   "query": "LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "vlsi.kr sold-out check / 7-year LTA pieces, 456x, longbridge, the 17 Dec Information rumour (recorded)."
+  },
+  {
+   "query": "gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "energyconnects 'grid watchdog calls for halt to data center hookups' = PJM market monitor Bowring, 22 Dec byline (16.3 GW capacity shortfall for 2029/30; 'bring your own generation') - a policy call, pre-late-window, discarded; michaelmyrick 11 Dec, DCF Signal 14-18 Dec, aixenergy explainers."
+  },
+  {
+   "query": "Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "Monday 2y stopped through 0.4bp; 5y 0.8bp (sign disputed) - both below the 2bp rule, recorded in dials/calendar; thestreet pro 28 Dec, helious, thevaultreport, hodlhud 30y 10 Dec (old)."
+  },
+  {
+   "query": "sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "ECB FSR Nov, BNP Dec focus, Bloomberg 11 Dec EU sovereign-status piece, substack outlooks, old fxstreet videos; Japan: USDJPY 162.91 weakest since July (Saxo) recorded in dials/calendar, no JGB auction/yield stress print in gate."
+  },
+  {
+   "query": "cost of insuring AI company debt record credit default swaps Oracle CoreWeave December 28 2026 Financial Times (extended)",
+   "result": "hit",
+   "note": "stockanalysis 27 Dec FT relay read (recorded late: true); aiweekly, tokenpost, archyde, coinotag, blueprint relays."
+  }
+ ],
+ "error": "",
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-28",
+   "name": "ARES STRATEGIC INCOME FUND (ASIF, Ares's USD 22.2bn-total-asset / ~USD 10bn-NAV flagship non-traded private credit BDC) - Q4 2026 TENDER RESULT published Mon 28 Dec (SC TO-I/A, offer expired 18 Dec; stockanalysis 14:48Z; AltsWire 21:50Z): repurchase requests 11.9% of shares (~44.3m sh), vs the 5% cap applied for the FOURTH consecutive quarter -> ~42.1% of each request filled (~18.7m sh, ~USD 495m at the 30 Nov NAV 26.54, AltsWire calc); requests 11.6% Q1 (43.1% fill) / 14.4% Q2 (34.7%) / 13.1% Q3 (38.2%) / 11.9% Q4 (42.1%); dollar requests -13% q/q, new requests ~3% of NAV, ~USD 700m unpaid queue carried; USD 4.6bn undrawn lines; three loans (0.4% at cost) non-accrual at 30 Sep. Peers' Q4 requests per AltsWire: BCRED ~9%, HPS Corporate Lending 9.4%, Apollo Debt Solutions 13.3%; Cliffwater Corporate Lending (USD 30bn) also capped at 5% for a fourth quarter earlier in December; two Blue Owl non-traded BDC offers expire 31 Dec (results January). The gate persists but the request rate is easing from the Q2 peak.",
+   "source": "stockanalysis 28 Dec 09:48 ET (SC TO-I/A); AltsWire 28 Dec; capwolf 29 Dec; caproasia / gurufocus / seekingalpha / financialmarkets relays",
+   "url": "https://stockanalysis.com/news/ares-strategic-income-fund-caps-withdrawals-q4-2026/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Ares caps ASIF Q4 withdrawals at 5% again as requests run 11.9% of shares - ~42% filled, fourth straight gated quarter; peers BCRED ~9%, HPS 9.4%, Apollo 13.3%",
+   "candidate_dial": "C-credit / fund gates (private credit, retail BDC channel) - a continuing gate, easing in rate; suggestion only",
+   "candidate_tell": null,
+   "late": false,
+   "note": "Sentence carrying the claim: 'the fund will buy back 42.1% of each request' after receiving requests for 11.9% of shares against the 5% limit (stockanalysis, citing the 28 Dec SC TO-I/A).",
+   "other_urls": [
+    "https://altswire.com/ares-strategic-income-q4-repurchase-requests/",
+    "https://capwolf.com/ares-private-credit-fund-gates-withdrawals-again-as-redemptions-stay-elevated/",
+    "https://www.financialmarkets.com/article/ares-investors-asked-to-redeem-119-of-the-shares-in-a-private-credit-fund-with-1"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-27",
+   "name": "AI-DEBT CDS AT RECORDS (FT, relayed by stockanalysis Sun 27 Dec 15:27 ET and by closinglook's Monday wrap): Oracle 5y CDS above 4.2%/yr (~420bp) in December for the first time (prior record 3.56% on 25 Nov; eased slightly since); SpaceX above 3% (record); CoreWeave above 14% at end-November (eased a little since); SoftBank ~6%, highest since 2009; Meta, Nvidia, Alphabet, Amazon, Broadcom CDS at new highs 'in recent weeks' (no levels). Morgan Stanley: weekly CDS volume on the largest cloud names averaged >USD 9bn by September (from <2bn in July), since slipped to ~USD 4bn; 2026 weekly average >6x 2025. Sternlight's Tsonev: the lending squeeze 'drives structural demand for CDS protection', 'doubts about AI monetisation'. LATE: published Sun 27 Dec 20:27Z, inside the previous gate window (26 Dec 12:10Z - 28 Dec 12:10Z) and not recorded in the 12-28 files -> kept once with late: true.",
+   "source": "stockanalysis 27 Dec (FT relay); closinglook 28 Dec; aiweekly / tokenpost / archyde / coinotag relays",
+   "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "FT: Oracle CDS tops 420bp (record), SpaceX >3%, CoreWeave >14% end-Nov, SoftBank ~6% (highest since 2009); AI-debt hedging volume 6x last year",
+   "candidate_dial": "C-credit / capex-financing stress (hyperscaler and neocloud CDS) - price signal, not an event by the dashboard's definitions; suggestion only",
+   "candidate_tell": null,
+   "late": true,
+   "note": "Sentence carrying the claim: 'the cost of insuring Oracle and SpaceX debt against default hit record levels in December' (FT via stockanalysis). Late flag per the previous-gate-window rule.",
+   "other_urls": [
+    "https://closinglook.substack.com/p/cuba-strike-clips-stocks-dec-28",
+    "https://www.tokenpost.com/news/investing/83033",
+    "https://aiweekly.co/alerts/oracle-meta-nvidia-cds-hit-records-as-ai-hedging-jumps-sixfold"
+   ]
+  }
+ ]
+}

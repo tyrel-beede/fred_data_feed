@@ -1,0 +1,377 @@
+{
+ "group": "standoff",
+ "run_at": "2026-12-29T05:10:00-07:00",
+ "run_weekday": "Tue",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-28T05:10:00-07:00",
+  "last_as_of": "2026-12-28",
+  "tolerance_days": 2,
+  "from": "2026-12-28T12:10:00Z",
+  "to": "2026-12-29T12:10:00Z",
+  "note": "New: Mon 28 Dec SETTLES - Brent Feb27 90.15 (-0.65), Brent Mar27 87.99 (Bloomberg, no change printed), WTI Feb27 79.89 (-1.04); Tue indicative Brent 90.07-90.23 / WTI 79.90-80.06. UKMTO 275-26 (Kumzar 10:10Z, bridge hit, one injured) and 276-26 (Khasab 18:18Z) - series at 276; MV Ocean Freedom drone attack kills an Indian seafarer (diverted to Khor Fakkan); CENTCOM destroys an IRGC mine-laying sea drone (first CENTCOM item since 22 Dec); IRGC Navy repeats 'three tankers mined'. Baghaei: Iran DID answer the Vance-Bessent letter, no talks with sanctions/blockade excluded, 'Pakistan and Qatar remain the intermediaries'; Trump Mon night: 'total control of Hormuz', Iran 'in its final period', 'we'll end it very quickly'. hormuz.now 27 Dec revised to 10, 7-day 57 = 8.1/day; Escalation 75 (+2), Crisis Pressure 88 flat; Polymarket by-31-Dec-2027 32%. Israel widens Bekaa strikes; Saudi coalition hits four more Ras Isa ships. No IAEA/OFAC/Oman item. No deal/ceasefire/strike-on-Iran."
+ },
+ "feeds": [
+  "standoff-watch T/M/O panels",
+  "macro-dials B1-oil, Hormuz fork"
+ ],
+ "discarded": [
+  "straits.live feed 22:00 'tanker hit about 22 NM north of Sohar' - the 24 Dec incident (UKMTO 267/268-26 window) recirculated; not new.",
+  "Kayhan Life 'two tankers struck near Oman' and Tribune India 274-26 relay - the 26-27 Dec incidents, recorded 12-28.",
+  "Rigzone's Araghchi 'no serious negotiating track' line - 17/25 Dec statements, recorded.",
+  "Iran budget / defence-spending, Eslami 20 SMRs with Russia (jfeed), Al Jazeera 28 Dec liveblog - recorded 12-28 or not standoff tells.",
+  "Federal Register 2026-26296 (28 Dec) - publication of earlier OFAC designations, not a new action; not fetched.",
+  "straits.live war-risk 32x (7 Oct) and USD 10m/VLCC (27 Jul) - stale, not new quotes.",
+  "hormuz.now archive line '27 Dec 103 in / 7 out' - page error; table 3/7 used."
+ ],
+ "sources": [
+  {
+   "query": "oil prices settle Monday December 28 2026 Brent WTI close Hormuz (extended)",
+   "result": "hit",
+   "note": "Rigzone/Bloomberg (settles incl. Mar27 87.99), heygotrade (-0.65/-1.04), Yahoo/Reuters 00:49Z, angelone, energynow, riotimes surfaced."
+  },
+  {
+   "query": "Brent crude Tuesday December 29 2026 Asia trade Reuters tanker Iran (extended)",
+   "result": "hit",
+   "note": "Business Recorder (Reuters 11:38Z) read; Edge Malaysia, Bangkok Post, engine.online, cnbc 29 Dec surfaced (cnbc not fetched)."
+  },
+  {
+   "query": "hormuz.now traffic Strait of Hormuz transits December 2026 (extended)",
+   "result": "hit",
+   "note": "/traffic served a stored copy from 17:33Z Mon (not a live read); /traffic/2026-12 not re-fetched."
+  },
+  {
+   "query": "straits.live Hormuz daily brief December 28 2026 Crisis Pressure escalation (extended)",
+   "result": "hit",
+   "note": "home (stored 23:56Z Mon) and briefs/2026-12-28 (15:01Z) both read - first readable brief since 25 Dec."
+  },
+  {
+   "query": "UKMTO advisory tanker December 28 2026 OR December 29 2026 Strait of Hormuz \"275-26\" OR \"276-26\" OR projectile (extended)",
+   "result": "hit",
+   "note": "defconlevel 276-26 read; Tribune India/report.az/MEO/MEE/Kayhan relays surfaced."
+  },
+  {
+   "query": "UKMTO \"275-26\" tanker Sohar OR Khasab December 28 2026 two tankers struck Oman sailor injured (extended)",
+   "result": "hit",
+   "note": "defconlevel 275-26 (Kumzar) and socialnews/IANS two-tanker piece read."
+  },
+  {
+   "query": "Indian seafarer killed drone attack tanker Reuters December 29 2026 Gulf (extended)",
+   "result": "hit",
+   "note": "Reuters via Yahoo 04:49Z and The Week read; usnews robots_disallowed; Gulf News liveblog read (no Ocean Freedom detail)."
+  },
+  {
+   "query": "CENTCOM destroyed Iranian sea drone mines Strait of Hormuz December 28 2026 statement (extended)",
+   "result": "hit",
+   "note": "gCaptain 28 Dec read (CENTCOM post, Bessent Christmas Eve context); X post, Hill, Fox, NewsNation surfaced."
+  },
+  {
+   "query": "Trump Iran \"total control\" Hormuz December 29 2026 Truth Social strike January decision (extended)",
+   "result": "hit",
+   "note": "politicalwire (CNBC quote) and Gulf News liveblog read; ANI client_error; CNBC not fetched."
+  },
+  {
+   "query": "Iran talks Baghaei Araghchi Trump Vance December 28 2026 OR December 29 2026 negotiations (extended)",
+   "result": "hit",
+   "note": "Iran International 202612285828 read (primary); US News/Reuters, Benzinga, antiwar, ctcnews surfaced."
+  },
+  {
+   "query": "Oman OR Qatar OR Pakistan mediator Iran US message December 28 2026 OR December 29 2026 Hormuz reopen talks (extended)",
+   "result": "hit",
+   "note": "Iran International 202612283576 read ('intermediaries remain Pakistan and Qatar'); Arab News PK, SBS, dailypioneer relays surfaced."
+  },
+  {
+   "query": "IAEA Grossi Iran December 28 2026 OR December 29 2026 inspectors enriched uranium (extended)",
+   "result": "no hit",
+   "note": "9 Dec Grossi pieces, sofx/mcgoo explainers, jfeed Eslami 20-SMR piece - nothing dated 28-29 Dec."
+  },
+  {
+   "query": "OFAC Treasury sanctions Iran designation December 28 2026 OR December 29 2026 (extended)",
+   "result": "no hit",
+   "note": "FR notice 2026-26296 (28 Dec publication of earlier actions), ofac press/recent-actions index pages, Squire December brief - no new Iran action in gate."
+  },
+  {
+   "query": "Israel Hezbollah Lebanon strikes December 28 2026 OR December 29 2026 Iran Eisenkot (extended)",
+   "result": "hit",
+   "note": "AP/ABC AU Bekaa strikes, JPost IDF denial surfaced (summaries used; not fetched)."
+  },
+  {
+   "query": "Houthi Saudi coalition strikes Red Sea vessels December 28 2026 OR December 29 2026 Iraq Basra militia (extended)",
+   "result": "hit",
+   "note": "gCaptain 27 Dec four-ships piece read; marineinsight/shipsandports relays; no Iraq item."
+  },
+  {
+   "query": "UKMTO tanker \"22 nautical miles\" OR \"22NM\" north of Sohar December 28 2026 \"277-26\" OR \"278-26\" vessel attacked (extended)",
+   "result": "no hit",
+   "note": "gCaptain 24 Dec 'two tankers attacked off Oman' = the 24 Dec Sohar/Shinas incidents (267/268-26, recorded) - the straits.live '22 NM north of Sohar' headline is that stale item; no 277-26."
+  }
+ ],
+ "error": "",
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "ICE Brent February 2027 (M1) SETTLE Mon 28 Dec: 90.15, -0.65 (-0.7%) from Thu 24 Dec 90.80 (first settle since 24 Dec; venues closed Fri 25). Session: early Asia 91.1, low ~89.67, Reuters 05:10Z 90.67; settled below 91 after the Cuba strike 'barely moved' oil and Iran's refusal of direct talks. Feb27 is the expiring contract (expiry Wed 30 Dec); Rigzone/Bloomberg calls March 'the more active contract'. Tue 29 Dec indicative: 90.23 at 00:49Z (Reuters via Yahoo), 90.07 (-0.08) at 11:38Z (Reuters via Business Recorder), +1% earlier in the Asian session on the two Monday tanker strikes.",
+   "source": "Rigzone (Bloomberg) 28 Dec; heygotrade settle table (-0.65); closinglook (-0.72% 90.15); Saxo quick take; Reuters via Business Recorder 29 Dec 11:38Z",
+   "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "brent.m1_settle",
+   "value": 90.15,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Four pages agree on 90.15 / -0.7%; dollar change -0.65 from heygotrade. Feb27 expires Wed 30 Dec - Thursday's file should carry Mar27 as M1.",
+   "other_urls": [
+    "https://www.heygotrade.com/en/news/oil-price-cuba-strike-natural-gas-drop/",
+    "https://closinglook.substack.com/p/cuba-strike-clips-stocks-dec-28",
+    "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026",
+    "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "ICE Brent March 2027 (M2) Mon 28 Dec: 87.99 per Rigzone/Bloomberg ('the more active contract'); no change figure printed by any page read (prior settle Thu 24 Dec 88.22 recorded 12-26). Feb-Mar spread is the orchestrator's to compute (90.15 vs 87.99).",
+   "source": "Rigzone (Bloomberg) 28 Dec",
+   "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "brent.m2_settle",
+   "value": 87.99,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Single-source print (Bloomberg via Rigzone); treat as settle-grade but uncorroborated. AP 'Brent 88.23' Monday morning (recorded 12-28) consistent with a Mar27 quote.",
+   "other_urls": []
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "ICE Brent April 2027 (M3) Mon 28 Dec: NOT PRINTED by any page read (sixth consecutive run without an Apr27 print).",
+   "source": "searches (no print)",
+   "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "brent.m3_settle",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "value null by design.",
+   "other_urls": []
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "NYMEX WTI February 2027 (M1) SETTLE Mon 28 Dec: 79.89, -1.04 (-1.3%) from Thu 24 Dec 80.93 - back below 80 (first sub-80 settle since the 23 Dec file). Tue 29 Dec indicative: 80.06 (+0.2%) at 00:49Z, 79.90 (+0.01) at 11:38Z (Reuters). SPR at 255.7m bbl, lowest since records began 1982 (Reuters). Nat gas Jan 2.96/mmBtu -14% (holiday-warm, heygotrade).",
+   "source": "Rigzone (Bloomberg) 28 Dec; heygotrade; closinglook (-1.29%); Saxo; Reuters via Business Recorder 29 Dec",
+   "url": "https://www.heygotrade.com/en/news/oil-price-cuba-strike-natural-gas-drop/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "wti.m1_settle",
+   "value": 79.89,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+    "https://au.finance.yahoo.com/news/oil-steadies-hormuz-shipping-risks-013220285.html"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-29",
+   "name": "Dated Brent / North Sea physical premium / Dubai, 28-29 Dec: NOT PRINTED by any page read (21st consecutive run; Platts/Argus not attempted - paywalled). War-risk premia: no new quote (straits.live still shows the 7 Oct 32x pre-crisis and 27 Jul USD 10m/VLCC figures). TD3C: not printed.",
+   "source": "straits.live (stale figures); searches (no dated quote)",
+   "url": "https://straits.live/",
+   "fetched_how": "WebFetch",
+   "status": "quiet",
+   "series": "brent.dated_premium",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-29",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "missing recorded as missing; no estimate.",
+   "other_urls": []
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "hormuz.now AIS transit counts (/traffic stored copy 28 Dec 17:33Z, badge 'Restricted - 8/24h'): Mon 28 Dec partial 4 crossings (3 in / 1 out; 3 tankers ZOE GAS, KOVEN, INFINITA + bulk ASPARUKH) at 17:33Z vs 0 at 05:36Z yesterday's read; Sun 27 Dec COMPLETED 10 (3 in / 7 out; was 8 at yesterday's read, revised up as usual); 26 Dec 9 (5/4); 25 Dec 12 (5/7); 24 Dec 6 (2/4); 23 Dec 9 (5/4); 22 Dec 8 (2/6); 21 Dec 5 (5/0). 7-day 57 = 8.1/day (20 tankers / 37 cargo / 0 LNG / 0 LPG) ~9.6% of the 84.8/day baseline (page's daily rows sum to 59 - internal inconsistency noted); 30-day 279 = 9.3/day; December MTD 10.3/day through 27 Dec. PortWatch latest still 20 Dec = 3 (7-day avg 3.7), 21-28 Dec pending (tenth day). Archive line '27 Dec 103 in / 7 out' is a page error vs the table's 3/7.",
+   "source": "hormuz.now /traffic (stored copy 17:33Z Mon)",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "hormuz.transits_7d_per_day",
+   "value": 8.1,
+   "unit": "crossings/day (7-day mean, AIS-visible)",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Stored copy, not a live read; 28 Dec will complete at tomorrow's read. AIS-visible counts understate escorted throughput (JMIC 105 in 24-26 Dec recorded 12-28).",
+   "other_urls": [
+    "https://hormuz.now/traffic/2026-12"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-28",
+   "name": "straits.live home (stored copy 28 Dec 23:56Z, price data 23:46Z): Day 303; verdict Restricted; CRISIS PRESSURE 88 (Extreme) 24h change 0 (fourth flat day); ESCALATION FORECAST 75 (High) +2 d/d (73 yesterday, 68 on 25 Dec -> +7 in four days; top contributor Polymarket escalation contracts); 61 vessels at anchor >25km from a working port (AIS floor), brief 15:01Z: 36 AIS-visible holding at 14:30Z, later 55 at 20:30Z; Brent 90.22 (+0.03%) at 23:46Z / brief 90.46-90.50 at 14:42-20:35Z; UKMTO '174 verified transits 10-16 Dec ~25/day ~20% of pre-war' still the page's throughput line (stale, JMIC 105/3 days recorded 12-28); Tehran open-market rial 291,225 toman/USD +2.09% d/d; Polymarket normal-by-31-Dec <1% (USD 19.9m vol), by 31 Jan 2%, by 31 Mar 7%, by 31 Dec 2027 32%; Kalshi PortWatch 7-day >60 before 1 Jul 2027 14% (13% yesterday), before 1 Jan 2029 59%. Daily brief 28 Dec READ (first readable brief since 25 Dec): lists the Quantum tanker strike, IRGC/Tasnim 'two tankers caught fire', IRNA 'two more exploded west of the strait', Iranian navy 'three tankers' (Siasat/Trend), gCaptain Saudi coalition four ships.",
+   "source": "straits.live home + briefs/2026-12-28",
+   "url": "https://straits.live/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "straits.escalation_index",
+   "value": 75,
+   "unit": "index (0-100)",
+   "period_end": "2026-12-28",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Crisis Pressure 88 flat; Escalation 75 (+2 d/d); brief gives no numeric index values.",
+   "other_urls": [
+    "https://straits.live/briefs/2026-12-28"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-28",
+   "name": "UKMTO ADVISORIES IN GATE (two new numbers; series now at 276-26; both Musandam exits, both OUTBOUND, both Monday): (1) WARNING 275-26 (attack) - tanker struck by an unknown projectile on the STARBOARD SIDE OF THE BRIDGE at 10:10Z Mon 28 Dec, ~9nm EAST OF KUMZAR, Oman (northern tip of Musandam), completing an outbound Strait transit; ONE CREW MEMBER INJURED; continued under own power; master's report, time-late (defconlevel published 16:47Z). (2) WARNING 276-26 (attack) - tanker struck by an unknown projectile at 18:18Z Mon 28 Dec, ~7nm NORTH OF KHASAB, Oman, outbound; crew safe; no spill (defconlevel 21:50Z; Arab News 18:26Z-relayed per straits.live feed). Neither vessel named; no claim of responsibility; UKMTO did not attribute. gCaptain counts 'three new warnings Monday' (likely including 274-26's 07:08Z publication). (3) SEPARATE, NOT A UKMTO NUMBER FOUND: drone attack Mon 28 Dec on the Antigua & Barbuda-flagged MV OCEAN FREEDOM (17 Indian crew) 'near the Gulf' / 'off the UAE coast' - one Indian seafarer (Tudar Bellarmine Fernando) KILLED of serious injuries, ship diverted to KHOR FAKKAN, UAE (Indian Shipping Minister Sonowal on X Tue; Reuters 04:49Z 29 Dec; The Week 11:08 IST). Location, time and attribution not disclosed; first merchant-crew death since Al Tarf (24 Dec, 2 dead). Running tally: 10 numbered UKMTO incidents 24-28 Dec (267-276); JMIC '16 struck in the SoH since 1 Dec' (27 Dec) now at least 18 by UKMTO numbering.",
+   "source": "UKMTO via defconlevel (275-26, 276-26); socialnews.xyz/IANS 29 Dec 04:36Z; gCaptain 28 Dec; Reuters via Yahoo 29 Dec 04:49Z; The Week 29 Dec; Gulf News liveblog 29 Dec 07:09",
+   "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-projectile-east-of-kumzar-oman",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "UKMTO 275-26 (Kumzar 10:10Z, bridge hit, one injured) and 276-26 (Khasab 18:18Z) - two outbound tankers struck Monday; drone attack on MV Ocean Freedom kills an Indian seafarer, ship diverted to Khor Fakkan",
+   "candidate_dial": null,
+   "candidate_tell": "M2 attacks on shipping (tempo: 10 numbered incidents in five days; second crew fatality incident of the week; the Musandam exit lane hit twice in eight hours) ; M1 maritime regime (outbound = loaded exits being targeted)",
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz",
+    "https://www.socialnews.xyz/2026/12/28/two-tankers-struck-by-projectiles-in-strait-of-hormuz-in-one-day-one-crew-member-injured/",
+    "https://www.yahoo.com/news/world/articles/drone-attack-kills-indian-seafarer-044917502.html",
+    "https://www.theweek.in/news/middle-east/2026/12/29/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-off-uae-coast.html",
+    "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-28",
+   "name": "CENTCOM Mon 28 Dec (first CENTCOM statement since 22 Dec; video released; X post): US forces DESTROYED an IRGC unmanned SEA DRONE 'suspected of attempting to lay mines' in the Strait of Hormuz - launched from Iran's central coastal region, struck by a US military aircraft with precision munitions; CENTCOM did not say whether any mines were laid; gCaptain: 'similar strikes in recent weeks', no count. Context: Bessent on X Christmas Eve said the IRGC was 'lying' about tankers hitting mines and Iran 'no longer has naval mines'; Reuters: the US called the weekend mine claims false, routes 'cleared'. IRGC Navy Mon (Tribune.pk 28 Dec, after yesterday's army claim): 'three tankers hit sea mines' in the Strait - same claim re-attributed; none independently confirmed. UANI 28 Dec: at least 53 oil-laden tankers remain along Iran's coast, none has evaded US enforcement since 12 Jul (blockade day count).",
+   "source": "gCaptain 28 Dec 23:51Z (CENTCOM post); The Hill / Fox / NewsNation / Breitbart relays; Gulf News liveblog 29 Dec; Tribune.pk 28 Dec (IRGC claim)",
+   "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "CENTCOM: US aircraft destroys an IRGC sea drone suspected of laying mines in the Strait (Mon 28 Dec) - four days after Bessent said Iran has no mines left; IRGC Navy repeats the 'three tankers mined' claim",
+   "candidate_dial": null,
+   "candidate_tell": "M1 maritime regime / US enforcement posture (kinetic counter-mine action acknowledged; blockade enforcement unbroken per UANI) ; M2 (mine-threat credibility contested between Treasury and CENTCOM)",
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://x.com/CENTCOM/status/2137692876062515306",
+    "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/",
+    "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz",
+    "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-28",
+   "name": "US-IRAN CHANNEL, Mon 28 - Tue 29 Dec: (a) BAGHAEI weekly briefing Mon (Iran Intl 07:38Z and 08:22Z; Reuters/US News; Benzinga; antiwar): Tehran DID respond to the 5 Dec Vance-Bessent message - 'Who said we didn't respond? Our response was very clear' - conveyed immediately to the intermediaries; excluding sanctions and the blockade from initial talks is 'an extraordinarily burdensome precondition'; 'the problem between Iran and the United States is not whether negotiations are direct or indirect'; 'didn't we reach the Islamabad understanding through this very same indirect approach?'; 'THE INTERMEDIARIES REMAIN PAKISTAN AND QATAR' (dismissing an Egyptian-initiative report; Bahrami's Pakistan trip 'not linked'); the leak is 'psychological warfare'; an Iranian proposal 'presented in New York' remains unanswered; state TV says the US message came via Qatar, the UAE and Iraq. Context restated by Iran Intl: Rezaei - seven conditions must be accepted 'explicitly and in writing'; Golroo (25 Dec) - Washington 'accepted the conditions but differs on implementation'; Ghalibaf - Khamenei directs diplomacy, ending 'neither war nor peace' is his directive. (b) TRUMP Mon night, Mar-a-Lago Cuba-strikes press conference (CNBC; Gulf News 00:45 ET Tue; politicalwire; ANI 'final period'): 'We have TOTAL CONTROL of the Hormuz Strait. We're taking out more oil now than we did before the war started'; 'Iran is in its FINAL PERIOD'; 'every time you talk to them they break the promise'; 'if they're not smart, we'll end it very quickly'. No new US offer, no date, no mediator statement from Islamabad or Doha in gate. NO DEAL, NO CEASEFIRE, NO STRIKE ON IRANIAN TERRITORY.",
+   "source": "Iran International 28 Dec 07:38Z / 08:22Z (primary for Baghaei); Reuters via US News / Business Recorder; Gulf News liveblog 29 Dec 07:09; politicalwire (CNBC) 29 Dec; Business Standard / ANI 29 Dec",
+   "url": "https://www.iranintl.com/en/202612285828",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Baghaei: Iran answered the Vance-Bessent letter - no talks with sanctions/blockade excluded, direct-vs-indirect 'not the problem', Pakistan and Qatar remain the intermediaries; Trump: 'total control of Hormuz', Iran 'in its final period'",
+   "candidate_dial": null,
+   "candidate_tell": "T1 talks channel (both sides confirm a live message channel; terms incompatible - Iran's answer is a conditional refusal, not silence) / T3 mediator architecture (Iran re-anchors Pakistan+Qatar against the US 'no more mediators' line; Egypt denied) / T4 US posture (Trump escalatory rhetoric + January decision clock)",
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://www.iranintl.com/en/202612283576",
+    "https://www.usnews.com/news/top-news/articles/2026-12-28/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended",
+    "https://politicalwire.com/2026/12/29/trump-says-u-s-has-total-control-of-hormuz/",
+    "https://www.business-standard.com/amp/world-news/trump-says-iran-war-in-final-period-us-has-total-control-of-hormuz-126122900034_1.html",
+    "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-28",
+   "name": "REGIONAL FRONTS, Mon 28 - Tue 29 Dec: ISRAEL/LEBANON - Israel launched a wave of strikes on the eastern Bekaa Sun night/Mon after killing Hezbollah chief of staff Sharaf (AP/ABC AU 28 Dec); JPost: IDF DENIES striking Beirut's southern suburbs Mon (explosions = fire); Syria-Lebanon agree a contingency to route flights via Damascus if Beirut airport is disrupted (Gulf News 01:13 ET Tue); Israeli MFA message to Iranians ahead of the 8-9 Jan protest anniversary (04:19 ET Tue). SAUDI/HOUTHI - coalition 'targeted' FOUR more ships accused of supplying the Houthis via Ras Isa (announced Sat 26 Dec; JMIC: 'reportedly struck'; seven ships over two operations since 19 Dec; Red Sea/Bab el-Mandeb threat SUBSTANTIAL) (gCaptain 27 Dec); al-Malki (00:12 ET Tue) calls Houthi claims of a strike on Sana'a's Republican Palace 'misleading'. IRAQ - no new Basra/militia item in gate. Gulf News headline: 'Indian vessel rescues 13 crew after Gulf of Oman attack' (not fetched).",
+   "source": "AP via ABC Australia 28 Dec; JPost 28 Dec; gCaptain 27 Dec; Gulf News liveblog 29 Dec 07:09",
+   "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Israel widens Bekaa strikes after the Sharaf killing (denies a Beirut strike Mon); Saudi coalition hits four more Ras Isa supply ships (seven since 19 Dec); no Iraq item",
+   "candidate_dial": null,
+   "candidate_tell": "T2 regional-front widening (Lebanon active; Red Sea coalition-Houthi loop escalating) - context for M2 loci and T3 (Gulf mediators as combatants)",
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+    "https://www.jpost.com/israel-news/defense-news/article-919538",
+    "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-29",
+   "name": "QUIET CHANNELS in gate (Mon 28 Dec 12:10Z - Tue 29 Dec 12:10Z): IAEA/Grossi - no statement (search returned the 9 Dec 'radioactive material mystery' pieces, sofx/mcgoo 440kg explainers, Eslami 'special protocol' relays already recorded); OFAC - no Iran action 28-29 Dec (Federal Register 28 Dec 'Notice of OFAC Sanctions Actions' 2026-26296 surfaced - a routine FR publication of earlier designations, not fetched; press-release page and recent-actions index not fetched); Oman - no statement; Pakistan/Qatar - named by Iran as the live intermediaries, no statement of their own in gate; no Araghchi interview in gate (the 25 Dec TASS line recirculated by Rigzone); no Israeli statement on an Iran strike. US: 7y auction and FOMC minutes Wed are the next US calendar items; Trump's January decision clock stands.",
+   "source": "searches (no IAEA/OFAC/Oman/mediator item)",
+   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26296.html",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "No IAEA, OFAC, Oman or mediator statement 28-29 Dec; no deal, no ceasefire, no strike on Iran",
+   "candidate_dial": null,
+   "candidate_tell": "none (quiet channels) - for the T/M panels' silence counters",
+   "late": false,
+   "note": "",
+   "other_urls": []
+  }
+ ]
+}
