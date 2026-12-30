@@ -1,0 +1,215 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-30T05:10:00-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-29T05:10:00-07:00",
+  "last_as_of": "2026-12-29",
+  "tolerance_days": 2,
+  "from": "2026-12-29T12:10:00Z",
+  "to": "2026-12-30T12:10:00Z",
+  "note": "New = Tue 29 Dec 12:10Z through Wed 30 Dec 12:10Z: 7-YEAR USD 44bn 4.985% (coupon 4.875%), TAIL 1.5bp vs 4.970% WI - largest 7y tail since Dec 2023 but BELOW the 2bp hard-event rule; b/c 2.30 (2.296) lowest since Dec 2021 vs 2.47-2.48 six-auction average; indirects 50.5% lowest since Feb 2021; dealers 15.5% highest since Dec 2023/May 2024 (sources differ); directs 34.0%. US close Tue: S&P -0.34% 7,393.56, Nasdaq -0.61% 24,936.23, Dow -0.05%, R2K -0.2%, RSP -0.2%, breadth 204/290, VIX 15.56, DXY 106.71 (+0.3%), gold 3,553.5 (-1.4%); 10y 5.105% intraday high (highest since 4 Dec), ~5.06-5.07% close; NVDA -1.2%, GOOGL -1.6% (Gemini code theft disclosure), MU -4.54% to 712.35 (seventh straight loss; TrendForce DRAM +3-8% next quarter vs +10-15%; CXMT off the Pentagon 1260H list, disclosed 28 Dec), AVGO -1.5%, CSCO +2.1% ATH; FedWatch Jan hike ~83%. Asia Wed open: Kospi -1.76% 5,146 (last session of 2026; KRX closed 31 Dec), SK hynix -3.46%, Samsung -2.71%, Nikkei -0.28% 60,586, Kioxia -2.41%, SoftBank -2.06%; yen watched at 162. Renaissance as-of 12/30 unchanged 125 / USD 230.3bn (filings 232, +2: SPACs Siris USD 150m, ClearThink 2 USD 150m, A.D.A.M. USD 15m, TY AM USD 31m revived, Soteria USD 18m). No new bond/equity deal by a registered or AI-infrastructure issuer; no earnings-date notice (MU's FQ1-27 printed 17 Dec - yesterday's 'MU date notice' line was wrong; next MU is FQ2 ~late Mar). FOMC minutes TODAY Wed 30 Dec 14:00 ET (Fed page, verified). No unverified registered-ticker fork inside ten days."
+ },
+ "discarded": [
+  "Roundhill WeeklyPay ETF 497 (27 Nov liquidation notice) - surfaced by the fund-gates query; not a deal and not in gate.",
+  "amcompute / everydatacenter / force10 / techbuzz trackers, CNBC 17 Dec, finviz CoreWeave 2025 upsizing - trackers and old items, not deals.",
+  "Renaissance 'Latest Stories' filings (SPACs, micro-caps) - filings, not pricings; counted only in the filings total.",
+  "Times of Israel May 2026 'weighing new strikes' feature - old; see standoff file.",
+  "longbridge 'five-year low' headline vs body 'lowest since December 2021' - body used."
+ ],
+ "sources": [
+  {
+   "query": "Treasury 7-year note auction results December 29 2026 high yield bid-to-cover tail (extended)",
+   "result": "hit",
+   "note": "longbridge (full stats, WI 4.970) and cryptobriefing read; thestreet pro and financialmarkets corroborate; theintelligent, thefactum, squawknews, tilt surfaced; no treasurydirect PDF surfaced."
+  },
+  {
+   "query": "stock market close Tuesday December 29 2026 S&P 500 Nasdaq Nvidia 10-year yield AI worries (extended)",
+   "result": "hit",
+   "note": "marketscreener/Reuters, fool.com, thestreet pro read; invezz, stocktitan, narrowit, daveweisberger surfaced."
+  },
+  {
+   "query": "Asian markets Wednesday December 30 2026 Nikkei Kospi SK hynix Samsung close yen (extended)",
+   "result": "hit",
+   "note": "hkmoneyclub 00:32Z (opening moves, not closes) read; investinglive Asia wrap SERVER_ERROR; AP/clickorlando, financialjuice surfaced (not fetched)."
+  },
+  {
+   "query": "renaissancecapital.com IPO Center Stats 2026 IPOs priced proceeds week of December 28 (extended)",
+   "result": "hit",
+   "note": "Stats page (as of 12/30) fetched; calendar page not fetched."
+  },
+  {
+   "query": "bond offering priced OR announced December 29 2026 OR December 30 2026 notes data center OR AI OR Oracle OR CoreWeave OR Nebius OR xAI OR OpenAI OR Anthropic OR Crusoe OR Meta (extended)",
+   "result": "no hit",
+   "note": "trackers only."
+  },
+  {
+   "query": "Micron announces date fiscal first quarter 2027 earnings conference call January 2027 investors.micron.com (extended)",
+   "result": "hit",
+   "note": "Returned the FQ1-27 results already printed 17 Dec (sec.gov a2027q1ex991, IR event page) - corrects yesterday's note; no new date notice for any registered ticker."
+  },
+  {
+   "query": "Pentagon CXMT reprieve Micron December 29 2026 chip export law Friday Nvidia (extended)",
+   "result": "hit",
+   "note": "vlsi.kr daily silicon 29 Dec read (CXMT 1260H removal disclosed 28 Dec, signed 23 Dec; ECMA law 1 Jan; Samsung/SK hynix China tool licences expire 31 Dec); digitimes, trendforce, sedaily, benzinga, chipdispatch surfaced."
+  },
+  {
+   "query": "yen 162 intervention JGB yields December 30 2026 Japan bond auction Kato Mimura (extended)",
+   "result": "no hit",
+   "note": "finimize 25 Dec (JGB 10y 2.72%, USDJPY 161.87) and older pieces; no 29-30 Dec JGB/yen print read; hkmoneyclub notes 162 watched."
+  },
+  {
+   "query": "FOMC minutes December 30 2026 2pm release Fed calendar; payrolls January 8 2027 BLS schedule; CPI January 13 2027 (standard)",
+   "result": "hit",
+   "note": "federalreserve.gov 2026-december page read (minutes 2:00 pm, meeting of 8-9 Dec) - agency-verified; newsquawk weekly calendar read (claims Thu 31 Dec; markets closed Fri 1 Jan)."
+  }
+ ],
+ "error": "",
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-29",
+   "name": "US TREASURY 7-YEAR AUCTION Tue 29 Dec 13:00 ET (final coupon auction of 2026; results, press): USD 44bn, high yield 4.985% (+27.7bp vs Nov 4.708%), coupon 4.875%, WHEN-ISSUED 4.970% -> TAIL 1.5bp - the largest 7y tail since December 2023 and the seventh tail in the last twelve 7y auctions (thestreet pro) - BELOW the dashboard's 2bp hard-event threshold; bid-to-cover 2.296 (2.30) vs 2.43 Nov and 2.47-2.48 six-auction average - lowest since Dec 2021 ('thinnest in at least 20 sales', financialmarkets); indirects 50.53% (vs 58.2% Nov; lowest since Feb 2021, 13.2pts under average), directs 34.01% (33.2%), primary dealers 15.46% (vs 8.6% Nov; 'highest since Dec 2023' per longbridge, 'most since May 2024' per thestreet - sources differ), allotted at high 88.76%; 85% of bids taken by non-dealers (squawk). Three-auction week: 2y stop-through 0.4bp, 5y 0.8bp (sign disputed), 7y tail 1.5bp. 10y touched 5.105% (highest since 4 Dec) and closed ~5.06-5.07%. Settles Thu 31 Dec.",
+   "source": "longbridge 29 Dec 22:33Z; cryptobriefing 18:20Z; thestreet pro 29 Dec; financialmarkets TQ briefing 30 Dec; squawknews/tilt relays",
+   "url": "https://longbridge.com/en/news/310008294",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "ust.7y_auction_tail_bp",
+   "value": 1.5,
+   "unit": "bp vs WI (positive = tail)",
+   "period_end": "2026-12-29",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Below the 2bp rule; recorded as a reading, also listed in dials/events sources as 'no hit' for the tail query.",
+   "other_urls": [
+    "https://cryptobriefing.com/treasury-7-year-note-auction-weak-demand/",
+    "https://pro.thestreet.com/stock-market-today/2026-12-29",
+    "https://www.financialmarkets.com/article/who-skipped-the-bond-sale-what-micron-sellers-fear-what-modernas-win-cant-explain"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-29",
+   "name": "US CLOSE Tue 29 Dec (second straight down day): S&P 500 7,393.56 -0.34% (-25.41); Nasdaq Comp 24,936.23 -0.61% (-154.40); NDX -0.6%; Dow 50,456.72 -0.05%; Russell 2000 -0.2%; RSP -0.2%; breadth 204 up / 290 down, most sectors lower, energy +1.3% best, communication services -1.2% worst; VIX 15.56 (from 15.44); DXY +0.3% (106.71 midday); gold 3,553.5 -1.4%; 10y 5.105% intraday high (highest since 4 Dec), ~5.06-5.07% at the close; 2y/30y not printed. Registered tickers: NVDA -1.2%, GOOGL -1.6% (Alphabet disclosed a hacker copied code from two Gemini models - biggest Dow drag), MU -4.54% to 712.35 (seventh straight loss, ~-17% since the 17 Dec record print; TrendForce DRAM contract +3-8% next quarter vs +10-15% this quarter; CXMT delisted from the Pentagon 1260H list, disclosed 28 Dec), AVGO -1.5%, MSFT lower (no %), CSCO +2.08% all-time high (AI networking); META/AMZN/ORCL/VRT/GEV/ANET/CRWV/NBIS/SPCX not printed. Reuters' AI worry: Gemini theft, the chip-export law becoming law unsigned 1 Jan, 'debt-funded AI buildout and uncertain returns', Nvidia export-control scrutiny. CME FedWatch January hike ~83% (financialmarkets). ASIA WED 30 DEC (opening moves 00:32Z, not closes): Kospi -1.76% 5,146.22 on its last 2026 session (KRX closed 31 Dec), SK hynix -3.46% 1,117,000, Samsung -2.71% 176,200; Nikkei -0.28% 60,586.47, Kioxia -2.41%, SoftBank -2.06%; yen 'relatively weak', 162 watched for intervention (USDJPY level not printed; 25 Dec 161.87, JGB 10y 2.72%). Checkpoints (vlsi.kr): Samsung/SK hynix China-fab tool licences expire 31 Dec; ECMA becomes law 1 Jan; TSMC price increases 1 Jan.",
+   "source": "marketscreener/Reuters 29 Dec 16:01 ET; fool.com 18:20 ET; thestreet pro; financialmarkets 30 Dec; hkmoneyclub 30 Dec 00:32Z; vlsi.kr 29 Dec; finimize 25 Dec",
+   "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-ce7959d8dd8cf120",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "spx.close",
+   "value": 7393.56,
+   "unit": "index",
+   "period_end": "2026-12-29",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise",
+    "https://pro.thestreet.com/stock-market-today/2026-12-29",
+    "https://www.hkmoneyclub.com/en/2026/12/30/kospi-sinks-1-76-on-final-trading-day-as-sk-hynix-drops-over-3-samsung-and-kioxia-both-fall-over-2/",
+    "https://www.vlsi.kr/en/daily-silicon-2026-12-29-en/"
+   ]
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-30",
+   "name": "Renaissance Capital Stats page 'as of 12/30/2026' (stored copy 10:12Z): 125 IPOs priced YTD (-38.1% y/y), USD 230.3bn proceeds (+423.0% y/y) - UNCHANGED for the sixth as-of advance, 2026 US print final at 125 / USD 230.3bn (record proceeds); filings 232 (-12.8% y/y; +2 vs 230 on the 12/29 copy - new S-1s 28-29 Dec: SPAC Siris Performance Acquisition USD 150m, SPAC ClearThink 2 USD 150m, A.D.A.M. Innovations USD 15m, TY AM Group USD 31m revived, Soteria Battery Innovation USD 18m); SPACs 163; nothing scheduled to price. No registered-ticker or AI-infrastructure equity deal in gate.",
+   "source": "renaissancecapital.com Stats 30 Dec",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Stats",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "year-end; no pricing expected until January.",
+   "other_urls": [],
+   "size": "USD 230.3bn YTD proceeds; 125 IPOs",
+   "priced": false
+  },
+  {
+   "kind": "deal",
+   "as_of": "2026-12-30",
+   "name": "NO NEW DEAL in gate (Tue 29 Dec 12:10Z - Wed 30 Dec 12:10Z) by a registered ticker (MSFT GOOGL META AMZN ORCL SPCX NVDA MU GEV VRT ANET AVGO CRWV NBIS) or other AI-infrastructure issuer: the issuance search returned only trackers (amcompute, everydatacenter, force10, techbuzz) and old items; year-end primary market closed. Carried open items: TeraWulf/Raylan USD 5.25bn CLOSED 28 Dec; GlobalWafers up-to-USD 500m 10y 0.5% convertible subscribed solely by Micron (shareholder approval 21 Dec, vlsi.kr) - a supplier financing, not a registered-ticker bond.",
+   "source": "searches (no deal)",
+   "url": "https://www.amcompute.com/gpu-debt/data-center-bonds",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "quiet recorded as quiet.",
+   "other_urls": [],
+   "issuer": null,
+   "size": null,
+   "tranches": null,
+   "spread_vs_ipt": null,
+   "book": null
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-30",
+   "name": "AGENCY-VERIFIED and carried dates: FOMC MINUTES (meeting of 8-9 Dec) WED 30 DEC 14:00 ET - re-read today on federalreserve.gov/newsevents/2026-december.htm (verified); US jobless claims THU 31 DEC (newsquawk; BLS/DOL page not read); markets closed FRI 1 JAN; EXPORT CONTROLS MODERNIZATION ACT becomes law without signature FRI 1 JAN 2027 (govinfo-verified 12-26; vlsi.kr/AP confirm 'neither sign nor veto'); Samsung/SK hynix China-fab equipment licences expire THU 31 DEC (vlsi.kr, not agency-read); ANT lock-up expiry TUE 5 JAN (SEC, verified); BLS JOLTS TUE 5 JAN; PAYROLLS FRI 8 JAN 08:30 ET; CPI WED 13 JAN 08:30 ET; FOMC 26-27 JAN (Jan hike ~83% priced, FedWatch via financialmarkets); REFUNDING WED 3 FEB 2027; US federal procurement ban on CXMT-chip products from Dec 2027 (vlsi.kr). Iran protest anniversary 8-9 Jan (not a scheduled release). Treasury: no coupon auctions until the January 3y/10y/30y week (tentative schedule, carried).",
+   "source": "federalreserve.gov (re-read 30 Dec); home.treasury.gov, bls.gov, govinfo, sec.gov (carried); newsquawk 28 Dec-1 Jan calendar; vlsi.kr 29 Dec",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "FOMC minutes verified today on the Fed page; the rest carried from earlier agency reads; claims time and the tool-licence expiry are press, not agency.",
+   "other_urls": [
+    "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027",
+    "https://www.vlsi.kr/en/daily-silicon-2026-12-29-en/"
+   ],
+   "ticker_or_release": "FOMC minutes; claims; ECMA law date; China tool licences; ANT unlock; JOLTS; payrolls; CPI; FOMC Jan; refunding",
+   "datetime": "2026-12-30T14:00 ET; 2026-12-31T08:30 ET; 2027-01-01; 2026-12-31; 2027-01-05; 2027-01-05; 2027-01-08T08:30 ET; 2027-01-13T08:30 ET; 2027-01-26/27; 2027-02-03",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-30",
+   "name": "Registered-ticker next earnings dates: NONE announced on IR/EDGAR as of Wed 30 Dec 12:10Z. CORRECTION to the 12-29 file: Micron's FQ1-27 was REPORTED Wed 17 Dec after the close (8-K Ex-99.1 a2027q1ex991, IR event page 'Micron's First Quarter 2027 Financial Call') - there is no pending MU December date; MU's next print is FQ2-27, typically late March, not yet noticed. No registered-ticker earnings inside ten days (through 9 Jan 2027). MSFT IR notice typically ~7 Jan; NVDA FQ4 typically late Feb; GOOGL/META/AMZN/MSFT late Jan-early Feb (aggregator windows, not recorded as dates).",
+   "source": "sec.gov a2027q1ex991 (17 Dec press release, surfaced); investors.micron.com event page (surfaced); searches (no new notice)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "no verified date exists yet; aggregator windows not recorded as dates.",
+   "other_urls": [
+    "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+   ],
+   "ticker_or_release": "registered tickers Q4-2026 / FQ2 earnings dates",
+   "datetime": null,
+   "verified": false
+  }
+ ]
+}

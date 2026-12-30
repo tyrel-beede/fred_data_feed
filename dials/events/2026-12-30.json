@@ -1,0 +1,82 @@
+{
+ "group": "events",
+ "run_at": "2026-12-30T05:10:00-07:00",
+ "run_weekday": "Wed",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-29T05:10:00-07:00",
+  "last_as_of": "2026-12-29",
+  "tolerance_days": 2,
+  "from": "2026-12-29T12:10:00Z",
+  "to": "2026-12-30T12:10:00Z",
+  "note": "Gate Tue 29 Dec 12:10Z - Wed 30 Dec 12:10Z; late window 27 Dec 12:10Z - 29 Dec 12:10Z for items the 12-28/12-29 files did not record. IN-GATE HITS: 0. LATE HITS: 0. NEAR-MISS recorded in dials/calendar, not here: 7y auction TAIL 1.5bp (largest since Dec 2023, b/c lowest since Dec 2021, indirects lowest since Feb 2021) - below the 2bp rule. NO HARD EVENT: no pulled/downsized deal dated 29-30 Dec (primary market closed for the year); no new fund gate or tender result (GS PCC Q4, expired 22 Dec, STILL unfiled; Blue Owl OCIC/OTIC offers expire 31 Dec; SS&C 2.73% is 23 Dec, recorded); no principal capex cut or digestion language (Microsoft USD 170bn trim is Oct; HSBC/FMS/trackers only); no lab repricing; no LTA renegotiation (The Information 17 Dec rumour recorded; GlobalWafers 2027 sold out with step-up pricing is the opposite sign); no GW deferral; no sovereign stress print (JGB 10y 2.72% on 25 Dec, yen 162 watched, no 29-30 Dec print read). Context items that are not sweep categories: Alphabet Gemini code theft (-1.6%), CXMT off the Pentagon 1260H list, TrendForce DRAM deceleration (MU -4.5%) - in dials/calendar."
+ },
+ "discarded": [
+  "sekond.co 'Blue Owl redemptions persist as Goldman pressure eases' - 6 Jul 2026 Q2 results, surfaced by the tender query; old.",
+  "Roundhill WeeklyPay ETF 497 - a 27 Nov liquidation notice (five single-stock ETFs), not a gate; pre-window.",
+  "SS&C GlobeOp 2.73% (23 Dec), Ares ASIF Q4 (28 Dec), FT AI-debt CDS (27 Dec), thecompanychronicle GS PCC 2.03% (Q3) - recorded in earlier files.",
+  "9fin South East Water, costar Pretium CMBS, SoftBank 11.1bn, Ethiopia Eurobond AIP, Adani 2027 plans - known set / not in gate.",
+  "Microsoft USD 170bn capex trim (Oct), HSBC note, FMS 56%, futuresearch/useluminix/heynatively trackers - not guidance changes in gate.",
+  "Current Research Labs USD 200m at 2.5bn talks, presspool/doomers/everyneo/rclabs trackers - no repricing.",
+  "vlsi.kr 7-year LTA pieces, 456x, kucoin/moomoo relays, The Information China-bigtech volume-cut rumour (17 Dec, recorded) - no renegotiation dated in gate.",
+  "michaelmyrick 11 Dec, DCF Signal 14-18 Dec, aixenergy explainers, theaiconsultingnetwork 'half delayed' guide - undated/old, not GW deferrals by an operator.",
+  "BNP Dec fixed-income focus, Bloomberg 11 Dec EU sovereign-status, martyau79/capitalregime substacks, fxstreet 2025 video - not stress prints."
+ ],
+ "sources": [
+  {
+   "query": "bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "known set (9fin SEW, costar Pretium, SoftBank, Adani 2027, Ethiopia AIP), flamerjournal/crowdfundedwealth auction pieces, financialmarkets 'who skipped the bond sale' (= 7y indirects 50.5%, recorded in calendar) - no pulled/downsized deal dated 29-30 Dec."
+  },
+  {
+   "query": "fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "SS&C 2.73% (23 Dec, recorded), capwolf Ares (28 Dec, recorded), Roundhill 497 liquidation (27 Nov), hedgeco/admiralmarkets explainers - nothing new dated 29-30 Dec."
+  },
+  {
+   "query": "Goldman Sachs Private Credit Corp OR Blue Owl OR HPS tender offer results December 2026 redemptions proration private credit (extended)",
+   "result": "no hit",
+   "note": "sekond (Jul Q2 results), crowdfundedwealth trackers (GS PCC tender expired 22 Dec - result still unfiled), altstreet - no Q4 result published 29-30 Dec; Blue Owl offers expire 31 Dec."
+  },
+  {
+   "query": "capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "Microsoft USD 170bn (Oct), HSBC via kalkine, FMS 56% relays, trackers - no guidance change dated 29-30 Dec."
+  },
+  {
+   "query": "funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "trackers and Current Research Labs talks only."
+  },
+  {
+   "query": "LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "7-year LTA extension pieces, The Information 17 Dec rumour (recorded); GlobalWafers 2027 sold out, LTC prices step up Jan 2027 (vlsi.kr 21 Dec) - opposite sign, not a renegotiation."
+  },
+  {
+   "query": "gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "michaelmyrick 11 Dec, aixenergy, DCF Signal 14-18 Dec, alicante Oct brief, theaiconsultingnetwork guide - nothing dated in gate."
+  },
+  {
+   "query": "Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "7y Tue 29 Dec tailed 1.5bp (4.985 vs 4.970 WI; largest since Dec 2023) - BELOW the 2bp rule, recorded as a reading in dials/calendar; thestreet pro, macropedic, longbridge, cryptobriefing, helious, jorgai, hodlhud 30y (10 Dec, old)."
+  },
+  {
+   "query": "sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "BNP Dec focus, capitalregime/martyau79 substacks, Bloomberg 11 Dec, sovereignglobal India outlook, ECB 2024 box - no stress print dated 29-30 Dec; JGB/yen query returned only 25 Dec (10y 2.72%, 161.87)."
+  },
+  {
+   "query": "yen 162 intervention JGB yields December 30 2026 Japan bond auction Kato Mimura (extended)",
+   "result": "no hit",
+   "note": "finimize 25 Dec read; nst 'yields cap annual surge' surfaced (not fetched); no intervention or auction-stress print in gate."
+  }
+ ],
+ "error": "",
+ "items": []
+}
