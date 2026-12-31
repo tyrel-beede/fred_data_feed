@@ -1,0 +1,231 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2026-12-31T05:10:00-07:00",
+ "run_weekday": "Thu",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-30T05:10:00-07:00",
+  "last_as_of": "2026-12-30",
+  "tolerance_days": 2,
+  "from": "2026-12-30T12:10:00Z",
+  "to": "2026-12-31T12:10:00Z",
+  "note": "New = Wed 30 Dec 12:10Z through Thu 31 Dec 12:10Z: US CLOSE Wed (third straight down day): S&P -0.84% 7,331.44 (low 7,300.64 at 14:42 ET), Nasdaq -0.83% 24,729.82, Dow -0.98% 49,962.51 (first close below 50,000), R2K -1.53% 2,645.17, SOX -1.49% 9,491.35, RSP -0.92%, all 11 sectors lower (XLB -1.70% worst, XLV -0.56% best), VIX 16.82 (+8.17%), DXY 106.99 (+0.19%), gold 3,533.1 (-0.6%); 2y 4.83% (-2bp), 10y 5.06% (-1bp; above 5% all session), 30y 5.47% (+1bp, tenth straight rise), 2s10s +23bp. FOMC MINUTES (8-9 Dec, released 14:00 ET): all participants backed the 25bp hike to 4.00-4.25%; 'almost all' judged further increases likely appropriate; 'a couple' said moves larger than 25bp could become appropriate; several raised neutral-rate estimates citing investment demand and productivity; AI data-center construction named among inflation risks. Registered tickers: NVDA -2.46% 136.67, META -2.34% 705.19, CRWV -4.68% 53.82, MU -1.98% 698.22 (eighth straight loss), AVGO -1.08%, MSFT higher (no %), SPCX -2.85% ~150.10 midday (NYT: engineers used Anthropic models to train Grok for >1 year; Anthropic cut off the engineers and won audit rights; the Anthropic-SpaceX compute contract ~USD 3bn/month is cancellable on 90 days' notice - no cancellation reported), ANT +2.02% 153.37; CSCO +1.80%, CRWD +3.41%. Asia Wed (last session; Tokyo/Seoul closed Thu-Fri, reopen Mon 4 Jan): Nikkei +0.50% 61,060.46 record year-end (+~20-21% 2026), Topix +0.63%, Kospi -1.16% 5,177.80 (TradingKey) - the 12-30 file's '-1.76% 5,146' was an intraday read, SK hynix -2.25%, Samsung -2.32%, Kioxia +4.09% 9,081 (reversing the -2.41% intraday), SoftBank +0.23%; JGB 10y 2.775-2.785% year-end, highest since 1995 (+>70bp 2026); USDJPY 162.54. Thu Asia mixed, Tokyo/Seoul shut; TRUMP signed a 15% Section 232 tariff on refined copper and alloys effective FRI 1 JAN 2027, 30% from 1 Jan 2028, derivatives to be proposed 'in coming weeks' (White House proclamation Wed). Treasury: 17-wk bill USD 75bn 4.430% b/c 3.15 Wed; Thu 4-wk USD 90bn / 8-wk USD 95bn; 2/5/7y settle Thu; SIFMA early close 14:00 ET Thu; markets closed Fri 1 Jan. Renaissance as-of 12/31: 125 / USD 230.3bn unchanged (2026 final); filings 232 (-13.4% y/y). No new bond/equity deal by a registered or AI-infrastructure issuer. No registered-ticker earnings-date notice; no unverified registered-ticker fork inside ten days. Agency pages not re-read today (FOMC/BLS carried from 12-30 verification)."
+ },
+ "discarded": [
+  "guptadeepak / timefeed / wallstreethorizon / yahoo earnings calendars - aggregator dates, not recorded.",
+  "omniterminal, force10, techbuzz, 456x, fool.com 10 Dec, CNBC 17 Dec, finviz CoreWeave 2025 - trackers and old items, not deals.",
+  "money.it / admiralmarkets / longbridge / dailyforex FOMC-minutes previews - pre-release framing; post-release summaries used instead.",
+  "Seeking Alpha Asia stub - body truncated after one sentence; copper tariff taken from the White House fact sheet.",
+  "ceoeconomy 'Anthropic (ANT) 153.37' flagged by the fetch summariser as 'not public' - ANT is the listed ticker per the 12-30 file's SEC lock-up item; kept."
+ ],
+ "sources": [
+  {
+   "query": "stock market close Wednesday December 30 2026 S&P 500 Nasdaq Nvidia Micron 10-year yield (extended)",
+   "result": "hit",
+   "note": "ceoeconomy, Fed Up Report, KuCoin read; ABC/AP, portfolio-terminal, stocktitan, vistapglobal, eurasiabusinessnews, marketalleys surfaced."
+  },
+  {
+   "query": "Asian markets Thursday December 31 2026 Nikkei close Kioxia SoftBank yen JGB last trading day (extended)",
+   "result": "hit",
+   "note": "TradingKey/NewsBreak (Wed closes) and Seeking Alpha (Thu stub) read; asianmarketsense, ic.com, thenewsstrike surfaced."
+  },
+  {
+   "query": "JGB 10-year yield 2.785% year-end yen 163 December 30 2026 intervention Japan bond market (extended)",
+   "result": "hit",
+   "note": "Business Recorder (Reuters) read; theedgemalaysia, chaincatcher, tokenpost, finimize, biggo surfaced."
+  },
+  {
+   "query": "renaissancecapital.com IPO Center Stats 2026 IPOs priced proceeds week of December 28 (extended)",
+   "result": "hit",
+   "note": "Stats page (as of 12/31) fetched."
+  },
+  {
+   "query": "bond offering priced OR announced December 30 2026 OR December 31 2026 notes data center OR AI OR Oracle OR CoreWeave OR Nebius OR xAI OR OpenAI OR Anthropic OR Crusoe OR Meta (extended)",
+   "result": "no hit",
+   "note": "trackers/essays only."
+  },
+  {
+   "query": "announces date fiscal quarter earnings conference call January 2027 Microsoft OR Nvidia OR Alphabet OR Meta OR Amazon OR Oracle OR Broadcom OR Arista OR Vertiv OR \"GE Vernova\" OR CoreWeave OR Nebius investor relations (extended)",
+   "result": "no hit",
+   "note": "Only past-quarter pages and aggregators; no new IR date notice."
+  },
+  {
+   "query": "SpaceX shares fall report Grok trained on Anthropic AI December 30 2026 SPCX (extended)",
+   "result": "hit",
+   "note": "Benzinga read; Yahoo, TalkMarkets, streetinsider, invezz, 247wallst, ceoeconomy surfaced."
+  },
+  {
+   "query": "Trump 15% copper tariff announced December 31 2026 Section 232 effective date (extended)",
+   "result": "hit",
+   "note": "whitehouse.gov fact sheet read (agency); BusinessToday, euronews, political.org, mlq surfaced."
+  },
+  {
+   "query": "FOMC minutes December 30 2026 reaction Fed January hike odds; BLS payrolls January 8 2027 schedule; jobless claims December 31 2026 (extended)",
+   "result": "hit",
+   "note": "Previews only (money.it 85% odds, admiralmarkets NFP 8 Jan preview); no agency page surfaced today - dates carried from earlier verifications."
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-30",
+   "name": "US CLOSE Wed 30 Dec (third straight decline, 'hawkish minutes' session): S&P 500 7,331.44 -0.84% (-61.96; low 7,300.64 at 14:42 ET); Nasdaq Comp 24,729.82 -0.83% (-206.51); Dow 49,962.51 -0.98% (-493.43; first close below 50,000); Russell 2000 2,645.17 -1.53%; SOX 9,491.35 -1.49%; RSP 215.38 -0.92%; all 11 sector SPDRs lower (XLB -1.70% worst, XLV -0.56% best); ceoeconomy breadth 8 up / 36 down of 44 large caps; volume below normal; VIX 16.82 +1.27 (+8.17%); DXY 106.991 +0.19%; gold 3,533.10 -0.60%, silver -1.86%; Treasury par curve 3M 4.46%, 2Y 4.83% (-2bp), 10Y 5.06% (-1bp; 5.056% at 14:59 ET, above 5% all session), 30Y 5.47% (+1bp, tenth straight daily rise); 2s10s +23bp. WTI 77.10 at 16:00 ET (-2.11%), Brent chart close 85.10 (Mar27). Registered tickers: NVDA 136.67 -2.46%, META 705.19 -2.34% (Alexandr Wang apology, per Fed Up Report), CRWV 53.82 -4.68%, MU 698.22 -1.98% (eighth straight loss), AVGO -1.08%, MSFT higher (no %); other chips: LRCX -2.97%, ARM -2.44%, AMAT -2.32%, QCOM -1.66%, INTC -1.6%, AMD -0.82%; leaders PLTR +2.11% 212.92, CSCO +1.80% 137.38, TSLA +0.86%, ANT 153.37 +2.02%, CRWD +3.41% 272.10 (cybersecurity ETF +4% on the Gemini/Grok theft stories). Not printed: GOOGL, AMZN, ORCL, ANET, VRT, GEV, NBIS percentages; Jan hike odds (85% before the minutes per money.it/longbridge previews, not a post-minutes read).",
+   "source": "ceoeconomy 30 Dec 17:30 ET; Fed Up Report (daveweisberger) 30 Dec; KuCoin flash 31 Dec 01:16",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "spx.close",
+   "value": 7331.44,
+   "unit": "index",
+   "period_end": "2026-12-30",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5",
+    "https://www.kucoin.com/news/flash/u-s-stocks-drop-for-third-consecutive-day-as-fed-minutes-signal-further-rate-hikes"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-30",
+   "name": "FOMC MINUTES of the 8-9 Dec meeting (released Wed 30 Dec 14:00 ET; Fed Up Report / KuCoin summaries, not the Fed PDF): ALL participants supported the 9 Dec 25bp hike to 4.00-4.25%; 'almost all' judged further increases would likely be appropriate; 'a couple' said moves larger than 25bp could become appropriate if inflation did not improve convincingly; 'several' raised neutral-rate estimates citing strong investment demand and productivity growth; inflation 'remains elevated' and current tightening 'may be insufficient to curb demand'; tariffs, energy costs and AI data-center construction cited as inflation risks; wage growth judged moderate and consistent with 2%. No vote-count detail beyond unanimity; traders4traders' '9-8 split' headline is a preview framing, not read. Market: stocks fell to session lows after the release; 10y ended -1bp.",
+   "source": "Fed Up Report 30 Dec; KuCoin flash 31 Dec; federalreserve.gov minutes page not fetched (not search-surfaced today)",
+   "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-8a5",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "fomc.minutes",
+   "value": null,
+   "unit": null,
+   "period_end": "2026-12-30",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "Secondary summaries; the orchestrator may want the Fed text.",
+   "other_urls": []
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-30",
+   "name": "ASIA Wed 30 Dec (final 2026 session for Tokyo and Seoul; both closed Thu 31 Dec and Fri 1 Jan, reopen Mon 4 Jan): Nikkei 225 61,060.46 +0.50% - record year-end close, +~20-21% in 2026, fourth straight double-digit year (June peak 72,831.73); Topix 3,981.45 +0.63% (+16.8% 2026); KOSPI 5,177.80 -1.16% (+~23% 2026) - CORRECTION: the 12-30 file's 'Kospi -1.76% 5,146' was an intraday read; Samsung 176,900 won -2.32%, SK hynix 1,131,000 won -2.25%, Kioxia 9,081 yen +4.09% (reversed the -2.41% morning read; no catalyst given), SoftBank 4,387 +0.23%; JGB 10y 2.775% (Reuters) / 2.785% (TradingKey) - highest year-end since 1995, +>70bp in 2026, 'joined a global debt rout'; USDJPY 162.54 (yen -3.55% 2026; 163.99 July 40-year low with record intervention). Thu 31 Dec: Asian markets mixed with Tokyo/Seoul shut; China PMI 'stabilizes' (Seeking Alpha stub, no figures).",
+   "source": "TradingKey via NewsBreak 30 Dec; Business Recorder (Reuters) 31 Dec; Seeking Alpha 31 Dec 01:08 ET",
+   "url": "https://www.brecorder.com/news/40456108/nikkei-completes-20pc-annual-surge-as-yen-jgbs-tumble",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "jgb.10y",
+   "value": 2.775,
+   "unit": "percent",
+   "period_end": "2026-12-30",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://www.newsbreak.com/tradingkey-331884976/5098408341000-kospi-drops-over-1-sk-hynix-and-samsung-fall-over-2-kioxia-jumps-4",
+    "https://seekingalpha.com/news/4687728-asian-markets-trade-mixed-on-final-day-of-2026-as-china-pmi-stabilizes-trump-sets-15-copper-tariff"
+   ]
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2026-12-31",
+   "name": "Renaissance Capital Stats page 'as of 12/31/2026' (stored copy 10:09Z): 125 IPOs priced YTD (-38.1% y/y), USD 230.3bn proceeds (+423.0% y/y) - UNCHANGED, 2026 US print final at 125 / USD 230.3bn (record proceeds); filings 232 (-13.4% y/y; count unchanged from the 12/30 copy, y/y comparator moved from -12.8%); SPACs 163; latest stories are S-1 filings 29-30 Dec; nothing scheduled to price. No registered-ticker or AI-infrastructure equity deal in gate.",
+   "source": "renaissancecapital.com Stats 31 Dec",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Stats",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "ipo.ytd_count",
+   "value": 125,
+   "unit": "IPOs priced YTD (>= USD 50m mkt cap)",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [],
+   "size": "USD 230.3bn YTD proceeds; 125 priced",
+   "priced": true
+  },
+  {
+   "kind": "deal",
+   "as_of": "2026-12-31",
+   "name": "NO NEW DEAL in gate (Wed 30 Dec 12:10Z - Thu 31 Dec 12:10Z) by a registered ticker (MSFT GOOGL META AMZN ORCL SPCX NVDA MU GEV VRT ANET AVGO CRWV NBIS) or other AI-infrastructure issuer: the issuance search returned trackers and essays only (omniterminal '364-day' AI debt piece, force10, techbuzz, 456x 'OpenAI raised 11 of 20bn' - undated, CNBC 17 Dec); year-end primary market closed; Treasury bills only (17-wk USD 75bn 4.430% b/c 3.15 Wed; 4-wk USD 90bn and 8-wk USD 95bn Thu). Carried: TeraWulf/Raylan USD 5.25bn closed 28 Dec; GlobalWafers up-to-USD 500m convertible to Micron.",
+   "source": "searches (no deal); Fed Up Report (bills)",
+   "url": "https://omniterminal.substack.com/p/a-35-billion-ai-debt-deal-a-364-day",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [],
+   "issuer": null,
+   "size": null,
+   "tranches": null,
+   "spread_vs_ipt": null,
+   "book": null
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-31",
+   "name": "AGENCY-VERIFIED and carried dates (no agency page re-read today; Fed/BLS/govinfo verifications of 12-26..12-30 carried): US jobless claims THU 31 DEC 08:30 ET (DOL; KuCoin/newsquawk - not agency-read); SIFMA early bond close 14:00 ET Thu; 2/5/7y notes SETTLE Thu 31 Dec; US markets closed FRI 1 JAN, reopen MON 4 JAN; Tokyo/Seoul closed Thu-Fri, reopen Mon 4 Jan; EXPORT CONTROLS MODERNIZATION ACT law FRI 1 JAN 2027 (govinfo-verified 12-26); 15% REFINED-COPPER TARIFF (Sec. 232 proclamation signed Wed 30 Dec) effective FRI 1 JAN 2027, 30% from 1 JAN 2028, derivative inclusions to be proposed by Commerce 'in the coming weeks' (whitehouse.gov fact sheet - agency-verified); Samsung/SK hynix China-fab equipment licences expire THU 31 DEC (vlsi.kr, not agency-read); ANT lock-up expiry TUE 5 JAN (SEC, verified 12-30); BLS JOLTS TUE 5 JAN; PAYROLLS FRI 8 JAN 08:30 ET (BLS-verified earlier); CPI WED 13 JAN 08:30 ET; FOMC 26-27 JAN (Jan hike ~85% priced pre-minutes, money.it/longbridge); REFUNDING WED 3 FEB 2027; Arab League draft: mediator outreach from 31 Dec, Ramadan ceasefire 8 Feb, talks 10 Feb (proposal, not a scheduled release); Blue Owl OCIC/OTIC tender offers EXPIRE 19:00 ET THU 31 DEC (SEC Schedule TO, verified); GS PCC Q4 tender (expired 22 Dec) result still unfiled.",
+   "source": "whitehouse.gov fact sheet 30 Dec (copper, verified); sec.gov OCIC Schedule TO exhibit (verified); Fed Up Report 30 Dec; KuCoin 31 Dec; carried verifications from the 12-26..12-30 files",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "verified: true applies to the copper proclamation (White House), the ECMA (govinfo), ANT lock-up and OCIC tender (SEC) and the Fed/BLS dates verified in earlier files; claims time and KRX/TSE closures are press-sourced.",
+   "other_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1812554/000162828026075980/exhibit99a1b-ocicschedulet.htm",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+   ],
+   "ticker_or_release": "copper tariff / jobless claims / holiday closures / OCIC tender expiry",
+   "datetime": "2027-01-01 (copper tariff effective); 2026-12-31T08:30-05:00 (claims); 2026-12-31T19:00-05:00 (OCIC/OTIC expiry)",
+   "verified": true
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2026-12-31",
+   "name": "Registered-ticker next earnings dates: NONE newly announced on IR/EDGAR as of Thu 31 Dec 12:10Z (search returned MSFT FY27-Q1 Oct page, NVDA q3fy27 press release, aggregator calendars - not recorded as dates). No registered-ticker earnings inside ten days (through 10 Jan 2027). Typical windows (aggregators, verified: false): MSFT IR notice ~7 Jan for a late-Jan print; GOOGL/META/AMZN/MSFT late Jan-early Feb; AVGO early Mar; NVDA late Feb; MU FQ2-27 late Mar. SPCX context (not a date): NYT report Wed that SpaceX engineers trained Grok on Anthropic models; SPCX -2.85% midday; Anthropic-SpaceX compute contract (~USD 3bn/month to Anthropic, 90-day cancellation right) 'future unclear' - no cancellation or guidance change reported.",
+   "source": "searches (no new notice); Benzinga 30 Dec 12:44 ET (SPCX)",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64511982/spacex-stock-falls-on-report-engineers-trained-grok-with-anthropics-ai",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
+   ],
+   "ticker_or_release": "registered-ticker earnings",
+   "datetime": null,
+   "verified": false
+  }
+ ],
+ "error": ""
+}

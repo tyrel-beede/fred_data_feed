@@ -1,0 +1,110 @@
+{
+ "group": "events",
+ "run_at": "2026-12-31T05:10:00-07:00",
+ "run_weekday": "Thu",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-30T05:10:00-07:00",
+  "last_as_of": "2026-12-29",
+  "tolerance_days": 2,
+  "from": "2026-12-30T12:10:00Z",
+  "to": "2026-12-31T12:10:00Z",
+  "note": "Gate Wed 30 Dec 12:10Z - Thu 31 Dec 12:10Z; late window 28 Dec 12:10Z - 30 Dec 12:10Z for items the 12-29/12-30 files did not record. IN-GATE HITS: 1 (SPCX-Anthropic compute-contract exposure after the NYT Grok-distillation report - a candidate for the capex/neocloud dial, explicitly NOT a cancellation, repricing or renegotiation; recorded so the orchestrator can watch the 90-day clause). LATE HITS: 0. NO HARD EVENT: no pulled/downsized deal dated 30-31 Dec (primary market closed; 9fin South East Water, costar Pretium, SoftBank 11.1bn are the known set); no new fund gate or tender result (GS PCC Q4 result STILL unfiled 9 days after expiry; Blue Owl OCIC/OTIC expire 19:00 ET today; Ares ASIF 42.1%, Apollo ADS ~38%, HPS ~53%, BCRED 55% all recorded earlier; SS&C 2.73% is 23 Dec); no principal capex cut or digestion language (FOMC minutes cite AI data-center construction as an INFLATION risk - opposite sign; trackers only); no lab repricing; no LTA renegotiation (seven-year extension pieces, opposite sign); no GW deferral (NRG 1 GW hyperscaler PPA surfaced - a signing, not a deferral; undated by the search); no auction tail (bills only; the 7y 1.5bp tail of 29 Dec recorded 12-30 below the 2bp rule); no sovereign stress print (JGB 10y 2.775-2.785% year-end highest since 1995 and 'global debt rout' language, yen 162.54 - year-end levels recorded in dials/calendar, no auction failure or intervention dated in gate; Fed note on long-term investors amplifying sovereign stress is research, not a print). Context not sweep categories: Trump strike deliberation and oil +5-6% (dials/standoff), 15% copper tariff from 1 Jan (dials/calendar), FOMC minutes 'almost all' see further hikes (dials/calendar)."
+ },
+ "discarded": [
+  "9fin South East Water pulled (again), costar Pretium CMBS, SoftBank 11.1bn, Bloomberg 17 Dec 'long winter', bondfish digest 14-20 Dec - known set / pre-gate.",
+  "SS&C GlobeOp 2.73% (23 Dec), capwolf Ares ASIF (28 Dec), hedgeco explainers, crowdfundedwealth trackers (last updated 28 Dec; GS PCC still 'no result filed') - recorded or no new print.",
+  "Blue Owl OCIC Schedule TO exhibits (25 Nov offer, expires 31 Dec) - the offer document, not a result; expiry recorded in dials/calendar.",
+  "Microsoft USD 170bn capex trim (Oct), HSBC/kalkine, FMS 56% relays, futuresearch/useluminix/heynatively trackers - not guidance changes in gate.",
+  "Current Research Labs USD 200m talks, presspool/doomers/everyneo/rclabs/superpowerdaily trackers, Wikipedia lab pages - no repricing.",
+  "kucoin/vlsi.kr/456x/sedaily seven-year memory LTA extension pieces - opposite sign to renegotiation; pre-gate.",
+  "michaelmyrick 11 Dec, aixenergy delivery-risk explainers, DCF Signal 14-18 Dec, amcompute pipeline-attrition page, NRG 1 GW PPA (gurufocus, undated by search) - no GW deferral by an operator dated in gate.",
+  "thestreet pro 28-29 Dec, longbridge/cryptobriefing/capwolf 7y tail pieces - the 29 Dec 1.5bp tail, recorded 12-30 (below rule); hodlhud 30y 10 Dec old.",
+  "BNP Dec fixed-income focus, capitalregime/martyau79 substacks, Fed research note on long-term investors and sovereign stress (marketintellabs/econotimes), rickmcelderry - research and commentary, not stress prints."
+ ],
+ "sources": [
+  {
+   "query": "bond deal pulled OR downsized December 2026 (extended)",
+   "result": "no hit",
+   "note": "known set only; no pulled/downsized deal dated 30-31 Dec."
+  },
+  {
+   "query": "fund gates redemptions December 2026 (extended)",
+   "result": "no hit",
+   "note": "SS&C 2.73% (23 Dec), Ares (28 Dec) recorded; explainers; nothing dated 30-31 Dec."
+  },
+  {
+   "query": "Goldman Sachs Private Credit Corp OR Blue Owl OCIC OR HPS tender offer results December 30 2026 OR December 31 2026 proration redemptions (extended)",
+   "result": "no hit",
+   "note": "OCIC Schedule TO (offer, expires 31 Dec 19:00 ET) and crowdfundedwealth tracker (updated 28 Dec; GS PCC unfiled) read - no Q4 result published 30-31 Dec."
+  },
+  {
+   "query": "capex cut OR deferral OR digestion AI December 2026 (extended)",
+   "result": "no hit",
+   "note": "Microsoft Oct trim, HSBC, FMS, trackers; FOMC minutes name AI data-center construction as an inflation risk (calendar file)."
+  },
+  {
+   "query": "funding round repriced AI lab December 2026 (extended)",
+   "result": "no hit",
+   "note": "trackers and Current Research Labs talks only."
+  },
+  {
+   "query": "LTA renegotiation memory December 2026 (extended)",
+   "result": "no hit",
+   "note": "seven-year LTA extension pieces (kucoin, vlsi.kr, 456x, sedaily 23 Dec) - opposite sign."
+  },
+  {
+   "query": "gigawatt deferral data center December 2026 (extended)",
+   "result": "no hit",
+   "note": "explainers, trackers, NRG 1 GW PPA signing - nothing dated in gate."
+  },
+  {
+   "query": "Treasury auction tail December 2026 (extended)",
+   "result": "no hit",
+   "note": "7y 29 Dec tail 1.5bp pieces (recorded 12-30, below the 2bp rule); bills only in gate."
+  },
+  {
+   "query": "sovereign bond stress December 2026 (extended)",
+   "result": "no hit",
+   "note": "research/commentary only; JGB year-end 2.775-2.785% and yen 162.54 recorded as readings in dials/calendar."
+  },
+  {
+   "query": "JGB 10-year yield 2.785% year-end yen 163 December 30 2026 intervention Japan bond market (extended)",
+   "result": "no hit",
+   "note": "Reuters year-end wrap (Business Recorder) read - 'global debt rout' language, no auction failure or intervention dated in gate."
+  },
+  {
+   "query": "SpaceX shares fall report Grok trained on Anthropic AI December 30 2026 SPCX (extended)",
+   "result": "hit",
+   "note": "Benzinga read - recorded as the one in-gate hit (exposure flag)."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-30",
+   "name": "SPCX-ANTHROPIC COMPUTE CONTRACT EXPOSURE (NYT via Benzinga, Wed 30 Dec 12:44 ET): SpaceX engineers spent more than a year using Anthropic's models to improve Grok, a distillation Anthropic's terms ban; Anthropic permanently cut off the engineers involved, obtained the right to audit SpaceX's use of its models and complained to SpaceX leadership; Musk has pressed engineers to make Grok independent of Anthropic models. The claim that matters for the dials: Anthropic expects SpaceX's data centers to cost it ~USD 3bn a month and the computing deal can be cancelled on 90 days' notice - 'the contract's future is unclear'; SpaceX says it could find other customers, Anthropic noncommittal. SPCX -2.85% to ~150.10 midday (Tue close 154.50); ceoeconomy lists ANT +2.02%. No cancellation, repricing or guidance change has been reported - this is an exposure flag, not an event.",
+   "source": "Benzinga 30 Dec 12:44 ET (NYT); ceoeconomy close recap 30 Dec",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64511982/spacex-stock-falls-on-report-engineers-trained-grok-with-anthropics-ai",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "NYT: SpaceX trained Grok on Anthropic models; Anthropic's ~USD 3bn/month SpaceX compute contract cancellable on 90 days' notice, 'future unclear'; SPCX -2.85%",
+   "candidate_dial": "capex / neocloud contract durability (registered principal SPCX; customer-concentration risk) - suggestion only; not a cancellation",
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
+    "https://ceoeconomy.com/article/spacex-accused-of-secretly-training-grok-on-anthropics-ai-shares-fall"
+   ]
+  }
+ ],
+ "error": ""
+}
