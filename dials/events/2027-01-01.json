@@ -1,0 +1,100 @@
+{
+ "group": "events",
+ "run_at": "2027-01-01T05:10:00-07:00",
+ "run_weekday": "Fri",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-31T05:10:00-07:00",
+  "last_as_of": "2026-12-30",
+  "tolerance_days": 2,
+  "from": "2026-12-31T12:10:00Z",
+  "to": "2027-01-01T12:10:00Z",
+  "note": "Gate Thu 31 Dec 12:10Z - Fri 1 Jan 12:10Z; late window 29 Dec 12:10Z - 31 Dec 12:10Z for items the 12-30/12-31 files did not record. IN-GATE HITS: 1 (US Treasury year-end selloff: 10y +15bp to 5.21%, highest year-end close since 2000, 2y +15bp to 4.98%, 3y +16bp to 5.00%, 20y +12bp to 5.62%, 30y +12bp to 5.59%, MOVE +13.15% to 100.29, in a thin SIFMA-early-close session on oil/strike fears and 87% January-hike pricing; a level/move print - no auction failure, no intervention - recorded as a sovereign-stress CANDIDATE for the orchestrator's definition, consistent with the 12-31 treatment of JGB levels only in that the orchestrator decides). LATE HITS: 0. NO HARD EVENT: no pulled/downsized deal dated 31 Dec-1 Jan (primary market shut; known set unchanged); no new fund gate or tender result (Blue Owl OCIC/OTIC expired 19:00 ET Thu - no result filed; GS PCC Q4 result STILL unfiled 10 days after expiry; Golub GBDC 4 Schedule TO dated 29 Dec is an OFFER for up to 5% of shares at NAV 24.28, expires 27 Jan - not a result; A&Q multi-strategy USD 58m tender 14 Jan - tracker); no principal capex cut or digestion language (Alger's Crawford 10 Dec and Rosenberg 11 Dec pieces are 13 Dec commentary, Microsoft's 175->170bn trim is Oct; moomoo 'fresh AI capex cuts' page access-denied - the claim could not be read, NOT recorded); no lab repricing (TechCrunch AI graveyard, TheStreet/Moritz 2027 squeeze pieces are outlook, not a repriced round); no LTA renegotiation (seven-year extension and 'LTA revaluation' pieces, opposite sign; Samsung 10 LTAs); no GW deferral by an operator dated in gate (China 34 GW 'stalling' Yahoo piece - undated by the search, foreign, noted; Texas USD 8bn filings, Xcel USD 8bn 20-year deal - signings); no auction tail (bills only Thu: 4-wk 4.180% b/c 2.99, 8-wk 4.290% b/c 2.73; the 29 Dec 7y 1.5bp tail with 50.5% indirects lowest since Feb 2021 and 34% directs record - recorded 12-30, below the 2bp rule); no sovereign auction failure or intervention (JGB/yen not re-read - Tokyo shut Thu-Fri). Context not sweep categories: Anthropic (ANT) -5.65% and CoreWeave -4.18% on 31 Dec (dials/calendar), China chip-access law and copper tariff effective 1 Jan (dials/calendar), Trump 'no decision'/'nothing imminent' and the Al Faya attack (dials/standoff)."
+ },
+ "discarded": [
+  "bondfish digest 14-20 Dec, flamerjournal 'last auction of the year' (the 29 Dec 7y - recorded 12-30), crowdfundedwealth auction schedule, martyau79 quarterly, cnttrading 28 Dec daily - pre-gate or trackers; no pulled/downsized deal.",
+  "Golub Capital Private Credit Fund Schedule TO exhibit (a)(1)(ii) dated 29 Dec - an offer (up to 9,018,331 shares, ~5%, NAV 24.28, expires 27 Jan 2027, pays 3 Feb), not a result; the expiry goes to dials/calendar. Blackstone BCRED 9% pieces (4-5 Dec) - recorded earlier. crowdfundedwealth Q1-2027 deadlines, A&Q, First Trust - trackers.",
+  "moomoo 'Market Take: fresh AI capex cuts, 40% growth in 2027' - ACCESS DENIED on fetch; the claim could not be read and is not recorded as a hit. Yahoo/TIKR Crawford (13 Dec) and Rosenberg (13 Dec) pieces - pre-gate commentary; Bloomberg Intelligence 7 Dec neocloud-capex cut (-40% to 754.8bn 2027-30) is a forecast revision already in the discourse. futuresearch, useluminix, dotwork, shattered year-review - trackers.",
+  "TechCrunch 'AI graveyard' 31 Dec and 'cheaper to use, pricier to build' 29 Dec, TheStreet/Moritz 2027 funding squeeze, nextomoro 'funding vintages', ibtimes '10 to watch' - outlook and lists, no repriced round dated in gate.",
+  "wukong123 memory-expert Q4 LTA update (undated by the search), techpowerup/vlsi.kr seven-year LTA pieces, Korea Times 25 Dec Samsung HBM, futunn MS/JPM 'LTA revaluation' - opposite sign or pre-gate.",
+  "Yahoo 'China's 34-gigawatt AI data center boom is stalling' - undated by the search and a China-market piece; usdatacenterprojects 2026 tracker; chron Texas filings; Xcel 8bn 20-year deal (a signing); NY moratorium explainer - no operator GW deferral dated in gate.",
+  "Treasury tentative schedule PDF and saferate/tbilldesk calendars - used for dials/calendar dates; no tail in gate (bills only).",
+  "Allianz Japan specials, MUFG 28 Dec weekly, Morningstar JGB selloff note, tradingeconomics quote pages, fxstreet 2025 - research/quote pages; the US 10y 5.21% move is recorded from wolfstreet/Closing Look/CNBC headline as the one candidate hit."
+ ],
+ "sources": [
+  {
+   "query": "bond deal pulled OR downsized December 31 2026 OR January 2027 (extended)",
+   "result": "no hit",
+   "note": "trackers, digests and Indian-market pieces only; primary market shut 31 Dec-1 Jan."
+  },
+  {
+   "query": "fund gates redemptions tender results December 31 2026 OR January 2027 private credit (extended)",
+   "result": "no hit",
+   "note": "Golub GBDC 4 Schedule TO (offer, 29 Dec) read; BCRED 9% (4 Dec) recorded earlier; crowdfundedwealth trackers; no result or gate dated in gate (OCIC/OTIC expired Thu, no filing; GS PCC still unfiled)."
+  },
+  {
+   "query": "capex cut OR deferral OR digestion AI data center December 31 2026 OR January 2027 (extended)",
+   "result": "no hit",
+   "note": "moomoo 'fresh AI capex cuts' access-denied (unread); Yahoo Crawford/Rosenberg 13 Dec read (Microsoft Oct trim, BI 7 Dec forecast cut) - pre-gate; trackers."
+  },
+  {
+   "query": "funding round repriced AI lab down round January 2027 (extended)",
+   "result": "no hit",
+   "note": "TechCrunch graveyard/outlook, TheStreet Moritz squeeze - no repriced round."
+  },
+  {
+   "query": "LTA renegotiation memory HBM long-term agreement January 2027 (extended)",
+   "result": "no hit",
+   "note": "seven-year LTA extension, Samsung 10 LTAs, MS/JPM LTA revaluation - opposite sign."
+  },
+  {
+   "query": "gigawatt deferral data center delayed December 31 2026 OR January 2027 (extended)",
+   "result": "no hit",
+   "note": "China 34 GW 'stalling' (undated, foreign), Texas filings, Xcel signing, trackers."
+  },
+  {
+   "query": "Treasury auction tail December 31 2026 OR January 2027 (extended)",
+   "result": "no hit",
+   "note": "schedule pages only; Thu bills 4-wk 4.180% b/c 2.99, 8-wk 4.290% b/c 2.73 (Fed Up Report); next coupons 3y 11 Jan, 10y R 12 Jan, 30y R 13 Jan."
+  },
+  {
+   "query": "sovereign bond stress December 31 2026 OR January 1 2027 JGB gilt yields selloff (extended)",
+   "result": "no hit",
+   "note": "research and quote pages only; the US year-end selloff came via the calendar query (below)."
+  },
+  {
+   "query": "Treasury yields surge December 31 2026 10-year 5.21% 2-year 15 basis points year-end why MOVE index (extended)",
+   "result": "hit",
+   "note": "wolfstreet 31 Dec read (2y 4.98 +15, 3y 5.00 +16, 10y 5.21 +15, 20y 5.62 +12, 30y 5.58 +11; +26-35bp since mid-Dec); CNBC 'jumps to 5.2% to end 2026 as oil rallies' surfaced (not fetched); Closing Look (MOVE 100.29 +13.15%) read - recorded as the one candidate hit."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2026-12-31",
+   "name": "US TREASURY YEAR-END SELLOFF, Thu 31 Dec (SIFMA 14:00 ET early close, thin volume): 2y 4.98% (+15bp; highest since a one-day 5.04% on 30 Apr 2024), 3y 5.00% (+16bp), 5y 5.04%, 10y 5.21% (+15bp; CNBC: 'highest year-end close since 2000'; 5.06% Wed), 20y 5.62% (+12bp; 9bp below the 7 Oct 5.71% high), 30y 5.59% (+12bp; Wolf Street 5.58 +11), 2s10s +23bp unchanged; MOVE 100.29 (+13.15%); since the mid-December trough 2y +26bp, 10y +35bp, 20y/30y +34bp (Wolf Street). Drivers named: oil +6-7% on the strike-deliberation report, hawkish FOMC minutes ('almost all' see further hikes), core-services PCE, 87% January-hike pricing (Wall Street Republic), year-end positioning. NOT an auction failure, intervention or failed settlement - a level/move print; Thu bill auctions were orderly (4-wk 4.180% b/c 2.99; 8-wk 4.290% b/c 2.73). Next coupon tests: 3y Mon 11 Jan, 10y reopening Tue 12 Jan, 30y reopening Wed 13 Jan; refunding announcement Wed 3 Feb (Treasury tentative schedule). Recorded so the orchestrator can apply its own sovereign-stress / term-premium definition; the 12-31 file's JGB year-end levels were treated as context, so the orchestrator should weigh this consistently.",
+   "source": "Wolf Street 31 Dec; Closing Look 31 Dec; Wall Street Republic 31 Dec; ceoeconomy 31 Dec; CNBC headline (surfaced)",
+   "url": "https://wolfstreet.com/2026/12/31/long-term-treasury-yields-spike-20-year-treasury-yield-to-5-62-10-year-to-5-21-it-started-two-weeks-ago/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "10y +15bp to 5.21% (highest year-end close since 2000), 2y +15bp to 4.98%, 20y 5.62%, MOVE +13% on the last session of 2026 - oil/strike fears plus hike pricing, thin tape; no auction event",
+   "candidate_dial": "sovereign stress / term premium (US) - suggestion only; a move print, not an auction failure",
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://closinglook.substack.com/p/iran-fears-spoil-year-end-dec-31",
+    "https://thewallstreetrepublic.substack.com/p/oil-jumps-590-on-iran-strike-fears",
+    "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+   ]
+  }
+ ],
+ "error": ""
+}

@@ -1,0 +1,332 @@
+{
+ "group": "standoff",
+ "run_at": "2027-01-01T05:10:00-07:00",
+ "run_weekday": "Fri",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2026-12-31T05:10:00-07:00",
+  "last_as_of": "2026-12-31",
+  "tolerance_days": 2,
+  "from": "2026-12-31T12:10:00Z",
+  "to": "2027-01-01T12:10:00Z",
+  "note": "New: Thu 31 Dec SETTLES (year-end, thin holiday trade) - Brent Mar27 (front) 90.33 +6.01 (+7.13%) from the 84.32 Wed reference (Reuters/CNBC ICE via Closing Look, Energy Brief, globaloilshock; the 12-31 file's IMPLIED 84.32 Wed Mar27 settle is now CONFIRMED by three pages); WTI Feb27 80.87 +4.51 (+5.91%); Brent-WTI 9.46; Brent 2026 +~43-47% (Reuters 43%, Forbes 'up 47% in London'), biggest annual gain since 2021; 2026 Brent range per globaloilshock: closing high 118.35, Dec high 91.34 (22 Dec), Dec low 84.32 (30 Dec). Brent Apr27 (M2) NOT PRINTED (ninth run). Driver: Axios/NYT strike-deliberation report plus Iranian mine claims; Trump to Axios Thu 17:55Z 'We haven't made a decision. No decisions yet'; Trump to reporters Thu evening (Mar-a-Lago, NYE): 'Nothing imminent, but Iran is misbehaving', objected to Tehran borrowing his 'locked and loaded' phrase, will not disclose plans. IRAN: Araghchi on X Wed-Thu 'Our Powerful Armed Forces are locked and loaded. Any aggression will receive a prompt and decisive response'; 'The main motive of those who seek escalation is to undermine the current regional initiatives'; Baghaei (IRNA, Fri 1 Jan): Iran will HOST A REGIONAL FOREIGN-MINISTERS MEETING 'next week' in Tehran - Pakistan, Turkey, Egypt, Saudi Arabia, Qatar expected (Qatar and Pakistan the mediators), 'intra-regional dialogue', no US track stated; Araghchi-Abdullah bin Zayed New Year call (Gulf News 1 Jan). No Vance-Bessent-letter answer, no deal, no ceasefire, no US strike. INCIDENTS: UKMTO 283-26 = VLCC MT AL FAYA (Liberia, 13 Indian crew, bound Fujairah for a Hormuz transit) hit port side by an unknown projectile 9 nm N of Sohar, Oman, Thu 22:56Z - explosion, 3 crew unaccounted for incl. 2 Indians (Sonowal), UKMTO 'no casualties reported'; UKMTO 281-26 (ATTACK) = vehicle carrier YT VICTORY (Panama, ex-Grande Italia, Chinese EVs) hit 5 nm E of Fujairah Wed 30 Dec 07:00Z, fire, crew evacuated by helicopter - NOT in the 12-31 file (its 'series still 279-26/280-26' was wrong; 281-26 PDF read on ukmto.org); 282-26 number NOT read. JMIC/CMF: 22 vessels struck in the Strait in December (projectiles, not mines); EOS Risk: Iran hit 49 ships in December (different scope). Iranian claims: navy 'two more tankers' mined in the eastern Strait (WANA, Thu-Fri) on top of '7 overnight / 13 in two nights'; IRGC 'controlled explosions' Bandar Abbas/Qeshm Fri ~03:36 UAE - none confirmed by UKMTO/JMIC/CENTCOM. Red Sea/Saudi: coalition intercepted a Houthi cruise missile, two drones and an explosives boat Thu; 26 drifting Houthi mines cleared in the southern Red Sea; four ashore near Midi. CENTCOM: ~USD 475m Iran-linked crypto seized in 2026 (350m Oct + 125m two months). SANCTIONS: no new OFAC designation dated 31 Dec-1 Jan read (Treasury year-end review 319 targets recorded 12-31). IAEA: no item (9-10 Dec Grossi pieces only). TRANSITS: hormuz.now (07:46Z Fri) 31 Dec 8 FINAL (3/5) - highest since 27 Dec; 30 Dec 4 final (1/3; was 3); 29 Dec 5; 1 Jan 2 so far (2/0); 7-day 52 = 7.4/day (20 tankers/32 cargo/0 LNG/0 LPG; the page's own daily table sums to 46), ~9% of the 84.8 baseline; 30-day 275 = 9.2/day; Dec monthly 9.8/day hormuz.now vs PortWatch 3.0/day; PortWatch latest 27 Dec 3, 7-day 2.4. straits.live (31 Dec 17:28Z): Day 306, Crisis Pressure 88 flat (7th day), Escalation 82 (+4; 68 on 25 Dec -> +14 in six days), 28 at anchor >25km (32 AIS-visible holding 14:00Z; 25 at 11:30Z Fri 1 Jan - coverage thinning per the page), rial 297,100 (-1.0% from the 300,200 first >300k print; page: +0.87% 24h), Polymarket by 31 Dec 2027 30% (from 29%), Kalshi >60/day before 1 Jul 2027 14%, before 1 Jan 2029 60%. War-risk: no new quote (straits.live still 7 Oct 32x / 27 Jul USD 10m VLCC; tilt.now cites 6-10% of hull, Insurance Journal 21 Dec 'costs rise' headline without a figure). Dated Brent: not printed."
+ },
+ "feeds": [
+  "standoff-watch T/M/O panels",
+  "macro-dials B1-oil, Hormuz fork"
+ ],
+ "discarded": [
+  "NewsBreak Reuters relay (oil +6%) - client_error; Reuters settles taken from Closing Look / Energy Brief / globaloilshock (CNBC ICE data) and Wall Street Republic.",
+  "Yahoo 'Oil prices extend losses as chance of US strike recedes' - surfaced by the settles query; an older piece (pre-gate), not read as a 1 Jan item.",
+  "Forbes 'Oil futures end 2026 up 47% in London' and Clash Report annotated year chart - year-review pieces; the 118.35 closing high and +47% taken as context only.",
+  "Yahoo/ABC 'Iran live updates: bulk carrier hit' - the fetched Yahoo copy was the 21 Dec liveblog (MT Lilac, Djibouti) - pre-gate, discarded; ABC link not fetched.",
+  "Wikipedia crisis/blockade/campaign/Oman pages, diplomacy.edu, houseofsaud 'two-day Hormuz deal', periskopi 'revenge for Khamenei killing' - undated or older framing, not read as in-gate plumbing.",
+  "Gulf News 'tanker reports explosion off Oman' (1.500802186) - same 283-26 event as the liveblog and 7-things pages; not separately fetched.",
+  "sedaily 'nothing imminent' pieces - PROVENANCE_REQUIRED on fetch (the search link was not honoured); quote taken from Daily Jagran and Gulf News liveblog 09:40 entry instead.",
+  "hormuz.now /traffic first fetch raised PROVENANCE_REQUIRED (link came from the 12-31 file, not today's search); re-searched and fetched cleanly.",
+  "straits.live home served the 31 Dec 17:28Z stored copy (data 17:25Z); the 1 Jan 12:12Z brief page gives bands without index numbers - both recorded.",
+  "IAEA query returned only 9-10 Dec Grossi pieces (National, Fox, wisevoter) - no in-gate IAEA item.",
+  "OFAC query returned the 31 Dec Treasury year-end review (recorded 12-31), sb0653 'remaining shadow fleet' (older), Squire Patton Boggs December brief - no new designation dated in gate."
+ ],
+ "sources": [
+  {
+   "query": "oil prices settle Thursday December 31 2026 Brent WTI year-end close Iran strikes (extended)",
+   "result": "hit",
+   "note": "Closing Look (Reuters/ICE settles 90.33/80.87, full cross-asset close) read; Energy Brief Thu recap read (Mar27 90.33 vs 84.32, Brent-WTI 9.46); globaloilshock read (CNBC ICE data, 2026 range, incident digest); NewsBreak Reuters client_error; Forbes, Clash Report, longbridge, Rio Times surfaced."
+  },
+  {
+   "query": "UKMTO advisory Strait of Hormuz tanker incident December 31 2026 OR January 1 2027 (extended)",
+   "result": "hit",
+   "note": "Gulf News 1 Jan liveblog (283-26 at 22:56Z, CENTCOM crypto, Trump 09:40 entry) read; Gulf News '7 things Jan 1' read; Defense Post Sohar 1 Jan 11:35Z read; Express Tribune/Anadolu (MT Al Faya, 3 missing) read; defconlevel, WELTEXPRESS, wanaen surfaced."
+  },
+  {
+   "query": "vehicle carrier ablaze Fujairah projectile December 30 2026 JMIC 22 vessels struck December UKMTO 281-26 OR 282-26 (extended)",
+   "result": "hit",
+   "note": "ukmto.org warning 281-26 PDF read (30 Dec 07:00Z, 5 nm E Fujairah, vehicle carrier, ATTACK); Defense Post 31 Dec 15:14Z read (YT Victory, JMIC 22 headline, EOS 49); Maritime Executive, iMarine, Energy News Beat, defconlevel surfaced. 282-26 not found."
+  },
+  {
+   "query": "hormuz.now traffic Strait of Hormuz transits January 2027 (extended)",
+   "result": "partial",
+   "note": "Returned /faq, straits.live home, clearmarket Kalshi page; /traffic fetch from the 12-31 file's link raised PROVENANCE_REQUIRED - re-searched below."
+  },
+  {
+   "query": "hormuz.now/traffic daily transits Strait of Hormuz AIS December 31 2026 (extended)",
+   "result": "hit",
+   "note": "/traffic read (data as of 1 Jan 07:46Z); hormuz.data-tracking.net, tankermap, straits.live briefs/2026-12-31 surfaced."
+  },
+  {
+   "query": "straits.live Hormuz daily brief January 1 2027 Crisis Pressure (extended)",
+   "result": "hit",
+   "note": "briefs/2027-01-01 (12:12Z; bands only, no index numbers) read; home page read (31 Dec 17:28Z stored copy with index numbers 88/82); ABC 'nothing imminent' liveblog surfaced (not fetched)."
+  },
+  {
+   "query": "Trump Iran strikes decision New Year January 1 2027 Iran response (extended)",
+   "result": "hit",
+   "note": "Axios 31 Dec 17:55Z ('We haven't made a decision') read; Daily Jagran 1 Jan ('Nothing imminent, but Iran is misbehaving', Araghchi X post) read; sedaily x2 PROVENANCE_REQUIRED; periskopi, byteseu surfaced."
+  },
+  {
+   "query": "Iran US talks mediators Qatar Oman Pakistan Araghchi December 31 2026 OR January 1 2027 Hormuz blockade (extended)",
+   "result": "hit",
+   "note": "Gulf News 1 Jan liveblog read; khanlist (IRNA/Baghaei regional FM meeting 'next week', Qatar and Pakistan mediators) read; aroundprague, diplomacy.edu, houseofsaud, Wikipedia surfaced."
+  },
+  {
+   "query": "Iran regional summit Tehran Khamenei revenge \"decisive response\" January 1 2027 Araghchi talks letter Vance (extended)",
+   "result": "hit",
+   "note": "Tribune India/ANI (Araghchi X post, 'current regional initiatives', summit headline) read; Yahoo 'Iran live updates' served the 21 Dec liveblog (discarded); jfeed Israel security cabinet, pressbee, news-usa surfaced."
+  },
+  {
+   "query": "IAEA Grossi Iran inspectors statement December 31 2026 OR January 1 2027 (extended)",
+   "result": "no hit",
+   "note": "9-10 Dec Grossi 'piece of paper' / 'cannot verify' pieces only."
+  },
+  {
+   "query": "OFAC Treasury Iran sanctions designation December 31 2026 shadow fleet Bessent (extended)",
+   "result": "no hit",
+   "note": "Treasury year-end review (Iran Intl 31 Dec, recorded yesterday), sb0653 and 9 Dec Al Jazeera - no designation dated 31 Dec-1 Jan."
+  },
+  {
+   "query": "war risk insurance premium Gulf tankers Hormuz December 31 2026 Lloyd's List Kpler tanker count Dated Brent (extended)",
+   "result": "no hit",
+   "note": "tilt.now (6-10% of hull, Oct citations; Insurance Journal 21 Dec headline without figure) read; ti-insight December update, explainers surfaced - no dated new quote, no Dated Brent."
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "ICE Brent March 2027 (M1) SETTLE Thu 31 Dec (year-end session): 90.33, +6.01 (+7.13%) from Wed's 84.32 Mar27 settle (Closing Look: 'Brent (March contract) settled +7.13% at $90.33'; Energy Brief: 'against a March settle of $84.32 (February expired Wednesday at $87.03)'; globaloilshock citing CNBC/ICE: +6.01 (7.1%)). This CONFIRMS the 12-31 file's implied 84.32 Wed Mar27 settle (three independent prints). Intraday: 88.99 +5.54% at 14:04Z, 89.99 +6.72% at 17:25Z (straits.live), 90.14 +5.90% at 16:00 ET (Fed Up Report). Brent-WTI 9.46. 2026: Brent +~43% (Reuters) / 'up 47% in London' (Forbes) - biggest annual gain since 2021; 2026 closing high 118.35, December high 91.34 (22 Dec), December low 84.32 (30 Dec) per globaloilshock. Drivers: Axios/NYT strike-deliberation report, Iranian mine claims, thin holiday volume; Trump 'no decision' / 'nothing imminent' after the close. Repo BZ=F 31 Dec close 90.26 (Yahoo continuous, partial row).",
+   "source": "Closing Look 31 Dec (Reuters/ICE); The Energy Brief Thu recap 31 Dec; globaloilshock 31 Dec (CNBC ICE data); Fed Up Report 31 Dec; Wall Street Republic 31 Dec",
+   "url": "https://closinglook.substack.com/p/iran-fears-spoil-year-end-dec-31",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "brent.m1_settle",
+   "value": 90.33,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://theenergybrief94.substack.com/p/thu-recap-iran-strike-talk-flips",
+    "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+    "https://thewallstreetrepublic.substack.com/p/oil-jumps-590-on-iran-strike-fears"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "ICE Brent April 2027 (M2) settle Thu 31 Dec: NOT PRINTED by any page read (ninth consecutive run without an M2 print since the Mar27 roll; Energy Brief 'gives no April 2027 price, no M1-M2 spread'). The Wed 30 Dec Mar27 settle of 84.32 - yesterday's M2 reading, recorded then as IMPLIED - is now confirmed (see M1 item) and can be used as the Wed M2 anchor; the Thu M2 is missing.",
+   "source": "The Energy Brief 31 Dec; searches (no print)",
+   "url": "https://theenergybrief94.substack.com/p/thu-recap-iran-strike-talk-flips",
+   "fetched_how": "WebFetch",
+   "status": "quiet",
+   "series": "brent.m2_settle",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "value null by design; Wed 30 Dec Mar27 = 84.32 confirmed today (was the 12-31 file's implied figure).",
+   "other_urls": []
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "ICE Brent May 2027 (M3) Thu 31 Dec: NOT PRINTED (ninth consecutive run).",
+   "source": "searches (no print)",
+   "url": "https://theenergybrief94.substack.com/p/thu-recap-iran-strike-talk-flips",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "brent.m3_settle",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "value null by design.",
+   "other_urls": []
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "NYMEX WTI February 2027 (M1) SETTLE Thu 31 Dec: 80.87, +4.51 (+5.91%) from Wed 76.36 (Closing Look; globaloilshock 'February contract, +4.51 (5.9%)'; Rio Times 'US oil jumps 5.9% to 80.87'); 80.61 at 16:00 ET (Fed Up Report). First settle above 80 since 22-23 Dec. WTI 2026 +~33% (Reuters, 12-31 file). Repo CL=F 31 Dec close 80.64 (partial row). Markets closed Fri 1 Jan; next session Mon 4 Jan. Fed Up Report liquidity notes: SRF take-up USD 20.5bn at 4.25% (largest in two weeks, matures 4 Jan), ON RRP 22.3bn (from 0.6bn), SOFR 4.20% (30 Dec).",
+   "source": "Closing Look 31 Dec; globaloilshock 31 Dec; Fed Up Report 31 Dec; Rio Times 31 Dec",
+   "url": "https://closinglook.substack.com/p/iran-fears-spoil-year-end-dec-31",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "wti.m1_settle",
+   "value": 80.87,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ebf",
+    "https://www.riotimesonline.com/oil-markets-latam-thursday-december-31-2026/"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2027-01-01",
+   "name": "Dated Brent / physical premium / Dubai, 31 Dec-1 Jan: NOT PRINTED (24th consecutive run; Platts/Argus paywalled, not attempted). War-risk premia: no NEW dated quote - straits.live still carries 7 Oct 32x pre-crisis and 27 Jul USD 10m/VLCC; tilt.now (1 Jan) re-cites Oct 6-10% of hull value (24-40x prewar ~0.25%) and an Insurance Journal 21 Dec 'Hormuz war insurance costs rise after latest wave of attacks' headline with no figure. TD3C: not printed.",
+   "source": "straits.live 31 Dec 17:28Z; tilt.now 1 Jan; searches (no dated quote)",
+   "url": "https://straits.live/",
+   "fetched_how": "WebFetch",
+   "status": "quiet",
+   "series": "brent.dated_premium",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2027-01-01",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "missing recorded as missing.",
+   "other_urls": [
+    "https://tilt.now/possible-futures/hormuz-tanker-war-risk-insurance-after-december-attack-wave-3e4b8b2fb7f9"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "hormuz.now AIS transit counts (/traffic, data as of Fri 1 Jan 07:46Z, badge 'Restricted - 6/24h', Day 308 by its count): Thu 31 Dec FINAL 8 (3 in / 5 out) - highest daily count since 27 Dec; Wed 30 Dec FINAL 4 (1/3; was 3 at yesterday's read); 29 Dec 5 (2/3); 28 Dec 7 (4/3); 27 Dec 11 (4/7); 26 Dec 9; 25 Dec 12; 24 Dec 6; 23 Dec 9; 22 Dec 8; 21 Dec 5; Fri 1 Jan 2 so far (2/0), last 24h 6 (4/2). 7-day 52 = 7.4/day (20 tankers: 13 product, 6 other, 1 chemical / 32 cargo: 19 bulk, 6 container / 0 LNG / 0 LPG) ~9% of the 84.8/day PortWatch baseline (was 53 = 7.6); 30-day 275 = 9.2/day (was 277). December monthly: hormuz.now 9.8/day vs IMF PortWatch 3.0/day (Nov 7.0 vs 2.7; Oct 7.5 vs 3.8); PortWatch latest 27 Dec 3 transits, 7-day 2.4/day; 28-31 Dec pending. Page inconsistencies: the daily table sums to 46 for the seven days the page totals at 52; the daily-archive list shows '83 in / 5 out' for 31 Dec against the table's 3/5 - the table is used. straits.live UKMTO line still '176 transits 17-23 Dec (~25/day, ~80% below pre-war)'. CENTCOM: '>4,500 commercial vessels' protected (re-reported 1 Jan).",
+   "source": "hormuz.now /traffic 1 Jan 07:46Z; straits.live 31 Dec; Gulf News 1 Jan (CENTCOM)",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "hormuz.transits_7d_avg",
+   "value": 7.4,
+   "unit": "crossings per day (7-day, hormuz.now AIS)",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://straits.live/briefs/2027-01-01"
+   ]
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "straits.live home (stored copy 31 Dec 17:28Z, data 17:25Z): Day 306; verdict Restricted ('Partially'); CRISIS PRESSURE 88 (+/-7, Extreme), 24h change 0 - SEVENTH flat day; ESCALATION FORECAST 82 (+/-2, Extreme) +4 d/d (80 yesterday, 78 on 30 Dec, 68 on 25 Dec -> +14 in six days); 28 vessels at anchor >25km from a working port (7-day; was 33), 32 AIS-visible holding at 14:00Z Thu; Brent 89.99 (+6.72%, +5.67) at 17:25Z; Tehran open-market rial 297,100 toman/USD (buy 295,600 / sell 298,600), page shows +0.87% 24h / +2.50% 7d but this is BELOW yesterday's 300,200 first->300k print (-1.0%) - the page's 24h base differs from ours; POLYMARKET 'returns to normal' by 31 Dec 2026 <1%, by 31 Jan 2027 2%, by 31 Mar 7%, by 31 Dec 2027 30% (from 29%); Kalshi PortWatch 7d avg >60: 14% before 1 Jul 2027, 60% before 1 Jan 2029 (from 59%). Brief 1 Jan 12:12Z: Day 306 still; Crisis Pressure 'extreme, flat'; Escalation 'extreme, rising' attributed to 31 Dec contract expiries shifting weight to later Polymarket escalation contracts; 25 AIS-visible holding at 11:30Z ('low because AIS reception is weaker, not because ships left'); PortWatch 27 Dec 3; Brent 90.26 +7.04% Thu close, WTI 80.64; headlines: Al Faya explosion off Oman, Iran army 'two tankers' mine claim (WANA), two Indian seafarers missing, 'maritime center counted at least 22 vessels struck in December'. No talks/IAEA/sanctions items in the brief.",
+   "source": "straits.live home 31 Dec 17:28Z; straits.live briefs/2027-01-01 12:12Z",
+   "url": "https://straits.live/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "straits.crisis_pressure",
+   "value": 88,
+   "unit": "index (0-100)",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://straits.live/briefs/2027-01-01"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-31",
+   "name": "TRUMP: 'NO DECISION' / 'NOTHING IMMINENT' (Thu 31 Dec): to Axios by phone (published 17:55Z): 'I can't tell you. We haven't made a decision. No decisions yet' on the Wed Mar-a-Lago NSC meeting; two US officials: Trump weighed options, did not decide; one: the meeting 'discussed the need for preparedness' and Trump is considering another strike; Axios keeps 'in the coming days'; Trump has said repeatedly he would decide next steps on Iran in January. To reporters Thu evening (Mar-a-Lago, before the NYE party; Gulf News 1 Jan 09:40 entry, Daily Jagran, khanlist): 'Nothing imminent, but Iran is misbehaving'; would not disclose decisions or plans; objected to Tehran using his 'locked and loaded' phrase. Vance-led US team met an Israeli team on joint Iran strategy (Axios); Israel security cabinet met (jfeed, surfaced). Market read: Brent +7.1% settled BEFORE the 'nothing imminent' remark; Fed funds futures 87% for a January hike (Wall Street Republic). No strike, no deal, no formal US-Iran contact reported in gate.",
+   "source": "Axios 31 Dec 17:55Z; Gulf News 1 Jan liveblog (09:40 entry); Daily Jagran 1 Jan 09:07 IST; khanlist 1 Jan",
+   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Trump: 'We haven't made a decision' (Axios) then 'Nothing imminent, but Iran is misbehaving' (Mar-a-Lago, NYE); decision still framed as January; no strike",
+   "candidate_dial": null,
+   "candidate_tell": "T-panel: strike-report / escalation - deliberation continues, no decision; the 'nothing imminent' line is a de-escalation read for the Thu gap (M-panel: war-risk and transit response)",
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+    "https://www.thedailyjagran.com/world/news/us-iran-war-donald-trump-signals-no-immediate-strikes-against-misbehaving-tehran-threatens-decisive-response-10342086"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2027-01-01",
+   "name": "IRAN CHANNEL AND POSTURE, Thu 31 Dec - Fri 1 Jan: (a) ARAGHCHI on X (31 Dec; ANI/Tribune India 03:12 IST 1 Jan): 'Our Powerful Armed Forces are locked and loaded. Any aggression will receive a prompt and decisive response'; any US threat is 'doubtlessly against the whole region'; 'The main motive of those who seek escalation is to undermine the current regional initiatives' - second straight day Tehran references live initiatives. (b) BAGHAEI (IRNA, Fri 1 Jan): Iran will HOST a meeting of regional foreign ministers in Tehran 'next week' - Pakistan, Turkey, Egypt, Saudi Arabia and Qatar expected (Qatar and Pakistan described as the mediators), others 'involved in wartime diplomacy' may attend; purpose 'intra-regional dialogue', 'common threats and challenges', trust-building; NO US-track or talks-resumption claim in the IRNA text (a Tribune 'suggested article' headline frames it as 'to resume US talks' - headline only, unread). Date not specified. (c) UAE: Araghchi - Abdullah bin Zayed call, New Year greetings and 'regional developments' (Gulf News 1 Jan). (d) Pezeshkian 'security is non-negotiable' re-reported. (e) No answer to the 5 Dec Vance-Bessent letter; no Oman/Qatar/Pakistan statement of their own beyond the summit invitation; Arab League Ramadan draft (29 Dec) - no responses reported. (f) IRGC Navy: 'controlled explosions' warning for Bandar Abbas/Qeshm Fri ~03:36 UAE.",
+   "source": "Tribune India (ANI) 1 Jan 03:12 IST; khanlist (IRNA) 1 Jan; Gulf News '7 things' 1 Jan; Gulf News liveblog 1 Jan",
+   "url": "https://www.tribuneindia.com/news/world/iran-fm-araghchi-warns-us-of-prompt-decisive-response-to-any-aggression/amp/?utm=relatedarticles",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Araghchi 'locked and loaded' / escalation 'undermines current regional initiatives'; Baghaei: Iran hosts regional FMs (Pakistan, Turkey, Egypt, Saudi, Qatar) in Tehran 'next week'; Araghchi-UAE call; no US-track statement",
+   "candidate_dial": null,
+   "candidate_tell": "T-panel: political plumbing - a dated mediator convening (Tehran regional FM meeting, Qatar/Pakistan as mediators) with no stated US channel; posture defiant",
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://khanlist.com/story/iran-to-host-regional-summit-as-us-weighs-new-attacks-17be73bd",
+    "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2026-12-31",
+   "name": "MARITIME INCIDENTS in gate and one missed from 30 Dec: (1) UKMTO 283-26: VLCC MT AL FAYA (Liberia-flag, 13 Indian crew, heading to Fujairah for a Hormuz transit) reported an explosion on the port side from an unknown projectile ~9 nm N of Sohar, Oman (Gulf of Oman), Thu 31 Dec 22:56Z per the master; UKMTO 'no casualties reported', damage/environmental impact unknown; India's shipping minister Sonowal (X): THREE personnel unaccounted for incl. TWO Indian seafarers (Express Tribune/Anadolu 05:53Z). Gulf News numbering confirmed (283-26). (2) UKMTO 281-26 (ATTACK) - read from the ukmto.org PDF: Wed 30 Dec 07:00Z, 5 nm E of Fujairah, UAE, vehicle carrier hit by an unknown projectile, fire onboard; Maritime Executive/Defense Post identify Panama-flag car carrier YT VICTORY (ex-Grande Italia, reportedly Chinese EVs), heavy smoke near the bridge, large port-side hull hole, crew evacuated by helicopter - this event fell inside the 12-31 gate but the 12-31 file recorded 'no new Strait advisory' (it read the series as ending at 280-26): CORRECTION, 281-26 is a 30 Dec Gulf of Oman attack. (3) 282-26: number not read on any page - likely the 'second tanker Thursday morning' or a Red Sea item; unresolved. (4) JMIC/CMF count: 22 vessels struck in the Strait of Hormuz in December by projectiles (headline, Defense Post 31 Dec; straits.live brief 'at least 22'); EOS Risk's Martin Kelly: Iran hit 49 ships in December (wider scope) - the two conflict. (5) IRANIAN CLAIMS (unverified): navy says 'two more tankers' hit mines in the eastern Strait (WANA, Thu-Fri) after the '7 overnight / 13 in two nights' claim; IRGC reported fires on four tankers Thu without names; no UKMTO/JMIC/CENTCOM confirmation; Reuters 'has not verified'. (6) RED SEA/SAUDI: coalition intercepted a Houthi cruise missile, two drones and an explosives-laden boat Thu (al-Maliki, Fri early); 26 drifting Houthi mines detected and removed in the southern Red Sea, four more ashore near Midi (Yemen navy); the Riyadh ballistic-missile intercept of Thu 04:30 - Houthis denied firing it (Energy Brief). (7) CENTCOM (Adm. Cooper): ~USD 475m Iran-linked crypto seized in 2026 (350m frozen Oct + 125m prior two months), distributed to >1,300 personnel/families.",
+   "source": "Gulf News 1 Jan liveblog (283-26, 07:43 entry); Express Tribune/Anadolu 1 Jan 05:53Z; Defense Post 1 Jan 11:35Z (Sohar) and 31 Dec 15:14Z (Fujairah); ukmto.org warning 281-26 PDF; straits.live brief 1 Jan; Gulf News '7 things' 1 Jan",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "UKMTO 283-26: VLCC Al Faya hit by projectile off Sohar 22:56Z Thu, 3 crew missing; UKMTO 281-26 (30 Dec, car carrier YT Victory ablaze off Fujairah) was missed yesterday; JMIC 22 struck in December; Iran claims 2 more mined tankers (unverified)",
+   "candidate_dial": null,
+   "candidate_tell": "M-panel: incident tempo - two confirmed Gulf of Oman attacks in 40 hours (30 Dec 07:00Z, 31 Dec 22:56Z) on the Fujairah/Sohar approach, a VLCC among them; T-panel: escalation",
+   "late": false,
+   "note": "",
+   "other_urls": [
+    "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
+    "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/",
+    "https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_281_26-1.pdf?rev=17d3716e12e945ab91d51e48628c9abf",
+    "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah/"
+   ]
+  },
+  {
+   "kind": "hit",
+   "as_of": "2027-01-01",
+   "name": "SANCTIONS / IAEA / QUIET CHANNELS in gate: no new OFAC designation dated 31 Dec-1 Jan read (the 31 Dec Treasury year-end review - 319 targets, no Iranian crude loaded since 25 Aug - was recorded yesterday); CENTCOM's USD 475m crypto-seizure tally is a year summary, not a new action. IAEA/Grossi: no statement (search returned only 9-10 Dec pieces). No deal, ceasefire, US strike or US-Iran direct contact with a dated readable body. Markets: Fed funds futures 87% January hike (Wall Street Republic) - context for standoff-watch's O-panel.",
+   "source": "searches (IAEA, OFAC no hit); Gulf News 1 Jan (CENTCOM)",
+   "url": "https://www.iranintl.com/en/202612317398",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "No new OFAC action, no IAEA item, no deal or strike in gate",
+   "candidate_dial": null,
+   "candidate_tell": "T-panel: sanctions pressure steady (no new action)",
+   "late": false,
+   "note": "",
+   "other_urls": []
+  }
+ ],
+ "error": ""
+}
