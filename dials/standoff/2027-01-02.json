@@ -1,0 +1,324 @@
+{
+ "group": "standoff",
+ "run_at": "2027-01-02T05:10:00-07:00",
+ "run_weekday": "Sat",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2027-01-01T05:10:00-07:00",
+  "last_as_of": "2026-12-31",
+  "tolerance_days": 2,
+  "from": "2027-01-01T12:10:00Z",
+  "to": "2027-01-02T12:10:00Z",
+  "note": "New: NO OIL SETTLE - ICE and NYMEX closed Fri 1 Jan (globaloilshock: 'ICE was closed on 1 January... trading resumes Sunday, 3 January, at 6 p.m. ET'); the prior session's settles stand: Brent Mar27 90.33 (Thu 31 Dec, +7.13%), WTI Feb27 80.87; Brent Apr27 (M2) NOT PRINTED (tenth run); Dated Brent not printed. THE STRIKE: US and Israel resumed strikes on Iran at ~23:17Z Fri 1 Jan (Trump Truth Social; IDF 'Operation True Alliance'); targets Tehran, Mashhad, Qom, Isfahan, Karaj, Bandar Abbas, Tabriz, GBU-43 on an IRGC island in the Strait, Fordow per Iran; Jalili reported killed; Khamenei/IRGC chief '50-50, maybe 70-30' (Trump to NYT) unconfirmed; Iran Health Ministry 97 killed/389 wounded. RETALIATION: missiles/drones at Israel, Saudi (Al-Kharj intercepts, Riyadh US embassy fire), UAE (Dubai 1-2 killed), Qatar, Kuwait (3 killed), Bahrain, Jordan, Iraq (Erbil, PMF 10 killed). MARITIME REGIME: IRGC BANNED TANKER BERTHING at Gulf and Gulf of Oman terminals from 13:30Z Sat 2 Jan ('legitimate target'); QatarEnergy SUSPENDED Ras Laffan/Mesaieed, vessels out; Sohar/Shinas ordered ships to international waters; US military HALTED convoy escorts, 'can no longer assure safe passage', support 'indefinitely suspended' (Bloomberg via Globe TV/tilt.now, no Pentagon statement); UKMTO advisory 003-27 'significant military activity', AIS interference; Reuters: Iran to target ports, terminals, undersea cables if strikes continue. INCIDENTS before the strike: UKMTO 283-26 Al Faya (VLCC, 22:56Z 31 Dec, 9 nm N of Sohar) - 3 crew still missing incl. 2 Indians, Indian consulate Dubai monitoring the search; a SECOND Sohar-area projectile ~16:00Z Fri 1 Jan landed in the sea near a tanker, no damage (UKMTO via globaloilshock/afreeque; number not read, 284-26 presumed); IRGC Navy claims two supertankers exploded on mines N of Ghanam Island and 'four violating tankers caught fire' (12:29Z/14:05Z Fri) - unconfirmed by UKMTO/JMIC. CENTCOM (JPost 1 Jan 18:09): 2026 blockade redirected 323 commercial vessels, disabled 17; >20 warships, TR carrier and Donald Cook in the Arabian Sea. POLITICAL PLUMBING: Trump 'not really looking for negotiations'; warned energy/infrastructure 'simultaneously obliterated' if Iran hits regional energy; MBS tried to dissuade him beforehand; Saudi urges Qatar-Pakistan mediation; Qatar 'readiness to continue its mediation'; Pakistan navy chief: ready to host talks again; Qatar Amir-Trump call Thu; Tehran regional FM meeting (Sun 3 Jan) overtaken, no report it convened; UAE (Gargash) had said it would not attend; UK withdrew Tehran embassy staff Fri (fifth withdrawal); Pezeshkian 'crushing response'; Rezaei 'new level of power'; Araghchi at Minab 'readier for war'; Friday-morning Bandar Abbas/Qeshm/Isfahan explosions were denied by CENTCOM ('fake news') and Iran before the real strikes that night. SANCTIONS/IAEA: no new OFAC or IAEA item in gate. TRANSITS: hormuz.now (03:33Z Sat) 1 Jan FINAL 7 (3/4), 31 Dec revised 9 (3/6), 30 Dec 4, 29 Dec 5; 2 Jan 0 so far; 7-day 50 = 7.1/day (19 tankers/31 cargo), ~8% of the 84.8 baseline; 30-day 276 = 9.2/day; Jan so far 7.0/day; PortWatch 27 Dec 3. straits.live (1 Jan 16:16Z, pre-strike): Day 307, Crisis Pressure 88 flat (8th day), Escalation 84 (+2; 68 on 25 Dec), 26 at anchor >25 km, 25 AIS-visible holding 14:30Z, rial 297,100 (+0.07% 24h, +2.54% 7d), Polymarket normal by 31 Dec 2027 28% (from 30%), Kalshi >60/day before 1 Jul 2027 13%, before 1 Jan 2029 59%; UKMTO verified transits 17-23 Dec 176 = 25/day (20% of pre-war); Kpler clearance 10.9m b/d 7d to 29 Dec (two-thirds of 17.1). War-risk: no new quote (straits.live 7 Oct 32x / 27 Jul USD 10m VLCC, 86 days stale); the IRGC berthing ban and the US escort halt are the regime change, premia quotes will follow. Polymarket 'US announces end of Iranian blockade by 31 Jan' 87% No (tilt.now)."
+ },
+ "feeds": [
+  "standoff-watch T/M/O panels",
+  "macro-dials B1-oil, Hormuz fork"
+ ],
+ "discarded": [
+  "straits.live Brent 90.26 / WTI 80.64 - its own feed, not the ICE/NYMEX settles",
+  "hormuz.now 'daily archive' 1 Jan '73 in' - page error vs the table's 3 in",
+  "Friday-morning Bandar Abbas/Qeshm/Isfahan explosion reports (02:20 local 1 Jan) - denied by CENTCOM and Iran, superseded by the night strikes",
+  "IRGC 'four violating tankers' / 'two supertankers mined' - Iranian claims, unconfirmed, kept inside the incident item only",
+  "Kavonic 130/LNG 50, Shokri 95-100, Hari 'roller-coaster' - analyst scenarios, not prices",
+  "fontesablaze Geopolitics Daily, Dawn live, Wikipedia 'Operation Project Freedom' / 'List of ships attacked' - not fetched or stale"
+ ],
+ "sources": [
+  {
+   "query": "Iran Hormuz tanker January 1 2027 UKMTO incident Al Faya strike Trump (extended)",
+   "result": "hit",
+   "note": "Euronews 1 Jan FETCHED (Friday-morning explosions denied, Qatar channel, UAE absence); Gulf News '7 things' FETCHED; globaloilshock 1 Jan FETCHED (no Friday settle, UK staff withdrawal, second Sohar projectile); fontesablaze, Dawn, Tribune, afreeque, oilandgasmiddleeast, Wikipedia surfaced."
+  },
+  {
+   "query": "hormuz.now traffic transits January 2027 straits.live brief (extended) + hormuz.now/traffic Strait of Hormuz transits today crossings tankers (extended)",
+   "result": "hit",
+   "note": "hormuz.now/traffic FETCHED (03:33Z 2 Jan); straits.live home FETCHED (stored 16:16Z 1 Jan, pre-strike); straits.live/briefs/2027-01-02 client_error; tilt.now convoy-halt story FETCHED; Gulf News 75%-below piece surfaced; tankermap, hormuztracking not fetched."
+  },
+  {
+   "query": "US strikes Iran January 2 2027 Reuters airstrikes Trump announces (extended)",
+   "result": "hit",
+   "note": "Euronews 2 Jan 00:43 CET FETCHED; ABC (AU) live FETCHED (timeline to 22:14 AEDT); Al Jazeera liveblog FETCHED (97 killed); usnews/Reuters robots-disallowed; Wikipedia '2027 United States strikes on Iran' url_not_found; abc7 not fetched."
+  },
+  {
+   "query": "Operation True Alliance Iran strikes January 2 2027 Khamenei Jalili casualties IRGC retaliation Gulf oil markets Monday (extended)",
+   "result": "hit",
+   "note": "SpecialEurasia 2 Jan 08:03Z FETCHED (23:17Z announcement, targets, 13:30Z tanker ban); CNN live, kathmandupost, onmanorama, Al Jazeera 1 Jan surfaced, not fetched."
+  },
+  {
+   "query": "UKMTO advisory January 2 2027 Strait of Hormuz vessels Sohar port evacuate QatarEnergy Ras Laffan (extended)",
+   "result": "hit",
+   "note": "UKMTO advisory 003-27 PDF FETCHED; IntelliNews FETCHED (IRGC berthing ban 17:00 Tehran, QatarEnergy, Pakistan offer, Brent ticker 87.08 pre-market indication not recorded); Argus 2923328 client_error; Bloomberg QatarEnergy headline surfaced (refused host); marketcalls, chaincatcher, edgeconsultancy surfaced."
+  },
+  {
+   "query": "CENTCOM blockade Hormuz January 1 2027 new details convoy escort suspended shipping warning (extended)",
+   "result": "hit",
+   "note": "JPost CENTCOM piece FETCHED (323 redirected / 17 disabled in 2026); Globe TV Bloomberg relay FETCHED (escort halt); usnews Bloomberg relay surfaced (robots); ukrmedia relay, Wikipedia campaign/blockade pages not fetched."
+  },
+  {
+   "query": "oil price reaction Iran strikes Brent futures open Sunday January 3 2027 analysts Hormuz (extended)",
+   "result": "hit",
+   "note": "The National 2 Jan 04:57 FETCHED (Shokri, Hari, Kpler 10.9m b/d); fourweekmba, nacionale, financefeeds, conservativedailynews, finscans, clashreport, CNBC (refused host) surfaced - all 'reopens Sunday' context, no new price."
+  },
+  {
+   "query": "UKMTO 284-26 Sohar projectile tanker January 1 2027 Al Faya missing crew search (extended)",
+   "result": "hit",
+   "note": "Marine Insight, Tribune Pakistan, NewsBreak/Energy News Beat (3 crew missing), Middle East Eye live, oilandgasmiddleeast surfaced; the second-incident advisory number was not found on ukmto.org (only 003-27 surfaced)."
+  },
+  {
+   "query": "(not found this session) OFAC Iran designation January 2027; IAEA statement Fordow Isfahan January 2 2027",
+   "result": "no hit",
+   "note": "not searched separately - no sanctions or IAEA item appeared in any of the nine fetched pages; flagged for the next run."
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "ICE Brent March 2027 (M1) SETTLE: NO SESSION Fri 1 Jan (ICE closed for New Year's Day; globaloilshock 21:07 CET: 'ICE was closed on 1 January, so there was no Friday quote. Trading resumes Sunday, 3 January, at 6 p.m. ET'; IntelliNews 2 Jan: 'Futures have not traded since the strikes began and reopen January 3'). Prior session's settle stands: Thu 31 Dec 90.33, +6.01 (+7.13%) from Wed 84.32 (Closing Look/Reuters-ICE, recorded 01-01). straits.live's 90.26 'last settle' is its own feed (off by 0.07) - not used. The strikes began ~23:17Z Fri with the market shut: the first print of the gap is Sunday 18:00 ET; analysts (The National 2 Jan): Shokri Brent ~95 'in the coming days', >100 depends on retaliation; Hari rally at Monday's open",
+   "source": "globaloilshock 1 Jan 21:07 CET; IntelliNews 2 Jan; Closing Look 31 Dec (prior file)",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "brent.m1_settle",
+   "value": 90.33,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/",
+    "https://closinglook.substack.com/p/iran-fears-spoil-year-end-dec-31",
+    "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+   ],
+   "note": "no new settle - value is the 31 Dec settle carried for reference, as_of 2026-12-31; the orchestrator's B1 reading should wait for the 3-4 Jan print",
+   "group": "standoff"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "ICE Brent April 2027 (M2) settle: NOT PRINTED (tenth consecutive run; no session Fri 1 Jan in any case). M1-M2 spread not computable",
+   "source": "search log",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": "brent.m2_settle",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [],
+   "note": null,
+   "group": "standoff"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2026-12-31",
+   "name": "NYMEX WTI February 2027 (M1) SETTLE: NO SESSION Fri 1 Jan (NYMEX closed); prior session's settle stands: Thu 31 Dec 80.87, +4.51 (+5.91%) (globaloilshock: 'No new settlement on 1 January'). Brent-WTI 9.46 unchanged",
+   "source": "globaloilshock 1 Jan; Closing Look 31 Dec (prior file)",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "wti.m1_settle",
+   "value": 80.87,
+   "unit": "USD/bbl",
+   "period_end": "2026-12-31",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://closinglook.substack.com/p/iran-fears-spoil-year-end-dec-31"
+   ],
+   "note": "no new settle - 31 Dec value carried for reference",
+   "group": "standoff"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2027-01-02",
+   "name": "Dated Brent / physical premium / Dubai, 1-2 Jan: NOT PRINTED (25th consecutive run; Argus page 2923328 'Iran threatens Gulf oil exports after US-Israel strikes' surfaced but client_error; Platts not attempted). War-risk premia: no NEW dated quote - straits.live still 7 Oct 32x pre-crisis (86 days stale) and 27 Jul USD 10m/VLCC; The National and IntelliNews carry no figure. Regime facts that will move premia: IRGC berthing ban at all Gulf/Gulf of Oman terminals from 13:30Z 2 Jan; US escort support 'indefinitely suspended'; QatarEnergy ports shut. Kpler (The National): Hormuz clearance 10.9m b/d over the seven days to 29 Dec vs 17.1m b/d pre-war",
+   "source": "straits.live; The National 2 Jan; IntelliNews 2 Jan; Argus (client_error)",
+   "url": "https://straits.live/",
+   "fetched_how": "WebFetch",
+   "status": "quiet",
+   "series": "brent.dated_premium",
+   "value": null,
+   "unit": "USD/bbl",
+   "period_end": "2027-01-02",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+    "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/",
+    "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2923328-iran-threatens-gulf-oil-exports-after-us-israel-strikes"
+   ],
+   "note": null,
+   "group": "standoff"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2027-01-01",
+   "name": "hormuz.now AIS transit counts (/traffic, data as of Sat 2 Jan 03:33Z, badge 'Restricted - 6/24h, Severely restricted', Day 309): Fri 1 Jan FINAL 7 (3 in / 4 out); Thu 31 Dec REVISED 9 (3/6; was 8 at yesterday's read); 30 Dec 4 (1/3); 29 Dec 5 (2/3); 28 Dec 7 (4/3); 27 Dec 11 (4/7); 26 Dec 9 (5/4); 25 Dec 12 (5/7); 24 Dec 6 (2/4); Sat 2 Jan 0 so far (0/0) at 03:33Z - four hours after the strikes began. 7-day 50 = 7.1/day (19 tankers / 31 cargo / 0 LNG / 0 LPG), ~8% of the 84.8/day pre-crisis baseline (47.6 tankers); 30-day 276 = 9.2/day; monthly hormuz.now vs PortWatch: Oct 7.5/3.8, Nov 7.0/2.7, Dec 9.8/3.0, Jan so far 7.0/-. The page's 'daily archive' shows 1 Jan as '73 in / 4 out' against the table's 3/4 - a page error, table used. straits.live: UKMTO verified transits 17-23 Dec at least 176 = 25/day (20% of pre-war, 101 fewer than pre-war per day); PortWatch 27 Dec 3 (undercounts). Gulf News (1 Jan 13:17Z): traffic 'remains 75% below pre-conflict levels'. CENTCOM: US aircraft 'helped protect more than 4,500 commercial vessels' transiting Hormuz in 2026 (Gulf News) - escort support now suspended",
+   "source": "hormuz.now /traffic; straits.live; Gulf News 1 Jan",
+   "url": "https://hormuz.now/traffic",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "hormuz.transits_7d_avg",
+   "value": 7.1,
+   "unit": "crossings per day (7-day, hormuz.now AIS)",
+   "period_end": "2027-01-01",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://straits.live/",
+    "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656",
+    "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+   ],
+   "note": "the 2 Jan count (0 at 03:33Z) is partial and post-strike; record it as a floor only",
+   "group": "standoff"
+  },
+  {
+   "kind": "reading",
+   "as_of": "2027-01-01",
+   "name": "straits.live home (stored copy Fri 1 Jan 16:16Z, data 16:13Z - PRE-STRIKE; the 2 Jan brief returned client_error): Day 307; verdict Restricted ('Partially'); CRISIS PRESSURE 88 (+/-8, Extreme), 24h change 0 - EIGHTH flat day; ESCALATION FORECAST 84 (+/-2, Extreme) +2 d/d (82 on 31 Dec, 80 on 30 Dec, 68 on 25 Dec -> +16 in seven days); 26 vessels at anchor >25 km from a working port (flat 7d; 'a floor', AIS thin), 25 AIS-visible holding in the strait/Gulf watch box at 14:30Z; Tehran open-market rial 297,100/USD (buy 295,600 / sell 298,600; +0.07% 24h, +2.54% 7d); Kalshi 7-day avg transits >60 before 1 Jul 2027 13% (from 14%), before 1 Jan 2029 59% (from 60%); Polymarket traffic normal by 31 Jan 2027 1%, 31 Mar 6%, 30 Jun 16%, 31 Dec 2027 28% (from 30%); war-risk 32.0x pre-crisis (7 Oct, 86 days stale), VLCC premium up to USD 10.0m/voyage (27 Jul), six P&I clubs cancelled charterers' war cover Mar 2026; Brent feed 90.26 / WTI 80.64 (its own data, differs from the ICE/NYMEX settles). Page headlines 1 Jan (UTC): 16:09 CENTCOM blockade details (JPost); 14:05 Iran army/IRGC 'four violating tankers caught fire'; 14:00 Indian consulate Dubai monitoring the Al Faya crew search; 13:17 traffic 75% below pre-conflict; 12:54 reports of Iranian attacks on US-linked tankers; 12:29 IRGC Navy 'two supertankers exploded after striking mines north of Ghanam Island' (IRNA); 11:15 Trump weighing fresh strikes after 22 ships hit in December; 11:00 Iran Navy 'two more tankers suffered explosions' (Press TV); 00:16 Trump 'no imminent strikes', Tehran 'ready for war'",
+   "source": "straits.live home (stored copy 1 Jan 16:16Z)",
+   "url": "https://straits.live/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "straits.crisis_pressure",
+   "value": 88,
+   "unit": "index (0-100)",
+   "period_end": "2027-01-01",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://straits.live/briefs/2027-01-02"
+   ],
+   "note": "all pre-strike; the next read will show the post-strike index; brief 2027-01-02 unreachable (client_error)",
+   "group": "standoff"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2027-01-02",
+   "name": "THE STRIKE (night of Fri 1 - Sat 2 Jan 2027): Trump on Truth Social ~23:17Z Fri: US struck Iran in a 'missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era'; 'Iran will never have a nuclear weapon'; if Iran attacks regional energy or infrastructure, those elements 'will be simultaneously obliterated!'; later: any retaliation met with obliteration of Iran's infrastructure and economy. A US official to Reuters: the US and Israel 'had resumed strikes'. IDF: 'Operation True Alliance', to degrade the nuclear programme; PM Eisenkot: 'intense', 'may be a prolonged effort'; Israel 'targeted the supreme leader' and is 'following the results'; Axios: Israel tried to assassinate Mojtaba Khamenei. Trump to NYT (~03:00Z Sat): struck a meeting believed to include the Supreme Leader and the IRGC commander, '50-50, maybe 70-30' both killed; 'not really looking for negotiations'. Targets/explosions: Tehran, Mashhad (three blasts at a hotel, IRNA), Qom, Isfahan (state TV, nuclear province), Karaj, Bandar Abbas (4 killed), Tabriz, Fars province (13 killed); CENTCOM: a GBU-43/B MOAB on an IRGC-used island in the Strait; Iran says Fordow attacked, 'no radiation risk'. Saeed Jalili reported killed with family (Press TV). Iran Health Ministry (Al Jazeera 2 Jan 12:05): at least 97 killed, 389 wounded. Iran closed its airspace. IRAN'S RESPONSE: SNSC secretary Rezaei 'a new level of power'; IRGC 'first wave' of missiles and drones (~02:00Z Sat); dozens of ballistic missiles at Israel (sirens nationwide, no Israeli casualties reported); Saudi Arabia intercepted five ballistic missiles toward Al-Kharj, US Embassy Riyadh on fire (AP); Dubai explosions and air defences - 1 Indian national killed by debris, 12-13 injured (Dubai Media Office/UAE MFA); Qatar: drone damage to a logistics area; Kuwait: three Egyptians killed by debris; Iran's army says Arash-2 drones at US radar/Patriot sites at Camp Arifjan and Al-Kharj (US unconfirmed); Bahrain (Fifth Fleet) shelter order; Jordan struck; Iraq: Erbil airport hit, PMF 10 killed/10 wounded in Baghdad Green Zone, Karbala, al-Qaim. Pezeshkian: 'a crushing response'. Before the strikes, Friday-morning explosions at Bandar Abbas, Qeshm and Isfahan (~02:20 local) were denied by CENTCOM ('fake news') and by IRIB/Tasnim; US tanker aircraft had left Al Udeid Thursday evening; the UK withdrew Tehran embassy staff Friday (fifth withdrawal, travel advice 12:05 ET)",
+   "source": "Euronews 2 Jan 00:43 CET; ABC News (AU) live blog 2 Jan; Al Jazeera liveblog 2 Jan 12:05; SpecialEurasia 2 Jan 08:03Z; IntelliNews 2 Jan; Euronews 1 Jan; globaloilshock 1 Jan",
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "US and Israel resume strikes on Iran ('Operation True Alliance', from ~23:17Z 1 Jan); decapitation attempt; Iran retaliates on Israel and six Gulf/Arab states; 97 dead in Iran per Health Ministry",
+   "candidate_dial": null,
+   "candidate_tell": "T-panel: US/Israeli strike (hard tell, strike branch); decapitation attempt on the Supreme Leader; Trump 'not really looking for negotiations'",
+   "late": false,
+   "other_urls": [
+    "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+    "https://www.specialeurasia.com/2027/01/02/us-israel-strikes-iran-jan-2027/",
+    "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/",
+    "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+    "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/"
+   ],
+   "note": "Khamenei/IRGC-chief status UNCONFIRMED as of 12:10Z; usnews (Reuters) and Bloomberg refused, Wikipedia article not yet created",
+   "group": "standoff"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2027-01-02",
+   "name": "MARITIME REGIME, Sat 2 Jan: (1) IRGC announced that oil tankers are BANNED from berthing at terminals in the Persian Gulf and the Gulf of Oman from 17:00 Tehran (13:30Z) Sat 2 Jan; any terminal breaching it 'a legitimate target' (IntelliNews 11:53 CET; SpecialEurasia 'banned tanker loadings... from 13:30 GMT'); the ban reaches Fujairah/Sohar-side ports outside the Strait. (2) QatarEnergy SUSPENDED ALL operations at Ras Laffan (LNG) and Mesaieed 'until further notice', ordering all vessels including gas carriers to leave, citing a 'direct threat to regional ports' (Bloomberg headline surfaced; IntelliNews; ChainCatcher; marketcalls); Ras Laffan lost ~a fifth of LNG capacity to damage in Mar 2026. (3) Oman: Sohar and Shinas port authorities ordered all ships to move to international waters (ABC 21:29 AEDT Sat; tilt.now). (4) Reuters (via ABC): Iran will target ports, oil terminals and undersea internet cables if strikes continue. (5) US ESCORTS HALTED: Bloomberg (Sat, 'citing sources in the oil and gas shipping industry'; relayed by Globe TV 10:25Z, Al-Monitor, Hindustan Times, tilt.now 'US Military Stops Hormuz Convoy Transits'): the Pentagon told shipping firms it 'could no longer assure safe passage for crews or ships'; convoy transits stopped 'effective immediately'; Air Force/Navy security support 'indefinitely suspended'; no timeline; no public Pentagon statement; usnews/Reuters relay 'US Military Suspends Hormuz Transit Support for Shipping Companies' surfaced (robots-disallowed). (6) UKMTO ADVISORY 003-27 (2 Jan, Strait of Hormuz, 'ongoing', verified): 'aware of significant military activity in the Strait of Hormuz'; possible elevated electronic interference incl. AIS and navigation/comms disruption; vessels to transit with caution and report kinetic or electronic activity. (7) CENTCOM (JPost, 1 Jan 18:09, pre-strike): in 2026 the blockade redirected 323 commercial vessels and disabled 17; >20 US Navy warships in the region, USS Theodore Roosevelt and USS Donald Cook in the Arabian Sea; 'ironclad enforcement continues'. Polymarket (tilt.now): 'US announces end of Iranian blockade by 31 Jan' 87% No",
+   "source": "IntelliNews 2 Jan; SpecialEurasia 2 Jan; Globe TV/Bloomberg 2 Jan 10:25Z; tilt.now 2 Jan; UKMTO 003-27; ABC live 2 Jan; JPost 1 Jan",
+   "url": "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "IRGC bans tanker berthing at all Gulf and Gulf of Oman terminals from 13:30Z; QatarEnergy suspends Ras Laffan/Mesaieed; Sohar/Shinas clear ships; US military halts Hormuz convoy escorts; UKMTO advisory 003-27",
+   "candidate_dial": null,
+   "candidate_tell": "M-panel: maritime regime tightening (terminal ban extends the closure to the Gulf of Oman; US escort withdrawn; Qatar LNG export halt) - hard maritime tell",
+   "late": false,
+   "other_urls": [
+    "https://www.specialeurasia.com/2027/01/02/us-israel-strikes-iran-jan-2027/",
+    "https://globetv.app/news/us-halts-hormuz-security-escort-for-commercial-ships-after-weekend-strikes-on-iran-6b38d08f63e14",
+    "https://tilt.now/news/story/2027-01-02-us-military-stops-hormuz-convoy-transits-and-warns-it-cannot-ahtaarzhvqlubooyop4un1gwf",
+    "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_advisory_1-003_27.pdf?rev=71b4e0d574a64f0b9e7d06acbb3c5759",
+    "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "https://www.jpost.com/middle-east/article-920054",
+    "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+    "https://www.chaincatcher.com/en/article/2316861",
+    "https://www.usnews.com/news/world/articles/2027-01-02/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports"
+   ],
+   "note": "the escort halt rests on Bloomberg's sourced report relayed by three pages; no DoD statement read",
+   "group": "standoff"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2027-01-01",
+   "name": "INCIDENTS BEFORE THE STRIKE, Thu 31 Dec 22:56Z - Fri 1 Jan: (1) UKMTO 283-26 MT AL FAYA (VLCC, Liberia, 13 Indian crew, bound Fujairah for a Hormuz transit) - projectile explosion 9 nm N of Sohar; THREE CREW STILL MISSING incl. two Indians (Marine Insight, Tribune Pakistan, Energy News Beat); India's consulate in Dubai monitoring the search (straits.live 14:00Z); no attribution. (2) SECOND SOHAR-AREA INCIDENT Fri 1 Jan ~16:00Z (11 a.m. ET per globaloilshock; afreeque 'a projectile misses an oil tanker without causing damage'): UKMTO reported a projectile landing in the sea near a tanker N of Sohar, no damage, no casualties - advisory number not read (284-26 presumed, not confirmed). (3) IRGC Navy (IRNA 12:29Z): two supertankers exploded after striking mines north of Ghanam Island; Iran's army/IRGC (14:05Z): 'four violating tankers caught fire'; Iran Navy (Press TV 11:00Z): 'two more tankers suffered explosions' - on top of the '7 overnight / 13 in two nights' claims of 30-31 Dec; NONE confirmed by UKMTO, JMIC or CENTCOM; Reuters 'has not verified'. (4) Red Sea: Saudi-led coalition intercepted a Houthi cruise missile, two drones and an explosives boat (Maliki on X, 1 Jan); 26 drifting mines cleared in the southern Red Sea; four ashore near Midi (recorded 01-01, restated by Gulf News). JMIC December tally 22 vessels struck (prior file) stands",
+   "source": "Marine Insight; Tribune (Pakistan); globaloilshock 1 Jan; afreeque; straits.live 1 Jan headlines; Gulf News 1 Jan",
+   "url": "https://www.marineinsight.com/indian-seafarers-missing-al-faya-hormuz/",
+   "fetched_how": "search-surfaced",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Al Faya: 3 crew still missing; second projectile near a tanker off Sohar ~16:00Z Fri; IRGC claims two supertankers mined N of Ghanam Island and 'four violating tankers' on fire - unconfirmed",
+   "candidate_dial": null,
+   "candidate_tell": "M-panel: incident tempo (projectiles off Sohar, second in 18 hours; mine claims unconfirmed)",
+   "late": false,
+   "other_urls": [
+    "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
+    "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+    "https://afreeque.com/en/news/near-oman-a-projectile-misses-an-oil-tanker-without-causing-damage",
+    "https://www.oilandgasmiddleeast.com/news/hormuz-sohar-tanker-explosion",
+    "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+    "https://straits.live/"
+   ],
+   "note": null,
+   "group": "standoff"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2027-01-02",
+   "name": "POLITICAL PLUMBING, 1-2 Jan: BEFORE: Qatar's Amir and Trump spoke by phone Thu (QNA); Saudi Crown Prince MBS and UK PM Burnham urged Trump to avoid military action (Reuters source/SpecialEurasia); Iran was to host the foreign ministers of Qatar, Saudi Arabia, Egypt, Turkey and Pakistan in Tehran Sun 3 Jan (Baghaei; 'regional security summit'); UAE's Gargash: the UAE would not attend, 'outcomes not reached through escalation could come through dialogue'; Araghchi at Minab (1 Jan): Iran 'readier for war than before', region should 'be careful'. AFTER (Sat 2 Jan): Trump to NYT: 'not really looking for negotiations'; Saudi Arabia called for 'an end' to escalation and urged mediation by Qatar and Pakistan (~02:00Z); Qatar, Jordan and the UAE condemned the escalation, Qatar reiterated its 'readiness to continue its mediation efforts' (~10:00Z); Pakistan navy chief Adm. Naveed Ashraf (Karachi): Pakistan 'ready to host US-Iran talks again', sea lanes must stay open to all; EU leaders: 'break the spiral of violence' and return to talks, citing threats to Gulf and Hormuz shipping; Australia's Albanese: Hormuz must reopen. No report the Tehran FM meeting convened; no ceasefire, no deal, no answer to the Vance-Bessent letter. Iran VP Aref blamed 'the White House's decision to attack' for the energy-market fallout. SANCTIONS / IAEA: no new OFAC designation or IAEA statement dated 1-2 Jan read (the IAEA is expected to comment on the Fordow/Isfahan claims - not yet surfaced)",
+   "source": "ABC live 2 Jan; IntelliNews 2 Jan; SpecialEurasia 2 Jan; Euronews 1 Jan; Gulf News 1 Jan",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "Diplomacy after the strike: Trump 'not really looking for negotiations'; Saudi calls for Qatar-Pakistan mediation, Qatar 'ready to continue', Pakistan offers to host talks; Tehran regional FM meeting overtaken; EU 'break the spiral'",
+   "candidate_dial": null,
+   "candidate_tell": "T-panel: talks channel - mediators still offering (Qatar, Pakistan, Saudi), principal (Trump) declines; no ceasefire, no deal",
+   "late": false,
+   "other_urls": [
+    "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/",
+    "https://www.specialeurasia.com/2027/01/02/us-israel-strikes-iran-jan-2027/",
+    "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+    "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+   ],
+   "note": "talks status is a reading of who is offering; no tell scored here",
+   "group": "standoff"
+  }
+ ],
+ "error": ""
+}

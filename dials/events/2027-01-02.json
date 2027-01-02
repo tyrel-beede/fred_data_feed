@@ -1,0 +1,129 @@
+{
+ "group": "events",
+ "run_at": "2027-01-02T05:10:00-07:00",
+ "run_weekday": "Sat",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2027-01-01T05:10:00-07:00",
+  "last_as_of": "2026-12-31",
+  "tolerance_days": 2,
+  "from": "2027-01-01T12:10:00Z",
+  "to": "2027-01-02T12:10:00Z",
+  "note": "Gate Fri 1 Jan 12:10Z - Sat 2 Jan 12:10Z; late window 30 Dec 12:10Z - 1 Jan 12:10Z for items the 12-31/01-01 files did not record. IN-GATE HITS: 2. (1) HARD-EVENT CANDIDATE - US AND ISRAEL RESUMED STRIKES ON IRAN at ~23:17Z Fri 1 Jan ('Operation True Alliance': Tehran, Mashhad, Qom, Isfahan, Karaj, Bandar Abbas, Tabriz; GBU-43 on an IRGC island in the Strait; leadership-decapitation attempt - Jalili reported killed, Trump '50-50, maybe 70-30' on Mojtaba Khamenei and the IRGC chief); IRGC retaliation on Israel, Saudi Arabia (Al-Kharj, Riyadh embassy fire), UAE (Dubai, 1-2 killed), Qatar, Kuwait (3 killed), Bahrain, Jordan, Iraq (Erbil, PMF 10 killed); Iran Health Ministry 97 killed / 389 wounded; IRGC BANNED TANKER BERTHING at all Gulf and Gulf of Oman terminals from 13:30Z Sat ('legitimate target'); QatarEnergy SUSPENDED Ras Laffan and Mesaieed; Sohar/Shinas ordered ships to international waters; US military HALTED Hormuz convoy escorts and 'can no longer guarantee the safety of vessels' (Bloomberg via Globe TV/tilt.now); UKMTO advisory 003-27 'significant military activity'; Trump 'not really looking for negotiations', warned Iranian energy/infrastructure would be 'simultaneously obliterated' if Iran hits regional energy. candidate_dial: B1-oil / Hormuz fork (standoff-watch T-panel strike tell) - the oil print itself waits for the Sun 3 Jan 18:00 ET ICE reopen (Brent last 90.33). (2) New Mexico Gov. Haaland's first executive order (1 Jan): MORATORIUM on new data centers >20 MW peak demand until the legislature sets standards (session opens 19 Jan) - permits already granted / complete applications exempt; no GW figure; a state-level regulatory pause, recorded as a GW-deferral CANDIDATE, not an operator deferral. LATE HITS: 0. NO OTHER HIT: no pulled/downsized deal (primary market shut; JPMorgan 450bn 2027 forecast is outlook); no new fund gate or tender result (SS&C Forward Redemption Indicator Dec 2.73% = 2026 high, published 22 Dec - outside the late window, DISCARDED; crowdfundedwealth Q1-27 redemption calendar is a tracker); no principal capex cut (Datavault AI USD 160m 2027 capex cut, 22 Dec, micro-cap under restatement - outside window and not a principal; UBS 'indigestion' 15 Dec - commentary); no lab repricing (PitchBook 2026 totals, 'companies to watch' lists); no LTA renegotiation (TrendForce 'BIS curbs strain LTAs' 2027 outlook, 456x 'LTAs face test' - forecasts; Apple ACCEPTS Samsung 1Q27 LTA +30-40% - opposite sign); no auction tail (no auction Fri; next 3y Mon 11 Jan); no sovereign auction failure or intervention (outlook pieces only; JGB/yen not read - Tokyo shut until Mon 4 Jan)."
+ },
+ "discarded": [
+  "SS&C GlobeOp Forward Redemption Indicator Dec 2.73% (2026 high; Nov 2.31%) - published 22 Dec, outside the late window; a notice indicator, not a gate",
+  "Datavault AI USD 160m 2027 capex cut (22 Dec) - micro-cap under restatement, outside window, not a principal",
+  "UBS 'AI capex indigestion' (investingLive 15 Dec) - commentary, pre-gate",
+  "JPMorgan USD 450bn 2027 AI-bond forecast - outlook",
+  "TrendForce 'BIS curbs strain LTAs' / 456x 'LTAs face test' - 2027 forecasts; Apple accepts Samsung 1Q27 LTA +30-40% (opposite sign); Samsung/SK hynix seven-year terms (Dec)",
+  "PJM blackout warning / tech-insider '7 GW delays' / mungbeans buildout - undated or pre-gate trackers",
+  "Bloomberg 2025 pulled shipping bond, Vericast, Presidio 2015 - stale",
+  "cityam / financemango / ActionForex 2027 debt-squeeze outlooks - not an event"
+ ],
+ "sources": [
+  {
+   "query": "bond deal pulled OR downsized January 2027 (extended)",
+   "result": "no hit",
+   "note": "investingLive JPMorgan forecast, Bloomberg 2025/2017 pulls, Vericast, CoStar Pretium, Presidio 2015, PGA schedule - nothing in gate."
+  },
+  {
+   "query": "fund gates redemptions January 2027 (extended)",
+   "result": "no hit",
+   "note": "alternativefundinsight/Opalesque SS&C Dec 2.73% FETCHED (22 Dec, outside window, discarded); SEC 497/485BPOS filings, crowdfundedwealth Q1-27 calendar (tracker), aspenfunds explainer."
+  },
+  {
+   "query": "capex cut OR deferral OR digestion AI January 2027 (extended)",
+   "result": "no hit",
+   "note": "investingLive UBS 'indigestion' FETCHED (15 Dec); crypto-reporter Datavault FETCHED (22 Dec, micro-cap); Allianz Mar 2026, useluminix trackers, talkmarkets, particle - no principal cut in gate."
+  },
+  {
+   "query": "funding round repriced AI lab January 2027 (extended)",
+   "result": "no hit",
+   "note": "Wikipedia lab pages, aiweekly PitchBook 2026 totals (USD 618.5bn, 80% AI), traded.co watchlist, todaysstartupnews 2026 recap - no repriced round."
+  },
+  {
+   "query": "LTA renegotiation memory January 2027 (extended)",
+   "result": "no hit",
+   "note": "TrendForce RP261223 outlook, 456x substack forecast, nexpcb Apple accepts +30-40% LTA (opposite sign), vlsi.kr sold-out check, techpowerup seven-year terms, futunn MS/JPM revaluation - no renegotiation."
+  },
+  {
+   "query": "gigawatt deferral data center January 2027 (extended)",
+   "result": "hit",
+   "note": "KVIA 1 Jan robots-disallowed; governor.state.nm.us release FETCHED (20 MW moratorium); abqjournal, kfoxtv, santafenewmexican, newsbeep (Project Jupiter not expected to stop) surfaced; PJM, ypsidatacenter, tech-insider, mungbeans - trackers."
+  },
+  {
+   "query": "Treasury auction tail January 2027 (extended)",
+   "result": "no hit",
+   "note": "Only schedule pages (Treasury tentative PDF, tbilldesk, 500metrics) - no auction Fri 1 Jan; next coupon 3y Mon 11 Jan."
+  },
+  {
+   "query": "sovereign bond stress January 2027 (extended)",
+   "result": "no hit",
+   "note": "JPM AM outlook PDF, financemango, ionanalytics CEEMEA DCM outlook, cityam experts, ActionForex yields/yen, Fed note relay - outlooks and old pieces; no failure or intervention in gate."
+  },
+  {
+   "query": "US strikes Iran January 2 2027 Reuters airstrikes Trump announces (extended) + Operation True Alliance ... (extended) + UKMTO advisory January 2 2027 ... (extended) + CENTCOM blockade Hormuz ... (extended)",
+   "result": "hit",
+   "note": "Euronews 2 Jan, ABC (AU) live, Al Jazeera liveblog, SpecialEurasia, IntelliNews, Globe TV (Bloomberg relay), tilt.now, UKMTO 003-27 PDF, JPost CENTCOM, The National FETCHED; usnews (Reuters) robots-disallowed, Argus client_error, Bloomberg refused, Wikipedia page not found, CNN/Dawn not fetched."
+  }
+ ],
+ "items": [
+  {
+   "kind": "hit",
+   "as_of": "2027-01-02",
+   "name": "US-ISRAELI STRIKES ON IRAN RESUME, night of 1-2 Jan 2027. Trump (Truth Social, ~23:17Z Fri 1 Jan): US struck Iran in a 'missile, aerial, and drone attack... the likes of which has rarely been seen'; 'Iran will never have a nuclear weapon'; any Iranian attack on regional energy or infrastructure and those 'will be simultaneously obliterated'. IDF: 'Operation True Alliance', aim to degrade the nuclear programme; Eisenkot: 'intense', 'may be a prolonged effort'. Explosions: Tehran, Mashhad (three blasts at a hotel), Qom, Isfahan (state TV), Karaj, Bandar Abbas, Tabriz; CENTCOM: GBU-43/B MOAB on an IRGC-used island in the Strait; Iran claims Fordow hit, 'no radiation risk'. Decapitation: Saeed Jalili reported killed with family (Press TV/IRNA); Trump to NYT: struck a meeting believed to include the Supreme Leader and the IRGC head, '50-50, maybe 70-30' both killed - UNCONFIRMED; Israel 'following the results'. RETALIATION (IRGC 'first wave' ~12:58 AEDT): dozens of ballistic missiles at Israel; Saudi Arabia downed five missiles toward Al-Kharj, US Embassy Riyadh on fire (AP); Dubai explosions, 1 Indian national killed, 12-13 injured; Qatar drone damage to a logistics area; Kuwait 3 Egyptians killed (Arash-2 drones at Camp Arifjan/Al-Kharj radar and Patriot sites, US unconfirmed); Bahrain shelter order; Erbil airport hit; Iraq PMF 10 killed. Iran Health Ministry: 97 killed, 389 wounded (Al Jazeera, 2 Jan 12:05). Iran closed airspace. ENERGY/MARITIME CHANNEL: IRGC banned oil tankers from berthing at terminals in the Gulf and Gulf of Oman from 17:00 Tehran (13:30Z) Sat 2 Jan - violating terminals 'a legitimate target'; QatarEnergy suspended ALL operations at Ras Laffan and Mesaieed 'until further notice', ordering vessels including gas carriers out ('direct threat to regional ports'); Oman's Sohar and Shinas ports ordered ships to international waters; Reuters: Iran will target ports, oil terminals and undersea cables if strikes continue; Bloomberg (via Globe TV 10:25Z / tilt.now): the US military told shipping firms it 'can no longer assure safe passage', convoy transits halted 'effective immediately', Air Force/Navy escort support 'indefinitely suspended', no restart timeline, no Pentagon statement; UKMTO advisory 003-27 (2 Jan): 'significant military activity in the Strait of Hormuz', possible AIS/navigation interference, transit with caution. DIPLOMACY: Trump 'not really looking for negotiations' (NYT); MBS tried to dissuade Trump beforehand (Reuters source); Saudi Arabia urged Qatar-Pakistan mediation; Qatar 'readiness to continue its mediation efforts'; Pakistan navy chief Ashraf: ready to host US-Iran talks again; EU 'break the spiral'; the Tehran regional FM meeting (2-3 Jan) overtaken, no report it convened. Pezeshkian 'a crushing response'; Rezaei 'new level of power'; VP Aref blames the White House for the energy fallout. MARKETS: no price print - ICE/NYMEX closed Fri, reopen Sun 3 Jan 18:00 ET (Brent last 90.33, WTI 80.87); analysts Shokri Brent ~95 in days, >100 on retaliation; Hari 'roller-coaster' Monday; Kavonic 130/LNG 50 scenario. HIT ONLY - whether this is scored as the strike branch, and the oil gap, is standoff-watch's and the orchestrator's",
+   "source": "Euronews 2 Jan 00:43 CET; ABC News (AU) live 2 Jan; Al Jazeera liveblog 2 Jan; SpecialEurasia 2 Jan 08:03Z; IntelliNews 2 Jan 11:53 CET; Globe TV/Bloomberg 2 Jan 10:25Z; tilt.now 2 Jan; UKMTO advisory 003-27; The National 2 Jan",
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "US and Israel resume strikes on Iran (23:17Z 1 Jan); Iran retaliates across the Gulf; IRGC bans tanker berthing at Gulf terminals; QatarEnergy suspends ports; US halts Hormuz convoy escorts",
+   "candidate_dial": "B1-oil / Hormuz fork (standoff-watch T-panel: strike; M-panel: regime tightening) - HARD EVENT CANDIDATE",
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+    "https://www.specialeurasia.com/2027/01/02/us-israel-strikes-iran-jan-2027/",
+    "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/",
+    "https://globetv.app/news/us-halts-hormuz-security-escort-for-commercial-ships-after-weekend-strikes-on-iran-6b38d08f63e14",
+    "https://tilt.now/news/story/2027-01-02-us-military-stops-hormuz-convoy-transits-and-warns-it-cannot-ahtaarzhvqlubooyop4un1gwf",
+    "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_advisory_1-003_27.pdf?rev=71b4e0d574a64f0b9e7d06acbb3c5759",
+    "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+   ],
+   "note": "the full maritime/political detail is itemised in dials/standoff/2027-01-02.json; usnews (Reuters) and Bloomberg pages refused, wikipedia page not yet created",
+   "group": "events"
+  },
+  {
+   "kind": "hit",
+   "as_of": "2027-01-01",
+   "name": "NEW MEXICO DATA-CENTER MORATORIUM (Fri 1 Jan 2027): Gov. Deb Haaland's first executive order, signed hours after taking office, pauses new large-scale data centers above 20 MW of peak electricity demand until she signs legislation setting standards (session opens 19 Jan 2027), at which point the order is rescinded. Exempt: permits already granted, applications already deemed administratively complete, incentives already awarded; research facilities at public institutions, manufacturing and software publishing not covered. Quote: 'New Mexico families shouldn't foot the bill for a tech company's power, and people need water before machines do.' No GW or project figure on the governor's page; local press (newsbeep) says Project Jupiter (the Doña Ana County campus) 'is not expected to be stopped'. A state regulatory pause on NEW projects, not an operator deferral of contracted GW - candidate for the orchestrator's GW-deferral / permitting-friction reading",
+   "source": "governor.state.nm.us newsroom 1 Jan; Albuquerque Journal; KVIA (robots-disallowed); Santa Fe New Mexican",
+   "url": "https://www.governor.state.nm.us/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": "New Mexico governor orders moratorium on new data centers above 20 MW until the legislature sets standards",
+   "candidate_dial": "C-cycle capex / GW deferral (regulatory pause, candidate only)",
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://www.abqjournal.com/news/in-first-official-action-as-governor-haaland-orders-moratorium-on-new-large-scale-data-centers/3192070",
+    "https://www.newsbeep.com/us/968166/"
+   ],
+   "note": null,
+   "group": "events"
+  }
+ ],
+ "error": ""
+}

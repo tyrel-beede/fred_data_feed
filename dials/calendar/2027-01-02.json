@@ -1,0 +1,176 @@
+{
+ "group": "P8_calendar",
+ "run_at": "2027-01-02T05:10:00-07:00",
+ "run_weekday": "Sat",
+ "mode": "scheduled",
+ "skill": "dials-gather",
+ "config_version": "2026-11-06b",
+ "status": "ok",
+ "gate": {
+  "since": "2027-01-01T05:10:00-07:00",
+  "last_as_of": "2027-01-01",
+  "tolerance_days": 2,
+  "from": "2027-01-01T12:10:00Z",
+  "to": "2027-01-02T12:10:00Z",
+  "note": "New = Fri 1 Jan 12:10Z through Sat 2 Jan 12:10Z. US MARKETS CLOSED Fri 1 Jan (New Year's Day) - no US close, no Treasury auction, no bill settlement; ICE Brent and NYMEX closed (no 1 Jan settle; ICE reopens Sun 3 Jan 18:00 ET); US equities/Treasuries reopen Mon 4 Jan. OVERNIGHT (23:17Z Fri 1 Jan): US and Israel resumed strikes on Iran ('Operation True Alliance'); Iran retaliated across the Gulf; IRGC banned tankers from Gulf/Gulf of Oman terminals from 13:30Z Sat; QatarEnergy suspended Ras Laffan/Mesaieed; US military halted Hormuz convoy escorts (Bloomberg) - recorded in dials/standoff and dials/events, here only as the backdrop for Monday's open (analysts: Brent toward 95-100+, Vanda 'roller-coaster start'). Renaissance Stats 'as of 01/02/2027': 0 IPOs YTD, no pricings scheduled; latest filings unchanged (Cortex USD 100m and JATT IV USD 60m 31 Dec, Oura blank filing 30 Dec, Siris USD 150m and A.D.A.M. USD 15m 29 Dec). No new bond/equity deal by a registered or AI-infrastructure issuer (primary market shut; issuance search returned JPMorgan's USD 450bn 2027 AI-bond forecast and old pulled-deal stories). Registered-ticker earnings: MSFT FY27-Q2 'expected' Wed 27 Jan per Motley Fool (30 Dec) and aggregators - NOT on microsoft.com/investor (the IR page still shows the FY26-Q2 release of 28 Jan 2026), recorded verified:false, 25 days out (outside the ten-day rule); no other registered-ticker date newly announced; no earnings inside ten days (through 12 Jan). Agency dates (BLS 2027 schedule, Fed FOMC 26-27 Jan, Treasury tentative schedule: 3y Mon 11 Jan, 10y R Tue 12 Jan, 30y R Wed 13 Jan, CPI Wed 13 Jan, payrolls Fri 8 Jan, JOLTS Tue 5 Jan) were agency-verified yesterday (dials/calendar/2027-01-01.json) and not re-read today - still verified, carried with as_of 2027-01-01. Next week's first prints: 13/26-wk bills Mon 4 Jan, JOLTS Tue 5 Jan, ISM/ADP mid-week, Employment Situation Fri 8 Jan 08:30 ET; MOF weekly flows Thu 7 Jan."
+ },
+ "discarded": [
+  "finviz/barchart 'Microsoft announces quarterly earnings release date' - the 2025 notice",
+  "Seeking Alpha IPO weekly recaps - 2024/2025",
+  "JPMorgan USD 450bn AI-bond forecast - outlook, not a deal",
+  "Bloomberg 2025 'shipping firm pulls bond sale', Vericast, Presidio 2015 - stale pulled-deal stories"
+ ],
+ "sources": [
+  {
+   "query": "Renaissance Capital IPO calendar week of January 4 2027 IPO stats filings (extended)",
+   "result": "hit",
+   "note": "renaissancecapital.com Stats FETCHED (as of 01/02/2027, 0 YTD); Filings/Pricings subpages, weex 2027 list, Seeking Alpha old recaps not fetched."
+  },
+  {
+   "query": "Microsoft OR Meta OR Alphabet OR Amazon announces date of quarterly earnings conference call January 2027 fiscal second quarter (extended)",
+   "result": "hit",
+   "note": "fool.com 30 Dec FETCHED (Jan 27 'expected'); microsoft.com FY26-Q2 page FETCHED (no FY27-Q2 notice); quantisnow/wallstreethorizon/timefeed/public.com aggregators surfaced; fourweekmba Amazon 'no date found yet'; barchart 'announces' = old notice."
+  },
+  {
+   "query": "bond deal pulled OR downsized January 2027 (extended)",
+   "result": "no hit",
+   "note": "investingLive JPMorgan 450bn forecast (outlook); Bloomberg Oct 2025 shipping-firm pull, Vericast, CoStar Pretium CMBS, Presidio 2015, PGA schedule - stale or irrelevant."
+  },
+  {
+   "query": "oil price reaction Iran strikes Brent futures open Sunday January 3 2027 analysts Hormuz (extended)",
+   "result": "hit",
+   "note": "The National 2 Jan FETCHED (Shokri 95, Hari Monday rally, Kpler 10.9m b/d); fourweekmba, nacionale, financefeeds, CNBC (refused host), clashreport, finscans surfaced - reopen-Sunday context only."
+  },
+  {
+   "query": "(prior file) dials/calendar/2027-01-01.json agency-verified dates",
+   "result": "hit",
+   "note": "BLS/FOMC/Treasury dates carried as verified from yesterday's agency reads; not re-fetched on the holiday weekend."
+  }
+ ],
+ "items": [
+  {
+   "kind": "reading",
+   "as_of": "2027-01-01",
+   "name": "US SESSION Fri 1 Jan 2027: MARKETS CLOSED (New Year's Day) - no close to record; last close Thu 31 Dec (S&P 500 7,265.61, 10y 5.21%) in dials/calendar/2027-01-01.json. ICE Brent / NYMEX also closed Fri (globaloilshock: 'ICE was closed on 1 January... trading resumes Sunday, 3 January, at 6 p.m. ET'; IntelliNews: 'futures have not traded since the strikes began and reopen January 3'). Weekend backdrop for the Mon 4 Jan reopen: US-Israeli strikes on Iran from 23:17Z Fri, Iranian retaliation on Gulf states, IRGC Gulf tanker-berthing ban, QatarEnergy port suspension, US halt of Hormuz convoy escorts; analysts (The National, 2 Jan 04:57): Umud Shokri sees Brent approaching 95 'in the coming days', >100 depends on the retaliation; Vandana Hari (Vanda) expects a rally at Monday's open, 'roller-coaster start to 2027'; Kavonic (ABC) oil 'toward 130' / LNG 'toward 50' scenario. Kpler (via The National): Hormuz clearance 10.9m b/d over the seven days to 29 Dec, ~two-thirds of the 17.1m b/d pre-war average",
+   "source": "globaloilshock 1 Jan; IntelliNews 2 Jan; The National 2 Jan",
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+   "fetched_how": "WebFetch",
+   "status": "quiet",
+   "series": "spx.close",
+   "value": null,
+   "unit": "index",
+   "period_end": "2027-01-01",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+    "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/"
+   ],
+   "note": "holiday - no print; the oil and Hormuz readings are in dials/standoff/2027-01-02.json",
+   "group": "P8_calendar"
+  },
+  {
+   "kind": "ipo",
+   "as_of": "2027-01-02",
+   "name": "Renaissance Capital Stats page 'as of 01/02/2027' (read 10:13Z): 0 IPOs priced YTD ('There have not been any IPOs yet this year'), no proceeds or filings counters, no IPO scheduled for the week of 4 Jan. Latest filings unchanged from yesterday: SPAC Cortex Acquisition USD 100m (31 Dec, tech/nuclear), SPAC JATT IV USD 60m (31 Dec, biotech), Oura new blank filing ahead of a USD 2.1bn IPO (30 Dec), SPAC Siris Performance USD 150m (29 Dec, digital infrastructure), A.D.A.M. Innovations USD 15m (29 Dec). 2026 final: 125 IPOs (June busiest, 19); USD 230.3bn proceeds per the 12-31 copy",
+   "source": "renaissancecapital.com IPO-Center/Stats",
+   "url": "https://www.renaissancecapital.com/IPO-Center/Stats",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": "ipo.ytd_count",
+   "value": 0,
+   "unit": "IPOs priced YTD 2027 (>= USD 50m mkt cap)",
+   "period_end": "2027-01-02",
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [],
+   "note": null,
+   "group": "P8_calendar",
+   "size": "2027 YTD: 0 / USD 0; 2026 final 125 / USD 230.3bn",
+   "priced": false
+  },
+  {
+   "kind": "deal",
+   "as_of": "2027-01-02",
+   "name": "NO NEW DEAL in gate (Fri 1 Jan 12:10Z - Sat 2 Jan 12:10Z) by a registered ticker (MSFT GOOGL META AMZN ORCL SPCX NVDA MU GEV VRT ANET AVGO CRWV NBIS) or other AI-infrastructure issuer: US and European primary markets shut for the holiday; the issuance search returned investingLive's relay of JPMorgan's forecast of USD 450bn AI bond sales in 2027 ('chip financing the big test' - an outlook, not a deal) and pulled-deal stories from 2015-2025. First 2027 IG window expected Mon 4 Jan, now under the Iran-strike backdrop",
+   "source": "search log; investingLive JPMorgan AI-bond forecast",
+   "url": "https://investinglive.com/stocks/jpmorgan-sees-ai-bond-sales-hitting-450bn-in-2027-with-chip-financing-the-big-tes/",
+   "fetched_how": "search-surfaced",
+   "status": "quiet",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [],
+   "note": null,
+   "group": "P8_calendar",
+   "issuer": null,
+   "size": null,
+   "tranches": null,
+   "spread_vs_ipt": null,
+   "book": null
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2027-01-02",
+   "name": "Registered-ticker earnings dates: MSFT FY27-Q2 'expected' Wed 27 Jan 2027 after the close per Motley Fool (30 Dec: 'expected to post its fiscal Q2 numbers' around Jan 27), quantisnow ('late January 2027'), wallstreethorizon and timefeed aggregators - NOT announced: microsoft.com/investor still shows the FY26-Q2 page (release 28 Jan 2026; its webcast replay runs 'through the close of business on January 28, 2027') and no FY27-Q2 notice; Microsoft normally posts the date ~two weeks ahead, so IR verification is expected the week of 11 Jan. No new IR/EDGAR date for GOOGL, META, AMZN, ORCL, SPCX, NVDA, MU, GEV, VRT, ANET, AVGO, CRWV or NBIS in gate (fourweekmba 'Amazon earnings date 2027: no date found yet'). No registered-ticker earnings inside ten days (through 12 Jan); nearest unverified fork is MSFT at 25 days",
+   "source": "Motley Fool 30 Dec; microsoft.com/investor FY26-Q2 page; aggregators",
+   "url": "https://fool.com/investing/2026/12/30/should-you-buy-microsoft-stock-before-jan-27",
+   "fetched_how": "WebFetch",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast",
+    "https://www.quantisnow.com/earnings/MSFT",
+    "https://fourweekmba.com/amazon-earnings-date/"
+   ],
+   "note": null,
+   "group": "P8_calendar",
+   "ticker_or_release": "MSFT FY27-Q2 earnings",
+   "datetime": "2027-01-27T16:05:00-05:00 (expected, unconfirmed)",
+   "verified": false
+  },
+  {
+   "kind": "event_date",
+   "as_of": "2027-01-01",
+   "name": "AGENCY-VERIFIED DATES carried from yesterday's reads (dials/calendar/2027-01-01.json; BLS 2027 schedule, Fed press release 12 Nov 2026, Treasury tentative schedule - not re-fetched today, no change expected over a holiday weekend): JOLTS (Nov) Tue 5 Jan 10:00 ET; EMPLOYMENT SITUATION (Dec) Fri 8 Jan 08:30 ET; 3Y NOTE Mon 11 Jan; 10Y REOPENING Tue 12 Jan; CPI (Dec) Wed 13 Jan 08:30 ET; 30Y REOPENING Wed 13 Jan (settle 15 Jan); PPI Thu 14 Jan; 20y R Wed 20 Jan; 10y TIPS Thu 21 Jan; 2y Mon 25 Jan; 5y Tue 26 Jan; FOMC 26-27 Jan (statement Wed 27 Jan 14:00 ET); 2y FRN Wed 27 Jan; 7y Thu 28 Jan; ECI Fri 29 Jan; JOLTS (Dec) Tue 2 Feb; REFUNDING ANNOUNCEMENT Wed 3 Feb; payrolls (Jan) Fri 5 Feb; CPI (Jan) Thu 11 Feb. Bills week of 4 Jan: 13/26-wk Mon 4 Jan, 6-wk Tue 5 Jan, 17-wk Wed 6 Jan, 4/8-wk Thu 7 Jan. MOF weekly securities flows Thu 7 Jan (two weeks), monthly 12 Jan",
+   "source": "prior file dials/calendar/2027-01-01.json (agency pages read 1 Jan)",
+   "url": "https://www.bls.gov/schedule/2027/",
+   "fetched_how": "prior file",
+   "status": "ok",
+   "series": null,
+   "value": null,
+   "unit": null,
+   "period_end": null,
+   "headline": null,
+   "candidate_dial": null,
+   "candidate_tell": null,
+   "late": false,
+   "other_urls": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+   ],
+   "note": "verified:true rests on the 1 Jan agency reads; re-verify on the next weekday run",
+   "group": "P8_calendar",
+   "ticker_or_release": "agency schedule (BLS / FOMC / Treasury), next six weeks",
+   "datetime": "see name",
+   "verified": true
+  }
+ ],
+ "error": ""
+}
