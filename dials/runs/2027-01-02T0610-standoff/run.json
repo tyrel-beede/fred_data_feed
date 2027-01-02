@@ -1,0 +1,42 @@
+{
+ "error": "",
+ "grade_the_gap": {
+  "day": 1,
+  "grade": "pending - no oil session since the headline (ICE closed Fri 1 Jan; reopens Sun 3 Jan 18:00 ET); M1 hardened (terminal ban), M3 no quote, M5 FM (Ras Laffan shut), O2 no print; hold/fade criteria cannot be read until sessions exist",
+  "headline": "US-Israeli strikes on Iran from 2027-01-01T23:17Z",
+  "of": 10
+ },
+ "inputs_commit": "51a5a3448e1771c51e9ff00362a35a7c110c7949",
+ "kind": "standoff",
+ "mode": "full",
+ "preconditions": "checked before any skill ran: main (51a5a34) has dials/tools/materialize.py, dials/tools/post_column.py, dials/state/latest.json, dials/rulings.md; all three SKILL.md texts are the repository-state versions (dials/runs/<RUN_ID>/ x2, dials/column/<RUN_ID>.md)",
+ "repo_commit": "51a5a3448e1771c51e9ff00362a35a7c110c7949",
+ "run_at": "2027-01-02T06:10:00-07:00",
+ "run_id": "2027-01-02T0610-standoff",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 1,
+  "task": "dials-weekly"
+ },
+ "skill_version": "standoff-watch SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2027-01-02",
+ "state_prev": {
+  "H2": {
+   "E": 90,
+   "F": 10,
+   "R+": 0,
+   "R-": 0
+  },
+  "H2_exact": {
+   "E": 88.537,
+   "F": 8.302,
+   "R+": 1.053,
+   "R-": 2.108
+  },
+  "run_id": "2026-12-26T0610-standoff"
+ },
+ "status": "ok",
+ "test_materialize": "state/ reproducible (rebuilt == committed, 12 files, 0 logged-vs-recomputed Brier mismatches); the test's hard-coded migration anchor (dials Brier 0.121 n=12) no longer matches the dials ledger (n=51, 0.116) - a stale seed check, not a malformed folder; standoff Brier after this run 0.171 n=33",
+ "unmeasured": "no oil session since the strike (ICE closed Fri Jan 1; reopens Sun Jan 3 18:00 ET) - O1/O2/O4 are Dec 31 values; Brent Apr-27 (M2) not printed ten runs - the post-roll prompt spread is unmeasured; Dated Brent / Dubai 25 runs; M3 war-risk: McGill ~7% (Dec 18/21) carried, no post-strike quote; UKMTO VRA weekly No. 22 not surfaced (M7 carried at 176/7d to Dec 23); UKMTO 282-26 and 284-26 numbers not read; post-strike UKMTO incidents not yet numbered; Khamenei / Vahidi status unconfirmed; Abadan refinery hit reported then denied (petrochemical plants confirmed); Iranian mine claims unconfirmed; the US escort suspension rests on Bloomberg's sourced report; Gulf-state military responses beyond interception not read; O7 CDS, O8 retail fuel, Michigan 1-yr, T6 China not read; FRED DGS/DFII end Dec 30 (Dec 31 not pulled); Tadawul/shekel shut; S-20270102-M2LOW4 resolved with ~6 hours unobserved; Abadan/Mahshahr casualty and output figures not released"
+}

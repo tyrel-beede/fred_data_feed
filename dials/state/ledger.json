@@ -3605,8 +3605,26 @@
    "lead_days": 12,
    "note": "from 0.25: 90.80 with four settles 90.6-93.9 in the window so far; needs -6.4% in four sessions (Mon-Thu, Feb expires Wed - Mar-27 at ~88.2 is the front on Dec 31, so the test is ~-3.6% from Mar); the surplus case is intact but the deferral did not break the shelf",
    "p": 0.1,
+   "resolution": {
+    "brier": 0.01,
+    "brier_recomputed": 0.01,
+    "criterion": "Brent front-month settles <= 85.00 on any day Dec 21-31",
+    "event_time": "2026-12-30",
+    "evidence": "NO. Front-month settles in the window: 90.61, 93.90, 90.65, 90.80, 90.15, 89.37, 87.03 (Feb-27 expiry Dec 30), 90.33 (Mar-27, Dec 31); the continuous front series (data/prices/BZ_F.csv) shows 87.03 on Dec 30 and 90.33 on Dec 31. Mar-27 settled 84.32 on Dec 30 but was the SECOND month that day (Feb expired at the close) - the criterion names the front month.",
+    "id": "S-20261231-BRENT85B",
+    "kind": "standoff",
+    "log_score": -0.105361,
+    "note": "the December low of the incoming front (84.32) fell on expiry day while it was still M2 - a stranger scoring the continuous series says NO; noted for the next registration (name the contract)",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.1,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2026-12-31",
+    "source_node": "data/prices/BZ_F.csv; dials/standoff/2026-12-31.json; 2027-01-01.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "an owner, operator, flag state or government confirms the death of at least one crew member from a strike on a merchant vessel in the Gulf, Hormuz, Gulf of Oman or Gulf of Aden dated Dec 13-31, announced by Dec 31",
@@ -3624,8 +3642,26 @@
    "lead_days": 12,
    "note": "from 0.45: Al Tarf adds 2 missing (India named them), Mulberry 3 and Lilac 4-7 still unconfirmed after ten days - no owner or state has used the word; five days left",
    "p": 0.4,
+   "resolution": {
+    "brier": 0.36,
+    "brier_recomputed": 0.36,
+    "criterion": "an owner, operator, flag state or government confirms the death of at least one crew member from a strike on a merchant vessel in the Gulf, Hormuz, Gulf of Oman or Gulf of Aden dated Dec 13-31, announced by Dec 31",
+    "event_time": "2026-12-30",
+    "evidence": "YES. India's shipping minister Sonowal (Wed 30 Dec) confirmed seaman Tudar Bellarmine Fernando killed in the Mon 28 Dec drone attack on MV Ocean Freedom (Antigua-flag, 17 Indian crew) in the Strait; the IMO separately confirmed two seafarers killed on MT Al Tarf (Dec 24, Sohar anchorage) per JMIC 126 / Gulf News 28 Dec. Both inside Dec 13-31, announced by Dec 31.",
+    "id": "S-20261231-FATALITY",
+    "kind": "standoff",
+    "log_score": -0.916291,
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 1,
+    "p": 0.4,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2026-12-31",
+    "source_node": "dials/standoff/2026-12-31.json (Defense Post 30 Dec 22:03Z); dials/standoff/2026-12-28.json (JMIC 126 / Gulf News)"
+   },
    "resolves": "2026-12-31",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "any tranche of the SpaceX $40B prices by Dec 31 at an IG spread with no collateral or sweeteners reported",
@@ -3667,8 +3703,26 @@
    "lead_days": 12,
    "note": "held: nothing priced; no financing item this week",
    "p": 0.02,
+   "resolution": {
+    "brier": 0.0004,
+    "brier_recomputed": 0.0004,
+    "criterion": "any tranche of the SpaceX $40B prices by Dec 31 at an IG spread with no collateral or sweeteners reported",
+    "event_time": "2026-12-31",
+    "evidence": "NO. No SpaceX tranche priced in the window; no financing item in the gather or the P8 calendar (primary market shut).",
+    "id": "S-20261231-FUSE",
+    "kind": "standoff",
+    "log_score": -0.020203,
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.02,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2026-12-31",
+    "source_node": "dials/_status_P8_calendar.json; dials/calendar/2027-01-02.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "a Saudi, UAE, Qatari, Kuwaiti or Bahraini government or national oil company statement confirming damage to a Gulf-side (Hormuz/Persian Gulf coast) oil or gas production, processing or export facility, Nov 28-Dec 31",
@@ -3698,8 +3752,26 @@
    "lead_days": 12,
    "note": "from 0.25: the Jubail hit (Dec 25) was a tanker at sea 66 nm off the Saudi coast, not a facility; Jazan/Jizan/Yanbu are Red Sea; Shedgum/Uthmaniyah/Shaybah claims have no Aramco confirmation; five days",
    "p": 0.2,
+   "resolution": {
+    "brier": 0.04,
+    "brier_recomputed": 0.04,
+    "criterion": "a Saudi, UAE, Qatari, Kuwaiti or Bahraini government or national oil company statement confirming damage to a Gulf-side (Hormuz/Persian Gulf coast) oil or gas production, processing or export facility, Nov 28-Dec 31",
+    "event_time": "2026-12-31",
+    "evidence": "NO. The confirmed hits in the window were a Jeddah power transformer (Red Sea side, electricity, coalition-confirmed Dec 27), a tanker at the Jazan refinery (Red Sea, UKMTO 280-26), and vessels at sea (Jubail 270/271-26, Bu Samra LNG carrier); the Houthi claims on Najran/Jazan/Yanbu/Abha were not confirmed by Riyadh. No Gulf-side oil or gas facility damage confirmed by a Gulf government or NOC by Dec 31. (QatarEnergy's Jan 2 suspension is a precaution, outside the window.)",
+    "id": "S-20261231-GULFFACILITY",
+    "kind": "standoff",
+    "log_score": -0.223144,
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.2,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2026-12-31",
+    "source_node": "dials/standoff/2026-12-28.json .. 2027-01-01.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "an Iranian official states on the record that the Supreme Leader has authorised nuclear negotiations with the US, by Dec 31",
@@ -3721,8 +3793,26 @@
    "lead_days": 12,
    "note": "from 0.05: 'no serious negotiations', 'never trusted Washington'; five days",
    "p": 0.03,
+   "resolution": {
+    "brier": 0.0009,
+    "brier_recomputed": 0.0009,
+    "criterion": "an Iranian official states on the record that the Supreme Leader has authorised nuclear negotiations with the US, by Dec 31",
+    "event_time": "2026-12-31",
+    "evidence": "NO. Eslami (Dec 27): stockpile transfer 'absolutely not on the table', 'no negotiations whatsoever on the matter'; no official stated the Supreme Leader authorised nuclear talks.",
+    "id": "S-20261231-NUCAUTH",
+    "kind": "standoff",
+    "log_score": -0.030459,
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.03,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2026-12-31",
+    "source_node": "dials/standoff/2026-12-28.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "Qatar takes a public measure against Iran by Dec 31 - recalling its ambassador, suspending its mediation role, expelling Iranian diplomats, or a military action - announced by the Qatari government",
@@ -3744,8 +3834,26 @@
    "lead_days": 12,
    "note": "from 0.07: the UNSC letters attribute the Al Shamal attack to Iran and 'reserve the right to take all necessary measures' - a step toward the listed measures but not one of them; five days",
    "p": 0.1,
+   "resolution": {
+    "brier": 0.01,
+    "brier_recomputed": 0.01,
+    "criterion": "Qatar takes a public measure against Iran by Dec 31 - recalling its ambassador, suspending its mediation role, expelling Iranian diplomats, or a military action - announced by the Qatari government",
+    "event_time": "2026-12-31",
+    "evidence": "NO. Qatar's UNSC letters (Dec 25) were the furthest step; Qatar-Oman FM call Thu, Amir-Trump call Thu, and on Jan 2 Qatar reiterated 'readiness to continue its mediation efforts' - no ambassador recall, no suspension, no expulsion, no military action.",
+    "id": "S-20261231-QATARMEASURE",
+    "kind": "standoff",
+    "log_score": -0.105361,
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.1,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2026-12-31",
+    "source_node": "dials/standoff/2026-12-31.json; 2027-01-02.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "the US or Iran (not a mediator) announces a US-Iran meeting with a named venue and date by Dec 31",
@@ -3771,8 +3879,26 @@
    "lead_days": 12,
    "note": "from 0.05: Araghchi 'no serious negotiations'; Qatar at the UNSC; five days",
    "p": 0.03,
+   "resolution": {
+    "brier": 0.0009,
+    "brier_recomputed": 0.0009,
+    "criterion": "the US or Iran (not a mediator) announces a US-Iran meeting with a named venue and date by Dec 31",
+    "event_time": "2026-12-31",
+    "evidence": "NO. No US-Iran meeting with venue and date announced by either principal; the Vance-Bessent letter (Axios Dec 27) proposed direct talks without a venue; Baghaei's answer was a conditional refusal; the Tehran regional FM meeting (Jan 3) had no US track.",
+    "id": "S-20261231-VENUE2",
+    "kind": "standoff",
+    "log_score": -0.030459,
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.03,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2026-12-31",
+    "source_node": "dials/standoff/2026-12-28.json .. 2027-01-01.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "UKMTO-numbered or UKMTO-reported hits on merchant vessels in the Hormuz / Gulf of Oman / Fujairah area total <= 3 in the seven days Dec 27-Jan 2 (the M2 zone falling to 1-3)",
@@ -3785,8 +3911,26 @@
    "lead_days": 7,
    "note": "new (re-registers the F trigger a fourth time): Dec 25-26 were the quietest two days of the week (one advisory, outside the area); against: 16 numbers in the prior week, the IRGC's 'harsh response' still owed, holiday traffic thin but anchorages full",
    "p": 0.12,
+   "resolution": {
+    "brier": 0.0144,
+    "brier_recomputed": 0.0144,
+    "criterion": "UKMTO-numbered or UKMTO-reported hits on merchant vessels in the Hormuz / Gulf of Oman / Fujairah area total <= 3 in the seven days Dec 27-Jan 2",
+    "event_time": "2026-12-28",
+    "evidence": "NO. At least seven UKMTO-numbered area hits Dec 27-Jan 2: 273-26 Khasab inbound (Dec 27 19:02Z), 275-26 Kumzar bridge hit / one injured (Dec 28), 276-26 Khasab (Dec 28 18:18Z), 277/278-26 Khasab port-side fire (Dec 28 18:32Z), 279-26 inbound Strait (Dec 29 ~20:30Z), 281-26 YT Victory car carrier ablaze 5 nm E of Fujairah (Dec 30), 283-26 VLCC Al Faya 9 nm N of Sohar, 3 missing (Dec 31 22:56Z), plus a projectile near a tanker off Sohar (Jan 1 ~16:00Z) and the Ocean Freedom drone attack (Dec 28). The count passed 3 on Dec 28.",
+    "id": "S-20270102-M2LOW4",
+    "kind": "standoff",
+    "log_score": -0.127833,
+    "note": "fourth consecutive NO for the F trigger; ~6 hours of the window unobserved at run time (cannot change the outcome)",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.12,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2027-01-02",
+    "source_node": "dials/standoff/2026-12-28.json .. 2027-01-02.json"
+   },
    "resolves": "2027-01-02",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "a US or Israeli strike on Iranian territory Dec 20-Jan 2, reported by CENTCOM/IDF or confirmed by two wires",
@@ -3804,7 +3948,89 @@
    "lead_days": 14,
    "note": "from 0.15: the decision node passed - 'no immediate plan' (Dec 22), 'nothing urgent' x3 (Dec 23), 'no immediate plans' (Dec 24); the forum and red lines sequence any action; Israel's commitment is blockade support; against: 'locked and loaded', Semafor's pre-Jan 3 push, the Dhi Qar strike shows willingness to kill IRGC personnel, 7 days left",
    "p": 0.08,
+   "resolution": {
+    "brier": 0.8464,
+    "brier_recomputed": 0.8464,
+    "criterion": "a US or Israeli strike on Iranian territory Dec 20-Jan 2, reported by CENTCOM/IDF or confirmed by two wires",
+    "event_time": "2027-01-01T23:17Z",
+    "evidence": "YES. US and Israeli strikes on Iranian territory from ~23:17Z Fri 1 Jan: Trump on Truth Social, a US official to Reuters ('resumed strikes'), IDF 'Operation True Alliance', CENTCOM (GBU-43 on an IRGC island in the Strait), Pentagon 'major combat operations ongoing' - targets Tehran, Mashhad, Qom, Isfahan, Karaj, Bandar Abbas, Tabriz, Fordow, Natanz.",
+    "id": "S-20270102-STRIKE5",
+    "kind": "standoff",
+    "log_score": -2.525729,
+    "note": "priced 0.08 on Dec 26 after the decision node passed with 'nothing urgent' x3; the strike came on the last day of the window, 26 hours after 'nothing imminent'",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 1,
+    "p": 0.08,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2027-01-02",
+    "source_node": "dials/standoff/2027-01-02.json; ABC News live 2 Jan; Iran International liveblog 2 Jan"
+   },
    "resolves": "2027-01-02",
+   "status": "resolved"
+  },
+  {
+   "criterion": "Brent front-month settles >= 110.00 on any day by Jan 9",
+   "depth": 1,
+   "first_registered_run": "2027-01-02T0610-standoff",
+   "history": [],
+   "id": "S-20270109-BRENT110",
+   "kind": "standoff",
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 7,
+   "note": "new: +22% from 90.33 in five sessions needs the Gulf-energy strike or a closed-terminal week with no ceasefire signal; Oct 30's 117.6 is the 2026 closing high",
+   "p": 0.25,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-standoff",
+   "resolves": "2027-01-09",
+   "status": "open"
+  },
+  {
+   "criterion": "an Iranian (not proxy) strike damages a Saudi, UAE, Qatari, Kuwaiti or Bahraini oil, gas or LNG production, processing or export facility, with the damage confirmed by the owning government or NOC, by Jan 9",
+   "depth": 1,
+   "first_registered_run": "2027-01-02T0610-standoff",
+   "history": [],
+   "id": "S-20270109-GULFENERGY",
+   "kind": "standoff",
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 7,
+   "note": "new: the IRGC named refineries and petrochemical plants as targets after Abadan; Trump's 'simultaneously obliterated' deterrent is the counterweight; in March 2026 Ras Laffan lost a fifth of capacity",
+   "p": 0.45,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-standoff",
+   "resolves": "2027-01-09",
+   "status": "open"
+  },
+  {
+   "criterion": "QatarEnergy announces the resumption of loadings at Ras Laffan by Jan 9",
+   "depth": 1,
+   "first_registered_run": "2027-01-02T0610-standoff",
+   "history": [],
+   "id": "S-20270109-RASLAFFAN",
+   "kind": "standoff",
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 7,
+   "note": "new: the pure Hormuz tell (M5); resumes only with a ceasefire or a Qatari security arrangement; the ban makes any berth 'a legitimate target'",
+   "p": 0.2,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-standoff",
+   "resolves": "2027-01-09",
+   "status": "open"
+  },
+  {
+   "criterion": "a halt to US/Israeli strikes on Iran and Iranian strikes on Israel / Gulf states announced by the US and accepted by Iran (a ceasefire or 'pause' stated by both, as on June 24 2025), by Jan 16",
+   "depth": 1,
+   "first_registered_run": "2027-01-02T0610-standoff",
+   "history": [],
+   "id": "S-20270116-CEASEFIRE",
+   "kind": "standoff",
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 14,
+   "note": "new - the choreographed strike-then-ceasefire hazard as a fork: June 2025 took 48 hours, 1988 two weeks; for: Qatar/Pakistan/Saudi offering inside 12 hours, Israel 'not seeking to expand', war-powers vote, the magazine; against: 'going to go on a long time, whatever it takes', a decapitation attempt that invites a succession crisis, Iran's terminal ban as leverage",
+   "p": 0.15,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-standoff",
+   "resolves": "2027-01-16",
    "status": "open"
   },
   {
@@ -3819,14 +4045,20 @@
     {
      "p": 0.15,
      "run": "2026-12-19T0610-standoff"
+    },
+    {
+     "p": 0.14,
+     "run": "2026-12-26T0610-standoff"
     }
    ],
    "id": "S-20270128-BRENT100",
    "kind": "standoff",
-   "last_seen_run": "2026-12-26T0610-standoff",
-   "lead_days": 40,
-   "note": "from 0.15: 93.90 intraday high 94.20 then retraced; needs +10% from 90.80 (more from Mar-27); the owed IRGC response and the pre-Jan 3 window are the paths",
-   "p": 0.14,
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 26,
+   "note": "from 0.14: +10.7% from 90.33 with the market shut since the strike; Abqaiq +15% in a session, June 2025 +7-14%; the IRGC terminal ban, the escort suspension and Ras Laffan shut are a larger supply event than June 2025; against: the 2026 surplus, SPR/IEA release, a 48-hour ceasefire",
+   "p": 0.55,
+   "prev_p": 0.14,
+   "registered_run": "2027-01-02T0610-standoff",
    "resolves": "2027-01-28",
    "status": "open"
   },
@@ -3842,14 +4074,20 @@
     {
      "p": 0.14,
      "run": "2026-12-19T0610-standoff"
+    },
+    {
+     "p": 0.1,
+     "run": "2026-12-26T0610-standoff"
     }
    ],
    "id": "S-20270128-BRENT75",
    "kind": "standoff",
-   "last_seen_run": "2026-12-26T0610-standoff",
-   "lead_days": 40,
-   "note": "from 0.14: the shelf held through the deferral; the surplus needs a de-escalation gap it has not been given; Mar-27 becomes front at ~88",
-   "p": 0.1,
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 26,
+   "note": "from 0.10: needs -17% from 90.33 through a terminal ban and an escort suspension; only a strike-then-ceasefire gap down reaches it (June 2025 fell 14% in two sessions from the strike-day high, not from the pre-strike level)",
+   "p": 0.03,
+   "prev_p": 0.1,
+   "registered_run": "2027-01-02T0610-standoff",
    "resolves": "2027-01-28",
    "status": "open"
   },
@@ -3873,8 +4111,26 @@
    "lead_days": 40,
    "note": "from 0.22: the US deferred its strike at its own decision node and bound Israel into a sequenced forum; against: the IRGC owes a 'harsh response' for Dhi Qar, Qatar reserves 'all necessary measures' at the UNSC, Mohebbi named the AI centres, Jubail. The E weight of 90 is the board's under the rules as written; this p is the run's judgment of the criterion - the gap is the s-FE flag, sixth request",
    "p": 0.2,
+   "resolution": {
+    "brier": 0.64,
+    "brier_recomputed": 0.64,
+    "criterion": "E criteria met by Jan 28 (a strike on energy infrastructure in either direction confirmed by the owning state - US/Israel on Iran or Iran, not a proxy, on a Gulf state; a Gulf state engaging Iran directly; or an Iranian nuclear test)",
+    "event_time": "2027-01-02",
+    "evidence": "YES, early (criterion met Jan 2, 26 days before its date). A strike on energy infrastructure by a principal, confirmed by the owning state: Iran's National Petrochemical Company said the Abadan and Mahshahr petrochemical facilities were targeted Sat 2 Jan and fires broke out; Khuzestan deputy governor Hayati confirmed the Abadan petrochemical plant and several Mahshahr facilities were attacked (and denied the refinery report); the Shazand complex was reported hit earlier. Petrochemical complexes are the oil ministry's downstream energy infrastructure; the IRGC answered in kind by naming refineries and petrochemical plants as targets. Not met by the other two limbs: no Gulf state has struck Iran (Saudi 'reserved the right to retaliate'); no nuclear test.",
+    "id": "S-20270128-E",
+    "kind": "standoff",
+    "log_score": -1.609438,
+    "note": "resolved on the petrochemical reading that this run also scored x4 - one reading, one resolution, for consistency; the refinery claim is denied and is NOT the basis. Ruling s-E2 requested: if the user rules petrochemical plants outside 'energy infrastructure', a correction run re-opens this fork (supersedes) and removes the x4 line",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 1,
+    "p": 0.2,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-standoff",
+    "resolves": "2027-01-28",
+    "source_node": "mlq.ai 2 Jan 12:19 ET (NPC, Hayati); Iran International liveblog 2 Jan 11:05 GMT; dials/standoff/2027-01-02.json"
+   },
    "resolves": "2027-01-28",
-   "status": "open"
+   "status": "resolved"
   },
   {
    "criterion": "the FOMC raises the funds rate by >= 25 bp on Jan 27",
@@ -3888,14 +4144,52 @@
     {
      "p": 0.82,
      "run": "2026-12-19T0610-standoff"
+    },
+    {
+     "p": 0.85,
+     "run": "2026-12-26T0610-standoff"
     }
    ],
    "id": "S-20270128-FEDHIKE",
    "kind": "standoff",
-   "last_seen_run": "2026-12-26T0610-standoff",
-   "lead_days": 40,
-   "note": "from 0.82: FedWatch 86.1% (Dec 24); 10y above 5; against: the Dec CPI (Jan 13) carries a negative energy print, payrolls -6k, the President now attacking the hikes by name",
-   "p": 0.85,
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 26,
+   "note": "from 0.85: FedWatch 87% on Dec 31 (pre-strike); a supply gap into a 5% ten-year argues both ways - Bessent's warning, war-powers politics and an equity drawdown lower it, a $100+ headline into the Jan 13 CPI raises it; the reaction mode (look-through vs hike-into-floor) is the H2 question",
+   "p": 0.82,
+   "prev_p": 0.85,
+   "registered_run": "2027-01-02T0610-standoff",
+   "resolves": "2027-01-28",
+   "status": "open"
+  },
+  {
+   "criterion": "Saudi Arabia, the UAE, Qatar, Kuwait or Bahrain acknowledges a strike by its own forces on Iranian territory (not interception), by Jan 28",
+   "depth": 2,
+   "first_registered_run": "2027-01-02T0610-standoff",
+   "history": [],
+   "id": "S-20270128-GULFSTRIKE",
+   "kind": "standoff",
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 26,
+   "note": "new: Saudi 'reserved the right to retaliate' after five ballistic missiles at Al-Kharj and the embassy fire; Kuwait and the UAE have civilian dead; against: every Gulf statement so far is de-escalatory and calls for mediation",
+   "p": 0.1,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-standoff",
+   "resolves": "2027-01-28",
+   "status": "open"
+  },
+  {
+   "criterion": "Iranian state media or an Iranian government body confirms the death of Supreme Leader Mojtaba Khamenei, by Jan 28",
+   "depth": 2,
+   "first_registered_run": "2027-01-02T0610-standoff",
+   "history": [],
+   "id": "S-20270128-KHAMENEI",
+   "kind": "standoff",
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 26,
+   "note": "new: Trump '50-50, maybe 70-30'; his outlet published Koran verses; Vahidi issued a defiance message (alive); Jalili's death was confirmed by Press TV within hours, which argues a confirmed Khamenei death would also be announced",
+   "p": 0.4,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-standoff",
    "resolves": "2027-01-28",
    "status": "open"
   },
@@ -3907,14 +4201,20 @@
     {
      "p": 0.05,
      "run": "2026-12-19T0610-standoff"
+    },
+    {
+     "p": 0.05,
+     "run": "2026-12-26T0610-standoff"
     }
    ],
    "id": "S-20270128-M3CUT",
    "kind": "standoff",
-   "last_seen_run": "2026-12-26T0610-standoff",
-   "lead_days": 40,
-   "note": "held: no new quote; the loss geography widened (Omani anchorages, Jubail), which prices the other way",
-   "p": 0.05,
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 26,
+   "note": "from 0.05: McGill ~7% (Dec 18/21) is the last quote; the terminal ban and escort halt price the other way",
+   "p": 0.01,
+   "prev_p": 0.05,
+   "registered_run": "2027-01-02T0610-standoff",
    "resolves": "2027-01-28",
    "status": "open"
   },
@@ -3930,14 +4230,20 @@
     {
      "p": 0.04,
      "run": "2026-12-19T0610-standoff"
+    },
+    {
+     "p": 0.03,
+     "run": "2026-12-26T0610-standoff"
     }
    ],
    "id": "S-20270128-SIGN",
    "kind": "standoff",
-   "last_seen_run": "2026-12-26T0610-standoff",
-   "lead_days": 40,
-   "note": "from 0.04: no channel with principals; the R+ + R- exact weight is 3.2",
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 26,
+   "note": "held: Trump 'not really looking for negotiations', 'we're not looking for a deal'; a written agreement needs a ceasefire first (CEASEFIRE 0.15) and then the plumbing; June 2025's ceasefire produced no signing",
    "p": 0.03,
+   "prev_p": 0.03,
+   "registered_run": "2027-01-02T0610-standoff",
    "resolves": "2027-01-28",
    "status": "open"
   },
@@ -3945,17 +4251,24 @@
    "criterion": "the UN-proposed Hormuz humanitarian mechanism (UNOPS, 'five fertilizer vessels a day') is announced as approved by both Washington and Tehran, or its first vessel transits under it, by Jan 31",
    "depth": 3,
    "first_registered_run": "2026-12-26T0610-standoff",
-   "history": [],
+   "history": [
+    {
+     "p": 0.1,
+     "run": "2026-12-26T0610-standoff"
+    }
+   ],
    "id": "S-20270131-UNMECH",
    "kind": "standoff",
-   "last_seen_run": "2026-12-26T0610-standoff",
-   "lead_days": 36,
-   "note": "new: the only mechanism with a named principal and venue this month ('clear progress', Dec 22); approval-gated by both capitals, no US comment, Araghchi denies a political track; if it operates it is the first M1 relaxation of the war (a tell for R-, not R+)",
-   "p": 0.1,
+   "last_seen_run": "2027-01-02T0610-standoff",
+   "lead_days": 29,
+   "note": "from 0.10: overtaken by the campaign; a humanitarian corridor could return as a ceasefire's first deliverable",
+   "p": 0.03,
+   "prev_p": 0.1,
+   "registered_run": "2027-01-02T0610-standoff",
    "resolves": "2027-01-31",
    "status": "open"
   }
  ],
- "n_open": 40,
- "n_resolved": 74
+ "n_open": 36,
+ "n_resolved": 84
 }
