@@ -1,0 +1,37 @@
+{
+ "built_from": "2027-01-02T0610-dials",
+ "built_from_run_at": "2027-01-02T06:10:00-07:00",
+ "built_from_status": "ok",
+ "error": "length 5,284 words vs the 2,600-3,400 target (the scoreboard carries eleven open pigs, six new, and the spine two full lists); every price pre-dates the Jan 1 strikes (no market has traded since) and the column says so in the dateline; no memory tool called; no page fetched",
+ "freshness_gate": "fresh: the dials run_at equals this run's; newer than the previous column's built_from (2026-12-26T0610-dials); no scheduled fork passed between run_at and now; dials status ok; standoff status ok",
+ "headline": "The Year Ended at 5.21 Percent, and the War Restarted Eight Hours Later",
+ "inputs_commit": "f2edc77",
+ "kind": "column",
+ "mode": "weekly",
+ "pigs_added": 6,
+ "pigs_carried": 11,
+ "pigs_graded": 3,
+ "pigs_retired": 0,
+ "post_mode": "pr (dials/config.json column.post_mode)",
+ "post_url": null,
+ "repo_commit": "f2edc77",
+ "run_at": "2027-01-02T06:10:00-07:00",
+ "run_id": "2027-01-02T0610-column",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 3,
+  "task": "dials-weekly"
+ },
+ "skill_version": "macro-column SKILL.md, repository-state version (dials/column/<RUN_ID>.md), synced skill folder 2027-01-02",
+ "status": "ok",
+ "tally": {
+  "cost": 26,
+  "note": "since October; the hit rate is not the point - the paid items paid multiples (Oracle Dec 14; the November convergence pigs; the IG line in three sessions), the cost items cost a premium; this week's two costs are a crowded-short squeeze that went the other way and a credit that finished its move against the story",
+  "paid": 10,
+  "void": 7
+ },
+ "test_materialize": "state/ reproducible (rebuilt == committed, 0 Brier mismatches); the test's hard-coded migration anchor (dials 0.121 n=12) is stale vs the ledger (n=55) - not a malformed folder; pigs.json: 17 open (11 carried + 6 new), 3 graded, tally 10/26/7 logged = recomputed",
+ "words": 5284
+}
