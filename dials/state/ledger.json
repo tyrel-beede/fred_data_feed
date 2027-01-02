@@ -1947,8 +1947,26 @@
    "lead_days": 5,
    "note": "from 0.25: the week's LTA news ran the other way (seven-year extensions; 10-15-year asks); the Dec 17 China volume-cut report has no second source",
    "p": 0.15,
+   "resolution": {
+    "brier": 0.0225,
+    "brier_recomputed": 0.0225,
+    "criterion": "Samsung or SK hynix confirms (or a second named source reports) a renegotiation of volumes or prices under an existing multi-year DRAM/NAND supply agreement with a named buyer by Dec 31",
+    "event_time": "2026-12-31",
+    "evidence": "NO. No confirmed renegotiation: the week's memory items are seven-year LTA extensions (Samsung, SK hynix), GlobalWafers' 2027 sold out with step-up pricing, Apple accepting a +30-40% 1Q27 LTA - all the opposite sign; TrendForce's DRAM contract deceleration (+3-8% vs +10-15%) is a price-growth read, not a renegotiation.",
+    "id": "F-20261231-LTA",
+    "kind": "dials",
+    "log_score": -0.162519,
+    "lr_applied": "non-event 0.83 on B odds (computed; p 0.15, x2)",
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.15,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-dials",
+    "source_node": "dials/events/2026-12-30.json; 2027-01-02.json; dials/calendar/2026-12-30.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open",
+   "status": "resolved",
    "target": "B",
    "tier": "moderate"
   },
@@ -1981,8 +1999,26 @@
    "lead_days": 5,
    "note": "from 0.40: no new term in the window ('some existing investors declined' restates Dec 1; 2027 compute bill >= $90bn per The Information); five days left",
    "p": 0.35,
+   "resolution": {
+    "brier": 0.1225,
+    "brier_recomputed": 0.1225,
+    "criterion": "OpenAI's round closes below $20bn or below a $1.25trn valuation, is abandoned, or OpenAI announces a cut or deferral of a compute commitment by Dec 31",
+    "event_time": "2026-12-31",
+    "evidence": "NO. No close reported by Dec 31 (the only relay, 456x/CNBC Dec 17, says '11 of 20bn raised' and is undated); no abandonment; no announced cut or deferral of a compute commitment - the week's OpenAI items are the Stargate/SB Energy pause (carried, its own fork) and the $90bn 2027 compute bill (carried).",
+    "id": "F-20261231-OPENAI",
+    "kind": "dials",
+    "log_score": -0.430783,
+    "lr_applied": "non-event 0.47 on B odds (computed; p 0.35, x2, w_at 0.010)",
+    "note": "an unclosed round is not a close below $20bn; the fork is not re-registered - the next OpenAI test is a dated close or a Stargate phase (STARGATE)",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.35,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-dials",
+    "source_node": "dials/events/2026-12-28.json .. 2027-01-01.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open",
+   "status": "resolved",
    "target": "B",
    "tier": "moderate"
   },
@@ -2015,8 +2051,26 @@
    "lead_days": 5,
    "note": "from 0.10: GS PCC Q4 tender expired Dec 22, result unfiled (Q3: 40.7% of offer, all accepted); Ares/Blue Owl Q4 not surfaced; SS&C December notices 2.35%",
    "p": 0.08,
+   "resolution": {
+    "brier": 0.0064,
+    "brier_recomputed": 0.0064,
+    "criterion": "a non-traded BDC or private-credit fund suspends repurchases, cuts its repurchase cap below 5%, or discloses a gate (not a standing 5% proration) by Dec 31",
+    "event_time": "2026-12-31",
+    "evidence": "NO. Ares ASIF Q4 tender filled at the standing 5% cap against 11.9% requested (42% filled, fourth gated quarter) - a proration at the cap, excluded by the criterion; BCRED ~9%, HPS 9.4%, Apollo 13.3% requested, none cut below 5%; Blue Owl OCIC/OTIC offers expired Dec 31 without a filed result; GS PCC Q4 still unfiled; no suspension disclosed.",
+    "id": "F-20261231-PCGATE",
+    "kind": "dials",
+    "log_score": -0.083382,
+    "lr_applied": "non-event 0.75 on B odds (computed; p 0.08, x4)",
+    "note": "",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 0,
+    "p": 0.08,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-dials",
+    "source_node": "dials/events/2026-12-29.json; 2026-12-31.json; 2027-01-01.json"
+   },
    "resolves": "2026-12-31",
-   "status": "open",
+   "status": "resolved",
    "target": "B",
    "tier": "strong"
   },
@@ -2151,16 +2205,22 @@
     {
      "p": 0.25,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.25,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270112-10YR",
-   "implied_p_rest": 0.25,
-   "implied_p_target": 0.5,
+   "implied_p_rest": 0.3,
+   "implied_p_target": 0.6,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 17,
-   "note": "held; the 20y (Dec 22) and 5y TIPS (Dec 23) were clean",
-   "p": 0.25,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 10,
+   "note": "from 0.25: the 7y tailed 1.5 bp with dealers at 15.5% and indirects at a 2021 low; the 10y at 5.21 into a war premium; against: the Dec 22 20y and 5y TIPS were the strongest covers since January",
+   "p": 0.3,
+   "prev_p": 0.25,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-12",
    "status": "open",
    "target": "C",
@@ -2169,7 +2229,7 @@
   {
    "baseline_p": null,
    "cluster": "long-end",
-   "criterion": "30y reopening (Jan 13, VERIFIED) tails >= 2 bp (a C element; consecutive with the Jan 12 10y now that the Dec 22 20y did not tail)",
+   "criterion": "30y reopening (Jan 13, VERIFIED) tails >= 2 bp (a C element; consecutive with the Jan 12 10y)",
    "depth": 1,
    "element": "C",
    "first_registered_run": "2026-12-12T0610-dials",
@@ -2181,16 +2241,22 @@
     {
      "p": 0.3,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.3,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270113-30YR",
-   "implied_p_rest": 0.3,
-   "implied_p_target": 0.6,
+   "implied_p_rest": 0.35,
+   "implied_p_target": 0.7,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 18,
-   "note": "held; the 30y at 5.41 with the 10y above 5",
-   "p": 0.3,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 11,
+   "note": "from 0.30: 30y 5.59 (tenth+ straight rise), the 7y's dealer share, JGB 2.78%; the C pair needs both days",
+   "p": 0.35,
+   "prev_p": 0.3,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-13",
    "status": "open",
    "target": "C",
@@ -2211,19 +2277,48 @@
     {
      "p": 0.1,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.1,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270113-CPI",
    "implied_p_rest": 0.1,
    "implied_p_target": 0.15,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 18,
-   "note": "held; the energy component negative again on the Dec 15 oil low",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 11,
+   "note": "held: December's energy component carries the Dec 15-30 lows; the strike lands in January's print",
    "p": 0.1,
+   "prev_p": 0.1,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-13",
    "status": "open",
    "target": "B",
+   "tier": "default"
+  },
+  {
+   "baseline_p": null,
+   "cluster": "oil",
+   "criterion": "a halt to US/Israeli strikes on Iran and Iranian strikes on Israel / Gulf states announced by the US and accepted by Iran (a ceasefire or 'pause' stated by both, as on June 24 2025), by Jan 16 - mirrors S-20270116-CEASEFIRE",
+   "depth": 1,
+   "element": null,
+   "first_registered_run": "2027-01-02T0610-dials",
+   "history": [],
+   "id": "F-20270116-CEASEFIRE",
+   "implied_p_rest": 0.1,
+   "implied_p_target": 0.15,
+   "kind": "dials",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 14,
+   "note": "new: the strike-then-ceasefire template (June 2025 48 hours); x1.5 A (a ceasefire is not a reopening - the x2 'Hormuz reopening' line needs M1 ended)",
+   "p": 0.15,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-dials",
+   "resolves": "2027-01-16",
+   "status": "open",
+   "target": "A",
    "tier": "default"
   },
   {
@@ -2277,16 +2372,22 @@
     {
      "p": 0.13,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.13,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-B-CONF",
    "implied_p_rest": null,
    "implied_p_target": null,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "layer 2: 0.126 (independence 0.11, comonotone 0.09; six elements); hand 0.16",
-   "p": 0.13,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "layer 2 (0.163); hand ledger 0.22; independence 0.15 / comonotone 0.12",
+   "p": 0.16,
+   "prev_p": 0.13,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2307,16 +2408,22 @@
     {
      "p": 0.03,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.03,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-C-CONF",
    "implied_p_rest": null,
    "implied_p_target": null,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "layer 2: 0.00 (one element inside the horizon); hand 0.03",
-   "p": 0.03,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "layer 2 0.00 (one element inside the horizon); hand 0.06 - logged at 0.05 as the operator's number (the Jan 12+13 pair plus a bills shift at the Feb 3 refunding is outside H2)",
+   "p": 0.05,
+   "prev_p": 0.03,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "C",
@@ -2333,16 +2440,22 @@
     {
      "p": 0.2,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.2,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-C7",
-   "implied_p_rest": 0.19,
-   "implied_p_target": 0.78,
+   "implied_p_rest": 0.2,
+   "implied_p_target": 0.79,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "held: no new tracker print; the Dec 13 Ornn read (-12 to -15% over 30 days) carried",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "held (carried -12 to -15% over 30 days; no new print)",
    "p": 0.2,
+   "prev_p": 0.2,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2363,16 +2476,22 @@
     {
      "p": 0.08,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.07,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-CRWV",
-   "implied_p_rest": 0.07,
-   "implied_p_target": 0.27,
+   "implied_p_rest": 0.1,
+   "implied_p_target": 0.39,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "from 0.08: CRWV +10.5% w/w, bonds 79-87",
-   "p": 0.07,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "from 0.07: CRWV -9.6% wk to 51.57; CDS > 14% (FT); against: the December refinancing re-rating",
+   "p": 0.1,
+   "prev_p": 0.07,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2393,16 +2512,22 @@
     {
      "p": 0.05,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.03,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-FOMC",
    "implied_p_rest": 0.03,
    "implied_p_target": 0.06,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "from 0.05: the hike is 86% but claims sit +1.9% from the low with three prints at 181k - the conditional is the unlikely leg",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "held: claims +0.9% from the low; the hike itself 87%",
    "p": 0.03,
+   "prev_p": 0.03,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2423,16 +2548,22 @@
     {
      "p": 0.06,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.06,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-GOOGL-TPU",
    "implied_p_rest": 0.06,
-   "implied_p_target": 0.23,
+   "implied_p_target": 0.24,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "held; JPM: TPU substrate-constrained, not demand-cut",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "held",
    "p": 0.06,
+   "prev_p": 0.06,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2453,16 +2584,22 @@
     {
      "p": 0.04,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.03,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-HORMUZ",
-   "implied_p_rest": 0.02,
-   "implied_p_target": 0.03,
+   "implied_p_rest": 0.01,
+   "implied_p_target": 0.02,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "from 0.04: tracks the standoff run's S-20270128-SIGN 0.03",
-   "p": 0.03,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "from 0.03: 'not really looking for negotiations'",
+   "p": 0.02,
+   "prev_p": 0.03,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "A",
@@ -2483,16 +2620,22 @@
     {
      "p": 0.08,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.08,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-HYPDEAL",
-   "implied_p_rest": 0.08,
-   "implied_p_target": 0.31,
+   "implied_p_rest": 0.12,
+   "implied_p_target": 0.47,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "held: no print in the holiday window; Infralogic's 'flight to quality' says the hyperscaler book is the one that stays full",
-   "p": 0.08,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "from 0.08: the first 2027 window opens Monday into the strike; JPM's $450bn forecast needs issuers to come; AI-debt CDS at records",
+   "p": 0.12,
+   "prev_p": 0.08,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2553,16 +2696,22 @@
     {
      "p": 0.1,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.07,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-IG115",
-   "implied_p_rest": 0.07,
-   "implied_p_target": 0.14,
+   "implied_p_rest": 0.12,
+   "implied_p_target": 0.24,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "from 0.10: 96 on Dec 23, 19 bp from the line; January supply is the path",
-   "p": 0.07,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "from 0.07: an oil supply gap and a 5.2% ten-year into January's reopened window from IG 96 (the Dec 15-16 excursion reached 103); against: credit tightened through December's long-end move",
+   "p": 0.12,
+   "prev_p": 0.07,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2583,16 +2732,22 @@
     {
      "p": 0.09,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.09,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-META",
-   "implied_p_rest": 0.09,
-   "implied_p_target": 0.35,
+   "implied_p_rest": 0.1,
+   "implied_p_target": 0.39,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "held; META +24.9% 1m",
-   "p": 0.09,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "from 0.09",
+   "p": 0.1,
+   "prev_p": 0.09,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2601,7 +2756,7 @@
   {
    "baseline_p": null,
    "cluster": "principal-language",
-   "criterion": "Microsoft FQ2 call (late January; date UNVERIFIED - inside H2 if on or before Jan 28) carries restraint language on capex (verified in the transcript)",
+   "criterion": "Microsoft FQ2 call ('expected' Jan 27 per aggregators; IR UNVERIFIED - inside H2 if on or before Jan 28) carries restraint language on capex (verified in the transcript)",
    "depth": 2,
    "element": "B",
    "first_registered_run": "2026-12-12T0610-dials",
@@ -2613,16 +2768,22 @@
     {
      "p": 0.09,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.09,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-MSFT",
-   "implied_p_rest": 0.09,
-   "implied_p_target": 0.35,
+   "implied_p_rest": 0.1,
+   "implied_p_target": 0.39,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "held; MSFT +6.3% w/w",
-   "p": 0.09,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "from 0.09: the FOMC minutes' 'marginal projects' line and a war-time cost of capital; against: $329bn of uncommenced leases is a commitment, not optionality",
+   "p": 0.1,
+   "prev_p": 0.09,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2643,16 +2804,45 @@
     {
      "p": 0.3,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.3,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-NSCALE",
    "implied_p_rest": 0.3,
-   "implied_p_target": 0.59,
+   "implied_p_target": 0.6,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "held: no new item (coinotag Dec 23 rehashes the Dec 9-10 FT story)",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "held 0.30 (no news in a holiday fortnight)",
    "p": 0.3,
+   "prev_p": 0.3,
+   "registered_run": "2027-01-02T0610-dials",
+   "resolves": "2027-01-28",
+   "status": "open",
+   "target": "B",
+   "tier": "moderate"
+  },
+  {
+   "baseline_p": null,
+   "cluster": "oil",
+   "criterion": "Brent front-month settles >= 120 on any day by Jan 28",
+   "depth": 2,
+   "element": null,
+   "first_registered_run": "2027-01-02T0610-dials",
+   "history": [],
+   "id": "F-20270128-OIL120",
+   "implied_p_rest": 0.12,
+   "implied_p_target": 0.24,
+   "kind": "dials",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "new (the second limb of OILE, re-registered alone): +33% from 90.33 needs a Gulf-energy strike or a closed-terminal fortnight; Oct 30's 117.6 was the 2026 closing high",
+   "p": 0.12,
+   "prev_p": null,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2683,8 +2873,26 @@
    "lead_days": 33,
    "note": "from 0.18: the standoff E-criterion fork 0.20 (from 0.22) plus the Brent >= 120 leg (0.14 for >= 100)",
    "p": 0.2,
+   "resolution": {
+    "brier": 0.64,
+    "brier_recomputed": 0.64,
+    "criterion": "standoff E criteria met (either direction = the parties, not proxies) or Brent front-month >= 120 by Jan 28",
+    "event_time": "2027-01-02",
+    "evidence": "YES, early (Jan 2, 26 days before its date): the standoff E criteria are met by the first limb - US and Israeli strikes on Iranian territory from 23:17Z Jan 1 with strikes on the Abadan and Mahshahr petrochemical complexes confirmed by Iran's National Petrochemical Company (the owning state); the stage-1 run resolved S-20270128-E YES on the same reading and requested ruling s-E2 (petrochemical as energy infrastructure). Brent >= 120 (the second limb) is not met - no session since the strike.",
+    "id": "F-20270128-OILE",
+    "kind": "dials",
+    "log_score": -1.609438,
+    "lr_applied": "x2 B (moderate; fired)",
+    "note": "resolved on the same reading as the standoff run for consistency; if s-E2 is ruled the other way, a correction run (supersedes) re-opens both",
+    "observed_time": "2027-01-02T06:10:00-07:00",
+    "outcome": 1,
+    "p": 0.2,
+    "resolved_at": "2027-01-02",
+    "resolved_in_run": "2027-01-02T0610-dials",
+    "source_node": "dials/runs/2027-01-02T0610-standoff/forecasts.json; export.json"
+   },
    "resolves": "2027-01-28",
-   "status": "open",
+   "status": "resolved",
    "target": "B",
    "tier": "moderate"
   },
@@ -2703,16 +2911,22 @@
     {
      "p": 0.1,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.1,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270128-REAL3",
-   "implied_p_rest": 0.1,
-   "implied_p_target": 0.39,
+   "implied_p_rest": 0.35,
+   "implied_p_target": 1.0,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "held: 2.86 (+9 bp 1m), 14 bp from the line; 5y TIPS auctioned at 2.712%, the highest since 2008",
-   "p": 0.1,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "from 0.10: 2.90 on Dec 30 with the Dec 31 session (+15 bp nominal, +6 BE) unpriced in FRED - at or about the line already; CAPPED x4 -> x2.89 (p > w)",
+   "p": 0.35,
+   "prev_p": 0.1,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2725,15 +2939,22 @@
    "depth": 2,
    "element": null,
    "first_registered_run": "2026-12-26T0610-dials",
-   "history": [],
+   "history": [
+    {
+     "p": 0.15,
+     "run": "2026-12-26T0610-dials"
+    }
+   ],
    "id": "F-20270128-STARGATE",
    "implied_p_rest": 0.15,
    "implied_p_target": 0.3,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 33,
-   "note": "new: Bloomberg Dec 25 - IPO paused by Son; $439bn backlog, $176bn contracted capex, ~90/10 debt/equity, <$1bn unrestricted cash; guarantee 'in question'; phase one still 2028; feeds C8/S5/G2",
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 26,
+   "note": "held",
    "p": 0.15,
+   "prev_p": 0.15,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-01-28",
    "status": "open",
    "target": "B",
@@ -2742,7 +2963,7 @@
   {
    "baseline_p": null,
    "cluster": null,
-   "criterion": "layer-1 B median at the H3 date (scored by log score against the band 1.5-2.1)",
+   "criterion": "layer-1 B median at the H3 date (scored by log score against the band 0.7-1.3)",
    "depth": 3,
    "element": null,
    "first_registered_run": "2026-12-12T0610-dials",
@@ -2754,16 +2975,22 @@
     {
      "p": 0.027,
      "run": "2026-12-19T0610-dials"
+    },
+    {
+     "p": 0.018,
+     "run": "2026-12-26T0610-dials"
     }
    ],
    "id": "F-20270312-B-H3",
    "implied_p_rest": null,
    "implied_p_target": null,
    "kind": "dials",
-   "last_seen_run": "2026-12-26T0610-dials",
-   "lead_days": 76,
-   "note": "re-priced from 0.027: H3 B 1.8 (1.5-2.1)",
-   "p": 0.018,
+   "last_seen_run": "2027-01-02T0610-dials",
+   "lead_days": 69,
+   "note": "from 0.018",
+   "p": 0.01,
+   "prev_p": 0.018,
+   "registered_run": "2027-01-02T0610-dials",
    "resolves": "2027-03-12",
    "status": "open",
    "target": "B",
@@ -4269,6 +4496,6 @@
    "status": "open"
   }
  ],
- "n_open": 36,
- "n_resolved": 84
+ "n_open": 34,
+ "n_resolved": 88
 }

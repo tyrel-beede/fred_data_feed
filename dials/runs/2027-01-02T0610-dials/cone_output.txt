@@ -1,0 +1,50 @@
+cone.py — 2027-01-02T06:10:00-07:00  (N=40000, rho=0.5)
+
+Layer 1 — weights under LR-tier noise: median (IQR) [5–95]
+H2                            A  99 (99–100) [99–100]  B   1 (0–1) [0–1]  C   0 (0–0) [0–0]  
+H3                            A  99 (99–99) [98–100]  B   1 (1–1) [0–2]  C   0 (0–0) [0–0]  
+  non-event 'F-20261231-OPENAI NO (no close, no abandonment, no compute cut or deferral announced by Dec 31; '11 of 20bn raised' undated relay)': computed LR on B odds = 0.47
+  non-event 'F-20261231-PCGATE NO (Ares ASIF Q4 tender at the standing 5% cap, 42% filled - a proration, not a gate; Blue Owl expired without a filed result; GS PCC unfiled)': computed LR on B odds = 0.75
+  non-event 'F-20261231-LTA NO (seven-year extensions, GlobalWafers sold out with step-ups - opposite sign; no named renegotiation)': computed LR on B odds = 0.83
+
+State (numeric): P(B_H2 >= 20) = 0.00  P(B_H3 >= 30) = 0.00  → A  (A below 0.25 on both; B-LEANING at 0.75 on H2; else TRANSITION)
+
+Layer 2 — forward simulation of the fork table and hazards from the H2 median (coherent updates)
+end of horizon                A 100 (100–100) [97–100]  B   0 (0–0) [0–2]  C   0 (0–0) [0–1]  
+martingale check: mean end-horizon B 1.0 vs start 0.5 → drift +0.5 pts (coherent)
+P(B confirmed by horizon) = 0.16  [independence 0.15 · comonotone 0.12; 6 elements]  ledger 0.22  state-weight B 1
+P(C confirmed by horizon) = 0.00  [independence 0.00 · comonotone 0.00; 1 elements]  ledger 0.06
+  given branch A (99% of paths): end median A 100 / B 0 / C 0
+  given branch B (0% of paths): end median A 63 / B 37 / C 0
+  given branch C (0% of paths): end median A 100 / B 0 / C 0
+
+Per-item conditional probabilities and non-firing LRs (for the next run's non-event updates):
+  F-20270128-NSCALE                              p 0.30  LR 2.00→B  p|B 0.60  p|rest 0.30  non-fire 0.57
+  F-20270128-STARGATE                            p 0.15  LR 2.00→B  p|B 0.30  p|rest 0.15  non-fire 0.82
+  F-20270112-10YR                                p 0.30  LR 2.00→C  p|C 0.60  p|rest 0.30  non-fire 0.57
+  F-20270113-30YR                                p 0.35  LR 2.00→C  p|C 0.70  p|rest 0.35  non-fire 0.46
+  F-20270113-CPI                                 p 0.10  LR 1.50→B  p|B 0.15  p|rest 0.10  non-fire 0.94
+  F-20270128-FOMC                                p 0.03  LR 2.00→B  p|B 0.06  p|rest 0.03  non-fire 0.97
+  F-20270128-IG115                               p 0.12  LR 2.00→B  p|B 0.24  p|rest 0.12  non-fire 0.86
+  F-20270128-REAL3                               p 0.35  LR 2.89→B  p|B 1.00  p|rest 0.35  non-fire 0.00  CAPPED 4→2.89
+  F-20270128-HORMUZ                              p 0.02  LR 2.00→A  p|A 0.02  p|rest 0.01  non-fire 0.99
+  F-20270116-CEASEFIRE                           p 0.15  LR 1.50→A  p|A 0.15  p|rest 0.10  non-fire 0.94
+  F-20270128-OIL120                              p 0.12  LR 2.00→B  p|B 0.24  p|rest 0.12  non-fire 0.86
+  F-20270128-HYPDEAL                             p 0.12  LR 4.00→B  p|B 0.47  p|rest 0.12  non-fire 0.60
+  F-20270128-CRWV                                p 0.10  LR 4.00→B  p|B 0.39  p|rest 0.10  non-fire 0.67
+  F-20270128-C7                                  p 0.20  LR 4.00→B  p|B 0.79  p|rest 0.20  non-fire 0.26
+  F-20270128-MSFT                                p 0.10  LR 4.00→B  p|B 0.39  p|rest 0.10  non-fire 0.67
+  F-20270128-META                                p 0.10  LR 4.00→B  p|B 0.39  p|rest 0.10  non-fire 0.67
+  F-20270128-GOOGL-TPU                           p 0.06  LR 4.00→B  p|B 0.24  p|rest 0.06  non-fire 0.81
+  neocloud / AI-credit event other than CoreWeav p 0.10  LR 4.00→B  p|B 0.39  p|rest 0.10  non-fire 0.67
+  frontier-lab round down-priced or delayed, or  p 0.10  LR 2.00→B  p|B 0.20  p|rest 0.10  non-fire 0.89
+  Nvidia: enforcement action, restatement, or th p 0.12  LR 2.00→B  p|B 0.24  p|rest 0.12  non-fire 0.86
+  hyperscaler SPV / lease-accounting / AI-financ p 0.15  LR 1.50→B  p|B 0.22  p|rest 0.15  non-fire 0.91
+  sovereign stress (JGB 10y 2.78% year-end highe p 0.20  LR 1.50→C  p|C 0.30  p|rest 0.20  non-fire 0.88
+  basis-trade unwind (TY leveraged-fund net shor p 0.08  LR 2.00→C  p|C 0.16  p|rest 0.08  non-fire 0.91
+  Fed-independence shock (the President attackin p 0.10  LR 2.00→C  p|C 0.20  p|rest 0.10  non-fire 0.89
+  oil +20% in a month (Brent >= 108.4 from 90.33 p 0.45  LR 2.00→B  p|B 0.90  p|rest 0.45  non-fire 0.19
+  oil -20% in a month (a strike-then-ceasefire g p 0.05  LR 2.00→A  p|A 0.05  p|rest 0.03  non-fire 0.97
+  disorderly Treasury move forcing a policy resp p 0.12  LR 2.00→C  p|C 0.24  p|rest 0.12  non-fire 0.86
+
+Log line: {"H2": [99.4, 0.5, 0.1], "H2_IQR_B": [0.4, 0.7], "H3": [99.0, 1.0, 0.1], "H3_IQR_B": [0.7, 1.3], "P_B_conf": 0.163, "P_C_conf": 0.0, "drift_B": 0.5, "state": "A", "s2": 0.0, "s3": 0.0}

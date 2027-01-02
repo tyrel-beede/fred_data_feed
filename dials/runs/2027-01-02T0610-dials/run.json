@@ -1,0 +1,38 @@
+{
+ "error": "",
+ "inputs_commit": "5923631",
+ "kind": "dials",
+ "mode": "full",
+ "preconditions": "checked before any skill ran (see the stage-1 run.json)",
+ "repo_commit": "5923631",
+ "run_at": "2027-01-02T06:10:00-07:00",
+ "run_id": "2027-01-02T0610-dials",
+ "sequence": {
+  "attended": false,
+  "memory_written": false,
+  "scheduled": true,
+  "stage": 2,
+  "stage1": {
+   "carried": "export used (status ok)",
+   "run_id": "2027-01-02T0610-standoff",
+   "status": "ok"
+  },
+  "task": "dials-weekly"
+ },
+ "skill_version": "macro-dials SKILL.md, repository-state version (dials/runs/<RUN_ID>/), synced skill folder 2027-01-02",
+ "state_prev": {
+  "H2": [
+   99.0,
+   1.0,
+   0.0
+  ],
+  "label": "A",
+  "run_id": "2026-12-26T0610-dials",
+  "s2": 0.0,
+  "s3": 0.0,
+  "stage": 6
+ },
+ "status": "ok",
+ "test_materialize": "state/ reproducible (rebuilt == committed, 0 logged-vs-recomputed Brier mismatches); the test's hard-coded migration anchor (dials Brier 0.121 n=12) no longer matches the ledger (n=55, 0.122) - stale seed check, not a malformed folder; dials Brier after this run 0.122 n=55 (last 20: 0.149)",
+ "unmeasured": "D2 term premium (macrodatahub not read); N2, N7 (narratives tool not run), P3, P7, B5 (FactSet) not gathered; P6 Nov, P12 Dec, SLOOS Oct carried; Flow Show Dec 16 carried; consensus nine stale pages; options surfaces not refreshed (no prints); FRED DGS/DFII end Dec 30 (the Dec 31 +15 bp session from the calendar gather); dealer inventories not read; MOF not released; C7 carried (-12 to -15% over 30 days); the standoff's own unmeasured list (no oil session since the strike, Apr-27 unprinted, Dated Brent 25 runs, M3 carried)"
+}
